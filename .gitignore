@@ -10,3 +10,4 @@ docs
 .venv/
 *.pdf
 resources/**/pdfs/
+docsrc/_static/social/*.png.sha
