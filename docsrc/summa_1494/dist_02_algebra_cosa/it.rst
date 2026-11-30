@@ -1,7 +1,8 @@
 :type: it
 :layout: book
 :canonical_id: Summa I, Dist. II–V & VIII
-:folio: Part I, fols. 19r–67v, 112r–150r
+:folio: Part I fol. 112r & fol. 144v
+:folios: Part I fol. 112r & fol. 144v, Part I fol. 145r, Part I fol. 146r, Part I fol. 150r
 
 .. _summa-unit-02-it:
 
@@ -9,8 +10,6 @@ ALGORISMO, BINOMII E REGOLA DELA COSA (1494)
 ============================================
 
 .. rubric:: Trascrizione diplomatica da *Summa* Parte I, *Distinctio VIII* (cc. 112r–150r, Venezia 1494)
-
-.. folio:: Part I, fol. 112r & fol. 144v
 
 .. rubric:: Caratteri e Segni dell'Arte Maggiore (*Algebra e Almucabala*)
 
@@ -23,8 +22,6 @@ ALGORISMO, BINOMII E REGOLA DELA COSA (1494)
 - :term:`**.ce.ce.** <censo-de-censo>` — *Censo de censo* (:math:`.ce. \text{ via } .ce.`)
 - :term:`**.p̄.** e **.m̄.** <piu-e-meno>` — *Più* e *Meno*; ove nota che *più via più sempre fa più*, e *meno via meno sempre fa più*, e *più via meno sempre fa meno*, e *meno via più sempre fa meno*.
 - :term:`**.℞.u.** <radice-universale>` — *Radice universale* over *legata* sopra :term:`binomii <binomio>` e :term:`residui <residuo>`.»
-
-.. folio:: Part I, fol. 145r
 
 .. rubric:: Distinctio Octava, Tractatus Quintus — Li Sei Capitoli e li Versi Latini
 
@@ -56,13 +53,9 @@ Segueno li **tre capitoli composti** con li lor versi:
    *Rerum: quam per se ducens iunges numero: mox*
    *Radici totius adijce dimidium rei.*»
 
-.. folio:: Part I, fol. 146r
-
 .. rubric:: Dimostrazione Geometrica per Gnomone (:just:`II.4`)
 
 «Sia per dimostratione del primo capitolo composto **.1.ce. p̄ .10.co. equale a .39.** Poni el quadrato grande :math:`ABCD` diviso commo vedi in margine: ove el quadrato :math:`AEFG` sia **1. censo**, e li doi supplementi attorno :math:`EBHF` e :math:`GFID` siano ciascuno **5. cose** (mità dele 10 cose), che con el censo fanno **39**. Giongi el quadretto :math:`FHCI` dela mità dele cose in sé multiplicata, cioe :math:`5 \text{ via } 5` che fa **25**, con **39**: farà **64** per tutto el quadrato grande :math:`ABCD`. La cui radice è **8** per tutto el lato :math:`AB`; cavane :math:`EB` che è **5** (mità dele cose), resta :math:`AE` aponto **3** per valuta dela :term:`cosa <cosa>`.»
-
-.. folio:: Part I, fol. 150r
 
 .. rubric:: Sentenza sopra li Capitoli del Cubo (*Capitoli Impossibili per Aguagliamento Generale*)
 

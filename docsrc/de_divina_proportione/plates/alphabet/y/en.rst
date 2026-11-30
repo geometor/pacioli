@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter Y
 :folio: 0183
+:folios: 0183
 
 .. _plates-alphabet-y:
 .. _plates-alphabet-y-en:
@@ -10,10 +11,9 @@ Letter Y (Folio 0183)
 
 .. rubric:: Constructive Proportions of Capital Letter Y
 
-.. folio:: 0183
-
 .. figure:: 0183.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera Y (Folio 0183)
 

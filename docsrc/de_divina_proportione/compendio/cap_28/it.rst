@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVIII
-:folio: 0033–0034 (f. 9r–f. 9v)
+:folio: 0033
+:folios: 0033, 0034
 
 .. _compendio-cap_28-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXVIII
 ===============
 
 .. rubric:: Commo se formi lo octocedron in spera aponto collocabile e sua proportione ala spera.
-
-.. folio:: 0033–0034 (f. 9r–f. 9v)
-   :initial: 0033.c1.png
 
 Nel terzo luogo sucede in fabrica el corpo de 8 basi triangulari detto :term:`octocedron <octahedron>` qual similmente da vna proposta sphera sia aponto circumdato dcia qual :term:`spera <spera>` solo et diametro anoi sia noto. E fasse in questo modo. Prendase el diametro dela sphera qual sia la linea ab. la quale se diuida per equali nel ponto e. E sopra tutta la linea se facia el :term:`semicirculo <semicirculo>` adb. e tirise ed. :term:`perpendiculare <catheto>` ala linea ab. edapoi se gionga el ponto d. con le extremita del ditto diametro cioè con a. e con b. Dapoi faciasse vn quadrato de qual tutti li lati sienno equali a la linea bd. E sia questo quadrato efgh.
 
@@ -30,23 +28,8 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0033.g3.svg
    :alt: Calibrated vector diagram for 0033.g3.png
 
-.. figure:: 0033.g3.png
-   :align: center
-
-   Folio 0033 Diagram 3
-
 .. picture:: 0033.g4.svg
    :alt: Calibrated vector diagram for 0033.g4.png
 
-.. figure:: 0033.g4.png
-   :align: center
-
-   Folio 0033 Diagram 4
-
 .. picture:: 0034.g1.svg
    :alt: Calibrated vector diagram for 0034.g1.png
-
-.. figure:: 0034.g1.png
-   :align: center
-
-   Folio 0034 Diagram 1

@@ -17,7 +17,10 @@
       "plate_roman": "LV",
       "title_la": "Pyramis Laterata Triangula Inaequilatera Solida",
       "title_gr": "Πυραμὶς πλευρώδης τρίγωνος ἀνισόπλευρος στερεά",
-      "title_en": "Solid Scalene Triangular Pyramid"
+      "title_en": "Solid Scalene Triangular Pyramid",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 301,

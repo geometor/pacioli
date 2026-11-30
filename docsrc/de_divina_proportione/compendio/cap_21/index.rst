@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXI
-:folio: 0029–0030 (f. 7r–f. 7v)
+:folio: 0029
+:folios: 0029, 0030
 
 .. _compendio-cap_21:
 .. _compendio-cap_21-en:
@@ -10,9 +11,6 @@ Chapter XXI: On Its Twelfth Almost Incomprehensible Effect
 ==========================================================
 
 .. rubric:: On Its Twelfth Almost Incomprehensible Effect
-
-.. folio:: 0029–0030 (f. 7r–f. 7v)
-   :initial: 0029.c3.png
 
 .. enunciation::
 
@@ -58,8 +56,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0029.g2.svg
    :alt: Calibrated vector diagram for 0029.g2.png
-
-.. figure:: 0029.g2.png
-   :align: center
-
-   Folio 0029 Diagram 2

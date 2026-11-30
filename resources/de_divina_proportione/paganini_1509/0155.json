@@ -13,7 +13,10 @@
       "white_point": 226,
       "caption": "Roman Geometric Alphabet — Lettera I / J",
       "type": "plate",
-      "letter": "I"
+      "letter": "I",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 155,

@@ -13,7 +13,10 @@
       "white_point": 226,
       "caption": "Roman Geometric Alphabet — Lettera V",
       "type": "plate",
-      "letter": "V"
+      "letter": "V",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 179,

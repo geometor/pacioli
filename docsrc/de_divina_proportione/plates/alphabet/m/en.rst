@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter M
 :folio: 0161
+:folios: 0161
 
 .. _plates-alphabet-m:
 .. _plates-alphabet-m-en:
@@ -10,10 +11,9 @@ Letter M (Folio 0161)
 
 .. rubric:: Constructive Proportions of Capital Letter M
 
-.. folio:: 0161
-
 .. figure:: 0161.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera M (Folio 0161)
 

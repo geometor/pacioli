@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. III
-:folio: 0021–0022 (f. 3r–f. 3v)
+:folio: 0021
+:folios: 0021, 0022
 
 .. _compendio-cap_03-it:
 
@@ -10,9 +11,6 @@ CAPITOLO III
 ============
 
 .. rubric:: Finito el proheraio seguita chiarire quello che per questo nome Mathematico sabia intendere.
-
-.. folio:: 0021–0022 (f. 3r–f. 3v)
-   :initial: 0021.c1.png
 
 Questo vocabulo Mathematico excelso Duca fia greco deriuato da μανθάνω che in nostra lengua sona quanto a dire disciplinabile, e al proposito nostro per scientie e discipline mathematìci se intendano. :term:`Arithmetica <arithmetica>`. :term:`Geometria <geometria>`. Astrologia. Musica. Prospectiua. ArchitectUra. e :cite:`Cosmographia <ptolemy:cosmographia>`. e qualunc altra daqueste dependente. Non dimeno communamente per li saui. le quatro prime se prendano, cioè :term:`Arithmetica <arithmetica>`. :term:`Geometria <geometria>`. :term:`Astronomia <astronomia>`. e Musica. e laltre sienno dette subalternate cioè da queste quatro dependenti. Cosi voi :person:`Platone <plato>` e :person:`Aristotele <aristotle>` e ysidoro in le sue ethimologie. El seuerin :person:`Boethio <boethius>` in tua :term:`Arithmetica <arithmetica>`.
 

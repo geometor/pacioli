@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XX
-:folio: 0029 (f. 7r)
+:folio: 0029
+:folios: 0029
 
 .. _compendio-cap_20:
 .. _compendio-cap_20-en:
@@ -10,9 +11,6 @@ Chapter XX: On Its Eleventh Most Excellent Effect
 =================================================
 
 .. rubric:: On Its Eleventh Most Excellent Effect
-
-.. folio:: 0029 (f. 7r)
-   :initial: 0029.c2.png
 
 .. enunciation::
 
@@ -33,8 +31,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0029.g1.svg
    :alt: Calibrated vector diagram for 0029.g1.png
-
-.. figure:: 0029.g1.png
-   :align: center
-
-   Folio 0029 Diagram 1

@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LIII
-:folio: 0046–0047 (f. 15v–f. 16r)
+:folio: 0046
+:folios: 0046, 0047
 
 .. _compendio-cap_53-notes:
 
@@ -29,7 +30,6 @@ Constantin Winterberg's Commentary (1889 Edition)
 - :person:`Winterberg <winterberg>` Footnotes 1–2 (Cap. LIII, p. 243): (1) Compare Chapter LXXI. (2) Namely, the 8 edges of the regular octagon lying in the same plane—a construction that can also be found by purely elementary geometry without the 'profound science' presupposed by the author.
   (:person:`Winterberg <winterberg>` Fussnoten 1–2 (Cap. LIII, S. 243): *1) cfr. Cap. LXXI. 2) scil. welche in derselben Ebene liegen, was übrigens auch ohne die vom Autor vorausgesetzten „tiefen Kenntnisse“ auf rein elementarem Wege zu finden ist.*)
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -37,3 +37,27 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/053_cap_LIII.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/053_cap_LIII.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0046``
+     - f. 15v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0046.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0046.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0046.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0046.json>`_
+   * - ``0047``
+     - f. 16r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0047.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0047.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0047.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0047.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_53 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_53>`_.

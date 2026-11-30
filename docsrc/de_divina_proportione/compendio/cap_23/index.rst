@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXIII
-:folio: 0030–0031 (f. 7v–f. 8r)
+:folio: 0030
+:folios: 0030, 0031
 
 .. _compendio-cap_23:
 .. _compendio-cap_23-en:
@@ -10,9 +11,6 @@ Chapter XXIII: How, Out of Reverence for Our Salvation, the Said Effects Conclud
 =================================================================================
 
 .. rubric:: How, Out of Reverence for Our Salvation, the Said Effects Conclude
-
-.. folio:: 0030–0031 (f. 7v–f. 8r)
-   :initial: 0030.c2.png
 
 It does not seem fitting to me, Most Exalted Duke, to extend my discourse at present to any more of its infinite effects—for paper would not suffice for the ink needed to express them all! Rather, we have chosen **only these thirteen** from among the rest out of reverence for the **Twelvefold Company** (*la turba duodena*, the Twelve Apostles) and its Most Holy Head, our Redeemer **Christ Jesus**.
 

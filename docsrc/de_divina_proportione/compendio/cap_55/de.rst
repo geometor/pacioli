@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LV
-:folio: 0048–0049 (f. 16v–f. 17r)
+:folio: 0048
+:folios: 0048, 0049
 
 .. _compendio-cap_55-de:
 
@@ -10,9 +11,6 @@ CAPITEL LV
 ==========
 
 .. rubric:: Von dem Verfahren, um ausser den genannten Körpern deren mehr zu bilden und wie ihre Formen ins Unendliche fort- schreiten.
-
-.. folio:: 0048–0049 (f. 16v–f. 17r)
-   :initial: 0048.c1.png
 
 Es scheint mir, erhabener Herzog, nicht, mich weiter über die genannten Körper zu verbreiten, sofern ihr Fortgang sich bei fortgesetzter und successiver, allmählicher Beschneidung seiner Ecken bis ins Unendliche erstreckt, und jener gemäss ihre verschiedenen Formen sich vervielfältigen. Und dieselben werden sie, da der Weg nach dem vorher Gesagten dazu offen steht, aus sich schon als weiter verfolgbar annehmen, weil stets gesagt wird, dass es leicht ist, den Erfindungen zuzusetzen. Es ist nicht schwer, zu den gefundenen Dingen Etwas zuzulegen und deswegen wird das mehr oder weniger Fortnehmen oder Hinzufügen zu den vorher Genannten für jeden Zweck leicht sein.
 
@@ -37,8 +35,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0049.g1.svg
    :alt: Calibrated vector diagram for 0049.g1.png
-
-.. figure:: 0049.g1.png
-   :align: center
-
-   Folio 0049 Diagram 1

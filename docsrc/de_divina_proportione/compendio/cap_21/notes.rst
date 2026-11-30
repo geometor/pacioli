@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXI
-:folio: 0029–0030 (f. 7r–f. 7v)
+:folio: 0029
+:folios: 0029, 0030
 
 .. _compendio-cap_21-notes:
 
@@ -86,7 +87,6 @@ Derselbe Werth ergibt sich aber auch, wenn man das Verhältniss :math:`\frac{s}{
 
    s = \frac{2r}{\sqrt{3}}, \qquad s' = \frac{4r}{\sqrt{10 + 2\sqrt{5}}}, \qquad \text{somit} \quad \frac{s}{s'} = \sqrt{\frac{5 + \sqrt{5}}{6}}.
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -94,3 +94,27 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/021_cap_XXI.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/021_cap_XXI.txt``
 - **Marginal Woodcut Diagrams**: 1 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0029``
+     - f. 7r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0029.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0029.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0029.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0029.json>`_
+   * - ``0030``
+     - f. 7v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0030.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0030.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0030.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0030.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_21 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_21>`_.

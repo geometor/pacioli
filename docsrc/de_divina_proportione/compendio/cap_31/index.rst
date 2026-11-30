@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXI
-:folio: 0038–0040 (f. 11v–f. 12v)
+:folio: 0038
+:folios: 0038, 0039, 0040
 
 .. _compendio-cap_31:
 .. _compendio-cap_31-en:
@@ -10,9 +11,6 @@ Chapter XXXI: Rule and Way to Find the Sides of All Five Regular Bodies in One S
 =====================================================================================
 
 .. rubric:: On the Rule and Way to Find the Sides of All Five Regular Bodies Placed in One and the Same Sphere, and Their Comparison with One Another.
-
-.. folio:: 0038–0040 (f. 11v–f. 12v)
-   :initial: 0038.c1.png
 
 Now that we have shown how each of the five regular bodies is individually formed and placed in a sphere, it remains, in accordance with the :just:`eighteenth and last proposition of the thirteenth book <XIII.18>`, to set all five sides together in a single figure upon the diameter of one and the same sphere and compare their magnitudes and proportions with one another.
 

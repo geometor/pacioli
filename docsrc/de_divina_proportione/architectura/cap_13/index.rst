@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XIII
-:folio: 0078 (f. 31v)
+:folio: 0078
+:folios: 0078
 
 .. _architectura-cap_13:
 .. _architectura-cap_13-en:
@@ -10,8 +11,6 @@ Chapter XIII: Intervals Between Adjacent Triglyphs
 ==================================================
 
 .. rubric:: On the Intervals Between One Triglyph and Another.
-
-.. folio:: 0078 (f. 31v)
 
 What we have just said concerning the spacing of columns applies equally to the spacing of the :term:`**triglyphs** <tygraphi>` (*tigrafi*), which are placed near the summit of buildings upon the frieze above the epistyle (:term:`architrave <epistilio>`):
 

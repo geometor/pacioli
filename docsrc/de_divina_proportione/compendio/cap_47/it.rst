@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLVII
-:folio: 0043 (f. 14r)
+:folio: 0043
+:folios: 0043
 
 .. _compendio-cap_47-it:
 
@@ -10,8 +11,6 @@ CAPITOLO XLVII
 ==============
 
 .. rubric:: Commo in ciascuno deli dicti regulari se formi la spera.
-
-.. folio:: 0043 (f. 14r)
 
 Desopra commo seuisto excelso Duca hauemo ciascuno deli dicti 5 :term:`corpi regulari <corpi-regulari>` demostrato essere nella proposta :term:`spera <spera>` inscriptibile e da quella circumscriptibile resta ora conuenientemente mostrare commo ancora la dieta :term:`spera <spera>` cadauno depsi si possa inscriuere. El che qui sequente aduremo con euidente chiarezza viceuersa la :term:`spera <spera>` in cadauno de loro poterse inscriuere. La qual cosa cosi apare. Peroche dal centro dela :term:`spera <spera>` la quale circumscriue cadauno de questi tali corpi a tutte quante le basi de cadauno depsi eschino ouer tirise le perpendiculari. Le quali denecissita caderanno dentro li centri deli cerchi quali circumscriuemo aponto diete basi.
 

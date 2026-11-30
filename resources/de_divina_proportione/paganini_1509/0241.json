@@ -17,7 +17,10 @@
       "plate_roman": "XXVI",
       "title_la": "Icosahedron Elevatum Vacuum",
       "title_gr": "Εἰκοσάεδρον ἐπηρμένον κενόν",
-      "title_en": "Hollow Elevated Icosahedron"
+      "title_en": "Hollow Elevated Icosahedron",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 241,

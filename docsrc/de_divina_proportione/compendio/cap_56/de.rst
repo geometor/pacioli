@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LVI
-:folio: 0049–0050 (f. 17r–f. 17v)
+:folio: 0049
+:folios: 0049, 0050
 
 .. _compendio-cap_56-de:
 
@@ -10,9 +11,6 @@ CAPITEL LVI
 ===========
 
 .. rubric:: Vom sphärischen Körper und seiner Bildung.
-
-.. folio:: 0049–0050 (f. 17r–f. 17v)
-   :initial: 0049.c1.png
 
 XL.
 
@@ -29,8 +27,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0049.g2.svg
    :alt: Calibrated vector diagram for 0049.g2.png
-
-.. figure:: 0049.g2.png
-   :align: center
-
-   Folio 0049 Diagram 2

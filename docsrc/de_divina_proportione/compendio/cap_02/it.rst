@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. II
-:folio: 0018–0021 (f. 1v–f. 3r)
+:folio: 0018
+:folios: 0018, 0019, 0020, 0021
 
 .. _compendio-cap_02-it:
 
@@ -10,9 +11,6 @@ CAPITOLO II
 ===========
 
 .. rubric:: Reuerendi Patris Magistri Luce pacioli de Burgo San Sepulchro Ordinis Minorum. Et sacre theologie professoris in compendium de diuina proportione ex mathematicis disciplinis prefatio.
-
-.. folio:: 0018–0021 (f. 1v–f. 3r)
-   :initial: 0018.c1.png
 
 Propter admirari ceperunt philosophari. Vole Excelso Duca la propria auctorita del maistro de color ch' sano che dal vedere auesse initio el sapere. Se commo el medesimo in vn altro luogo aferma dicendo. Quod nihil est in intellectu quin prius sit in sensu. Cioè che niuna cosa fia nellintellecto che quella prima non se sia peralcun modo al senso offerta. Etc. li nostri sensi per li sauii el vedere più nobile se conclude. Onde non imeritamente ancor da vulgari fìa detto lochio esser la prima porta per la qual lo intellecto intende e gusta.
 

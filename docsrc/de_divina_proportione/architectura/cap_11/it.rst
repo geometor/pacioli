@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XI
-:folio: 0076 (f. 30v)
+:folio: 0076
+:folios: 0076
 
 .. _architectura-cap_11-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XI
 ===========
 
 .. rubric:: De lorigine dele letere de ogni natione.
-
-.. folio:: 0076 (f. 30v)
-   :initial: 0076.c2.png
 
 Comme desopra me ricordo hauerue dicto. In questo asuo principio me parso ponere lalphabeto antico. Solo per demostrare a cadauno che senza altri instrumenti con la linea recta e curua non che quello ma tutto apresso cadauna natione: o sia ebrea greca caldea o latina comme più volte me fo retrouato a dire e con effecto a prouarne benché a me loro Idiomi non sieno noti. Peroche in ognuno potria esser venduto e datomi a bere del mercato che noi sapria comme qui in Vinegia acerto barbaresco vn di in su la piaza de San marco presenti forsi 5o degni gentilomini.
 

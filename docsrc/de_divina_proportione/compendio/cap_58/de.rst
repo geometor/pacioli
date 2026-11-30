@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LVIII
-:folio: 0051–0052 (f. 18r–f. 18v)
+:folio: 0051
+:folios: 0051, 0052
 
 .. _compendio-cap_58-de:
 
@@ -10,9 +11,6 @@ CAPITEL LVIII
 =============
 
 .. rubric:: Von den oblongen Körpern, d. h. den mehr langen oder hohen als breiten.
-
-.. folio:: 0051–0052 (f. 18r–f. 18v)
-   :initial: 0051.c1.png
 
 Es folgt, erhabener Herzog, zur vollständigen Kenntniss dieses unseres Tractats, dass zu ihrer Kenntniss etwas von den oblongen Körpern, d. h. von denjenigen gesagt werden müsse, die mehr lang oder hoch, als breit sind, so wie es Säulen und ihre Pyramiden sind, unter denen sich mehrere Sorten der einen und der andern finden. Daher werden wir zuerst von den Säulen und ihren Entstehungsarten, sodann von ihren Pyramiden reden. Die Säulen sind zweierlei Art: nämlich runde und kantige, wie von den ebenen Figuren einige krummlinig sind, und zwar die, welche von krummen oder gewundenen Linien enthalten sind, und andere gradlinig genannt werden, und zwar die, welche von graden Linien enthalten sind.
 
@@ -35,8 +33,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0052.g1.svg
    :alt: Calibrated vector diagram for 0052.g1.png
-
-.. figure:: 0052.g1.png
-   :align: center
-
-   Folio 0052 Diagram 1

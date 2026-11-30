@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVII
-:folio: 0032–0033 (f. 8v–f. 9r)
+:folio: 0032
+:folios: 0032, 0033
 
 .. _compendio-cap_27-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXVII
 ==============
 
 .. rubric:: Dela fabrica del cubo e sua proportione ala spera.
-
-.. folio:: 0032–0033 (f. 8v–f. 9r)
-   :initial: 0032.c1.png
 
 Sequita a demostrare commo se formi el cubo e qual sia la proportione fral lato suo elo :term:`dyametro <dyametro>` dela :term:`spera <spera>` che aponto lo circundasse, per la qual cosa dico dicto cubo doverse così formare: uerse cosi formare cioè. Prima se prenda el diametro dela :term:`spera <spera>`. Nela quale intendiamo aponto collocarlo. E questo sia la linea ab. sopra la quale faro el :term:`semicirculo <semicirculo>` adb. Epoi diuidaro el diametro nel poncto e. si commo feci in la formatione dela piramide precedente. Cioè che la parte ac. sia dopia ala parte bc. Etirise la linea ed. :term:`perpendiculare <catheto>` ala hnea ab. Etirinse ancora le linee db. e da. Dapoi se facia vnquadrato del quale tutti li lati sienno equali ala linea bd.
 
@@ -28,23 +26,8 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0032.g3.svg
    :alt: Calibrated vector diagram for 0032.g3.png
 
-.. figure:: 0032.g3.png
-   :align: center
-
-   Folio 0032 Diagram 3
-
 .. picture:: 0033.g1.svg
    :alt: Calibrated vector diagram for 0033.g1.png
 
-.. figure:: 0033.g1.png
-   :align: center
-
-   Folio 0033 Diagram 1
-
 .. picture:: 0033.g2.svg
    :alt: Calibrated vector diagram for 0033.g2.png
-
-.. figure:: 0033.g2.png
-   :align: center
-
-   Folio 0033 Diagram 2

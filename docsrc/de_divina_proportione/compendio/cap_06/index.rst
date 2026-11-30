@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. VI
-:folio: 0023 (f. 4r)
+:folio: 0023
+:folios: 0023
 
 .. _compendio-cap_06:
 .. _compendio-cap_06-en:
@@ -10,9 +11,6 @@ Chapter VI: On Its Worthy Commendation
 ======================================
 
 .. rubric:: On Its Worthy Commendation
-
-.. folio:: 0023 (f. 4r)
-   :initial: 0023.c1.png
 
 This our proportion, Most Exalted Duke, is worthy of as great prerogative and excellence as could ever be uttered regarding its infinite power; inasmuch as without knowledge of it very many things most worthy of admiration could never come to light either in philosophy or in any other science.
 

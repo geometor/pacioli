@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XIV
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_14-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XIV
 ============
 
 .. rubric:: Del quinto suo mirabile effecto.
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c3.png
 
 Se vna quantità sia diuisa secondo la nostra dicta proportione sempre el congionto del quadrato dela menor parte col quadrato de tutta la quantità integra sira triplo al quadrato dela magiore parte. Verbi grt.tia. Sia io. la quantità diuisa: commo habiam dicto che luna parte fia i5 m. R. i25. cioè la menore e laltra R. i25 ra. 5. cioè la magior. Dico chel quadrato de i5 m. R, 125. gionto con lo quadrato de io. tutta quantità e lor congionto sira triplo cioè tre tanto del quadrato dela magior parte cioè de R. i2 5. m. 5.
 

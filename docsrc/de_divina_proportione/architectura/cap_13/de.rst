@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XIII
-:folio: 0078 (f. 31v)
+:folio: 0078
+:folios: 0078
 
 .. _architectura-cap_13-de:
 
@@ -10,8 +11,6 @@ CAPITEL XIII
 ============
 
 .. rubric:: Vom Intervall zwischen einem Tygraphen und dem andern.
-
-.. folio:: 0078 (f. 31v)
 
 Das was wir von der Stellung der Säulen gesagt haben, das Nämliche sage ich müsse man bei den Tygraphen beobachten.
 

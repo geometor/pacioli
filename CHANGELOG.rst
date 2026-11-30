@@ -1,3 +1,20 @@
+0.5.0 (2026-11-30)
+------------------
+
+- **Auditable Folio Pipeline & Deterministic Assembler** (``geometor.pacioli.assemble``):
+  - Added canonical ``resources/de_divina_proportione/structure_map.json`` and ``resources/folio_reviews.json`` classifying all 318 scans of the 1509 Paganino de' Paganini witness (168 content folios, 52 bound-with *Libellus* folios, 98 blank flyleaves/versos).
+  - Synced all 42 calibrated ``.euclid-graphic`` marginal diagram SVGs into ``resources/de_divina_proportione/paganini_1509/`` and wired ``src/geometor/pacioli/assemble.py`` and ``tests/test_assemble.py`` to ``publish assemble``.
+- **Curated Inverted Art Plates & Hero Card**:
+  - Inverted all 88 full-page Renaissance woodcut art plates (23 Roman geometric alphabet plates, 5 architectural plates, and Leonardo da Vinci's 60 polyhedra plates) white-on-black in ``docsrc/`` with ``:class: archival-plate`` while preserving 100% of original ink-on-paper crops untouched in ``resources/``.
+  - Upgraded the *De Divina Proportione* hero card to Leonardo da Vinci's inverted skeletal dodecahedron (``0245.g1.png``, ``:media_style: dark-plate``).
+  - Pruned 42 superseded marginal diagram PNGs, unreferenced drop-cap PNGs, and 88 orphaned root plate duplicates from ``docsrc/``.
+- **Footer-Only Source Folio Links & GitHub PR Provenance Tables**:
+  - Migrated all inline ``.. folio::`` directives across *De Divina Proportione* and *Summa de Arithmetica* into ``:folios:`` frontmatter driving the bottom navigation bar (``nav.book-footer-folios``) with zero inline or top-bar folio pills (1007/1007 resolved).
+  - Injected GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into all 92 chapter ``notes.rst`` files.
+- **Complete Chapter Realignment, Summaries & Apparatus Unification**:
+  - Realigned English translations, Winterberg footnotes, and critical commentary for *Compendio* Chapters XXIV and XXXIV–XLVI directly against the 1509 Paganini scans and Winterberg 1889 German text, and repaired OCR/truncation defects in Chapters VII, VIII, XI, XXIII, XLIV, LIX, and *Architectura* XII.
+  - Authored all 102 missing ``summary.rst`` tracks across *De Divina Proportione*, *Summa de Arithmetica*, and all chapters/sections, migrated ``plates/anmerkungen_{en,de}.rst`` to folder-per-unit ``plates/anmerkungen/{index,de,summary}.rst``, unified root ``bibliography.rst`` and ``people/index.rst``, and achieved 0 issues / 0 advisories on ``publish audit-book --strict`` and 0 Sphinx warnings.
+
 0.4.4 (2026-11-15)
 ------------------
 

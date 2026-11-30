@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. IV
-:folio: 0022 (f. 3v)
+:folio: 0022
+:folios: 0022
 
 .. _compendio-cap_04:
 .. _compendio-cap_04-en:
@@ -10,9 +11,6 @@ Chapter IV: Things the Reader Must Observe for Understanding This Treatise
 ==========================================================================
 
 .. rubric:: On Those Things Which the Reader Must Observe for the Understanding of This Treatise
-
-.. folio:: 0022 (f. 3v)
-   :initial: 0022.c1.png
 
 Furthermore, for the avoidance of difficulty in what follows, let the reader note that whenever we cite "the first of the first" (:just:`I.1`), "the fourth of the second" (:just:`II.4`), "the tenth of the fifth" (:just:`V.10`), "the twentieth of the sixth" (:just:`VI.20`), and so on up to the fifteenth Book, the first number is always to be understood as the number of the proposition (*conclusione*), and the second number as the number of the Book of our philosopher :person:`Euclid <euclid>`, whom we follow in all things as the *archimandrite* [supreme leader] of these faculties. That is, to say "by the fifth of the first" (:just:`I.5`) means "by the fifth proposition of his first Book," and so likewise for the other particular books of his complete work on the *Elements* and first principles of Arithmetic and Geometry. When, however, an authority adduced by us is drawn from another work of his [such as the *Optics* or *Catoptrics*] or from another author, we shall name that work and that author explicitly.
 

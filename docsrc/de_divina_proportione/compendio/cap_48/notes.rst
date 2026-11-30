@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLVIII
-:folio: 0043–0044 (f. 14r–f. 14v)
+:folio: 0043
+:folios: 0043, 0044
 
 .. _compendio-cap_48-notes:
 
@@ -69,7 +70,6 @@ Aus einem derselben ergibt sich der :term:`reciproke Körper <reciproke-koerper>
 - :person:`Winterberg <winterberg>` Footnotes 1–3 (Cap. XLVIII, p. 238): (1) The clause 'equiangular' refers to the regular hexagons produced by trisecting the edges. (2) Compare Chapter LXXI on :term:`*corausto* <corausto>`. (3) Here and in the following chapters on elevated bodies, :person:`Pacioli <pacioli>` always assumes pyramids bounded by equilateral triangles of the same edge length.
   (:person:`Winterberg <winterberg>` Fussnoten 1–3 (Cap. XLVIII, S. 238): *1) Dieser Zusatz ist natürlich auf die Hexagone zu beziehen. 2) cfr. Cap. LXXI. 3) Es werden hier wie im Folgenden stets Körper von gleicher Kantenlänge vorausgesetzt.*)
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -77,3 +77,27 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/048_cap_XLVIII.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/048_cap_XLVIII.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0043``
+     - f. 14r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0043.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0043.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0043.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0043.json>`_
+   * - ``0044``
+     - f. 14v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0044.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0044.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0044.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0044.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_48 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_48>`_.

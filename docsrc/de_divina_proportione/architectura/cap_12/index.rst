@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XII
-:folio: 0077 (f. 31r)
+:folio: 0077
+:folios: 0077
 
 .. _architectura-cap_12:
 .. _architectura-cap_12-en:
@@ -10,9 +11,6 @@ Chapter XII: Intercolumniations of Round Columns According to Vitruvius Book V
 ==============================================================================
 
 .. rubric:: On the Orders and Spacing (Intercolumniations / Tetrants) of Round Columns in Buildings, and How the Architect Must Adapt Symmetry to the Site and Load (Vitruvius Book V).
-
-.. folio:: 0077 (f. 31r)
-   :initial: 0077.c1.png
 
 Having shown how round columns are carved and proportioned in themselves, we now explain for those who must erect them in buildings the ancient and modern rules for their **spacing or intercolumniation** (*intercolumnium*, which we also call *tetrante*).
 

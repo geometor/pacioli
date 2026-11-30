@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VIII
-:folio: 0074–0075 (f. 29v–f. 30r)
+:folio: 0074
+:folios: 0074, 0075
 
 .. _architectura-cap_08:
 .. _architectura-cap_08-en:
@@ -10,9 +11,6 @@ Chapter VIII: Ancient and Modern Columns in Italy and Critique of Leon Battista 
 =======================================================================================
 
 .. rubric:: Where Columns Most Duly Made by the Ancients and Moderns Are Found Today in Italy, Critique of Leon Battista Alberti, and the Most Perfect Column in Venice at the Ca' Grande (Frari).
-
-.. folio:: 0074–0075 (f. 29v–f. 30r)
-   :initial: 0074.c1.png
 
 I cannot fathom, my dearest disciples, why our fellow countryman **Leon Battista Alberti of Florence** (*Leonbatista de li Alberti Fiorentino*)—**with whom I lived for many, many months in nurturing Rome during the pontificate of Pope Paul II Barbo of Venice, in his own house and at his own table and expense, always treated most generously by him** (*con lo quale più e più mesi nell'alma Roma al tempo del pontifice Paulo Barbo da Vinegia in proprio domicilio con lui a sue spese sempre ben tractato*)—a man truly of the greatest perspicacity and learning in humanity and rhetoric, as appears from the lofty style of his work on Architecture (*De re aedificatoria*), failed in that work to observe the moral precept that bids every man contend for the honor of his homeland (*pro patria*)!
 

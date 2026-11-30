@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. I
-:folio: 0065–0067 (f. 25r–f. 26r)
+:folio: 0065
+:folios: 0065, 0066, 0067
 
 .. _architectura-cap_01-de:
 
@@ -10,9 +11,6 @@ CAPITEL I
 =========
 
 .. rubric:: Von dem Maass und Verhältnissen des menschlichen Körpers, vom Kopf und seinen übrigen Gliedern, <ils Sinnbild der Architektur.
-
-.. folio:: 0065–0067 (f. 25r–f. 26r)
-   :initial: 0065.c1.png
 
 Wir müssen.betrachten, wie :person:`Plato <plato>` in seinem :cite:`Timäus <plato:timaeus:53c-56c>` sagt, wo er von der Natur des Universums handelt: Gott, als er den Menschen bildete, setzte das Haupt ihm auf die Spitze, gleich den Citadellen und Festungen in den Städten, damit es Wächter des ganzen körperlichen Gebäudes, d. h. aller andern unteren Glieder wäre. Und jenes bewaffnete und versah er mit allen nothwendigen Bequemlichkeiten, wie erhellt, mit sieben Schiessscharten, d. h. sieben Höhlungen, durch welche der Verstand die äussern Gegenstände aufzunehmen hätte, und dies sind die zwei Ohren, die zwei Augen, die zwei Nasenlöcher, die siebente der Mund.
 
@@ -49,8 +47,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0066.g1.svg
    :alt: Calibrated vector diagram for 0066.g1.png
-
-.. figure:: 0066.g1.png
-   :align: center
-
-   Folio 0066 Diagram 1

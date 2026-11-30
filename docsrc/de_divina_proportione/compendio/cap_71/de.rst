@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXXI
-:folio: 0059–0061 (f. 22r–f. 23r)
+:folio: 0059
+:folios: 0059, 0060, 0061
 
 .. _compendio-cap_71-de:
 
@@ -10,9 +11,6 @@ CAPITEL LXXI
 ============
 
 .. rubric:: Ueber das was unter diesen in der Mathematik gebräuchlichen Ausdrücken verstanden wird, nämlich Hypothese, Hypothumisse, Carausto, Pyramiden-Konus, Pentagon- Sehne, Senkrechte, Kathete, Durchmesser, Parallelogramm, Diagonale, Centrum, Pfeil.
-
-.. folio:: 0059–0061 (f. 22r–f. 23r)
-   :initial: 0059.c1.png
 
 Es gibt einige Ausdrücke, erhabener Herzog, die von den Gelehrten in den mathematischen Disciplinen hirisichtlich ihrer Theile eingeführt worden, damit man bei keinem sich zweideutig auszudrücken habe, die dem, welcher damit nicht ganz erfahren, langweilen werden, und die oben in unserm Gompendium häufig eingeschoben sind, wie Ihr beim Lesen gefunden haben werdet. Und um nicht von den Alten abzuweichen, haben wir sie beobachtet. Von ihnen scheint es mir nicht nutzlos, hier kurz dem Leser Kenntniss zu geben.
 

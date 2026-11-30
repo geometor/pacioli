@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VII
-:folio: 0073–0074 (f. 29r–f. 29v)
+:folio: 0073
+:folios: 0073, 0074
 
 .. _architectura-cap_07:
 .. _architectura-cap_07-en:
@@ -10,9 +11,6 @@ Chapter VII: Differences of Ionic, Doric, and Corinthian Columns in Vitruvius
 =============================================================================
 
 .. rubric:: Wherein the Three Species of Columns—Ionic, Doric, and Corinthian—Differ from One Another, and Vitruvius's Account of Their Origin and of Callimachus's Invention of the Corinthian Capital.
-
-.. folio:: 0073–0074 (f. 29r–f. 29v)
-   :initial: 0073.c1.png
 
 You must further note that while the three species of columns—**Ionic**, **Doric**, and **Corinthian**—may share similar bases and stylobates, they differ fundamentally in the slenderness of their shafts and the form of their **capitals**:
 

@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. V
-:folio: 0022–0023 (f. 3v–f. 4r)
+:folio: 0022
+:folios: 0022, 0023
 
 .. _compendio-cap_05-it:
 
@@ -10,9 +11,6 @@ CAPITOLO V
 ==========
 
 .. rubric:: Del condecente titulo del presente tractato.
-
-.. folio:: 0022–0023 (f. 3v–f. 4r)
-   :initial: 0022.c2.png
 
 Parme del nostro tractato excelso Duca el suo condecente titulo douer essere dela diuina proportione. E questo per molte simili conuenientie quali trono in la nostra proportione delaquale in questo nostro vtilissimo discorso intendemo a epso dio spectanti. Delequali fra laltre quatro ne prendaremo a sufficientia del nostro proposito. La prima e che lei fia vna sola e non più. e non e possibile di lei asegnare altre specie ne differentie. Laquale vnita fia el supremo epiteto de epso idio secondo tutta la scuola theologica e anche philosophica. La seconda conuenientia e dela sancta trinità.
 

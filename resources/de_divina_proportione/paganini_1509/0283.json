@@ -17,7 +17,10 @@
       "plate_roman": "XLVII",
       "title_la": "Pyramis Laterata Quadrangula Solida",
       "title_gr": "Πυραμὶς πλευρώδης τετράγωνος στερεά",
-      "title_en": "Solid Quadrangular Pyramid"
+      "title_en": "Solid Quadrangular Pyramid",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 283,

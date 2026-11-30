@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XVI
-:folio: 0079 (f. 32r)
+:folio: 0079
+:folios: 0079
 
 .. _architectura-cap_16-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XVI
 ============
 
 .. rubric:: Dela compositione del cornicione.
-
-.. folio:: 0079 (f. 32r)
-   :initial: 0079.c2.png
 
 Sopra dicto :term:`zophoro <zophoro>` se compone vnaltro concio dali antichi dicto Gornice eda moderni Gornitione e aleuolte li antichi chiamauano tutto dicto composto dal :term:`zophoro <zophoro>` fin a lultimo dicto cimatio dela cornice edali antichi Acrotherio eda nostri regolo soprano al :term:`zophoro <zophoro>`.
 

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Plate LIII
 :folio: 0297
+:folios: 0297
 
 .. _plates-polyhedra-plate_54:
 .. _plates-polyhedra-plate_54-en:
@@ -10,9 +11,8 @@ Plate LIII (Folio 0297) — Solid Hexagonal Prism
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 
-.. folio:: 0297
-
 .. figure:: 0297.g1.png
    :align: center
+   :class: archival-plate
 
    **Solid Hexagonal Prism** — :term:`*Columna Laterata Exagona Solida* <colonna-exagona>` (:term:`Κίων πλευρώδης ἑξάγωνος <colonna-exagona>` στερεός)

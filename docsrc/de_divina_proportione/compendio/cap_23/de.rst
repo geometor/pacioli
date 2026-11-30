@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXIII
-:folio: 0030–0031 (f. 7v–f. 8r)
+:folio: 0030
+:folios: 0030, 0031
 
 .. _compendio-cap_23-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXIII
 =============
 
 .. rubric:: Wie aus Ehrfurcht vor unserem Heile die genannten Wirkungen endigen.
-
-.. folio:: 0030–0031 (f. 7v–f. 8r)
-   :initial: 0030.c2.png
 
 Es scheint mir, erhabener Herzog, nicht angemessen, mich über noch mehr von ihren unendlichen Wirkungen für jetzt zu verbreiten, weil das Papier der Tinte nicht genügen würde, sie alle auszudrücken, sondern wir haben nur diese dreizehn unter den andern gewählt, aus Verehrung für die Schaar der Zwölf und ihres heiligsten Hauptes, unseres Erlösers Jesus Christus.
 

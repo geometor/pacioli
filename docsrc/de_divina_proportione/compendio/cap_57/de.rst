@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LVII
-:folio: 0050–0051 (f. 17v–f. 18r)
+:folio: 0050
+:folios: 0050, 0051
 
 .. _compendio-cap_57-de:
 
@@ -10,9 +11,6 @@ CAPITEL LVII
 ============
 
 .. rubric:: Wie sich in die Kugel alle fünf regelmässigen Körper stellen lassen.
-
-.. folio:: 0050–0051 (f. 17v–f. 18r)
-   :initial: 0050.c1.png
 
 Und in diese Kugel, erhabener Herzog, lassen sich alle fünf rege lmässigen Körper auf diese Art denken. Wenn man zuerst bezüglich des :term:`Tetraeders <tetrahedron>` über seiner Oberfläche, d. h. seiner Hülle oder Umkleidung sich vier sämmtlich gleichviel von einem zum andern entfernten Punkte bezeichnet oder gedacht sind und jene durch sechs Linien verbunden werden, welche nothwendigerweise innerhalb der Kugel hindurchgehen werden, so wird in ihr genau der besagte Körper gebildet. Und wer in Gedanken den Schnitt mit einer ebenen Oberfläche nach Jeder Richtung zöge den verlängerten graden Linien gemäss, dem würde ganz genau besagtes :term:`Tetraeder <tetrahedron>` übrig bleiben. Wenn z.
 

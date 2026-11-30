@@ -1,18 +1,16 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXIV
-:folio: 0041 (f. 13r)
+:folio: 0041
+:folios: 0041
 
 .. _compendio-cap_34-de:
 
 CAPITEL XXXIV
 =============
 
-.. rubric:: Von der gegenseitigen Umsciiliessung der fünf regelmässigen Körper, und wie viele Fälle es im Ganzen gebe und warum?
-
-.. folio:: 0041 (f. 13r)
-   :initial: 0041.c1.png
+.. rubric:: Von der gegenseitigen Umschliessung der fünf regelmässigen Körper, und wie viele Fälle es im Ganzen gebe und warum?
 
 Es folgt nunmehr zu erklären, wie der eine von diesen fünf wesentlichen, d. h. regulären Körpern vom andern enthalten, und bei welchen dies der Fall, und bei welchen nicht; und warum.
 

@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XIX
-:folio: 0029 (f. 7r)
+:folio: 0029
+:folios: 0029
 
 .. _compendio-cap_19-de:
 
@@ -10,9 +11,6 @@ CAPITEL XIX
 ===========
 
 .. rubric:: Ueber ihre 10. höchste Wirkung.
-
-.. folio:: 0029 (f. 7r)
-   :initial: 0029.c1.png
 
 Wenn eine Grösse nach der genannten Proportion getheilt ist- so gehen alle Wirkungen, welche aus ihr und ihren Abschnitten entspringen können, ihrer Beschaffenheit, Anzahl, Species und Gattung nach selbst aus irgend einer anderen ebenso getheilten Grösse hervor. Es seien z. B. zwei so getheilte Linien vorhanden, die eine a b namlich in c getheilt, und ihr grösserer Abschnitt sei a c und die andere d e, und ihr grösserer Abschnitt sei df. Und wie wir von diesen beiden sagen, so verstehen wir es von unendlich vielen andern, die sich leicht mittelst der Arithmetile bestimmen lassen.
 

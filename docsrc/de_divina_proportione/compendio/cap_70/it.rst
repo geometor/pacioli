@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXX
-:folio: 0059 (f. 22r)
+:folio: 0059
+:folios: 0059
 
 .. _compendio-cap_70-it:
 
@@ -10,8 +11,6 @@ CAPITOLO LXX
 ============
 
 .. rubric:: Commo se habino aretrouare tutti li corpi ordinatamente commo sonno posti in questo facti in prospectiua e ancora le lor forme materiali secondo la lor taula particulare posta patente in publico.
-
-.. folio:: 0059 (f. 22r)
 
 Perche doue non e ordine sempre fia confusione pero per piena intelligentia de questo nostro compendio per saper retrouare tutte le proprie figure in prospectiuo aspecto in questo proposte e anco le materiali dopo lor publica taula la vostro celsitudine obseruara questo modo, cioè quando legiarete disopra in lor capitoli de lor creationi e formationi guardarete in quale luogo del libro il numero segnato per :term:`abaco <abaco>`, antico, cioè cosi comenzando dal i. al 48. capitolo dicendo. I. II. III. IV. V. e sequendo fine alor termine.
 

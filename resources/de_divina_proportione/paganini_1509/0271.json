@@ -17,7 +17,10 @@
       "plate_roman": "XLI",
       "title_la": "Columna Laterata Triangula Solida",
       "title_gr": "Κίων πλευρώδης τρίγωνος στερεός",
-      "title_en": "Solid Triangular Prism (Corpus Seratile)"
+      "title_en": "Solid Triangular Prism (Corpus Seratile)",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 271,

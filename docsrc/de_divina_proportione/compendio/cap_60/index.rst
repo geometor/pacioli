@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LX
-:folio: 0052–0053 (f. 18v–f. 19r)
+:folio: 0052
+:folios: 0052, 0053
 
 .. _compendio-cap_60:
 .. _compendio-cap_60-en:
@@ -10,9 +11,6 @@ Chapter LX: On Four-Sided Lateral Columns and the Five Species of Quadrilaterals
 ================================================================================
 
 .. rubric:: On Four-Sided (Quadrilateral) Lateral Columns and the Five Species of Quadrilaterals (Plates XLVII–XLVIII).
-
-.. folio:: 0052–0053 (f. 18v–f. 19r)
-   :initial: 0052.c2.png
 
 The second species of lateral columns comprises the **four-sided** or **quadrilateral columns** (*colonne laterate quadrilatere*, :ref:`Plates XLVII–XLVIII <plates-polyhedra-en>`), which have two parallel quadrangular bases (upper and lower) surrounded by four rectangular or parallelogrammic lateral faces.
 

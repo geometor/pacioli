@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXI
-:folio: 0029–0030 (f. 7r–f. 7v)
+:folio: 0029
+:folios: 0029, 0030
 
 .. _compendio-cap_21-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXI
 ============
 
 .. rubric:: Del suo 12. quasi incomprehensibile effecto.
-
-.. folio:: 0029–0030 (f. 7r–f. 7v)
-   :initial: 0029.c3.png
 
 Sei se diuide vna quantità secondo la nostra ditta proportione la radice del congionto del quadrato de tutta la quantità edel quadrato de la sua magior parte sira in proportione ala radice del congionto del quadrato de dieta quantità e quadrato dela sua menor parte commo el lato del cubo el lato del triangulo del corpo de 20 basi. Verbi gratia. Sia io. la quantità diuisa secondo la proportione hauente el mezzo e doi extremi che luna parte cioè la magiore sira cOmmó più volte se detto R. 125 m. 5. e la menore 1 5 m, R. i25.
 
@@ -31,8 +29,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0029.g2.svg
    :alt: Calibrated vector diagram for 0029.g2.png
-
-.. figure:: 0029.g2.png
-   :align: center
-
-   Folio 0029 Diagram 2

@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXIX
-:folio: 0034–0036 (f. 9v–f. 10v)
+:folio: 0034
+:folios: 0034, 0035, 0036
 
 .. _compendio-cap_29-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXIX
 ============
 
 .. rubric:: Von der Anfertigung und Bildung des Ikosaeder genannten Körpers.
-
-.. folio:: 0034–0036 (f. 9v–f. 10v)
-   :initial: 0034.c1.png
 
 Den Körper aus 20 gleichseitigen Dreiecksflächen herzustellen, der genau von einer gegebenen Kugel, die einen rationalen Durchmesser habe, umgeben sei. Augenscheinlich wird die Seite des genannten Körpers eine :term:`irrationale <irrationale>` Linie, d. h. Jene sein, welche kleinere Linie genannt wird, z. B. es sei auch hier der Durchmesser der gegebenen Kugel a&, wovon man annimmt, dass er entweder in der blossen Länge oder nur in deren Potenz rational sei. Und er werde im Punkte c getheilt, so dass ac das Vierfache von bc sei. Und man schlage über ihr, scil. ab einen Halbkreis abd und ziehe cd senkrecht zu ab, und ziehe ferner die Linie db.
 
@@ -50,31 +48,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0034.g2.svg
    :alt: Calibrated vector diagram for 0034.g2.png
 
-.. figure:: 0034.g2.png
-   :align: center
-
-   Folio 0034 Diagram 2
-
 .. picture:: 0035.g1.svg
    :alt: Calibrated vector diagram for 0035.g1.png
-
-.. figure:: 0035.g1.png
-   :align: center
-
-   Folio 0035 Diagram 1
 
 .. picture:: 0035.g2.svg
    :alt: Calibrated vector diagram for 0035.g2.png
 
-.. figure:: 0035.g2.png
-   :align: center
-
-   Folio 0035 Diagram 2
-
 .. picture:: 0036.g1.svg
    :alt: Calibrated vector diagram for 0036.g1.png
-
-.. figure:: 0036.g1.png
-   :align: center
-
-   Folio 0036 Diagram 1

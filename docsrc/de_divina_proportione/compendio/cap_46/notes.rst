@@ -1,28 +1,30 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLVI
-:folio: 0043 (f. 14r)
+:folio: 0043
+:folios: 0043
 
 .. _compendio-cap_46-notes:
 
 CHAPTER XLVI — Critical Commentary & Notes
 ==========================================
 
-.. rubric:: How the Exacedron and the Tetracedron Are Placed in the Duodecedron, and Why Only Twelve Inscriptions Are Possible.
+.. rubric:: Why the Said Inscriptions Cannot Be More.
 
 Historical & Mathematical Commentary
 ------------------------------------
 
-- **Paganini 1509 Marginal Diagram**: Folio 0041 (``f. 13r``) shows diagram ``0041.g3.png`` for :cite:`Campanus XV.12 <campanus:euclid:XV.12>` (the cube and :term:`tetrahedron <tetrahedron>` inscribed in the :term:`dodecahedron <dodecahedron>`).
-- **Theological-Geometric Conceit of the Holy Cross**: :person:`Pacioli's <pacioli>` explanation on Folio 0042 (``f. 13v``) of why :person:`Campanus <campanus>` inscribes all four solids in the :term:`dodecahedron <dodecahedron>` (XV.9, 11, 12) but only three in the :term:`icosahedron <icosahedron>` (XV.6, 7, 8)—invoking the three mutually perpendicular axes of the :term:`octahedron <octahedron>` as the *glorioso segno dela sancta Croce*—is a classic example of Franciscan mathematical theology. Ironically, from a purely group-theoretic standpoint, the :term:`icosahedron <icosahedron>` and :term:`dodecahedron <dodecahedron>` share the exact same symmetry group :math:`A_5 \times \mathbb{Z}_2` and the exact same 30 edge-midpoints (which form the 30 vertices of an :term:`**icosidodecahedron** <dodecahedron-abscisum>`), so the 6 midpoints of three orthogonal pairs of opposite edges of the :term:`icosahedron <icosahedron>` *do* form a regular :term:`octahedron <octahedron>`, just as in :cite:`Campanus XV.11 <campanus:euclid:XV.11>` for the :term:`dodecahedron <dodecahedron>`!
+- **Tally of the Twelve Campanus Book XV Inscriptions**: :person:`Pacioli <pacioli>` recaps the exact partition :math:`1 + 2 + 2 + 3 + 4 = 12` established across ``Cap. XXXIV``–``XLV``: 1 in the :term:`tetrahedron <tetrahedron>` (``Cap. XXXIV``), 2 in the cube (``Cap. XXXV``–``XXXVI``), 2 in the :term:`octahedron <octahedron>` (``Cap. XXXVII``–``XXXVIII``), 3 in the :term:`icosahedron <icosahedron>` (``Cap. XXXIX``, ``XLIV``–``XLV``), and 4 in the :term:`dodecahedron <dodecahedron>` (``Cap. XL``–``XLIII``).
+- **Theological-Geometric Conceit of the Holy Cross**: :person:`Pacioli's <pacioli>` explanation on Folio ``0043`` (``f. 14r``) of why the :term:`dodecahedron <dodecahedron>` hosts all four solids while the :term:`icosahedron <icosahedron>` allegedly refuses the :term:`octahedron <octahedron>`—invoking the three mutually perpendicular axes of the :term:`octahedron <octahedron>` as the *glorioso segno dela sancta croci* ("glorious sign of the Holy Cross")—is a classic example of Franciscan mathematical theology. Ironically, from a group-theoretic standpoint, the :term:`icosahedron <icosahedron>` and :term:`dodecahedron <dodecahedron>` share the exact same symmetry group :math:`A_5 \times \mathbb{Z}_2` and the exact same 30 edge-midpoints (the 30 vertices of the :term:`icosidodecahedron <dodecahedron-abscisum>`), so the 6 midpoints of three orthogonal pairs of opposite edges of the :term:`icosahedron <icosahedron>` *do* form a regular :term:`octahedron <octahedron>`, identically to :ref:`Chapter XLII <compendio-cap_42-en>` (:cite:`Campanus XV.9 <campanus:euclid:XV.9>`) for the :term:`dodecahedron <dodecahedron>`.
+- **Philological Note on the 1509 Witness (0043, f. 14r)**: In the sentence explaining the Holy Cross, :person:`Winterberg <winterberg>`'s 1889 Italian text inadvertently printed *del dicto tetracedron* (even though his own German translation rightly gave *des besagten Oktaeders*). Direct inspection of the 1509 Paganini print (``0043``, ``f. 14r``) confirms that :person:`Pacioli <pacioli>`'s text reads *del dicto octocedron*, restored in the Italian and English tracks here.
 
 Constantin Winterberg's Commentary (1889 Edition)
 -------------------------------------------------
 
 .. rubric:: Note 15 (Cap. XLVI): Refutation of Pacioli's Claim That the Octahedron Cannot Be Inscribed in the Icosahedron (Tartaglia & Isoperimetric Approximation to the Sphere) (:ref:`Sachliche Anmerkungen #15 <plates-anmerkungen-en>`, Cap. XLVI, p. 235)
 
-The assertion stated here by :person:`Pacioli <pacioli>` (following :cite:`Campanus XV.13 <campanus:euclid:XV.13>`) is **manifestly false**: in a completely analogous manner to how the :term:`octahedron <octahedron>` is inscribed in the :term:`dodecahedron <dodecahedron>` (:ref:`Chapter XLIII <compendio-cap_43-en>`, :cite:`Euclid XV.9 <euclid:elements:XV.9>`), **the regular octahedron can also be inscribed in the regular icosahedron**!
+The assertion stated here by :person:`Pacioli <pacioli>` is **manifestly false**: in a completely analogous manner to how the :term:`octahedron <octahedron>` is inscribed in the :term:`dodecahedron <dodecahedron>` (:ref:`Chapter XLII <compendio-cap_42-en>`, :cite:`Euclid XV.9 <euclid:elements:XV.9>`), **the regular octahedron can also be inscribed in the regular icosahedron**!
 
 - **Construction of the Octahedron in the Icosahedron**: One need only connect the midpoints of each pair of opposite parallel edges of the :term:`icosahedron <icosahedron>`. Among the 15 such segments (since the 30 edges of the :term:`icosahedron <icosahedron>` fall into 15 opposite parallel pairs), there are 5 sets of **three mutually perpendicular axes** meeting at the center of the :term:`icosahedron <icosahedron>`; the six endpoints of any such orthogonal triad of edge-midpoints form the 6 vertices of a **regular octahedron inscribed in the icosahedron**! (As :person:`**Niccolò Tartaglia** <niccolo-tartaglia>` already demonstrated in his :cite:`*General Trattato di Numeri et Misure* <tartaglia:general-trattato>`, refuting :person:`Campanus <campanus>` and :person:`Pacioli <pacioli>`.)
 - **Cosmological Bias vs. Isoperimetric Truth**: The reason why :person:`Pacioli <pacioli>` denies this elementary geometric fact stems from his desire to vindicate the Platonic cosmological hierarchy by assigning to the :term:`**dodecahedron** <dodecahedron>` (as the symbol of the :term:`Quintessence <quinta-essentia>` / Heaven) the unique privilege of containing all four other regular solids, while restricting the :term:`**icosahedron** <icosahedron>` (Water) to only three.
@@ -34,7 +36,7 @@ Die hier ausgesprochene Behauptung ist **offenbar falsch**, denn auf ganz analog
 
 Der Grund, warum :person:`Pacioli <pacioli>` das Vorhandensein dieser einfachen Thatsache leugnet, scheint aus dem einseitigen Bestreben hervorgegangen zu sein, im Sinne der platonischen Lehre einem unter den fünf Körpern, dem :term:`Dodekaeder <dodecahedron>`, vor allen andern den Vorzug grösster Vollkommenheit zuzuerkennen—eine Anschauung, die sich nach dem Vorherigen als durchaus unhaltbar beweist. Mit mehr Recht würde des Verfassers Annahme als zulässig erscheinen, hätte er als Massstab seines Urtheils nicht die Frage entscheiden lassen, welchem Körper die meisten andern sich einbeschreiben lassen, sondern **welcher Körper sich der Kugel als dem vollkommensten Körper am meisten nähere, wenn sie sämmtlich derselben Kugel einbeschrieben gedacht werden, d. h. welcher die grösste Oberfläche und das grösste Volumen umfasse**? Hierbei stellt sich nämlich, wie leicht nachweisbar, die Entscheidung entschieden zu Gunsten des :term:`Dodekaeders <dodecahedron>`.
 
-.. rubric:: Note 17 (Cap. XXXV–XLVI): Complete Projective Theory of the 21 Mutual Inscriptions of the Five Regular Solids via Polar Reciprocity in the Sphere (:ref:`Sachliche Anmerkungen #17 <plates-anmerkungen-en>`, Cap. XXXV–XLVI, pp. 227–235 (Anmerkungen pp. 345–352))
+.. rubric:: Note 17 (Cap. XXXIV–XLVI): Complete Projective Theory of the 21 Mutual Inscriptions of the Five Regular Solids via Polar Reciprocity in the Sphere (:ref:`Sachliche Anmerkungen #17 <plates-anmerkungen-en>`, Cap. XXXIV–XLVI, pp. 227–235 (Anmerkungen pp. 345–352))
 
 To understand the mutual relationships of the five regular solids systematically and resolve **all possible questions of mutual inscription** at a single stroke, we employ the projective theory of **poles and polar planes with respect to a concentric sphere**.
 
@@ -64,7 +66,7 @@ The simplest universal mechanism for establishing a mutual reciprocal correspond
 2. Complete Classification of All 21 Possible Mutual Inscriptions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-By means of polar reciprocation, all **20 mutual inscriptions between distinct regular solids** (plus **1 self-inscription of the tetrahedron in the tetrahedron**, making **21 cases in all**) fall into **three direct groups (a)** and **three polar-reciprocal groups (b)**, where an asterisk (``*``) marks the 12 cases treated by :cite:`Euclid Book XV <euclid:elements:XV>` / :person:`Campanus <campanus>` / :person:`Pacioli <pacioli>` in Chapters XXXV–XLVI:
+By means of polar reciprocation, all **20 mutual inscriptions between distinct regular solids** (plus **1 self-inscription of the tetrahedron in the tetrahedron**, making **21 cases in all**) fall into **three direct groups (a)** and **three polar-reciprocal groups (b)**, where an asterisk (``*``) marks the 12 cases treated by :cite:`Euclid Book XV <euclid:elements:XV>` / :person:`Campanus <campanus>` / :person:`Pacioli <pacioli>` in Chapters XXXIV–XLV:
 
 .. list-table:: Complete System of Mutual Inscriptions of the Five Regular Solids (Winterberg 1889, p. 348)
    :header-rows: 1
@@ -80,13 +82,13 @@ By means of polar reciprocation, all **20 mutual inscriptions between distinct r
 
    * - **1.** Tetrahedron in Cube ``*`` (:ref:`Cap. XXXV <compendio-cap_35-en>`, :cite:`Euclid XV.1 <euclid:elements:XV.1>`)
 
-     - **2.** :term:`Octahedron <octahedron>` in :term:`Tetrahedron <tetrahedron>` ``*`` (:ref:`Cap. XXXVI <compendio-cap_36-en>`, :cite:`Euclid XV.2 <euclid:elements:XV.2>`)
+     - **2.** :term:`Octahedron <octahedron>` in :term:`Tetrahedron <tetrahedron>` ``*`` (:ref:`Cap. XXXIV <compendio-cap_34-en>`, :cite:`Euclid XV.2 <euclid:elements:XV.2>`)
 
-   * - **3.** Tetrahedron in Dodecahedron ``*`` (:ref:`Cap. XLI <compendio-cap_41-en>`, :cite:`Euclid XV.7 <euclid:elements:XV.7>`)
+   * - **3.** Tetrahedron in Dodecahedron ``*`` (:ref:`Cap. XLIII <compendio-cap_43-en>`, :cite:`Euclid XV.10 <euclid:elements:XV.10>`)
 
      - **4.** :term:`Icosahedron <icosahedron>` in :term:`Tetrahedron <tetrahedron>` (*omitted by Pacioli*)
 
-   * - **5.** Cube in Dodecahedron ``*`` (:ref:`Cap. XLII <compendio-cap_42-en>`, :cite:`Euclid XV.8 <euclid:elements:XV.8>`)
+   * - **5.** Cube in Dodecahedron ``*`` (:ref:`Cap. XLI <compendio-cap_41-en>`, :cite:`Euclid XV.8 <euclid:elements:XV.8>`)
 
      - **6.** :term:`Icosahedron <icosahedron>` in :term:`Octahedron <octahedron>` (*omitted by Pacioli*)
 
@@ -94,19 +96,19 @@ By means of polar reciprocation, all **20 mutual inscriptions between distinct r
 
      - **Group II(b): Face on Vertex** (*Fläche auf Ecke*)
 
-   * - **7.** Octahedron in Cube ``*`` (:ref:`Cap. XXXVII <compendio-cap_37-en>`, :cite:`Euclid XV.3 <euclid:elements:XV.3>`)
+   * - **7.** Octahedron in Cube ``*`` (:ref:`Cap. XXXVI <compendio-cap_36-en>`, :cite:`Euclid XV.3 <euclid:elements:XV.3>`)
 
-     - **8.** Cube in :term:`Octahedron <octahedron>` ``*`` (:ref:`Cap. XXXVIII <compendio-cap_38-en>`, :cite:`Euclid XV.4 <euclid:elements:XV.4>`)
+     - **8.** Cube in :term:`Octahedron <octahedron>` ``*`` (:ref:`Cap. XXXVII <compendio-cap_37-en>`, :cite:`Euclid XV.4 <euclid:elements:XV.4>`)
 
-   * - **9.** Icosahedron in Dodecahedron ``*`` (:ref:`Cap. XLIV <compendio-cap_44-en>`, :cite:`Euclid XV.10 <euclid:elements:XV.10>`)
+   * - **9.** Icosahedron in Dodecahedron ``*`` (:ref:`Cap. XL <compendio-cap_40-en>`, :cite:`Euclid XV.7 <euclid:elements:XV.7>`)
 
-     - **10.** :term:`Dodecahedron <dodecahedron>` in :term:`Icosahedron <icosahedron>` ``*`` (:ref:`Cap. XLV <compendio-cap_45-en>`, :cite:`Euclid XV.11 <euclid:elements:XV.11>`)
+     - **10.** :term:`Dodecahedron <dodecahedron>` in :term:`Icosahedron <icosahedron>` ``*`` (:ref:`Cap. XXXIX <compendio-cap_39-en>`, :cite:`Euclid XV.6 <euclid:elements:XV.6>`)
 
-   * - **11.** Tetrahedron in Icosahedron ``*`` (:ref:`Cap. XL <compendio-cap_40-en>`, :cite:`Euclid XV.6 <euclid:elements:XV.6>`)
+   * - **11.** Tetrahedron in Icosahedron ``*`` (:ref:`Cap. XLV <compendio-cap_45-en>`, :cite:`Euclid XV.12 <euclid:elements:XV.12>`)
 
      - **12.** :term:`Dodecahedron <dodecahedron>` in :term:`Tetrahedron <tetrahedron>` (*omitted by Pacioli*)
 
-   * - **13.** Cube in Icosahedron ``*`` (:ref:`Cap. XLVI <compendio-cap_46-en>`, :cite:`Euclid XV.12 <euclid:elements:XV.12>`)
+   * - **13.** Cube in Icosahedron ``*`` (:ref:`Cap. XLIV <compendio-cap_44-en>`, :cite:`Euclid XV.11 <euclid:elements:XV.11>`)
 
      - **14.** :term:`Dodecahedron <dodecahedron>` in :term:`Octahedron <octahedron>` (*omitted by Pacioli*)
 
@@ -114,7 +116,7 @@ By means of polar reciprocation, all **20 mutual inscriptions between distinct r
 
      - **Group III(b): Edge on Face** (*Kante in Fläche*)
 
-   * - **15.** Octahedron in Dodecahedron ``*`` (:ref:`Cap. XLIII <compendio-cap_43-en>`, :cite:`Euclid XV.9 <euclid:elements:XV.9>`)
+   * - **15.** Octahedron in Dodecahedron ``*`` (:ref:`Cap. XLII <compendio-cap_42-en>`, :cite:`Euclid XV.9 <euclid:elements:XV.9>`)
 
      - **16.** :term:`Icosahedron <icosahedron>` in Cube (*treated in Piero/Pacioli's Libellus!*)
 
@@ -122,11 +124,11 @@ By means of polar reciprocation, all **20 mutual inscriptions between distinct r
 
      - **18.** :term:`Dodecahedron <dodecahedron>` in Cube (*omitted by Pacioli*)
 
-   * - **19.** Tetrahedron in Octahedron ``*`` (:ref:`Cap. XXXIX <compendio-cap_39-en>`, :cite:`Euclid XV.5 <euclid:elements:XV.5>`)
+   * - **19.** Tetrahedron in Octahedron ``*`` (:ref:`Cap. XXXVIII <compendio-cap_38-en>`, :cite:`Euclid XV.5 <euclid:elements:XV.5>`)
 
      - **20.** Cube in :term:`Tetrahedron <tetrahedron>` (*omitted by Pacioli*)
 
-   * - **21.** Tetrahedron in Tetrahedron (*vertices at face-centroids; omitted in Cap. XXXV–XLVI*)
+   * - **21.** Tetrahedron in Tetrahedron (*vertices at face-centroids; omitted in Cap. XXXIV–XLVI*)
 
      - *(Self-reciprocal)*
 
@@ -151,7 +153,7 @@ By means of polar reciprocation, all **20 mutual inscriptions between distinct r
   - From **17 (Octahedron in Icosahedron)** arises **18 (Dodecahedron in Cube)**, where 6 opposite parallel edges of the :term:`dodecahedron <dodecahedron>` lie along the midlines of the 6 faces of the cube (while the 8 remaining vertices of the :term:`dodecahedron <dodecahedron>`, corresponding to an inscribed cube, lie free inside).
   - From **19 (Tetrahedron in Octahedron)** arises **20 (Cube in Tetrahedron)**, where the 4 faces of the :term:`tetrahedron <tetrahedron>` contain 4 edges of the cube (two opposite top edges of the cube and the two perpendicular bottom edges).
 
-.. rubric:: Anmerkung 17 (Cap. XXXV–XLVI, S. 345–352): Vollständige Theorie aller 21 gegenseitigen Einbeschreibungen der fünf regulären Körper mittelst Polarität an der Kugel
+.. rubric:: Anmerkung 17 (Cap. XXXIV–XLVI, S. 345–352): Vollständige Theorie aller 21 gegenseitigen Einbeschreibungen der fünf regulären Körper mittelst Polarität an der Kugel
 
 Wenn auch :person:`Pacioli <pacioli>` die Bedeutung der fünf regelmässigen Körper in theoretischer wie in praktischer Hinsicht weit überschätzt, so scheint es gleichwohl von Interesse, auf die Theorie dieses Gegenstandes etwas näher einzugehen, um die Eigenschaften jener Körper in ihrem gegenseitigen Zusammenhange leichter zu verstehen. Es werden hierdurch leicht alle auf die gegenseitige Einbeschreibung bezüglichen Fragen erledigt.
 
@@ -169,7 +171,7 @@ Denkt man sich die Kugel vom Radius :math:`R` allmählich wachsend:
 
 1. **Erster Grenzfall** (:math:`R = \rho`): Berührt die Kugel den ursprünglich gegebenen Körper von innen, so fallen die Pole seiner Tangentialebenen in die Berührungspunkte (Flächenmitten), deren Verbindung den polaren Körper liefert, der somit dem ursprünglichen genau **einbeschrieben** ist.
 2. **Gegenseitige Durchdringung bei gemeinsamer Um- und Inkugel** (:math:`R = \sqrt{r\rho}`): Beide Körper werden von derselben Kugel vom Radius :math:`r` umschlossen und umhüllen dieselbe Kugel vom Radius :math:`\rho`.
-3. **Zweiter Grenzfall** (:math:`R = r`): Umhüllt die Kugel den ursprünglichen Körper genau, so vertauschen beide Körper ihre Stellen, und der ursprüngliche ist dem polaren genau **einbeschrieben**.
+3. **Zweiter Grenzfall** (:math:`R = r`): Umhüllt die Kugel den ursprünglich gegebenen Körper genau, so vertauschen beide Körper ihre Stellen, und der ursprüngliche ist dem polaren genau **einbeschrieben**.
 
 2. Schema aller 21 möglichen Fälle gegenseitiger Einbeschreibung
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -190,13 +192,13 @@ Die sämmtlichen überhaupt möglichen **20 oder genauer 21 Fälle** dieser Art 
 
    * - **1.** Tetraeder im Kubus ``*`` (Cap. XXXV)
 
-     - **2.** :term:`Oktaeder <octahedron>` im :term:`Tetraeder <tetrahedron>` ``*`` (Cap. XXXVI)
+     - **2.** :term:`Oktaeder <octahedron>` im :term:`Tetraeder <tetrahedron>` ``*`` (Cap. XXXIV)
 
-   * - **3.** Tetraeder im Dodekaeder ``*`` (Cap. XLI)
+   * - **3.** Tetraeder im Dodekaeder ``*`` (Cap. XLIII)
 
      - **4.** :term:`Ikosaeder <icosahedron>` im :term:`Tetraeder <tetrahedron>`
 
-   * - **5.** Kubus im Dodekaeder ``*`` (Cap. XLII)
+   * - **5.** Kubus im Dodekaeder ``*`` (Cap. XLI)
 
      - **6.** :term:`Ikosaeder <icosahedron>` im :term:`Oktaeder <octahedron>`
 
@@ -204,19 +206,19 @@ Die sämmtlichen überhaupt möglichen **20 oder genauer 21 Fälle** dieser Art 
 
      - **II'. Fläche auf Ecke**
 
-   * - **7.** Oktaeder im Kubus ``*`` (Cap. XXXVII)
+   * - **7.** Oktaeder im Kubus ``*`` (Cap. XXXVI)
 
-     - **8.** Kubus im :term:`Oktaeder <octahedron>` ``*`` (Cap. XXXVIII)
+     - **8.** Kubus im :term:`Oktaeder <octahedron>` ``*`` (Cap. XXXVII)
 
-   * - **9.** Ikosaeder im Dodekaeder ``*`` (Cap. XLIV)
+   * - **9.** Ikosaeder im Dodekaeder ``*`` (Cap. XL)
 
-     - **10.** :term:`Dodekaeder <dodecahedron>` im :term:`Ikosaeder <icosahedron>` ``*`` (Cap. XLV)
+     - **10.** :term:`Dodekaeder <dodecahedron>` im :term:`Ikosaeder <icosahedron>` ``*`` (Cap. XXXIX)
 
-   * - **11.** Tetraeder im Ikosaeder ``*`` (Cap. XL)
+   * - **11.** Tetraeder im Ikosaeder ``*`` (Cap. XLV)
 
      - **12.** :term:`Dodekaeder <dodecahedron>` im :term:`Tetraeder <tetrahedron>`
 
-   * - **13.** Kubus im Ikosaeder ``*`` (Cap. XLVI)
+   * - **13.** Kubus im Ikosaeder ``*`` (Cap. XLIV)
 
      - **14.** :term:`Dodekaeder <dodecahedron>` im :term:`Oktaeder <octahedron>`
 
@@ -224,7 +226,7 @@ Die sämmtlichen überhaupt möglichen **20 oder genauer 21 Fälle** dieser Art 
 
      - **III'. Kante in Fläche**
 
-   * - **15.** Oktaeder im Dodekaeder ``*`` (Cap. XLIII)
+   * - **15.** Oktaeder im Dodekaeder ``*`` (Cap. XLII)
 
      - **16.** :term:`Ikosaeder <icosahedron>` im Kubus (*im Libellus behandelt*)
 
@@ -232,7 +234,7 @@ Die sämmtlichen überhaupt möglichen **20 oder genauer 21 Fälle** dieser Art 
 
      - **18.** :term:`Dodekaeder <dodecahedron>` im Kubus
 
-   * - **19.** Tetraeder im Oktaeder ``*`` (Cap. XXXIX)
+   * - **19.** Tetraeder im Oktaeder ``*`` (Cap. XXXVIII)
 
      - **20.** Kubus im :term:`Tetraeder <tetrahedron>`
 
@@ -261,10 +263,6 @@ Die sämmtlichen überhaupt möglichen **20 oder genauer 21 Fälle** dieser Art 
   - Aus **17** entsteht **18 (Dodekaeder im Kubus)**, wobei die Kantenlage dieselbe ist wie bei 16, ausserdem aber noch acht Ecken frei liegen, welche den Ecken des dem :term:`Dodekaeder <dodecahedron>` eingeschriebenen Kubus entsprechen.
   - Aus **19** endlich findet sich **20 (Kubus im Tetraeder)**, wobei die vier Flächen des :term:`Tetraeders <tetrahedron>` vier Kanten des Kubus enthalten (zwei sich gegenüberliegende Seiten des obern und die sie kreuzenden des untern Quadrats).
 
-- :person:`Winterberg <winterberg>` Footnote 1 (Cap. XLVI, p. 234): For the cube inscribed in the :term:`icosahedron <icosahedron>`, the 8 vertices of the cube must fall at the centroids of 8 of the 20 triangular faces of the :term:`icosahedron <icosahedron>` (via the inscribed :term:`dodecahedron <dodecahedron>` of Chapter XLIV).
-  (:person:`Winterberg <winterberg>` Fussnote 1 (Cap. XLVI, S. 234): *Die Ecken des Würfels müssen in die Mitte der Dreiecksfläche des Ikosaeders fallen (zuf. Cap. XLIV).*)
-
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -272,3 +270,23 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/046_cap_XLVI.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/046_cap_XLVI.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0043``
+     - f. 14r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0043.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0043.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0043.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0043.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_46 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_46>`_.

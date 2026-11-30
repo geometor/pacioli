@@ -17,7 +17,10 @@
       "plate_roman": "L",
       "title_la": "Columna Laterata Penthagona Vacua",
       "title_gr": "Κίων πλευρώδης πεντάγωνος κενός",
-      "title_en": "Hollow Pentagonal Prism"
+      "title_en": "Hollow Pentagonal Prism",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 291,

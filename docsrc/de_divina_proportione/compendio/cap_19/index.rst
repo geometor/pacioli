@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XIX
-:folio: 0029 (f. 7r)
+:folio: 0029
+:folios: 0029
 
 .. _compendio-cap_19:
 .. _compendio-cap_19-en:
@@ -10,9 +11,6 @@ Chapter XIX: On Its Tenth Supreme Effect
 ========================================
 
 .. rubric:: On Its Tenth Supreme Effect
-
-.. folio:: 0029 (f. 7r)
-   :initial: 0029.c1.png
 
 .. enunciation::
 

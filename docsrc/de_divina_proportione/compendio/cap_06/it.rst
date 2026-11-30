@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. VI
-:folio: 0023 (f. 4r)
+:folio: 0023
+:folios: 0023
 
 .. _compendio-cap_06-it:
 
@@ -10,9 +11,6 @@ CAPITOLO VI
 ===========
 
 .. rubric:: Dela sua degna commendatione.
-
-.. folio:: 0023 (f. 4r)
-   :initial: 0023.c1.png
 
 Questa nostra proportione excelso Duca, ede tanta prerogatiua e de excellentia degna quanto dir mai se potesse per respecto dela sua infinita :term:`potentia <potentia>`. conciosia che senza sua notitia moltissime cose de admiratione dignissime ne in philosophia ne in alcuna altra scientia mai a luce poterieno peruenire. Elqualdono certamente dala inuariabile natura deli superiori principii. commo dici el gran philosopho Gampano nostro famosissimo mathematico sopra la decima del 1 4. glie concesso.
 

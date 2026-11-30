@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. VIII
-:folio: 0025 (f. 5r)
+:folio: 0025
+:folios: 0025
 
 .. _compendio-cap_08:
 .. _compendio-cap_08-en:
@@ -10,9 +11,6 @@ Chapter VIII: How a Quantity Divided According to the Proportion Having a Mean a
 =============================================================================================================
 
 .. rubric:: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is to Be Understood
-
-.. folio:: 0025 (f. 5r)
-   :initial: 0025.c1.png
 
 We must know, once these things have been well noted, that to divide a quantity according to the proportion having a mean and two extremes means to make of it **two unequal parts** such that the **product of the lesser part and the whole undivided quantity** is equal to the **square of the greater part**, as our Philosopher declares in the third definition of the Sixth Book (:just:`VI.def.3`):
 

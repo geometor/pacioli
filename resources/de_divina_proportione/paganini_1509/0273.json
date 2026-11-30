@@ -17,7 +17,10 @@
       "plate_roman": "XLII",
       "title_la": "Columna Laterata Triangula Vacua",
       "title_gr": "Κίων πλευρώδης τρίγωνος κενός",
-      "title_en": "Hollow Triangular Prism"
+      "title_en": "Hollow Triangular Prism",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 273,

@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VI
-:folio: 0071–0072 (f. 28r–f. 28v)
+:folio: 0071
+:folios: 0071, 0072
 
 .. _architectura-cap_06-it:
 
@@ -10,9 +11,6 @@ CAPITOLO VI
 ===========
 
 .. rubric:: Sequita lordine del stilobata ouer pilastro ouero basamento dela colonna corame si facia.
-
-.. folio:: 0071–0072 (f. 28r–f. 28v)
-   :initial: 0071.c2.png
 
 Lo :term:`stilobata <stilobata>` fia sustentamento dela colonna qual noichiamamo :term:`pilastrello <stilobata>` ouer :term:`basamento <stilobata>` dela colonna comme vedete in la figura edef. quadrilatera quale ha similmente sua basa abed. e suo :term:`capitello <capitello>` ouer cimasa efran. facte e adornate de lor gradi plinto tori scotiche quadre alibito. Ma epso elimitato in larghezza precise quanto la longhezza del plinto dela basa dela colonna alui sopra posta corarae vedete el plinto dela troncata hg. equale epero ala larghezza del :term:`stilobata <stilobata>` ef. e ed, aliuello che altramente non sustirebe el peso sopra postoli stando obhquo. E uedete corame tutta la basa dela colonna hgkl. sopra epso se posa. E quanto ben responde sua vnghezza alochio.
 

@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. L
-:folio: 0044–0045 (f. 14v–f. 15r)
+:folio: 0044
+:folios: 0044, 0045
 
 .. _compendio-cap_50-notes:
 
@@ -71,7 +72,6 @@ Aus einem derselben ergibt sich der :term:`reciproke Körper <reciproke-koerper>
 - :person:`Winterberg <winterberg>` Footnote 1 (Cap. L, p. 239): Instead of ':term:`solid angle <angulo-solido>`' (:term:`*angulo solido* <angulo-solido>` / *körperlicher Winkel*), the synonymous shorter term 'vertex' (*Ecke*) is preferred.
   (:person:`Winterberg <winterberg>` Fussnote 1 (Cap. L, S. 239): *Statt „körperlicher Winkel“ ist der gleichbedeutende „Ecke“ als der kürzere meist vorgezogen.*)
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -79,3 +79,27 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/050_cap_L.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/050_cap_L.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0044``
+     - f. 14v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0044.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0044.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0044.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0044.json>`_
+   * - ``0045``
+     - f. 15r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0045.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0045.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0045.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0045.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_50 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_50>`_.

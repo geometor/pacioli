@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VI
-:folio: 0071–0072 (f. 28r–f. 28v)
+:folio: 0071
+:folios: 0071, 0072
 
 .. _architectura-cap_06:
 .. _architectura-cap_06-en:
@@ -10,9 +11,6 @@ Chapter VI: The Stylobate, Roman Alphabet, and the Three Sets of Polyhedra Model
 =================================================================================
 
 .. rubric:: On the Order and Construction of the Stylobate (Pedestal or Base-Pillar) of the Column, the Stereobate Foundation, the Ancient Roman Alphabet, and the Three Sets of Sixty Polyhedra Models Made by Our Hand alongside Leonardo da Vinci.
-
-.. folio:: 0071–0072 (f. 28r–f. 28v)
-   :initial: 0071.c2.png
 
 The :term:`**stylobate** <stilobata>` (:term:`*stilobata* <stilobata>`, which we call the :term:`*pilastrello* <stilobata>` or :term:`*basamento* <stilobata>` of the column, marked :math:`cdef` in :ref:`Plate 0213 <plates-architectural-en>`) is the rectangular pedestal that supports the column and its base.
 

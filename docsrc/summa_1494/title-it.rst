@@ -8,7 +8,7 @@
 :persons_label: Indice dei Nomi
 :bibliography_label: Bibliografia
 :glossary_label: Glossario
-:tracks: English: index | Italian: title-it
+:tracks: English: index | Italian: title-it | Summary: summary
 
 .. _summa-1494-title-it:
 

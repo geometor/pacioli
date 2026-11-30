@@ -12,7 +12,10 @@
       ],
       "white_point": 226,
       "caption": "Epistilio (Architrave), Zophoro (Fregio) e Cornicione",
-      "type": "plate"
+      "type": "plate",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 215,

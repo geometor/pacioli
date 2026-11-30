@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LI
-:folio: 0045 (f. 15r)
+:folio: 0045
+:folios: 0045
 
 .. _compendio-cap_51-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LI
 ===========
 
 .. rubric:: Delo ycocedron piano solido o ver vacuo e delo absciso solido o ver vacuo e delo eleuato solido o ver vacuo.
-
-.. folio:: 0045 (f. 15r)
-   :initial: 0045.c1.png
 
 XXI. XXII. Lo :term:`ycocedron <icosahedron>` piano solido o ver vacuo contene 3 o linee o ver lati tutti fraloro equali e questo i) in lui causano 60 anguli superficiali e 1 2 solidi. E anco formano in epso,20 basi tutte triangulari equilatere e equiangule e ciascuno de dicti anguli solidi son facti o ver contenuti da 5 anguli superficiali de diete basi triangule che la sua figura similmente materiale lo dimostra.
 

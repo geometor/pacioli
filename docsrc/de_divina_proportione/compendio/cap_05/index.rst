@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. V
-:folio: 0022–0023 (f. 3v–f. 4r)
+:folio: 0022
+:folios: 0022, 0023
 
 .. _compendio-cap_05:
 .. _compendio-cap_05-en:
@@ -10,9 +11,6 @@ Chapter V: On the Fitting Title of the Present Treatise
 =======================================================
 
 .. rubric:: On the Fitting Title of the Present Treatise
-
-.. folio:: 0022–0023 (f. 3v–f. 4r)
-   :initial: 0022.c2.png
 
 It seems to me, Most Exalted Duke, that the fitting title of our treatise ought to be *On the Divine Proportion* (*De la Divina Proportione*). And this is on account of many similar correspondences (*convenientie*) belonging to God Himself that I find in our proportion, whereof we intend to treat in this our most useful discourse. Among these correspondences, we shall take four—and a fifth—as sufficient for our purpose:
 

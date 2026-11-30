@@ -17,7 +17,10 @@
       "plate_roman": "LIX (printed LXI)",
       "title_la": "Sphera Solida",
       "title_gr": "Σφαῖρα στερεά",
-      "title_en": "Solid Sphere"
+      "title_en": "Solid Sphere",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 309,

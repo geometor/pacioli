@@ -22,7 +22,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0107 Diagram 1",
-      "margin": "right"
+      "margin": "right",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -36,7 +39,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0107 Diagram 2",
-      "margin": "right"
+      "margin": "right",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g3",
@@ -50,7 +56,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0107 Diagram 3",
-      "margin": "right"
+      "margin": "right",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "c1",
@@ -64,7 +73,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0107 Initial Cap 1"
+      "caption": "Folio 0107 Initial Cap 1",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     },
     {
       "id": "c2",
@@ -78,7 +90,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0107 Initial Cap 2"
+      "caption": "Folio 0107 Initial Cap 2",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     },
     {
       "id": "c3",
@@ -92,7 +107,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0107 Initial Cap 3"
+      "caption": "Folio 0107 Initial Cap 3",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     }
   ],
   "page_num": 107,

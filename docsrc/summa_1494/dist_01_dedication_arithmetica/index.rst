@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Summa I, Dist. I
-:folio: Prelim. fols. 1r–3r; Part I, fols. 1r–18v
+:folio: [prelim. fol. 1r–1v]
+:folios: [prelim. fol. 1r–1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
 
 .. _summa-unit-01:
 .. _summa-unit-01-en:
@@ -9,8 +10,6 @@ DEDICATIONS, CONTINENTIA & SPECULATIVE ARITHMETIC
 =================================================
 
 .. rubric:: Preliminaries (fols. 1r–8v) & Part I, Distinctio I: Continuous and Discrete Quantity, Figurate & Perfect Numbers (fols. 1r–18v)
-
-.. folio:: [prelim. fol. 1r–1v]
 
 .. rubric:: General Contents (*Continentia de tutta lopera*) & Venetian Preliminaries
 
@@ -26,15 +25,11 @@ DEDICATIONS, CONTINENTIA & SPECULATIVE ARITHMETIC
 
 *To the Magnificent Venetian Patrician* :person:`Marco Sanudo <marco-sanudo>`, *most exquisite cultivator of Astrology, Geometry, and Arithmetic, Brother Luca of Borgo Sansepolcro of the Order of Minorites and humble professor of Sacred Theology sends warmest greeting.* Together with the Latin elegiac epigram of :person:`Paolo Pompilio <pompilio>` and the Italian sonnet of :person:`Giorgio Sommaripa <giorgio-sommaripa>`.
 
-.. folio:: [prelim. fols. 2r–3r]
-
 .. rubric:: Dedicatory Epistle to Guidobaldo da Montefeltro, Duke of Urbino
 
 *To the Most Illustrious Prince* :person:`Guidobaldo <guidobaldo-da-montefeltro>`, *Duke of Urbino: Epistle of Brother Luca of Borgo Sansepolcro of the Order of Minorites and humble professor of Sacred Theology.*
 
 Magnanimous Duke: as is clearly made manifest to everyone by the ancient and modern philosophers, all the sciences and the mechanical and liberal arts—without number, weight, and measure (as Wisdom declares: *omnia in mensura, numero et pondere disposuisti*)—would be vain and confused; for military art, perspective, music, cosmography, and architecture all stand or fall with exact measurement. Therefore, for the common utility of all the subjects of Your Ducal Lordship and of every other Italian scholar, I have resolved to reduce into a single volume in our mother vernacular tongue everything required for the practice and theory of Arithmetic and Geometry, calling to mind the wondrous and stupendous edifice of the Ducal Palace of Urbino ordered by the blessed memory of the most unconquered Prince :person:`Federico <federico-da-montefeltro>`, Your father.
-
-.. folio:: Part I, fols. 1r–1v
 
 .. rubric:: Distinctio Prima, Tractatus Primus — Division of Quantity & Authorities
 
@@ -43,8 +38,6 @@ Magnanimous Duke: as is clearly made manifest to everyone by the ancient and mod
    **Quantity** (*quantità*), Magnanimous Duke, is immediately twofold—namely **continuous** (*continua*) and **discrete** (*discreta*). Continuous quantity is that whose parts are joined at a certain common boundary, such as wood, iron, stone, line, surface, and body (divisible without end). Discrete or divided quantity is that whose parts are not joined at a common boundary, such as :math:`1, 2, 3, \dots` proceeding from the indivisible unit—establishing the fourfold mathematical *Quadrivium* of Arithmetic, Music, Geometry, and Astronomy (:cite:`Boethius, *De Institutione Arithmetica* I.1 <boethius:de-institutione-arithmetica>`).
 
 From :person:`Euclid <euclid>`, :person:`Severinus Boethius <boethius>`, :person:`Leonardo Pisano <leonardo-pisano>`, :person:`Jordanus Nemorarius <jordanus-nemorarius>`, :person:`Biagio Pelacani of Parma <biagio-pelacani>`, :person:`Johannes de Sacrobosco <sacrobosco>`, and :person:`Prosdocimo de' Beldomandi <prosdocimo-de-beldomandi>` we have drawn the greater part of this work: **and wherever in the said work no author is set down, understand that passage to be from Leonardo Pisano.**
-
-.. folio:: Part I, fol. 8r
 
 .. rubric:: Figurate Polygonal Numbers & Euclid's Theorem on Perfect Numbers (:just:`IX.36`)
 

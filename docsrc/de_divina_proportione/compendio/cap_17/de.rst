@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XVII
-:folio: 0028 (f. 6v)
+:folio: 0028
+:folios: 0028
 
 .. _compendio-cap_17-de:
 
@@ -10,9 +11,6 @@ CAPITEL XVII
 ============
 
 .. rubric:: Von der umgekehrten Wirkung der vorhergehenden.
-
-.. folio:: 0028 (f. 6v)
-   :initial: 0028.c2.png
 
 Wenn eine Linie nach der Proportion getheilt ist, die einen mittleren und zwei äussere Abschnitte hat, so ist immer in dem Kreise wofüF der grössere Abschnitt die Seite des ihm einbeschriebenen Sechseckes ist, der kleinere die entsprechende Zehnecksseite. Wenn z. B. die getheilte Linie zehn wäre, so wird der grössere Abschnitt, welcher ]/"i25 — 5, immer die Seite des Sechseckes eines Kreises sein, dessen Durchmesser das Doppelte von √125 − 5, nämlich i/'doo — lo sein wird.
 
@@ -23,8 +21,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0028.g1.svg
    :alt: Calibrated vector diagram for 0028.g1.png
-
-.. figure:: 0028.g1.png
-   :align: center
-
-   Folio 0028 Diagram 1

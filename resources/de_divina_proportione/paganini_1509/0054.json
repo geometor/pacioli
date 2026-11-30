@@ -42,7 +42,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 1",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g1.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -56,7 +59,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 2",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g2.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g3",
@@ -70,7 +76,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 3",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g3.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g4",
@@ -84,7 +93,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 4",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g4.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g5",
@@ -98,7 +110,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 5",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g5.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g6",
@@ -112,7 +127,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 6",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g6.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g7",
@@ -126,7 +144,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 7",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g7.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g8",
@@ -140,7 +161,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0054 Diagram 8",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "0054.g8.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "c1",
@@ -154,7 +178,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0054 Initial Cap 1"
+      "caption": "Folio 0054 Initial Cap 1",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     }
   ],
   "page_num": 54,

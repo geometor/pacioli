@@ -17,7 +17,10 @@
       "plate_roman": "XXXIIII",
       "title_la": "Dodecahedron Abscisum Elevatum Vacuum",
       "title_gr": "Δωδεκάεδρον ἀποτετμημένον ἐπηρμένον κενόν",
-      "title_en": "Hollow Elevated Truncated Dodecahedron"
+      "title_en": "Hollow Elevated Truncated Dodecahedron",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 257,

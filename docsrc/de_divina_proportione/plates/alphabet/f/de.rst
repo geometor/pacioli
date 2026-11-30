@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter F
 :folio: 0149
+:folios: 0149
 
 .. _plates-alphabet-f-de:
 
@@ -9,10 +10,9 @@ Buchstabe F (Folio 0149)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens F
 
-.. folio:: 0149
-
 .. figure:: 0149.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera F (Folio 0149)
 

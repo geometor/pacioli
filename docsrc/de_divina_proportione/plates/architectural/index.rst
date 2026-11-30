@@ -1,4 +1,5 @@
 :title: Appendix II: Architectural Plates & Arbor Proportionis
+:tracks: Overview: index | Summary: summary
 :layout: book
 :canonical_id: Appendix II
 :folio: 0137, 0185, 0213, 0215, 0311
@@ -58,3 +59,9 @@ Five full-page architectural woodcuts printed at Venice in 1509 illustrating the
    colonna_corinta/de
    epistilio_cornice/de
    arbor_proportionis/de
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

@@ -13,7 +13,10 @@
       "white_point": 226,
       "caption": "Roman Geometric Alphabet — Lettera O (secondo modo)",
       "type": "plate",
-      "letter": "O2"
+      "letter": "O2",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 167,

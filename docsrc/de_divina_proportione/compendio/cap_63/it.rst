@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXIII
-:folio: 0054 (f. 19v)
+:folio: 0054
+:folios: 0054
 
 .. _compendio-cap_63-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LXIII
 ==============
 
 .. rubric:: Del modo a saper mesurare tutte le co- lonne laterate.
-
-.. folio:: 0054 (f. 19v)
-   :initial: 0054.c1.png
 
 XLV. XL VI. Mostrato el modo ala dimensione dele rotonde seque quello dele laterate. Per lequali smiilmente questa sia regola generale e con precisione, cioè che sempre se quadri vna dele suoi basi qual se voglia e quel che fa poi se multiplichi nellaltezza ouer longhezza de dieta colonna. E questo vltimo producto aponto fia sua corporal massa ouer capacita. E sienno de quante se voghno facce e mai falla. Commo verbi gratia. sia la colonna laterato tetragona ab. laqual sia alta IO. eie suoi basi cadauna fìa ó per ogni verso.
 
@@ -26,31 +24,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0054.g5.svg
    :alt: Calibrated vector diagram for 0054.g5.png
 
-.. figure:: 0054.g5.png
-   :align: center
-
-   Folio 0054 Diagram 5
-
 .. picture:: 0054.g6.svg
    :alt: Calibrated vector diagram for 0054.g6.png
-
-.. figure:: 0054.g6.png
-   :align: center
-
-   Folio 0054 Diagram 6
 
 .. picture:: 0054.g8.svg
    :alt: Calibrated vector diagram for 0054.g8.png
 
-.. figure:: 0054.g8.png
-   :align: center
-
-   Folio 0054 Diagram 8
-
 .. picture:: 0054.g7.svg
    :alt: Calibrated vector diagram for 0054.g7.png
-
-.. figure:: 0054.g7.png
-   :align: center
-
-   Folio 0054 Diagram 7

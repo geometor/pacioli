@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LIX
-:folio: 0052 (f. 18v)
+:folio: 0052
+:folios: 0052
 
 .. _compendio-cap_59:
 .. _compendio-cap_59-en:
@@ -10,9 +11,6 @@ Chapter LIX: On Lateral Columns, and First on the Three-Sided Column (Serratile 
 =====================================================================================
 
 .. rubric:: On Lateral (Faceted) Columns, and First on the Three-Sided (Triangular) Column, Called the Serratile Body (Plates XLV–XLVI).
-
-.. folio:: 0052 (f. 18v)
-   :initial: 0052.c1.png
 
 Another species of columns is called **lateral** or **faceted** (:term:`*colonne laterate* <colonna-laterata>`, prisms), of which the first is the **three-sided** or **triangular column** (*colonna laterata trilatera*, :ref:`Plates XLV–XLVI <plates-polyhedra-en>`):
 

@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXX
-:folio: 0059 (f. 22r)
+:folio: 0059
+:folios: 0059
 
 .. _compendio-cap_70-de:
 
@@ -10,8 +11,6 @@ CAPITEL LXX
 ===========
 
 .. rubric:: Wie alle besagten Körper, wie sie in diesem Tractate aufge- stellt und in Perspective gesetzt sind, und auch ihre materiellen Formen nach ihrer der Oeffentlichkeit übergebenen speciellen Tabelle der Reihe nach aufzufinden seien.
-
-.. folio:: 0059 (f. 22r)
 
 Weil da, wo keine Ordnung ist, stets Confusion stattfindet, so wird Euer Hoheit zur vollständigen Einsicht in dieses unser Gompendium, um alle besonderen in diesem Werke zu perspectivischer Anschauung gebrachten Figuren und auch die materiellen nach der von ihnen publicirten Tabelle auffinden zu können, folgendes Verfahren beobachten, nämlich wenn ihr oben in ihren Gapiteln über ihre Herstellung und Bildung lesen werdet, so werdet ihr an Jener Stelle die mit antikem Abucus bezeichnete Zahl des Buches merken, d. h. so beginnend vom ersten bis 48. Gapitel, I. II. III. IV. V u. s. f. bis an ihr Ende bezeichnet.
 

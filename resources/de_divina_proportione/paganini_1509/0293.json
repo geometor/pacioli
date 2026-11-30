@@ -17,7 +17,10 @@
       "plate_roman": "LI",
       "title_la": "Pyramis Laterata Penthagona Solida",
       "title_gr": "Πυραμὶς πλευρώδης πεντάγωνος στερεά",
-      "title_en": "Solid Pentagonal Pyramid"
+      "title_en": "Solid Pentagonal Pyramid",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 293,

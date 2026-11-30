@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Arch. Folio 0215
 :folio: 0215
+:folios: 0215
 
 .. _plates-architectural-epistilio_cornice:
 .. _plates-architectural-epistilio_cornice-en:
@@ -8,10 +9,9 @@
 Folio 0215: Epistilio (Architrave), Zophoro (Fregio) e Cornicione
 =================================================================
 
-.. folio:: 0215
-
 .. figure:: 0215.g1.png
    :align: center
+   :class: archival-plate
 
    :term:`Epistilio <epistilio>` (:term:`Architrave <epistilio>`), :term:`Zophoro <zophoro>` (:term:`Fregio <zophoro>`) e :term:`Cornicione <cornicione>`
 

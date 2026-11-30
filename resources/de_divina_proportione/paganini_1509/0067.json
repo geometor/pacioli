@@ -16,7 +16,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0067 Initial Cap 1"
+      "caption": "Folio 0067 Initial Cap 1",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     }
   ],
   "page_num": 67,

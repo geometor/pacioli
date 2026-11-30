@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. IX
-:folio: 0026 (f. 5v)
+:folio: 0026
+:folios: 0026
 
 .. _compendio-cap_09-de:
 
@@ -10,9 +11,6 @@ CAPITEL IX
 ==========
 
 .. rubric:: Was die Wurzel einer Zahl und sonstigen Grösse sei.
-
-.. folio:: 0026 (f. 5v)
-   :initial: 0026.c1.png
 
 Und da es sich im Fortgange unseres Werkes oft ereignen wird, Wurzeln zu nennen, so scheint es mir hier am Platz, kurz zu erklären, was es bedeutet, obschon in unserem Werke weitläufig auf alle Art darüber gesprochen worden ist. Nichtsdestoweniger sage ich, die Wurzel einer Grösse sei selbst eine Grösse, die mit sich selbst multiplicirt diejenige Grösse ergibt, als deren Wurzel sie selber bezeichnet wurde. Wie wir sagen die Wurzel von neun sei drei, und von IG sei vier, und von 25 fünf und so bei den übrigen, und 9, 16, 25 werden Quadrate genannt.
 

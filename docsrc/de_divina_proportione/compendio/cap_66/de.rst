@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXVI
-:folio: 0056 (f. 20v)
+:folio: 0056
+:folios: 0056
 
 .. _compendio-cap_66-de:
 
@@ -10,9 +11,6 @@ CAPITEL LXVI
 ============
 
 .. rubric:: Von der Art und dem Verfahren, jede Pyramide ausmessen zu können.
-
-.. folio:: 0056 (f. 20v)
-   :initial: 0056.c1.png
 
 Die richtige und genaue Grösse und Mass von jeder ganzen Pyramide, erhabener Herzog-, sei sie rund oder kantig, wird aus der Grösse ihrer Säule auf folgende Art erhalten. Zuerst werden wir den Bogen oder Inhalt der Grundfläche der Pyramide, die wir zu messen beabsichtigen, mittelst der oben bei der Auffindung der körperlichen Masse aller runden und kantigen Säulen gegebenen Regeln bestimmen. Und nachdem jener gefunden, so werden wir ihn mit der Axe, d. h. Höhe genannter Pyramide multipliciren, und was das ausmacht, wird der Inhalt ihrer ganzen Säule sein.
 
@@ -30,31 +28,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0056.g4.svg
    :alt: Calibrated vector diagram for 0056.g4.png
 
-.. figure:: 0056.g4.png
-   :align: center
-
-   Folio 0056 Diagram 4
-
 .. picture:: 0056.g5.svg
    :alt: Calibrated vector diagram for 0056.g5.png
-
-.. figure:: 0056.g5.png
-   :align: center
-
-   Folio 0056 Diagram 5
 
 .. picture:: 0056.g6.svg
    :alt: Calibrated vector diagram for 0056.g6.png
 
-.. figure:: 0056.g6.png
-   :align: center
-
-   Folio 0056 Diagram 6
-
 .. picture:: 0056.g7.svg
    :alt: Calibrated vector diagram for 0056.g7.png
-
-.. figure:: 0056.g7.png
-   :align: center
-
-   Folio 0056 Diagram 7

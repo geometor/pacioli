@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXIII
-:folio: 0040–0041 (f. 12v–f. 13r)
+:folio: 0040
+:folios: 0040, 0041
 
 .. _compendio-cap_33-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXXIII
 ==============
 
 .. rubric:: Von dem Verhältniss aller ihrer Oberflächen zu einander.
-
-.. folio:: 0040–0041 (f. 12v–f. 13r)
-   :initial: 0040.c2.png
 
 Ihre Oberflächen, erhabener Herzog, können wir als auf dieselbe Art unter sich proportional bezeichnen, wie hinsichtlich ihrer körperlichen Masse gesagt, d. h. als irrational wegen der Böswilligkeit der pentagonischen Figur, welche bei dem :term:`Dodekaeder <dodecahedron>` dazwischen tritt. Aber bei den übrigen können sie mitunter rational sein, wie die des :term:`Tetraeders <tetrahedron>`, Kubus, :term:`Oktaeders <octahedron>`, da sie aus Dreiecken und Quadraten bestehen, und in ihrem Verhältniss zum Durchmesser ihrer Kugel bekannt, worin sie sich, wie vorher gesehen, bilden.
 

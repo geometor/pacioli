@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXVII
-:folio: 0056–0057 (f. 20v–f. 21r)
+:folio: 0056
+:folios: 0056, 0057
 
 .. _compendio-cap_67:
 .. _compendio-cap_67-en:
@@ -10,9 +11,6 @@ Chapter LXVII: Demonstration That Every Lateral Pyramid Is One-Third of Its Colu
 ==================================================================================
 
 .. rubric:: How It Is Manifestly Demonstrated That Every Lateral Pyramid Is One-Third (*Subtripla*) of Its Column, and Why Every Polygon of N Sides Resolves into N − 2 Triangles.
-
-.. folio:: 0056–0057 (f. 20v–f. 21r)
-   :initial: 0056.c2.png
 
 To make clear to the eye why every lateral pyramid is **one-third** (*subtripla*) of its corresponding lateral column, we set forth the demonstration from the :just:`seventh of the twelfth book <XII.7>` (the sixth and eighth of the twelfth in :person:`Campanus <campanus>`) and the :just:`thirty-second of the first book <I.32>`:
 
@@ -49,15 +47,5 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0057.g1.svg
    :alt: Calibrated vector diagram for 0057.g1.png
 
-.. figure:: 0057.g1.png
-   :align: center
-
-   Folio 0057 Diagram 1
-
 .. picture:: 0057.g2.svg
    :alt: Calibrated vector diagram for 0057.g2.png
-
-.. figure:: 0057.g2.png
-   :align: center
-
-   Folio 0057 Diagram 2

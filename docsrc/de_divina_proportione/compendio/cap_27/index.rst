@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVII
-:folio: 0032–0033 (f. 8v–f. 9r)
+:folio: 0032
+:folios: 0032, 0033
 
 .. _compendio-cap_27:
 .. _compendio-cap_27-en:
@@ -10,9 +11,6 @@ Chapter XXVII: How the Second Regular Body, Called the Exacedron or Cube, Is For
 =================================================================================================
 
 .. rubric:: How the Second Regular Body, Called the Exacedron or Cube, Is Formed and Placed in the Sphere.
-
-.. folio:: 0032–0033 (f. 8v–f. 9r)
-   :initial: 0032.c1.png
 
 Following the order of :person:`Campanus <campanus>` in the thirteenth book (where the cube is placed as the fourteenth proposition, :just:`XIII.15` in the Greek text), we now show how to form the second regular body, called the **cubo** or :term:`**exacedron** <exahedron>`, which has six square faces, eight :term:`solid angles <angulo-solido>`, and twelve equal edges (:just:`XIII.15`).
 
@@ -49,23 +47,8 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0032.g3.svg
    :alt: Calibrated vector diagram for 0032.g3.png
 
-.. figure:: 0032.g3.png
-   :align: center
-
-   Folio 0032 Diagram 3
-
 .. picture:: 0033.g1.svg
    :alt: Calibrated vector diagram for 0033.g1.png
 
-.. figure:: 0033.g1.png
-   :align: center
-
-   Folio 0033 Diagram 1
-
 .. picture:: 0033.g2.svg
    :alt: Calibrated vector diagram for 0033.g2.png
-
-.. figure:: 0033.g2.png
-   :align: center
-
-   Folio 0033 Diagram 2

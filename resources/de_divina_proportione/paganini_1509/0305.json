@@ -17,7 +17,10 @@
       "plate_roman": "LVII",
       "title_la": "Columna Rotunda Solida",
       "title_gr": "Κίων στρογγύλος στερεός",
-      "title_en": "Solid Round Column (Cylinder)"
+      "title_en": "Solid Round Column (Cylinder)",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 305,

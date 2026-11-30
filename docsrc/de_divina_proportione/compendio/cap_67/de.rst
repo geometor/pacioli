@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXVII
-:folio: 0056–0057 (f. 20v–f. 21r)
+:folio: 0056
+:folios: 0056, 0057
 
 .. _compendio-cap_67-de:
 
@@ -10,9 +11,6 @@ CAPITEL LXVII
 =============
 
 .. rubric:: Wie sich bei den kantigen offen zeigt, dass jede ein Drittel ihrer Säule sei.
-
-.. folio:: 0056–0057 (f. 20v–f. 21r)
-   :initial: 0056.c2.png
 
 In der sechsten des zwölften, erhabener Herzog, schliesst unser Philosoph, dass der riegelförmige Körper, der die erste Art der kantigen Säulen ist, wie oben gesagt worden, in drei gleiche Pyramiden zerlegbar sei, deren Grundflächen jede dreieckig ist, und folglich ist besagter Körper das Dreifache von jeder von ihnen. Und mit dieser Evidenz zeigt sich, dass Jede Pyramide ein Drittel ihres Gylinders oder ihrer Säule sei. Und daraus entsteht die eben gegebene Regel, dass man vom Volumen der ganzen Säule nimmt.
 
@@ -36,15 +34,5 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0057.g1.svg
    :alt: Calibrated vector diagram for 0057.g1.png
 
-.. figure:: 0057.g1.png
-   :align: center
-
-   Folio 0057 Diagram 1
-
 .. picture:: 0057.g2.svg
    :alt: Calibrated vector diagram for 0057.g2.png
-
-.. figure:: 0057.g2.png
-   :align: center
-
-   Folio 0057 Diagram 2

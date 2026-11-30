@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter X
 :folio: 0181
+:folios: 0181
 
 .. _plates-alphabet-x-de:
 
@@ -9,10 +10,9 @@ Buchstabe X (Folio 0181)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens X
 
-.. folio:: 0181
-
 .. figure:: 0181.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera X (Folio 0181)
 

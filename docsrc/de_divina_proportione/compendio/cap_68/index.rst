@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXVIII
-:folio: 0057–0058 (f. 21r–f. 21v)
+:folio: 0057
+:folios: 0057, 0058
 
 .. _compendio-cap_68:
 .. _compendio-cap_68-en:
@@ -10,9 +11,6 @@ Chapter LXVIII: How Short or Truncated Pyramids Are Measured
 ============================================================
 
 .. rubric:: How Short or Truncated Pyramids (*Pyramidi Corte ouer Scapezze*) Are Measured.
-
-.. folio:: 0057–0058 (f. 21r–f. 21v)
-   :initial: 0057.c1.png
 
 For **short, lopped, or truncated pyramids** (*pyramidi corte, scapezze, ouer troncate*, whether round frusta of cones or lateral frusta of pyramids, :ref:`Plates LVII–LVIII <plates-polyhedra-en>`), their solid measure is found by means of their **complete pyramids**, reducing the imperfect to its perfect whole in the following manner:
 

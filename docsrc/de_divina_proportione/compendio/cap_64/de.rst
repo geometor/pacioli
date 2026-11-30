@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXIV
-:folio: 0055 (f. 20r)
+:folio: 0055
+:folios: 0055
 
 .. _compendio-cap_64-de:
 
@@ -10,9 +11,6 @@ CAPITEL LXIV
 ============
 
 .. rubric:: Von den Pyramiden und allen ihren Verschiedenheiten.
-
-.. folio:: 0055 (f. 20r)
-   :initial: 0055.c1.png
 
 LVIII, Es folgt nunmehr ordnungsmässig, erhabener Herzog, von den Pyramiden und ihren Verschiedenheiten sprechen zu müssen, und zwar zuerst von denen, welche runde Pyramiden genannt werden und sodann successive von allen andern. Und zu voller Kenntniss werden wir mit unserm Philosophen nach seinem elften sagen, die runde Pyramide sei eine volle Figur und sei die Spur eines rechtwinkligen Dreiecks, nachdem man eine seiner Seiten festgehalten, die den rechten Winkel enthalten, und dasselbe soweit um jene gedreht, bis es zu dem Orte zurückkehrt, von dem es sich zu bewegen begann, und wenn die festgehaltene Seite gleich der herumgeführten ist, so wird die Figur rechtwinklig sein und wenn jene länger ist, wird sie spitzwinklig und wenn sie kürzer, stumpfwinklig sein.
 
@@ -32,15 +30,5 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0055.g1.svg
    :alt: Calibrated vector diagram for 0055.g1.png
 
-.. figure:: 0055.g1.png
-   :align: center
-
-   Folio 0055 Diagram 1
-
 .. picture:: 0055.g2.svg
    :alt: Calibrated vector diagram for 0055.g2.png
-
-.. figure:: 0055.g2.png
-   :align: center
-
-   Folio 0055 Diagram 2

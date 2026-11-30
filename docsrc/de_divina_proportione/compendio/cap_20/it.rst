@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XX
-:folio: 0029 (f. 7r)
+:folio: 0029
+:folios: 0029
 
 .. _compendio-cap_20-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XX
 ===========
 
 .. rubric:: Del suo II. excellentissimo effecto.
-
-.. folio:: 0029 (f. 7r)
-   :initial: 0029.c2.png
 
 Sei diuidera el lato de vno :term:`exagono <exagono>` :term:`equilatero <equilatero>` secondo la nostra diuina proportione sempre la sua magior parte de necessita sira el lato del :term:`decagono <decagono>` circumscricto dal medesimo cerchio che lo :term:`exagono <exagono>`. Verbi grafia. Sei lato delo :term:`exagono <exagono>` fose io deuiso a modo dicto la sua magior parte sira R. i25 m. 5. qual dico aponto esser el lato del :term:`decagono <decagono>` dal cerchio medessimo circumscripto. Del quale el diametro verria esser 20. e questo fia concluso per la 3. del 14.
 
@@ -23,8 +21,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0029.g1.svg
    :alt: Calibrated vector diagram for 0029.g1.png
-
-.. figure:: 0029.g1.png
-   :align: center
-
-   Folio 0029 Diagram 1

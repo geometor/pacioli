@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XVII
-:folio: 0028 (f. 6v)
+:folio: 0028
+:folios: 0028
 
 .. _compendio-cap_17:
 .. _compendio-cap_17-en:
@@ -10,9 +11,6 @@ Chapter XVII: On the Eighth Effect, the Converse of the Preceding
 =================================================================
 
 .. rubric:: On the Eighth Effect, the Converse of the Preceding
-
-.. folio:: 0028 (f. 6v)
-   :initial: 0028.c2.png
 
 .. enunciation::
 
@@ -33,8 +31,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0028.g1.svg
    :alt: Calibrated vector diagram for 0028.g1.png
-
-.. figure:: 0028.g1.png
-   :align: center
-
-   Folio 0028 Diagram 1

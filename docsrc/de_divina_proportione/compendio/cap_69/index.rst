@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXIX
-:folio: 0058–0059 (f. 21v–f. 22r)
+:folio: 0058
+:folios: 0058, 0059
 
 .. _compendio-cap_69:
 .. _compendio-cap_69-en:
@@ -10,9 +11,6 @@ Chapter LXIX: On the Measure of Regular Bodies and Panegyric to Duke Ludovico Ma
 ==========================================================================================
 
 .. rubric:: On the Measure of All the Regular and Dependent Bodies, and the Panegyric to Duke Ludovico Maria Sforza and the 1498 Franciscan General Chapter in Milan.
-
-.. folio:: 0058–0059 (f. 21v–f. 22r)
-   :initial: 0058.c1.png
 
 It now follows to speak of the mensuration (*dimensione*) of the **five regular bodies** and of **all their dependent bodies** (:term:`*abscisi* <abscisum>` and *elevati*).
 

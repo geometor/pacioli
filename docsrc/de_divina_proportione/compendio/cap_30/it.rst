@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXX
-:folio: 0036–0038 (f. 10v–f. 11v)
+:folio: 0036
+:folios: 0036, 0037, 0038
 
 .. _compendio-cap_30-it:
 
@@ -10,8 +11,6 @@ CAPITOLO XXX
 ============
 
 .. rubric:: Saper fare el corpo de 12 basi pentagonali equilatere e equian- gule che de ponto la spera proposto lo circondi.
-
-.. folio:: 0036–0038 (f. 10v–f. 11v)
 
 E sira ellato del ditto corpo manifestamente :term:`irrationale <irrationale>` quello che fia dicto :term:`residuo <residuo>` Faciasse "vn cubo secondo che insegna el modo dato che la :term:`spera <spera>` asegnata lo circondiaponto. E sienno de questo cubo le doi superficie ad. e ac. Eymaginamo adesso che ab. sia la superficie suprema de questo. E la superficie ac. sia vna de le laterali. E sia la linea ad. comuna a queste doi superficie. Diuidinse adonca in la superficie ab. li doi lati oppositi per equali cioè db. elo lato alui opposito. E liponti de la diuisione se continuino per la linea ef.
 

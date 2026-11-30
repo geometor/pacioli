@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VIII
-:folio: 0074–0075 (f. 29v–f. 30r)
+:folio: 0074
+:folios: 0074, 0075
 
 .. _architectura-cap_08-de:
 
@@ -10,9 +11,6 @@ CAPITEL VIII
 ============
 
 .. rubric:: Wo sich jetzt normalmässiger construirte Säulen befinden, die in Italien von den Alten und auch den Modernen angefertigt.
-
-.. folio:: 0074–0075 (f. 29v–f. 30r)
-   :initial: 0074.c1.png
 
 Ich weiss mir nicht zu denken, meine Theuersten, warum unser Landsmann Leonbattista deli :person:`Alberti <alberti>` aus Florenz, bei dem ich mehrfach Monate lang im göttlichen Rom zur Zeit des Papstes Paul Barbo aus Venedig im eigenen Hause von ihm auf seine Kosten stets gut tractirt worden, ein Mann, gewiss von sehr grossem Scharfblick und Gelehrsamkeit in den humanen Fächern und Rhetorik wie aus seinen tiefsinnigen Worten in seinem Werke über Architektur erhellt, indem er in demselben so eingehend spricht, darin nicht den moralischen Beweisgrund beachtet habe, welches Jedem zu einer erlaubten Pflicht macht, für das Vaterland zu kämpfen.
 

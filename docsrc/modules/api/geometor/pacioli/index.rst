@@ -36,6 +36,7 @@ Submodules
 
    /modules/api/geometor/pacioli/__main__/index
    /modules/api/geometor/pacioli/app/index
+   /modules/api/geometor/pacioli/assemble/index
    /modules/api/geometor/pacioli/extraction/index
    /modules/api/geometor/pacioli/graphics/index
    /modules/api/geometor/pacioli/ledger_conservation/index
@@ -145,6 +146,7 @@ Package Contents
 
    - Odd (recto) folios: right outer margin (to the right of the main text column).
    - Even (verso) folios: left outer margin (to the left of the main text column).
+
    Never falls back to full-page text blocks.
 
 

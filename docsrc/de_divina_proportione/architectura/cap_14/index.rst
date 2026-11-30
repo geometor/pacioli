@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XIV
-:folio: 0078 (f. 31v)
+:folio: 0078
+:folios: 0078
 
 .. _architectura-cap_14:
 .. _architectura-cap_14-en:
@@ -10,9 +11,6 @@ Chapter XIV: The Epistyle (Architrave) and Why Excessive Spans Crack Architraves
 ================================================================================
 
 .. rubric:: On the Epistyle—Called the Architrave by the Moderns—and Why Excessive Intercolumniations Crack Stone Architraves (Vitruvius Book III).
-
-.. folio:: 0078 (f. 31v)
-   :initial: 0078.c1.png
 
 Once the columns have been erected plumb (*a livello*) upon their stylobates, with their bases and capitals firmly bedded with iron dowels and molten lead (*con loro ferri ben saldi e ben piombati*), there is laid across their capitals the **epistyle** (:term:`*epistilio* <epistilio>` in :person:`Vitruvius <vitruvius>`, called the :term:`**architrave** <epistilio>` by our modern masons) to bind and chain all the columns together in a single straight line (*per fermezza e incatenatura de tutte le colonne*).
 

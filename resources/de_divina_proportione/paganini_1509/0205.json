@@ -17,7 +17,10 @@
       "plate_roman": "X",
       "title_la": "Exahedron Abscisum Vacuum",
       "title_gr": "Ἑξάεδρον ἀποτετμημένον κενόν",
-      "title_en": "Hollow Truncated Hexahedron (Cuboctahedron)"
+      "title_en": "Hollow Truncated Hexahedron (Cuboctahedron)",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 205,

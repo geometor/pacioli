@@ -16,7 +16,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0128 Diagram 1",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -30,7 +33,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0128 Diagram 2",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": true
     }
   ],
   "page_num": 128,

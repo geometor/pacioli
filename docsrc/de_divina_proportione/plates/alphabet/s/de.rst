@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter S
 :folio: 0175
+:folios: 0175
 
 .. _plates-alphabet-s-de:
 
@@ -9,10 +10,9 @@ Buchstabe S (Folio 0175)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens S
 
-.. folio:: 0175
-
 .. figure:: 0175.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera S (Folio 0175)
 

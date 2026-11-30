@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XIX
-:folio: 0029 (f. 7r)
+:folio: 0029
+:folios: 0029
 
 .. _compendio-cap_19-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XIX
 ============
 
 .. rubric:: Del IO. suo supremo effecto.
-
-.. folio:: 0029 (f. 7r)
-   :initial: 0029.c1.png
 
 Se vna quantità sia diuisa secondo la predicta proportione tutti li effecti che di lei e le sue parti possino peruenire quelli medessimi in habitudine numero spetie e genere prouengano de qualunche altra quantità cosi diuisa. Verbi gratia. Sienno doi linee cosi diuise cioè luna ab. diuisa in e. e la sua magior parte sia ac. e laltra de. e la sua magior parte sia df. E commo diciamo de queste doi cosi intendiamo de infinite altre le quali facilmente se possano per via de :term:`arithmetica <arithmetica>` asegnarle ponendo ab. IO. ac. seria R. i25. m. 5. e laltra i 5 m. R. i25.
 

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter A
 :folio: 0139
+:folios: 0139
 
 .. _plates-alphabet-a-it:
 
@@ -9,10 +10,9 @@ Lettera A (Folio 0139)
 
 .. rubric:: Proporzioni costruttive della lettera a
 
-.. folio:: 0139
-
 .. figure:: 0139.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera A (Folio 0139)
 
