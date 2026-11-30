@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXV
-:folio: 0055–0056 (f. 20r–f. 20v)
+:folio: 0055
+:folios: 0055, 0056
 
 .. _compendio-cap_65-de:
 
@@ -10,9 +11,6 @@ CAPITEL LXV
 ===========
 
 .. rubric:: Von den kantigen Pyramiden und ihren Verschiedenheiten.
-
-.. folio:: 0055–0056 (f. 20r–f. 20v)
-   :initial: 0055.c2.png
 
 XLIII. XLIV. Die kantigen Pyramiden, erhabener Herzog, sind unendlich vielerlei Art, wie auch die Verschiedenheiten ihrer Säulen, denen sie entstammen, wie wir nachher schliessen werden. Aber wir stellen von unserm Philosophen seine in seinem elften aufgestellte Erklärung voran, wo er sagt, die kantige Pyramide sei eine körperliche Figur, die von den Oberflächen enthalten, welche sich mit Ausnahme einer zu einem dieser gegenüberliegenden Punkte erheben. Darum ist zu bemerken, dass in jeder kantigen Pyramide alle Oberflächen, welche sie umgeben, mit Ausnahme ihrer Grundfläche sich zu einem Punkte hin erheben, welcher Spitze der Pyramide genannt wird.
 
@@ -30,31 +28,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0055.g3.svg
    :alt: Calibrated vector diagram for 0055.g3.png
 
-.. figure:: 0055.g3.png
-   :align: center
-
-   Folio 0055 Diagram 3
-
 .. picture:: 0056.g1.svg
    :alt: Calibrated vector diagram for 0056.g1.png
-
-.. figure:: 0056.g1.png
-   :align: center
-
-   Folio 0056 Diagram 1
 
 .. picture:: 0056.g2.svg
    :alt: Calibrated vector diagram for 0056.g2.png
 
-.. figure:: 0056.g2.png
-   :align: center
-
-   Folio 0056 Diagram 2
-
 .. picture:: 0056.g3.svg
    :alt: Calibrated vector diagram for 0056.g3.png
-
-.. figure:: 0056.g3.png
-   :align: center
-
-   Folio 0056 Diagram 3

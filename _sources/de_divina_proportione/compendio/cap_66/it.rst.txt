@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXVI
-:folio: 0056 (f. 20v)
+:folio: 0056
+:folios: 0056
 
 .. _compendio-cap_66-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LXVI
 =============
 
 .. rubric:: Del modo e via a saper mesurare ogni pyramide.
-
-.. folio:: 0056 (f. 20v)
-   :initial: 0056.c1.png
 
 La quantità e mesura giusta e precisa. Excclso Duca, de cadauna pyramide integra o sia tonda o latcrota se hauera dcla I) VgI. S. III. quantità dele loro colonne in questo modo. Prima trouaremo larea ouer spacio dela basa dela pyramide quale intendemo mesurare per via dele regole date disopra nel trouare la massa corporale de tutte le colonne e tonde e laterate. E quella trouata multiplicaremo nel axe cioè altezza de dicta pyramide. E quello che farà sira la capacita de tutta la sua colonna.
 
@@ -30,31 +28,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0056.g4.svg
    :alt: Calibrated vector diagram for 0056.g4.png
 
-.. figure:: 0056.g4.png
-   :align: center
-
-   Folio 0056 Diagram 4
-
 .. picture:: 0056.g5.svg
    :alt: Calibrated vector diagram for 0056.g5.png
-
-.. figure:: 0056.g5.png
-   :align: center
-
-   Folio 0056 Diagram 5
 
 .. picture:: 0056.g6.svg
    :alt: Calibrated vector diagram for 0056.g6.png
 
-.. figure:: 0056.g6.png
-   :align: center
-
-   Folio 0056 Diagram 6
-
 .. picture:: 0056.g7.svg
    :alt: Calibrated vector diagram for 0056.g7.png
-
-.. figure:: 0056.g7.png
-   :align: center
-
-   Folio 0056 Diagram 7

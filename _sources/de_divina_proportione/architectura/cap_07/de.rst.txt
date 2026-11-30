@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VII
-:folio: 0073–0074 (f. 29r–f. 29v)
+:folio: 0073
+:folios: 0073, 0074
 
 .. _architectura-cap_07-de:
 
@@ -10,9 +11,6 @@ CAPITEL VII
 ===========
 
 .. rubric:: Worin sich die drei Arten besagter Säulen von einander unter- scheiden.
-
-.. folio:: 0073–0074 (f. 29r–f. 29v)
-   :initial: 0073.c1.png
 
 Ihr müsst noch bemerken, dass besagte Sorten von Säulen, nämlich dorische, jonische und korinthische alle soweit es ihre Basis und Stilobat betrifft, auf ein und dieselbe Art gemacht werden. Aber ihre Gapitelle sind verschieden. Das der jonischen, oder willst du sagen der gepolsterten, ist melancholisch, weil es sich nicht kühn nach Oben erhebt, was etwas Melancholisches und Beweinswerthes, Witwenhaftes repräsentirt. Besagtes Gapitell erhebt nur die Hälfte des Haupts, d. h. die halbe Dicke der Säule ohne sonstigen Abacus und sonstiges Gesims; sondern sie hat nur ringsum abwärts gegen die Länge der Säule hin gekehrte Voluten nach Art betrübter Frauen mit verworrenem Haar.
 

@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XVI
-:folio: 0028 (f. 6v)
+:folio: 0028
+:folios: 0028
 
 .. _compendio-cap_16:
 .. _compendio-cap_16-en:
@@ -10,9 +11,6 @@ Chapter XVI: On Its Seventh Inestimable Effect
 ==============================================
 
 .. rubric:: On Its Seventh Inestimable Effect
-
-.. folio:: 0028 (f. 6v)
-   :initial: 0028.c1.png
 
 .. enunciation::
 

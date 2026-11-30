@@ -16,4 +16,4 @@ Celebrated as the "monarch of painting and architecture in our times" (*monarca 
 Pacioli translated and incorporated large sections of Piero's Latin *Libellus* on regular polyhedra into Part III of *De Divina Proportione*, preserving Piero's stereometric theorems and techniques for calculating the edge-lengths and volumes of inscribed polyhedra.
 
 * **Primary Contribution**: Mathematical theory of polyhedra and perspective underlying :doc:`De Divina Proportione <../de_divina_proportione/index>` and :doc:`Summa <../summa_1494/index>`
-* **Apparatus Details**: :doc:`De Divina Proportione Person Index <../de_divina_proportione/people/index>` · :doc:`Summa Person Index <../summa_1494/people/index>`
+* **Directory**: :doc:`Index of Persons <index>`

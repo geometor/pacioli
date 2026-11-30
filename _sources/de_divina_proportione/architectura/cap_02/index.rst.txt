@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. II
-:folio: 0067–0068 (f. 26r–f. 26v)
+:folio: 0067
+:folios: 0067, 0068
 
 .. _architectura-cap_02:
 .. _architectura-cap_02-en:
@@ -10,9 +11,6 @@ Chapter II: Profile to Nape, Proportions of Eye and Ear, and the Perspective Net
 ================================================================================
 
 .. rubric:: On the Distance from the Profile to the Nape (*Cotozzo*) of the Said Head, on the Proportions of the Eye and Ear, and on the Painter's Perspective Net (*Rete*).
-
-.. folio:: 0067–0068 (f. 26r–f. 26v)
-   :initial: 0067.c1.png
 
 Having explained the vertical divisions of the facial profile :math:`mk`, we now set forth the horizontal divisions across the width of the head from the front profile :math:`mk` to the nape (:term:`*cotozzo* <cotozzo>`) :math:`a`, the proportions of the **eye**, **ear**, **neck**, **occiput**, and **crown**, and the instrument called the **net** (*la rete*) used by painters.
 

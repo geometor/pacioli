@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter G
 :folio: 0151
+:folios: 0151
 
 .. _plates-alphabet-g:
 .. _plates-alphabet-g-en:
@@ -10,10 +11,9 @@ Letter G (Folio 0151)
 
 .. rubric:: Constructive Proportions of Capital Letter G
 
-.. folio:: 0151
-
 .. figure:: 0151.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera G (Folio 0151)
 

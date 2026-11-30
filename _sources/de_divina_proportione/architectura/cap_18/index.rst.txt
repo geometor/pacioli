@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XVIII
-:folio: 0080 (f. 32v)
+:folio: 0080
+:folios: 0080
 
 .. _architectura-cap_18:
 .. _architectura-cap_18-en:
@@ -10,9 +11,6 @@ Chapter XVIII: Polyhedra in Architecture and Phidias in the Temple of Ceres
 ===========================================================================
 
 .. rubric:: How Stonemasons and Sculptors Are Highly Commended for Placing the Regular and Dependent Polyhedra in Their Works, and How Phidias Placed the Icosahedron in the Temple of Ceres in Rome.
-
-.. folio:: 0080 (f. 32v)
-   :initial: 0080.c1.png
 
 Having discoursed sufficiently for your needs, beyond all that we have said above, I remind you that **your architectural and sculptural works will win the highest praise if, wherever it seems fitting to you, you place as a base, capital, finial, or ornament some of those mathematical bodies of ours** (*qualcuno de quelli nostri corpi mathematici*, :ref:`Plates I–LIX <plates-polyhedra-en>`), which I have so often shown you in physical three-dimensional models!
 

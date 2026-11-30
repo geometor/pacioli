@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. VII
-:folio: 0023–0025 (f. 4r–f. 5r)
+:folio: 0023
+:folios: 0023, 0024, 0025
 
 .. _compendio-cap_07-notes:
 
@@ -64,7 +65,6 @@ This corollary (:cite:`Euclid XIII.1 <euclid:elements:XIII.1>` / :cite:`Euclid X
 
 Diese Folgerung ergibt sich, indem man sich die Linie :math:`ab` in :math:`c` halbirt, und sodann :math:`bc` im Punkte :math:`d` auf die gewöhnliche Art stetig getheilt denkt. Betrachtet man dann die drei Theile, aus denen die Linie :math:`ab` besteht, so ist der zusammengesetzte Abschnitt :math:`ad = ac + cd`.
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -72,3 +72,31 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/007_cap_VII.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/007_cap_VII.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0023``
+     - f. 4r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0023.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0023.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0023.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0023.json>`_
+   * - ``0024``
+     - f. 4v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0024.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0024.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0024.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0024.json>`_
+   * - ``0025``
+     - f. 5r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0025.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0025.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0025.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0025.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_07 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_07>`_.

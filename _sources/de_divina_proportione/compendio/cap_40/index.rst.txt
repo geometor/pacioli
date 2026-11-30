@@ -1,33 +1,15 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XL
-:folio: 0042 (f. 13v)
+:folio: 0042
+:folios: 0042
 
 .. _compendio-cap_40:
 .. _compendio-cap_40-en:
 
-Chapter XL: How the Duodecedron Is Formed in the Ycocedron
-==========================================================
+Chapter XL: On the Placement of the Ycocedron in the Duodecedron
+================================================================
 
-.. rubric:: How the Duodecedron Is Formed in the Ycocedron.
+.. rubric:: On the Placement of the Ycocedron in the Duodecedron.
 
-.. folio:: 0042 (f. 13v)
-
-The sixth proposition of the fifteenth book (:cite:`Campanus XV.6 <campanus:euclid:XV.6>`) demonstrates how to inscribe the :term:`**duodecedron** <dodecahedron>` (12 pentagonal bases) inside the :term:`**ycocedron** <icosahedron>` (20 triangular bases).
-
-.. enunciation:: Inscribing the Dodecahedron in the Icosahedron (Campanus XV.6)
-
-   In a given regular body of twenty equilateral triangular bases (:term:`*ycocedron* <icosahedron>`), to inscribe the regular body of twelve equilateral and equiangular pentagonal bases (:term:`*duodecedron* <dodecahedron>`) so that the twenty vertices of the :term:`duodecedron <dodecahedron>` stand at the twenty centers of the triangular faces of the :term:`ycocedron <icosahedron>`.
-
-.. rubric:: Construction and Proof (:just:`IV.4`, :just:`XIII.16`, :just:`XIII.7`)
-
-.. assertion::
-
-   1. In each of the twenty equilateral triangular faces of the given :term:`ycocedron <icosahedron>`, find the **center** of that triangle (:just:`IV.4`), giving twenty points in all—one at the middle of each face of the :term:`ycocedron <icosahedron>` (see the marginal diagram ``0039.g3.png`` on Folio 0039).
-   2. Around each of the twelve :term:`solid angles <angulo-solido>` (vertices) of the :term:`ycocedron <icosahedron>`, exactly **five** equilateral triangular faces meet (:ref:`Chapter XXV <compendio-cap_25-en>`, :ref:`Chapter XXIX <compendio-cap_29-en>`). Join in order the five centers of the five triangles surrounding each vertex of the :term:`ycocedron <icosahedron>` by five straight lines.
-   3. Because the five triangles meeting at a vertex of the :term:`ycocedron <icosahedron>` are mutually equal and similarly inclined around the axis passing from the center of the :term:`ycocedron <icosahedron>` through that vertex, the five straight lines joining their centers lie in one plane perpendicular to that axis and form an **equilateral and equiangular pentagon**.
-   4. Since the :term:`ycocedron <icosahedron>` has **twelve** vertices, and around each vertex five triangular faces meet, joining the centers around all twelve vertices produces **twelve equal regular pentagons** bounded by thirty equal edges meeting three by three at the **twenty** face-centers of the :term:`ycocedron <icosahedron>`.
-
-Therefore the regular :term:`duodecedron <dodecahedron>` is inscribed in the :term:`ycocedron <icosahedron>`, with its twenty :term:`solid angles <angulo-solido>` touching the centers of the twenty triangular bases of the :term:`ycocedron <icosahedron>`.
-
-.. qed::
+When one wishes to form the :term:`ycocedron <icosahedron>` in the :term:`duodecedron <dodecahedron>`, we shall first construct the latter according to the instruction given above in this treatise (:ref:`Chapter XXX <compendio-cap_30-en>`). And we shall find the :term:`center <centro>` of each of the twelve :term:`pentagons <pentagono>` that contain it, as :just:`the fourteenth of the fourth <IV.14>` teaches; and we shall join these centers among themselves by thirty straight lines in such a way that within it there will be generated twenty triangles and twelve :term:`solid angles <angulo-solido>`, each contained by five plane angles of the said triangles, whose vertices will lie in the twelve centers of its twelve pentagons. And likewise these its thirty lines stand crosswise opposite to the thirty of the :term:`duodecedron <dodecahedron>`, just as was said of the latter with respect to the former (:ref:`Chapter XXXIX <compendio-cap_39-en>`), and as also appears by :cite:`the seventh of the said fifteenth <campanus:euclid:XV.7>`.

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter D
 :folio: 0145
+:folios: 0145
 
 .. _plates-alphabet-d-de:
 
@@ -9,10 +10,9 @@ Buchstabe D (Folio 0145)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens D
 
-.. folio:: 0145
-
 .. figure:: 0145.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera D (Folio 0145)
 

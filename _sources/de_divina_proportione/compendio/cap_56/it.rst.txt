@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LVI
-:folio: 0049–0050 (f. 17r–f. 17v)
+:folio: 0049
+:folios: 0049, 0050
 
 .. _compendio-cap_56-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LVI
 ============
 
 .. rubric:: Del corpo sperico la sua formatione.
-
-.. folio:: 0049–0050 (f. 17r–f. 17v)
-   :initial: 0049.c1.png
 
 XL. Per molti la :term:`spera <spera>` e stata diffinita che cosa la sia. maxime da :person:`Dionysio <dionysius>` degno mathematico. Pure el nostro authore con summa breuita in lo suo 1 1. la descriue: e quella tal descriptione da tutti posteriori se aduci: doue lui dici cosi: :term:`Spera <spera>` fia quel che contene el vestigio delarco dela circumferentia del mezzo circhio ogni volta: e in qualunche modo se prenda el semicìrculo fermando la linea del :term:`dyametro <dyametro>` se volti atorno el dicto arco, fin tanto che retorni al luogo donde se comenzo. a mouere.
 
@@ -25,8 +23,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0049.g2.svg
    :alt: Calibrated vector diagram for 0049.g2.png
-
-.. figure:: 0049.g2.png
-   :align: center
-
-   Folio 0049 Diagram 2

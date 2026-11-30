@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. IX
-:folio: 0075–0076 (f. 30r–f. 30v)
+:folio: 0075
+:folios: 0075, 0076
 
 .. _architectura-cap_09:
 .. _architectura-cap_09-en:
@@ -10,9 +11,6 @@ Chapter IX: Lateral Columns in Architecture and Quadrature of the Circle
 ========================================================================
 
 .. rubric:: On Lateral (Prismatic) Columns in Architecture, and on the Quadrature of the Circle.
-
-.. folio:: 0075–0076 (f. 30r–f. 30v)
-   :initial: 0075.c1.png
 
 Having spoken sufficiently for your needs concerning round columns, it seems fitting to say a brief word also concerning **lateral (polygonal or prismatic) columns** (:term:`*colonne laterate* <colonna-laterata>`, such as square, hexagonal, and octagonal piers and pilasters), so that their fabrication may not seem useless among the others—seeing that besides bearing weight in buildings, they lend the greatest beauty and variety to the sight!
 

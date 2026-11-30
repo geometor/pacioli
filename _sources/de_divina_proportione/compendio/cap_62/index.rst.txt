@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXII
-:folio: 0053–0054 (f. 19r–f. 19v)
+:folio: 0053
+:folios: 0053, 0054
 
 .. _compendio-cap_62:
 .. _compendio-cap_62-en:
@@ -10,9 +11,6 @@ Chapter LXII: On the Way to Measure All Kinds of Columns, and First the Round Co
 =====================================================================================
 
 .. rubric:: On the Way to Measure All Kinds of Columns, and First the Round Columns (Cylinders).
-
-.. folio:: 0053–0054 (f. 19r–f. 19v)
-   :initial: 0053.c2.png
 
 Having described the forms of all columns, it is now fitting to give Your Ducal Highness the general rule for **measuring their solid capacity or volume** (*massa corporea / capacita*)—which, although treated at full length in our great work (:cite:`*Summa de Arithmetica* <pacioli:summa>`), we summarize here briefly, beginning with **round columns** (cylinders).
 
@@ -60,39 +58,14 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0053.g2.svg
    :alt: Calibrated vector diagram for 0053.g2.png
 
-.. figure:: 0053.g2.png
-   :align: center
-
-   Folio 0053 Diagram 2
-
 .. picture:: 0054.g1.svg
    :alt: Calibrated vector diagram for 0054.g1.png
-
-.. figure:: 0054.g1.png
-   :align: center
-
-   Folio 0054 Diagram 1
 
 .. picture:: 0054.g2.svg
    :alt: Calibrated vector diagram for 0054.g2.png
 
-.. figure:: 0054.g2.png
-   :align: center
-
-   Folio 0054 Diagram 2
-
 .. picture:: 0054.g3.svg
    :alt: Calibrated vector diagram for 0054.g3.png
 
-.. figure:: 0054.g3.png
-   :align: center
-
-   Folio 0054 Diagram 3
-
 .. picture:: 0054.g4.svg
    :alt: Calibrated vector diagram for 0054.g4.png
-
-.. figure:: 0054.g4.png
-   :align: center
-
-   Folio 0054 Diagram 4

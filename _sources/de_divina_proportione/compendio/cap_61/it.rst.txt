@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXI
-:folio: 0053 (f. 19r)
+:folio: 0053
+:folios: 0053
 
 .. _compendio-cap_61-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LXI
 ============
 
 .. rubric:: Dele colonne laterale pentagona.
-
-.. folio:: 0053 (f. 19r)
-   :initial: 0053.c1.png
 
 XLIX. L. Nel terzo luogo sonno le colonne laterale pentagone cioè quelle de 5 facce commo qui la figura A. B. che ciascuna fia tetragona ouer quadrilatera. E le basi di queste simili colonne sempre sonno doi pentagoni cioè doi figure rectilinee de 5 lati ouer anguli. Peroche in tutte le figure rectilinee el numero deli angoli se aguaglia al numero deli suoi lati, e altramente non possano stare. E queste ancora hano a essere equilatere e inequilatere secondo chele lor basi permetteranno: si commo poco inanze dele laterale quadrilatere se diclo.
 
@@ -29,8 +27,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0053.g1.svg
    :alt: Calibrated vector diagram for 0053.g1.png
-
-.. figure:: 0053.g1.png
-   :align: center
-
-   Folio 0053 Diagram 1

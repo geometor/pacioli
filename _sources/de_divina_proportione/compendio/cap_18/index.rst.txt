@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XVIII
-:folio: 0028 (f. 6v)
+:folio: 0028
+:folios: 0028
 
 .. _compendio-cap_18:
 .. _compendio-cap_18-en:
@@ -10,9 +11,6 @@ Chapter XVIII: On Its Ninth Effect, Surpassing All the Others
 =============================================================
 
 .. rubric:: On Its Ninth Effect, Surpassing All the Others
-
-.. folio:: 0028 (f. 6v)
-   :initial: 0028.c3.png
 
 .. enunciation::
 

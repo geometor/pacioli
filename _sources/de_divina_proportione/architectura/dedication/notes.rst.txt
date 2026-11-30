@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Prohemio
-:folio: 0061–0065 (f. 23r–f. 25r)
+:folio: 0061
+:folios: 0061, 0062, 0063, 0064, 0065
 
 .. _architectura-dedication-notes:
 
@@ -29,7 +30,6 @@ Constantin Winterberg's Commentary (1889 Edition)
 - :person:`Winterberg <winterberg>` Footnotes 1–2 (Arch. Prohemio, pp. 287, 289): (1) :person:`*San Rocco* <san-rocco>` (:person:`Saint Roch <san-rocco>`)—referring to the architectural works in Venice (Church / Scuola Grande di :person:`San Rocco <san-rocco>`) where :person:`Giovan Marco Canozi <giovan-marco-canozi>` da Lendinara was active. (2) *By the King* (*dal Re*)—namely, :person:`King Ferrante <ferrante-of-naples>` I (Ferdinand I) of Naples, as is clear from the preceding sentence on the wars between the houses of Anjou and Aragon.
   (:person:`Winterberg <winterberg>` Fussnoten 1–2 (Arch. Widmung, S. 287, 289): *1) San Rocco. 2) Von Neapel, wie aus dem Vorigen hervorgeht.*)
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -37,3 +37,39 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/02_architectura_italian/001_dedication.txt``
 - **Winterberg 1889 German Source**: ``winterberg/04_architectura_german/001_dedication.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0061``
+     - f. 23r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0061.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0061.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0061.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0061.json>`_
+   * - ``0062``
+     - f. 23v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0062.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0062.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0062.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0062.json>`_
+   * - ``0063``
+     - f. 24r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0063.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0063.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0063.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0063.json>`_
+   * - ``0064``
+     - f. 24v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0064.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0064.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0064.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0064.json>`_
+   * - ``0065``
+     - f. 25r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0065.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0065.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0065.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0065.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/architectura/dedication <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/architectura/dedication>`_.

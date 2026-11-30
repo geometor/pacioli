@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LVII
-:folio: 0050–0051 (f. 17v–f. 18r)
+:folio: 0050
+:folios: 0050, 0051
 
 .. _compendio-cap_57:
 .. _compendio-cap_57-en:
@@ -10,9 +11,6 @@ Chapter LVII: How Stonemasons May Carve the Five Regular Bodies from a Spherical
 ======================================================================================
 
 .. rubric:: How All Five Regular Bodies Are Placed in the Sphere, How Stonemasons May Carve Them from a Spherical Stone, and the Anecdote of Count Girolamo Riario and Melozzo da Forlì in Rome.
-
-.. folio:: 0050–0051 (f. 17v–f. 18r)
-   :initial: 0050.c1.png
 
 In this sphere, most lofty Duke, all five regular bodies are imagined and carved in the following manner—an explanation that will also show how a stonemason (*lapicida* or *scarpellino*) can fashion any of the five regular bodies out of a spherical stone cannonball (*vna pietra de bombarda / balotta*):
 

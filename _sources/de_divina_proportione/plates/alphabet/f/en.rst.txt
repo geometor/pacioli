@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter F
 :folio: 0149
+:folios: 0149
 
 .. _plates-alphabet-f:
 .. _plates-alphabet-f-en:
@@ -10,10 +11,9 @@ Letter F (Folio 0149)
 
 .. rubric:: Constructive Proportions of Capital Letter F
 
-.. folio:: 0149
-
 .. figure:: 0149.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera F (Folio 0149)
 

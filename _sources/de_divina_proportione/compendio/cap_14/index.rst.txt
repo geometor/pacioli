@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XIV
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_14:
 .. _compendio-cap_14-en:
@@ -10,9 +11,6 @@ Chapter XIV: On Its Fifth Marvelous Effect
 ==========================================
 
 .. rubric:: On Its Fifth Marvelous Effect
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c3.png
 
 .. enunciation::
 

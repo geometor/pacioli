@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. I
-:folio: 0017–0018 (f. 1r–f. 1v)
+:folio: 0017
+:folios: 0017, 0018
 
 .. _compendio-cap_01-de:
 
@@ -10,9 +11,6 @@ CAPITEL I
 =========
 
 .. rubric:: Ludwig Maria Sforza Anglo, Herzog von Mailand, Zierde des Friedens wie des Krieges, von Bruder Luca Pacioti aus Borgo San Sepolchro, vom Orden der Minoriten, Professor der heiligen Theologie.
-
-.. folio:: 0017–0018 (f. 1r–f. 1v)
-   :initial: 0017.c1.png
 
 Im Jahre unseres Heils 1498, erhabener Herzog, am neunten Tage des Februar als ich in der uneinnehmbaren Burg Eurer berühmten Stadt Mailand, würdigstem Orte Ihrer gewohnten Residenz, in den lobenswerthen wissenschaftlichen Wettkampf eingeführt worden, im Beisein von Ihnen, begleitet von vielen sehr berühmten und weisen Männern, Geistlichen wie Weltlichen, woran Ihr glänzender Hof stets Ueberfluss hat. Unter deren Zahl befanden sich ausser den hochehrwürdigen Herrschaften von Bischöfen, Protonotarien und Aebten von unserem heiligen seraphischen Orden, der ehrwürdige Pater und berühmte Theolog :person:`Magister Gometius <gometius>`, der hochwürdige Prediger der heil. Schrift, Frater Domenico, mit dem Beinamen :person:`Ponzone <domenico-ponzone>`: der ehrwürdigste Frater, Magister :person:`Francesco Busti <francesco-busti>`, gegenwärtig abgeordneter Oberaufseher in unserem würdigen Kloster von Mailand.
 

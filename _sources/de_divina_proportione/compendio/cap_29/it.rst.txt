@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXIX
-:folio: 0034–0036 (f. 9v–f. 10v)
+:folio: 0034
+:folios: 0034, 0035, 0036
 
 .. _compendio-cap_29-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXIX
 =============
 
 .. rubric:: De la fabrica e formatione del corpo detto ycocedron.
-
-.. folio:: 0034–0036 (f. 9v–f. 10v)
-   :initial: 0034.c1.png
 
 Saper fare el corpo de 20 basi triangulari equilateri che aponto da vna data :term:`spera <spera>` che habia el diametro rationale sia circundato. E sira euidentemente ellato del dicto corpo vna linea :term:`irrationale <irrationale>` cioè quella che fia dieta linea menore. Verbi gratia Sia ancora qui el diametro dela data :term:`spera <spera>` ala qual se ponga esser rationale o in longhezza o solo in la potenza. E diuidase nel ponto e. In modo che ae. sia quadrupla del cb. e faciase. sopra lei el semieirculo adb. etirise ed. :term:`perpendiculare <catheto>` al ab. e tirise la linea db.
 
@@ -50,31 +48,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0034.g2.svg
    :alt: Calibrated vector diagram for 0034.g2.png
 
-.. figure:: 0034.g2.png
-   :align: center
-
-   Folio 0034 Diagram 2
-
 .. picture:: 0035.g1.svg
    :alt: Calibrated vector diagram for 0035.g1.png
-
-.. figure:: 0035.g1.png
-   :align: center
-
-   Folio 0035 Diagram 1
 
 .. picture:: 0035.g2.svg
    :alt: Calibrated vector diagram for 0035.g2.png
 
-.. figure:: 0035.g2.png
-   :align: center
-
-   Folio 0035 Diagram 2
-
 .. picture:: 0036.g1.svg
    :alt: Calibrated vector diagram for 0036.g1.png
-
-.. figure:: 0036.g1.png
-   :align: center
-
-   Folio 0036 Diagram 1

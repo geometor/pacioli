@@ -1,4 +1,5 @@
 :type: de
+:tracks: English: index | German: de | Summary: summary
 :layout: book
 :canonical_id: Winterberg (1889)
 :folio: S. III–V, 1–15

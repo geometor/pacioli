@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXIX
-:folio: 0034–0036 (f. 9v–f. 10v)
+:folio: 0034
+:folios: 0034, 0035, 0036
 
 .. _compendio-cap_29-notes:
 
@@ -70,7 +71,6 @@ d. h. es muss :math:`r'` genau gleich der Linie :math:`bd` des Textes und zuglei
 - :person:`Winterberg <winterberg>` Footnotes 1–5 (Cap. XXIX, pp. 219–221): (1) When the total length of a line divided in :term:`extreme and mean ratio <extrema-et-media-ratio>` is rational, its segments are always irrational (apotomes), which gave rise to :person:`Euclid <euclid>`'s classification of the *minor* irrational line (:cite:`Euclid X.76 <euclid:elements:X.76>`, :cite:`Euclid XIII.16 <euclid:elements:XIII.16>`). (2) A rational diameter—one whose length itself or whose square is rational. (3) :term:`*Catheti* <catheto>`, i.e., perpendiculars; compare Chapter LXXI on the technical terms occurring here. (4) Namely, equal to the radius :math:`bd` of the circle. (5) *In potentia*, i.e., in their second power (square).
   (:person:`Winterberg <winterberg>` Fussnoten 1–5 (Cap. XXIX, S. 219–221): *1) Wenn die ganze Länge der stetig zu theilenden Linie rational ist, so werden die Abschnitte stets irrational sein, was zu obiger heute nicht mehr gebräuchlicher Benennung Veranlassung gegeben. 2) scil. dessen Länge selbst oder deren Quadrat rational sei. 3) scil. Senkrechten; über die hier und im Folgenden vorkommenden Benennungen cfr. Cap. LXXI. 4) scil. dem Radius bd des Kreises gleich. 5) d. h. ihrer zweiten Potenz.*)
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -78,3 +78,31 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/029_cap_XXIX.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/029_cap_XXIX.txt``
 - **Marginal Woodcut Diagrams**: 4 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0034``
+     - f. 9v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0034.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0034.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0034.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0034.json>`_
+   * - ``0035``
+     - f. 10r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0035.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0035.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0035.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0035.json>`_
+   * - ``0036``
+     - f. 10v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0036.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0036.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0036.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0036.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_29 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_29>`_.

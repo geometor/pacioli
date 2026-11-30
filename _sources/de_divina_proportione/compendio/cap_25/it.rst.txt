@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXV
-:folio: 0031–0032 (f. 8r–f. 8v)
+:folio: 0031
+:folios: 0031, 0032
 
 .. _compendio-cap_25-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXV
 ============
 
 .. rubric:: Commo non possino essere più. 5. corpi regulari.
-
-.. folio:: 0031–0032 (f. 8r–f. 8v)
-   :initial: 0031.c2.png
 
 Conuiense ora mostrare commo non possino essere pin de 5 tali corpi in natura cioè tutte lor basi sieno équalli fra loro ede angoli solidi e piani equali e similmente de lati equali la qual cosa cosi apare peroche ala constitutione de vno :term:`angulo solido <angulo-solido>` almanco e necessario el concorso de 3 anguli superficiali perche solo de doi anguli superficiali non se pò finire vn angol solido. Onde per che li 3 anguli de caduno :term:`exagono <exagono>` :term:`equilatero <equilatero>` sonno equali a anguli recti.
 
@@ -33,8 +31,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0032.g1.svg
    :alt: Calibrated vector diagram for 0032.g1.png
-
-.. figure:: 0032.g1.png
-   :align: center
-
-   Folio 0032 Diagram 1

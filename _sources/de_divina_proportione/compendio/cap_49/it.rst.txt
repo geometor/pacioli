@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLIX
-:folio: 0044 (f. 14v)
+:folio: 0044
+:folios: 0044
 
 .. _compendio-cap_49-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XLIX
 =============
 
 .. rubric:: Delo exacedron piano solido o ver vacuo absciso soHdo o ver vacuo eleuato piano e eleuato absciso.
-
-.. folio:: 0044 (f. 14v)
-   :initial: 0044.c1.png
 
 VII. Vili. Lo :term:`exacedron <exahedron>` o voHamo dir cubo piano solido over vacuo ha 12 linee o ver lati o coste e 24 anguli superficiali e 8 solidi e 6 basi o ver superficie quah lo contengano tutte quadrate equilatere e anco equiangule simile ala forma del diabolico instrumento altramente detto dado o ver taxillo.
 

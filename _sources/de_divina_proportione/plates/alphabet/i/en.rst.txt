@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter I / J
 :folio: 0155
+:folios: 0155
 
 .. _plates-alphabet-i:
 .. _plates-alphabet-i-en:
@@ -10,10 +11,9 @@ Letter I / J (Folio 0155)
 
 .. rubric:: Constructive Proportions of Capital Letter I / J
 
-.. folio:: 0155
-
 .. figure:: 0155.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera I / J (Folio 0155)
 

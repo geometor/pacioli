@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXV
-:folio: 0031–0032 (f. 8r–f. 8v)
+:folio: 0031
+:folios: 0031, 0032
 
 .. _compendio-cap_25-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXV
 ===========
 
 .. rubric:: Warum es nicht mehr als fünf regelmässige Körper geben kann.
-
-.. folio:: 0031–0032 (f. 8r–f. 8v)
-   :initial: 0031.c2.png
 
 Es ziemt sich jetzt zu zeigen, warum nicht mehr als fünf Körper in der Natur existiren können derart, nämlich dass alle ihre Grenzflächen unter sich gleich und von gleichen körperlichen und ebenen Winkeln und ebenso von gleichen Seiten, welche Sache daraus erhellt, weil zur Herstellung eines körperlichen Winkels (scil. Ecke) der Zusammenstoss von wenigstens drei Flächenwinkeln nothwendig ist, weil sich mit zwei Flächenwinkeln allein ein körperlicher Winkel nicht begrenzen lasst.
 
@@ -33,8 +31,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0032.g1.svg
    :alt: Calibrated vector diagram for 0032.g1.png
-
-.. figure:: 0032.g1.png
-   :align: center
-
-   Folio 0032 Diagram 1

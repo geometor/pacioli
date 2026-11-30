@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLIX
-:folio: 0044 (f. 14v)
+:folio: 0044
+:folios: 0044
 
 .. _compendio-cap_49:
 .. _compendio-cap_49-en:
@@ -10,9 +11,6 @@ Chapter XLIX: Disposition of the Exacedron or Cube: Regular, Truncated, and Elev
 ====================================================================================
 
 .. rubric:: On the Disposition of the Exacedron or Cube: Regular (Plates VII–VIII), Truncated (Plates IX–X), and Elevated (Plates XI–XII).
-
-.. folio:: 0044 (f. 14v)
-   :initial: 0044.c1.png
 
 Following the same threefold order—regular, truncated (*absciso*), and elevated (*elevato*), each in solid (*solido*) and hollow (*vacuo*) perspective—we now describe the second regular body, the :term:`**exacedron** <exahedron>` or **cube**, and its immediate dependents (:ref:`Plates VII–XII <plates-polyhedra-en>`).
 

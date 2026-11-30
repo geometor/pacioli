@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLVII
-:folio: 0043 (f. 14r)
+:folio: 0043
+:folios: 0043
 
 .. _compendio-cap_47:
 .. _compendio-cap_47-en:
@@ -10,8 +11,6 @@ Chapter XLVII: How the Sphere Is Placed and Inscribed in Each of the Five Regula
 ========================================================================================
 
 .. rubric:: How the Sphere Is Placed and Inscribed in Each of the Said Five Regular Bodies.
-
-.. folio:: 0043 (f. 14r)
 
 To conclude the fifteenth book (:cite:`Campanus XV.13 <campanus:euclid:XV.13>`), having shown how all five regular bodies are inscribed in the sphere and how they are inscribed in one another, we now demonstrate the converse: how a **sphere** is inscribed inside each of the five regular bodies so that it touches the center of every one of its faces.
 

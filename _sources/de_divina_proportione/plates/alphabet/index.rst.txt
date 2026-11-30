@@ -1,4 +1,5 @@
 :title: Appendix I: The Roman Geometric Alphabet
+:tracks: Overview: index | Summary: summary
 :layout: book
 :canonical_id: Appendix I
 :folio: 0139–0183
@@ -130,3 +131,9 @@ In Part II (*Tractato de l'Architectura*, Cap. VI and XI), Fra Luca Pacioli expl
    v/de
    x/de
    y/de
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

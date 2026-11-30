@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Summa I, Dist. IX, Tract. X–XI
-:folio: Part I, fols. 197r–210v
+:folio: Part I fols. 197r–197v
+:folios: Part I fols. 197r–197v, Part I fols. 198v–210v
 
 .. _summa-unit-04:
 .. _summa-unit-04-en:
@@ -10,16 +11,12 @@ PARTICULARIS DE COMPUTIS ET SCRIPTURIS & THE PROBLEM OF POINTS
 
 .. rubric:: Part I, Distinctio IX, Tractatus X–XI: Interrupted Games of Chance (`fol. 197r–197v`) & Venetian Double-Entry Bookkeeping (`fols. 198v–210v`)
 
-.. folio:: Part I, fols. 197r–197v
-
 .. rubric:: The Game of Ball (*Giuoco della Balla*) & Problem 51 (*A Balestrare*)
 
 - **Game of Ball (`fol. 197r`)**: A company plays :term:`at ball (*a balla*) <balla>` to :math:`60`, and each winning chase (*caccia*) is worth :math:`10`; they lay down a stake of :math:`10` **ducats**. By certain accidents they cannot finish: one side finds itself with :math:`50` and the other with :math:`20` (or :math:`30`). It is asked what share belongs to each side out of the said :math:`10` ducats.
 - **Problem 51 — Three Crossbowmen (`fol. 197v`)**: Three companions set themselves to shoot **with the crossbow** (*a balestrare*) upon this agreement: that whoever first makes :math:`6` **best shots** shall win :math:`10` **ducats**. It happens that when the first has made :math:`4` best shots, the second :math:`3`, and the third :math:`2`, they wish to shoot no more and by mutual consent wish to divide the stake: I ask what each ought to have.
 
 Dividing the stake in the manner of a commercial partnership (*compagnia*) proportionally to the rounds won yields :math:`\left(\frac{5}{8}, \frac{3}{8}\right) \times 10 = \left(6\frac{1}{4}, 3\frac{3}{4}\right)` ducats for :math:`(5, 3)`, and :math:`\left(\frac{4}{9}, \frac{3}{9}, \frac{2}{9}\right) \times 10 = \left(4\frac{4}{9}, 3\frac{1}{3}, 2\frac{2}{9}\right)` ducats for :math:`(4, 3, 2)`.
-
-.. folio:: Part I, fols. 198v–210v
 
 .. rubric:: *Distinctio Nona — Tractatus XI: Particularis de Computis et Scripturis* (Cap. 1–14)
 

@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. V
-:folio: 0071 (f. 28r)
+:folio: 0071
+:folios: 0071
 
 .. _architectura-cap_05:
 .. _architectura-cap_05-en:
@@ -10,9 +11,6 @@ Chapter V: Length, Thickness, Entasis, and Attic Base of the Round Column
 =========================================================================
 
 .. rubric:: On the Length (Height), Thickness, Entasis, and Base (*Spira*) of the Round Column.
-
-.. folio:: 0071 (f. 28r)
-   :initial: 0071.c1.png
 
 Continuing with the round column (:ref:`Plate 0213 <plates-architectural-en>`), we now set forth the proportions of its **shaft** (*fuso / tronco*) and of its **base** (*basa*, called *spira* by :person:`Vitruvius <vitruvius>`).
 

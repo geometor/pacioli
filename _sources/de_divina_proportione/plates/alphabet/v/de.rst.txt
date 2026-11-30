@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter V
 :folio: 0179
+:folios: 0179
 
 .. _plates-alphabet-v-de:
 
@@ -9,10 +10,9 @@ Buchstabe V (Folio 0179)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens V
 
-.. folio:: 0179
-
 .. figure:: 0179.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera V (Folio 0179)
 

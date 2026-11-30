@@ -1,4 +1,5 @@
 :title: Appendices: Woodcut Plates & Mathematical Commentary
+:tracks: Overview: index | Summary: summary
 :layout: book
 
 .. _plates-index:
@@ -15,21 +16,13 @@ Appendices: Woodcut Plates & Mathematical Commentary
    :doc: alphabet/index
    :doc: architectural/index
    :doc: polyhedra/index
-   :doc: anmerkungen_en
+   :doc: anmerkungen/index
 
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Appendices (English Edition)
+   :caption: Companion Tracks
 
-   alphabet/index
-   architectural/index
-   polyhedra/index
-   anmerkungen_en
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   :caption: Companion Language Tracks
-
-   anmerkungen_de
+   summary
+   anmerkungen/de
+   anmerkungen/summary

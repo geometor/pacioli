@@ -8,7 +8,7 @@
 :persons_label: Indice dei Nomi
 :bibliography_label: Bibliografia
 :glossary_label: Glossario
-:tracks: English: index | Italian: title-it
+:tracks: English: index | Italian: title-it | Summary: summary
 
 .. _de-divina-proportione-title-it:
 
@@ -39,6 +39,6 @@ Indice dell'Opera
 Apparato Critico
 ----------------
 
-* :doc:`Bibliografia <bibliography>`
-* :doc:`Indice dei Nomi <people/index>`
+* :doc:`Bibliografia </bibliography>`
+* :doc:`Indice dei Nomi </people/index>`
 * :doc:`Glossario <glossary>`

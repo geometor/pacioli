@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Plate XXV
 :folio: 0239
+:folios: 0239
 
 .. _plates-polyhedra-plate_25:
 .. _plates-polyhedra-plate_25-en:
@@ -10,9 +11,8 @@ Plate XXV (Folio 0239) — Solid Elevated Icosahedron
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 
-.. folio:: 0239
-
 .. figure:: 0239.g1.png
    :align: center
+   :class: archival-plate
 
    **Solid Elevated Icosahedron** — :term:`*Icosahedron Elevatum Solidum* <icosahedron-elevatum>` (:term:`Εἰκοσάεδρον ἐπηρμένον <icosahedron-elevatum>` :term:`στερεόν <solidum>`)

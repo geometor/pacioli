@@ -10,7 +10,7 @@
 :author: Fra Luca Pacioli
 :publisher: Paganinus de Paganinis de Brixia (Venice, Nov. 10–20, 1494)
 :year: 1494
-:tracks: English: index | Italian: title-it
+:tracks: English: index | Italian: title-it | Summary: summary
 :excerpt: Pacioli's monumental 1494 Venetian compendium of speculative arithmetic, Hindu–Arabic algorism, Cossic algebra, Euclidean proportion theory, double-entry bookkeeping, and practical geometry.
 :kicker: Venetian First Edition · 1494 · 5 Distinctions
 :description: The first printed encyclopedia of Renaissance mathematics, uniting speculative arithmetic, Cossic algebra, Euclidean proportion theory, practical geometry.
@@ -54,13 +54,12 @@ Table of Contents
    :hidden:
    :caption: Scholarly Apparatus
 
-   bibliography
-   people/index
    glossary
 
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Title Pages
+   :caption: Companion Tracks
 
    title-it
+   summary

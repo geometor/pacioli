@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter R
 :folio: 0173
+:folios: 0173
 
 .. _plates-alphabet-r-de:
 
@@ -9,10 +10,9 @@ Buchstabe R (Folio 0173)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens R
 
-.. folio:: 0173
-
 .. figure:: 0173.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera R (Folio 0173)
 

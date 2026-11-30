@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVII
-:folio: 0032–0033 (f. 8v–f. 9r)
+:folio: 0032
+:folios: 0032, 0033
 
 .. _compendio-cap_27-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXVII
 =============
 
 .. rubric:: Von der Anfertigung des Würfels und seinem Verhältniss zur Kugel.
-
-.. folio:: 0032–0033 (f. 8v–f. 9r)
-   :initial: 0032.c1.png
 
 Es folgt zu zeigen, wie der Kubus gebildet wird, und welches das Verhältniss zwischen seiner Seite und dem Durchmesser der Kugel sein muss, damit sie ihn genau umschliesse. Deswegen sage ich, genannter Körper müsse auf folgende Art gebildet werden, nämlich: zuerst nehme man den Durchmesser der Kugel an, in welche wir ihn genau einzufügen beabsichtigen. Und dieser sei die Linie ab, über der ich den Halbkreis db beschreiben werde. Und dann werde ich den Durchmesser im Punkte c theilen, so wie ich es bei der Bildung der vorhergehenden Pyramide gemacht, nämlich dass der Theil c doppelt so gross als bc sei, und die Linie cd ziehe man senkrecht zu ab, und man ziehe ferner noch die Linien db und da.
 
@@ -28,23 +26,8 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0032.g3.svg
    :alt: Calibrated vector diagram for 0032.g3.png
 
-.. figure:: 0032.g3.png
-   :align: center
-
-   Folio 0032 Diagram 3
-
 .. picture:: 0033.g1.svg
    :alt: Calibrated vector diagram for 0033.g1.png
 
-.. figure:: 0033.g1.png
-   :align: center
-
-   Folio 0033 Diagram 1
-
 .. picture:: 0033.g2.svg
    :alt: Calibrated vector diagram for 0033.g2.png
-
-.. figure:: 0033.g2.png
-   :align: center
-
-   Folio 0033 Diagram 2

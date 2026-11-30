@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter B
 :folio: 0141
+:folios: 0141
 
 .. _plates-alphabet-b-it:
 
@@ -9,10 +10,9 @@ Lettera B (Folio 0141)
 
 .. rubric:: Proporzioni costruttive della lettera b
 
-.. folio:: 0141
-
 .. figure:: 0141.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera B (Folio 0141)
 

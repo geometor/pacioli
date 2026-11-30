@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXIV
-:folio: 0055 (f. 20r)
+:folio: 0055
+:folios: 0055
 
 .. _compendio-cap_64:
 .. _compendio-cap_64-en:
@@ -10,9 +11,6 @@ Chapter LXIV: On Pyramids and All Their Differences, and First on the Round Pyra
 ==========================================================================================
 
 .. rubric:: On Pyramids and All Their Differences, and First on the Round Pyramid (Cone, Plates XLIII–XLIV).
-
-.. folio:: 0055 (f. 20r)
-   :initial: 0055.c1.png
 
 It now follows in order, most lofty Duke, to treat of **pyramids** and their varieties—first those called **round pyramids** (:term:`*pyramidi rotonde* <pyramide-rotonda>`, cones, :ref:`Plates XLIII–XLIV <plates-polyhedra-en>`), and then all the **lateral pyramids** (:term:`*pyramidi laterate* <pyramide-laterata>`).
 
@@ -45,15 +43,5 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0055.g1.svg
    :alt: Calibrated vector diagram for 0055.g1.png
 
-.. figure:: 0055.g1.png
-   :align: center
-
-   Folio 0055 Diagram 1
-
 .. picture:: 0055.g2.svg
    :alt: Calibrated vector diagram for 0055.g2.png
-
-.. figure:: 0055.g2.png
-   :align: center
-
-   Folio 0055 Diagram 2

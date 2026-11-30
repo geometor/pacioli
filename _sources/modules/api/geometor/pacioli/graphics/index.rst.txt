@@ -82,6 +82,7 @@ Module Contents
 
    - Odd (recto) folios: right outer margin (to the right of the main text column).
    - Even (verso) folios: left outer margin (to the left of the main text column).
+
    Never falls back to full-page text blocks.
 
 

@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LIII
-:folio: 0046–0047 (f. 15v–f. 16r)
+:folio: 0046
+:folios: 0046, 0047
 
 .. _compendio-cap_53-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LIII
 =============
 
 .. rubric:: Del corpo de 26 basi e suo origine piano solido ouer vacuo edelo eleuato solido o ver vacuo.
-
-.. folio:: 0046–0047 (f. 15v–f. 16r)
-   :initial: 0046.c1.png
 
 XXXV. XXXVI. Vnaltro corpo excelso Duca dali già dicti asai dissimile se troua detto de 26 basi. Da principio e origine ligiadrissimo deriuate. Deli quali 18 sonno quadrate equilatere erectangule el 8 sonno triangule equilatere similmente e equiangule. E questo tale ha 48 lati o vero linee e ha 96 anguli superficiali deli quali 72 sonno tutti recti. E sonno quelli de le sue 8 basi quadrate e 24 sonno acuti. E sonno quelli deli suoi 8 trianguli equilateri. E questi 96 fraloro concorreno ala compositione in epso de 24 anguli solidi.
 

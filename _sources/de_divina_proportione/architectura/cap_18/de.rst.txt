@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XVIII
-:folio: 0080 (f. 32v)
+:folio: 0080
+:folios: 0080
 
 .. _architectura-cap_18-de:
 
@@ -10,9 +11,6 @@ CAPITEL XVIII
 =============
 
 .. rubric:: Wie Steinmetzen und andern Sculptoren besagte Körper empfohlen werden.
-
-.. folio:: 0080 (f. 32v)
-   :initial: 0080.c1.png
 
 Nachdem ich genug für euer Bedürfniss gesprochen, erinnere ich euch ausserdem, was wir im Ganzen gesagt haben, dass eure Werke nicht zu tadeln sein werden, wenn ihr mitunter, wie es euch am besten scheint, dabei als Basis oder Capitell irgend einen unserer mathematischen Körper aufstellt, die ich euch mehrmals materiell in ihrer eigenthümlichen Form gezeigt habe, ungeachtet unser :person:`Vitruv <vitruvius>` derselben speciell keinerlei Erwähnung thut. Im Gegentheil sie werden euerm Werk zur würdigsten Empfehlung gereichen, weil sie dasselbe nicht nur schmücken, sondern auch den Gelehrten und Weisen zu speculiren geben, sofern sie stets mit jener Wissenschaft und :term:`göttlichen Proportion <divina-proportione>` gemacht, welche einen mittleren und zwei äussere Abschnitte hat.
 

@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. II
-:folio: 0067–0068 (f. 26r–f. 26v)
+:folio: 0067
+:folios: 0067, 0068
 
 .. _architectura-cap_02-de:
 
@@ -10,9 +11,6 @@ CAPITEL II
 ==========
 
 .. rubric:: Vom Abstand des Profils zum Hinterhauptbein besagten Kopfes, d. h. zum Punkte a, welchen man Hinterhauptbein nennt, und von den Theilen, welche dazwischen liegen, Auge und Ohr.
-
-.. folio:: 0067–0068 (f. 26r–f. 26v)
-   :initial: 0067.c1.png
 
 Nachdem vom Profil des menschlichen Kopfes und seinen vornehmlich erforderlichen Theilungen gesprochen, so werden wir in Folgendem sprechen von den Verhältnissen des Auges und Ohres. Damit man dieserhalb verstehe, was wir sagen, so werden wir zuerst auf die gleiche Art die Breite des vorgelegten Tetragons sk in drei gleiche Theile theilen, wie es mit seiner Länge geschehen. Und nachdem ms in drei gleiche Theile zerlegt, so sei der eine mo, der andere oq, der dritte qs. Und sodann werden wir zu grösserer Deutlichkeit für euch jedes dieser Drittel in zwei gleiche Theile theilen, und zwar in den Punkten n, p, r. Und jeder von ihnen ist der sechste Theil der ganzen angegebenen Breite ms.
 

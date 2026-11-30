@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. II
-:folio: 0067–0068 (f. 26r–f. 26v)
+:folio: 0067
+:folios: 0067, 0068
 
 .. _architectura-cap_02-it:
 
@@ -10,9 +11,6 @@ CAPITOLO II
 ===========
 
 .. rubric:: Dela distantia del profilo al cotozzo de dicta testa cioè al ponto a. qual chiamano cotozzo edele parti che in quella se interpongano ochio e oregia.
-
-.. folio:: 0067–0068 (f. 26r–f. 26v)
-   :initial: 0067.c1.png
 
 Detto del profilo dela testa humana e sue diuisioni in maiesta requisite. Ora sequente diremo dele proportioni delochio de loregia. Onde acio se intenda nostro dire prima diuidaremo la larghezza del proposto :term:`tetragono <tetragono>` sk. similmente in tre parti equali conine de sua longhezza fo facto. E diuiso ms. in tre equali luna fia mo laltra oq. la terza qs. E poi a più chiara vostra notitia cadauna de queste terze diuidaremo in doi parti equali neh ponti n. p. r. E ciascuna depse fia la sexta parte de tutta dieta larghezza ms.
 

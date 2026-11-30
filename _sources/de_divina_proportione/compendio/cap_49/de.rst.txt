@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLIX
-:folio: 0044 (f. 14v)
+:folio: 0044
+:folios: 0044
 
 .. _compendio-cap_49-de:
 
@@ -10,9 +11,6 @@ CAPITEL XLIX
 ============
 
 .. rubric:: Vom ebenen vollen und leeren, abgeschnittenen vollen und leeren, erhabenen ebenen und erhabenen abgeschnittenen Hexaeder.
-
-.. folio:: 0044 (f. 14v)
-   :initial: 0044.c1.png
 
 VII. VIII. Das ebene volle und hohle :term:`Hexaeder <exahedron>`, oder wollen wir Kubus sagen, hat zwölf Linien oder Seiten oder Kanten und 24 ebene Winkel und acht Ecken und sechs Basen oder Flächen, die es enthalten, alle quadratisch, gleichseitig und gleichwinklig, ähnlich der Form des teuflischen Instruments, was sonst auch Würfel oder Knöchel genannt, IX. X. Das abgestumpfte oder abgeschnittene ebene, ebenfalls volle oder hohle :term:`Hexaeder <exahedron>` hat 24 Linien, welche um dasselbe herum 48 ebene Winkel ergeben, wovon 24 rechte, die andern spitze sind.
 

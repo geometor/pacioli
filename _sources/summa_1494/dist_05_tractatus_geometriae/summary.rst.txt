@@ -1,7 +1,8 @@
 :type: summary
 :layout: book
 :canonical_id: Summa II, Dist. I–VIII
-:folio: Part II, fols. 1r–76r (Colophon Nov. 10, 1494)
+:folio: Part II fols. 1r–9v
+:folios: Part II fols. 1r–9v, Part II fol. 31r & fols. 34r–43v, Part II fols. 68v–70r & 76r
 
 .. _summa-unit-05-summary:
 

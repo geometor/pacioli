@@ -1,4 +1,5 @@
 :title: Appendix III: Polyhedra Plates by Leonardo da Vinci
+:tracks: Overview: index | Summary: summary
 :layout: book
 :canonical_id: Appendix III
 :folio: 0187–0309
@@ -211,3 +212,9 @@ Sixty full-page woodcut plates of the Five Regular Platonic Solids and their Tru
    plate_58/la
    plate_59/la
    plate_60/la
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Tabula XLI
 :folio: 0271
+:folios: 0271
 
 .. _plates-polyhedra-plate_41-la:
 
@@ -9,9 +10,8 @@ Tabula XLI (Folio 0271) — Columna Laterata Triangula Solida
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 
-.. folio:: 0271
-
 .. figure:: 0271.g1.png
    :align: center
+   :class: archival-plate
 
    :term:`*Columna Laterata Triangula Solida* <corpo-seratile>` (:term:`Κίων πλευρώδης τρίγωνος <corpo-seratile>` στερεός)

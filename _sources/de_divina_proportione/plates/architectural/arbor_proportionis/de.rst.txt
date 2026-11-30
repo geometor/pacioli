@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Arch. Folio 0311
 :folio: 0311
+:folios: 0311
 
 .. _plates-architectural-arbor_proportionis-de:
 
 Folio 0311: Arbor Proportio et Proportionalitas (Baum der Proportionen)
 =======================================================================
 
-.. folio:: 0311
-
 .. figure:: 0311.g1.png
    :align: center
+   :class: archival-plate
 
    :term:`Arbor Proportio et Proportionalitas <arbor-proportionis>`
 

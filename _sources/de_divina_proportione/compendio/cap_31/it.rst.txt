@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXI
-:folio: 0038–0040 (f. 11v–f. 12v)
+:folio: 0038
+:folios: 0038, 0039, 0040
 
 .. _compendio-cap_31-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXXI
 =============
 
 .. rubric:: A trouar li lati de tutti 5 corpi regulari.
-
-.. folio:: 0038–0040 (f. 11v–f. 12v)
-   :initial: 0038.c1.png
 
 Li lati deli 5 corpi antedicti circumscripti tutti aponto da vna medesima :term:`spera <spera>` dela quale :term:`spera <spera>` a noi el diametro solamente sia proposto e per dicto diametro sapere trouare. Verbi gratia. Sia ab el diametro de alcuna :term:`spera <spera>` a noi proposto per lo quale a noi bisogni li lati deli 5 predicti corpi ritrouare quali tutti se intendino in vna medesima :term:`spera <spera>` collocati deli quali tocando vno de li suoi anguli tochino tutti cioè che aponto dieta :term:`spera <spera>` tutti li circundi. ') La qual cosa cosi faremo cioè. Diuidiamo adonca questo diametro nel puncto e. Immodo che ac. sia dopia al cb.
 

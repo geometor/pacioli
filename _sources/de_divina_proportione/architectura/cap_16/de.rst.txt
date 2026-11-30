@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XVI
-:folio: 0079 (f. 32r)
+:folio: 0079
+:folios: 0079
 
 .. _architectura-cap_16-de:
 
@@ -10,9 +11,6 @@ CAPITEL XVI
 ===========
 
 .. rubric:: Von der Composition des Gesimses.
-
-.. folio:: 0079 (f. 32r)
-   :initial: 0079.c2.png
 
 Ueber den besagten Zophores wird ein anderer Zierrath componirt, von den Alten Karnies und den Modernen Gesimse genannt, und mitunter nannten die Alten, welche die ganze besagte Zusammensetzung vom Fries bis zum letztgenannten Kymation des Gesimses, i) Akrotherion und von den Unsrigen wird es oberer Stab am Zophoros benannt. Und die Anordnung dieses Zophores muss auf folgende Art stattfinden, nämlich zuerst wird unmittelbar auf genanntem Fries ein Riegel oder Stufe gelegt, sonst wegen seiner Kleinheit kleine Stufe genannt und ist ein rechtwinkehges Oblongum mit der Steinwand nach aussen an jeder Seite ihrer Breite gemäss vorspringend, d. h. dass sie aus dem Zophoros genau um so viel heraustritt wie sie breit ist, und sie werden auch von den Alten Tänia genannt.
 

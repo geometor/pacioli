@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. VII
-:folio: 0023–0025 (f. 4r–f. 5r)
+:folio: 0023
+:folios: 0023, 0024, 0025
 
 .. _compendio-cap_07-de:
 
@@ -10,9 +11,6 @@ CAPITEL VII
 ===========
 
 .. rubric:: Von der ersten Wirkung einer nach unserer Proportion getheilten Linie.
-
-.. folio:: 0023–0025 (f. 4r–f. 5r)
-   :initial: 0023.c2.png
 
 Wenn eine Linie nach der Proportion getheilt ist, die einen mittleren und zwei äussere Abschnitte hat (denn so ist mit anderer Bezeichnung unsere vorerwähnte Proportion von den Gelehrten genannt worden), und man ihrem grösseren Abschnitt die Hälfte der ganzen Linie hinzufügt, welche so proportional getheilt wurde, so wird mit Nothwendigkeit folgen, dass das Quadrat ihrer Summe stets das fünffache, d. h. fünfmal so viel als das Quadrat der genannten vollen Hälfte beträgt.
 
@@ -36,6 +34,4 @@ So gesellt sich diese unsere vom Himmel gesandte Proportion der Definition und d
 
 Und folglich wird nach der zehnten Definition des fünften die genannte Summe nothwendigerweise ihr grösserer äusserer Abschnitt sein. Und wenn sich auf diese Art drei beliebige Grössen (geordnet) finden, so werden sie genannt als nach der Proportion geordnet, die einen mittleren und zwei äussere Abschnitte hat, und ihr grösserer äusserer Abschnitt ist immer gleich der Summe des kleineren und mittleren, so dass wir sagen können, genannter grösserer Abschnitt sei die ganze jener Bedingung gemäss in jene beiden Theile nämlich kleineren, äusseren und mittlerem Abschnitt getheilte Grösse.
 
-Daher ist zu bemerken, dass genannte Proportion nicht rational sein könne, noch dass sich jemals der kleinere äussere durch den mittleren Abschnitt mittelst irgend einer ZahH) bestimmen lässt, sofern der grössere Abschnitt rational ist. Denn sie werden stets irrational sein, wie nachher klar bewiesen werden wird. Und dieses stimmt bezüglich des dritten Modus mit Gott überein, wie vorhergesagt.
-
-(Wie die nach der Proportion von einem mittleren und
+Daher ist zu bemerken, dass genannte Proportion nicht rational sein könne, noch dass sich jemals der kleinere äussere durch den mittleren Abschnitt mittelst irgend einer Zahl) bestimmen lässt, sofern der grössere Abschnitt rational ist. Denn sie werden stets irrational sein, wie nachher klar bewiesen werden wird. Und dieses stimmt bezüglich des dritten Modus mit Gott überein, wie vorhergesagt.

@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XI
-:folio: 0026 (f. 5v)
+:folio: 0026
+:folios: 0026
 
 .. _compendio-cap_11:
 .. _compendio-cap_11-en:
@@ -10,9 +11,6 @@ Chapter XI: On Its Second Essential Effect
 ==========================================
 
 .. rubric:: On Its Second Essential Effect
-
-.. folio:: 0026 (f. 5v)
-   :initial: 0026.c3.png
 
 .. enunciation::
 

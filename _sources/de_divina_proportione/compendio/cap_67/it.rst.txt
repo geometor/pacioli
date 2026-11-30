@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXVII
-:folio: 0056–0057 (f. 20v–f. 21r)
+:folio: 0056
+:folios: 0056, 0057
 
 .. _compendio-cap_67-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LXVII
 ==============
 
 .. rubric:: Commo dele laterate aperto se mostra ciascuna essere subtripla ala sua colonna.
-
-.. folio:: 0056–0057 (f. 20v–f. 21r)
-   :initial: 0056.c2.png
 
 Nella 6. del 12. excelso Duca el nostro philosopho conclude el :term:`corpo seratile <corpo-seratile>` el quale e la prima specie dele :term:`colonne laterate <colonna-laterata>`. commo desopra fo detto quello essere diuisibile in tre pyramidi equali dele quali le basi cadauna fia triangola. E per consequente el dicto corpo fia triplo a cadauna de quelle. E con questa euidentia se mostra ogni pyramide esser subtripla al suo chelindro ouer colonna.
 
@@ -34,15 +32,5 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0057.g1.svg
    :alt: Calibrated vector diagram for 0057.g1.png
 
-.. figure:: 0057.g1.png
-   :align: center
-
-   Folio 0057 Diagram 1
-
 .. picture:: 0057.g2.svg
    :alt: Calibrated vector diagram for 0057.g2.png
-
-.. figure:: 0057.g2.png
-   :align: center
-
-   Folio 0057 Diagram 2

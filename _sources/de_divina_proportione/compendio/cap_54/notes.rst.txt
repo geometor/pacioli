@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LIV
-:folio: 0047–0048 (f. 16r–f. 16v)
+:folio: 0047
+:folios: 0047, 0048
 
 .. _compendio-cap_54-notes:
 
@@ -28,7 +29,6 @@ Constantin Winterberg's Commentary (1889 Edition)
 - :person:`Winterberg <winterberg>` Footnotes 1–3 (Cap. LIV, pp. 244–245): (1) Namely, generated from the truncated :term:`hexahedron <exahedron>` (:term:`cuboctahedron <exahedron-abscisum>`), so that the truncation operation is repeated twice on the ordinary cube. (2) :person:`Pacioli's <pacioli>` remark on elevating the 72-base body requires modification, since the faces of the 72-base body are no longer equilateral polygons and therefore cannot support equilateral triangular pyramids of equal edge length. (3) Namely, the 72-faced body (*72-Flächner*).
   (:person:`Winterberg <winterberg>` Fussnoten 1–3 (Cap. LIV, S. 244–245): *1) scil. aus dem abgeschnittenen Hexaeder; die Operation des Abschneidens wiederholt sich also zweimal beim gewöhnlichen Kubus. 2) Dies scheint insofern wenigstens nicht zutreffend und einer Modification zu bedürfen, als die Längen der Seitenkanten ihrer Pyramiden nicht mehr den bisherigen Anforderungen entsprechen können, indem ihre Grundflächen selbst keine gleichseitigen Figuren sind. 3) scil. 72-Flächner.*)
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -36,3 +36,27 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/054_cap_LIV.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/054_cap_LIV.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0047``
+     - f. 16r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0047.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0047.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0047.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0047.json>`_
+   * - ``0048``
+     - f. 16v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0048.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0048.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0048.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0048.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_54 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_54>`_.

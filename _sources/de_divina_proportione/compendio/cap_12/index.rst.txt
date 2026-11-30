@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XII
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_12:
 .. _compendio-cap_12-en:
@@ -10,9 +11,6 @@ Chapter XII: On Its Third Singular Effect
 =========================================
 
 .. rubric:: On Its Third Singular Effect
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c1.png
 
 .. enunciation::
 

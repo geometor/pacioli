@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LVI
-:folio: 0049–0050 (f. 17r–f. 17v)
+:folio: 0049
+:folios: 0049, 0050
 
 .. _compendio-cap_56:
 .. _compendio-cap_56-en:
@@ -10,9 +11,6 @@ Chapter LVI: On the Spherical Body and How It Is Formed
 =======================================================
 
 .. rubric:: On the Spherical Body and How It Is Formed (Plates XLI–XLII).
-
-.. folio:: 0049–0050 (f. 17r–f. 17v)
-   :initial: 0049.c1.png
 
 .. enunciation:: Definition and Generation of the Sphere (:just:`XI.Def.14`)
 
@@ -36,8 +34,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0049.g2.svg
    :alt: Calibrated vector diagram for 0049.g2.png
-
-.. figure:: 0049.g2.png
-   :align: center
-
-   Folio 0049 Diagram 2

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter L
 :folio: 0159
+:folios: 0159
 
 .. _plates-alphabet-l-it:
 
@@ -9,10 +10,9 @@ Lettera L (Folio 0159)
 
 .. rubric:: Proporzioni costruttive della lettera l
 
-.. folio:: 0159
-
 .. figure:: 0159.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera L (Folio 0159)
 

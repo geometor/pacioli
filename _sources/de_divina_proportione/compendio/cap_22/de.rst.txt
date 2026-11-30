@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXII
-:folio: 0030 (f. 7v)
+:folio: 0030
+:folios: 0030
 
 .. _compendio-cap_22-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXII
 ============
 
 .. rubric:: Von ihrer dreizehnten werthesten Wirkung.
-
-.. folio:: 0030 (f. 7v)
-   :initial: 0030.c1.png
 
 Bezüglich ihrer dreizehnten Wirkung ist es nicht wenig zu verwundern, dass ohne ihren Beistand nie das Pentagon, d. h. die Figur aus fünf gleichen Seiten gebildet werden kann, welches oben bei der neunten Wirkung erwähnt und noch später zu 'j Heute versteht man darunter etwas ganz Verschiedenes. erwähnen sein wird, ohne welches Pentagon, wie behauptet werden wird, es nicht möglich, dass der edelste vor allen andern regelmässigen Körpern, :term:`Dodekaeder <dodecahedron>` genannt, gebildet oder vorgestellt werden könne, d. h. Körper von zwölf gleichseitigen und gleichwinkhgen Pentagonen, der mit anderm Namen Körper von zwölf pentagonalen Seitenflächen gebildet, genannt wird/) dessen Form, wie gesagt werden wird, der göttliche :person:`Plato <plato>` dem fünften Stoffe, d. h. dem Himmel, aus sehr angemessenen Gründen beilegte.
 

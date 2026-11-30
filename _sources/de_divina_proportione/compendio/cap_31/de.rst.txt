@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXI
-:folio: 0038–0040 (f. 11v–f. 12v)
+:folio: 0038
+:folios: 0038, 0039, 0040
 
 .. _compendio-cap_31-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXXI
 ============
 
 .. rubric:: Die Seiten aller fünf regelmässigen Körper zu finden.
-
-.. folio:: 0038–0040 (f. 11v–f. 12v)
-   :initial: 0038.c1.png
 
 Die Seiten der fünf vorgenannten Körper, die sammtlich l genau von ein und derselben Kugel umschrieben worden, von ' welcher Kugel der Durchmesser uns allein vorliegt, durch den genannten Durchmesser zu finden wissen, — Es sei z. B. der Durchmesser irgend einer Kugel uns gegeben, mittelst dessen wir die Seiten der fünf vorhergenannten Körper finden sollen, welche sämmtlich als derselben Kugel einbeschrieben zu verstehen, so dass, wenn einer ihrer Eckpunkte sie berührt, sie alle berühren, d. h. dass genannte Kugel sie alle genau umschliesst.
 

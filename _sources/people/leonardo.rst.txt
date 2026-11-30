@@ -16,4 +16,4 @@ One of the greatest creative minds in human history. During his tenure as court 
 For Pacioli's *De Divina Proportione*, Leonardo drew the sixty exquisite perspective polyhedra plates (*schemata Vincii nostri Leonardi manibus scalpta*), depicting both solid (*vacui*) and hollowed-out skeletal (*vacui / pertusati*) regular and semi-regular Archimedean bodies suspended in dramatic perspective. These illustrations—cut in wood for the 1509 Venice edition—represent the earliest published depictions of Archimedean and elevated polyhedra in print and constitute Leonardo's only published book illustrations during his lifetime.
 
 * **Primary Contribution**: Sixty Polyhedra Perspective Plates (Tabulae I–LIX) in :doc:`De Divina Proportione <../de_divina_proportione/index>`
-* **Apparatus Details**: :doc:`De Divina Proportione Person Index <../de_divina_proportione/people/index>`
+* **Directory**: :doc:`Index of Persons <index>`

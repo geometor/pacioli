@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXII
-:folio: 0030 (f. 7v)
+:folio: 0030
+:folios: 0030
 
 .. _compendio-cap_22-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXII
 =============
 
 .. rubric:: Del 13. suo dignissimo effecto.
-
-.. folio:: 0030 (f. 7v)
-   :initial: 0030.c1.png
 
 Per lo suo 13. effecto non e poca admiratione che senza el suo suffragio non se possa mai formare el :term:`pentagono <pentagono>` cioè figura de cinque lati equali sopra nel 9. effecto aducta e de socto ancora de adure senza el qual :term:`pentagono <pentagono>` commo se dira non e possibile potersi formare ne immaginare el corpo nobilissimo sopra tutti glialtri detto :term:`duodecedron <dodecahedron>` cioè corpo de i 2 pentagoni equilateri e equianguli per altro nome detto corpo de 12 basi pentagonali la cui forma commo se dira. El diuin :person:`Platone <plato>` atribui ala 5. essentia cioè al cielo per conuenientissime ragioni.
 

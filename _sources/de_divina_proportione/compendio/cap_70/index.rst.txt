@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXX
-:folio: 0059 (f. 22r)
+:folio: 0059
+:folios: 0059
 
 .. _compendio-cap_70:
 .. _compendio-cap_70-en:
@@ -10,8 +11,6 @@ Chapter LXX: How to Locate in Order All the Perspective Bodies and Their Physica
 ========================================================================================
 
 .. rubric:: How to Locate in Order All the Bodies Drawn in Perspective in This Book, as Well as Their Physical Models According to Their Public Table.
-
-.. folio:: 0059 (f. 22r)
 
 Because where there is no order there is always confusion (*ubi non est ordo, ibi est confusio*), for the full understanding of this *Compendium*—and so that Your Ducal Highness may readily find both the **perspective figures** drawn on the plane pages of this book and the **three-dimensional material models** (*le forme materiali*) according to their public table—you shall observe the following method:
 

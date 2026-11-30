@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXI
-:folio: 0053 (f. 19r)
+:folio: 0053
+:folios: 0053
 
 .. _compendio-cap_61-de:
 
@@ -10,9 +11,6 @@ CAPITEL LXI
 ===========
 
 .. rubric:: Von den kantigen fünfseitigen Säulen.
-
-.. folio:: 0053 (f. 19r)
-   :initial: 0053.c1.png
 
 XLIX. L. Drittens hat man die fünfseitigen kantigen Säulen-, d. h. die von fünf Seitenflächen, wie hier die Figur A, B, deren jede tetragonisch oder vierseitig ist. Und die Grundflächen derartiger Säulen sind stets zwei Pentagone, d. h. zwei gradlinige Figuren von fünf Seiten oder Winkeln. Denn in allen gradlinigen Figuren kommt die Anzahl der Winkel der Zahl ihrer Seiten gleich, und ohnedies können sie nicht bestehen. Und diese haben ferner gleich- oder ungleichseitig zu sein, je nachdem es ihre Grundflächen zulassen, wie es kurz vorher von den vierseitigen kantigen gesagt, sofern einige -Pentagone gleichseitig und gleichwinklig, und andere ungleichseitig und in Folge dessen ungleichwinklig sind.
 
@@ -27,8 +25,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0053.g1.svg
    :alt: Calibrated vector diagram for 0053.g1.png
-
-.. figure:: 0053.g1.png
-   :align: center
-
-   Folio 0053 Diagram 1

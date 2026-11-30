@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVI
-:folio: 0032 (f. 8v)
+:folio: 0032
+:folios: 0032
 
 .. _compendio-cap_26-it:
 
@@ -10,8 +11,6 @@ CAPITOLO XXVI
 =============
 
 .. rubric:: De fabrica seu formatione eorum 5 regularium et deproportione cujusque ad diametruni spere et primo de tetracedron).
-
-.. folio:: 0032 (f. 8v)
 
 Veduto e inteso che sienno li :term:`corpi regulari <corpi-regulari>` e quanti aponto seque ora adire commo se formino acio sienno aponto circondati da vna :term:`spera <spera>` e ancora che proportione e denotatione de loro overo suoi lati al :term:`dyametro <dyametro>` dela :term:`spera <spera>` che aponto li circundasse. mediante laquale se vene in notitia de lor tutti. E pero prima diremo del :term:`tetracedron <tetrahedron>` cioè del 4 basi trianguläre :term:`equilatero <equilatero>` e poi de cadauno deli altri successiuamente per ordine sequendo se dira.
 
@@ -26,8 +25,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0032.g2.svg
    :alt: Calibrated vector diagram for 0032.g2.png
-
-.. figure:: 0032.g2.png
-   :align: center
-
-   Folio 0032 Diagram 2

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter T
 :folio: 0177
+:folios: 0177
 
 .. _plates-alphabet-t-it:
 
@@ -9,10 +10,9 @@ Lettera T (Folio 0177)
 
 .. rubric:: Proporzioni costruttive della lettera t
 
-.. folio:: 0177
-
 .. figure:: 0177.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera T (Folio 0177)
 

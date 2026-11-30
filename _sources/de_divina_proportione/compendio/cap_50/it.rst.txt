@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. L
-:folio: 0044–0045 (f. 14v–f. 15r)
+:folio: 0044
+:folios: 0044, 0045
 
 .. _compendio-cap_50-it:
 
@@ -10,9 +11,6 @@ CAPITOLO L
 ==========
 
 .. rubric:: Delo octocedron piano solido o ver vacuo e absciso solido o ver vacuo edelo eleuato solido o ver vacuo.
-
-.. folio:: 0044–0045 (f. 14v–f. 15r)
-   :initial: 0044.c2.png
 
 XV. XVI. Lo octacedron piano solido o ver vacuo riceue in se 12 linee e 24 anguli superficiali e de solidi ne ha 6. e fia contenuto da 8 basi triangulari equilatere e parimente equiangule commo nella propria sua forma materiale anoi sa presenta.
 

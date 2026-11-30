@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LV
-:folio: 0048–0049 (f. 16v–f. 17r)
+:folio: 0048
+:folios: 0048, 0049
 
 .. _compendio-cap_55:
 .. _compendio-cap_55-en:
@@ -10,9 +11,6 @@ Chapter LV: How Forms of Bodies Proceed to Infinity, and Why Plato Assigned the 
 ======================================================================================================
 
 .. rubric:: On the Way to Know How to Form Still More Bodies Beyond Those Mentioned, How Their Forms Proceed to Infinity, and Why Plato Assigned the Five Regular Bodies to the Five Simple Bodies of the Universe.
-
-.. folio:: 0048–0049 (f. 16v–f. 17r)
-   :initial: 0048.c1.png
 
 From what has been shown in the preceding chapters, most lofty Duke, any speculative intellect can readily understand how **infinitely many more dependent bodies** (*in infinito*) can be formed beyond those already described, and why the divine philosopher :person:`**Plato** <plato>` in his :cite:`*Timaeus* <plato:timaeus:53c-56c>` assigned the five regular bodies alone to the five simple bodies of the universe.
 
@@ -52,8 +50,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0049.g1.svg
    :alt: Calibrated vector diagram for 0049.g1.png
-
-.. figure:: 0049.g1.png
-   :align: center
-
-   Folio 0049 Diagram 1

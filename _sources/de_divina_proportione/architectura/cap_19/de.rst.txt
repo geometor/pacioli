@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XIX
-:folio: 0080–0081 (f. 32v–f. 33r)
+:folio: 0080
+:folios: 0080, 0081
 
 .. _architectura-cap_19-de:
 
@@ -10,9 +11,6 @@ CAPITEL XIX
 ===========
 
 .. rubric:: Wie sich der Architekt an engen Orten bei seiner Anordnung zu verhalten habe.
-
-.. folio:: 0080–0081 (f. 32v–f. 33r)
-   :initial: 0080.c2.png
 
 Der Architekt muss, wenn er Andern hinsichtlich der Gebäuden und bei dem Entwürfe ihrer Modelle Rath gibt, sehr umsichtig sein, damit sie den Bauherrn nicht zu unnütze Ausgaben veranlassen. Darum sagt unser :person:`Vitruv <vitruvius>`, nachdem er die angemessenen Masse der Gebäude mit ihren Symmetrien wohl gelehrt hat von ihren Proportionen: es wird mitunter vorkommen, dass die Enge und Schmalheit des Orts nicht gestatten wird, mit allen jenen Solennitäten zu bauen, welche der wahren Architektur entsprechen, in Folge des Hindernisses des Orts, der es nicht gestatten wird.
 

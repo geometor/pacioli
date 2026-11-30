@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XVIII
-:folio: 0028 (f. 6v)
+:folio: 0028
+:folios: 0028
 
 .. _compendio-cap_18-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XVIII
 ==============
 
 .. rubric:: Del suo 9. effecto sopra glialtri excessiuo.
-
-.. folio:: 0028 (f. 6v)
-   :initial: 0028.c3.png
 
 Se nel cerchio se formi el :term:`pentagono <pentagono>` :term:`equilatero <equilatero>` e ali suoi doi propinqui anguli se subtenda doi linee recte mosse dali termini deli suoi lati de necessita quelle fra loro se diuiderano secondo la nostra proportione. E cadauna dele lor magior parti > sempre sira el lato del dicto :term:`pentagono <pentagono>`. Verbi gratia. Sia elpentagono a b e d e e dali extremi e. e a. se tiri la corda a e. laqual subtende a langolo b. E dali extremi b e. e se tiri laltra corda be. qual subtende a langolo a.
 

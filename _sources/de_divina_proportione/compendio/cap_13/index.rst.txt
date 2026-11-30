@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XIII
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_13:
 .. _compendio-cap_13-en:
@@ -10,9 +11,6 @@ Chapter XIII: On Its Fourth Ineffable Effect
 ============================================
 
 .. rubric:: On Its Fourth Ineffable Effect
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c2.png
 
 .. enunciation::
 

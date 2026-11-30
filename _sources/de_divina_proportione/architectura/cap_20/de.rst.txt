@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XX
-:folio: 0081–0082 (f. 33r–f. 33v)
+:folio: 0081
+:folios: 0081, 0082
 
 .. _architectura-cap_20-de:
 
@@ -10,9 +11,6 @@ CAPITEL XX
 ==========
 
 .. rubric:: Von den über andern Säulen befindlichen Säulen an den Ge- bäuden.
-
-.. folio:: 0081–0082 (f. 33r–f. 33v)
-   :initial: 0081.c1.png
 
 Da ich bis jetzt nicht von den runden Säulen gesprochen, die an den Gebäuden mitunter über den andern aufgestellt zu werden pflegen, wie in unserm Kloster des heiligen Kreuzes in Florenz, in seinem würdigen Kreuzgange und andern Orten in Italien, wie sie angeordnet sein müssen, damit sie sowohl dem Gewichte als der Schönheit gemäss richtig situirt seien; was uns unser :person:`Vitruv <vitruvius>` durch das folgende Citat in seinem fünften Buche klar macht, wo er in folgender Form spricht, nämlich: „Die obern Säulen sind um den vierten Theil kleiner als die untern zu construiren, weil die, welche unterhalb stehen, zum Tragen der Last stärker sein müssen als die obern nicht minder wie man auch die Natur des Entstehenden nachahmen muss, wie bei den glatten Bäumen, der Tanne, Cypresse, Pinie, von denen keine von den Wurzeln ab dicker wird.
 

@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVIII
-:folio: 0033–0034 (f. 9r–f. 9v)
+:folio: 0033
+:folios: 0033, 0034
 
 .. _compendio-cap_28:
 .. _compendio-cap_28-en:
@@ -10,9 +11,6 @@ Chapter XXVIII: How the Third Regular Body, Called the Octocedron, Is Formed in 
 ==========================================================================================
 
 .. rubric:: How the Third Regular Body, Called the Octocedron of Eight Triangular Bases, Is Formed in the Sphere.
-
-.. folio:: 0033–0034 (f. 9r–f. 9v)
-   :initial: 0033.c1.png
 
 Next we show how to form the third regular body, called the :term:`**octocedron** <octahedron>`, which is bounded by eight equilateral triangles meeting four by four at six :term:`solid angles <angulo-solido>` along twelve equal edges (:just:`XIII.14` [:cite:`Campanus XIII.15 <campanus:euclid:XIII.15>`]).
 
@@ -49,23 +47,8 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0033.g3.svg
    :alt: Calibrated vector diagram for 0033.g3.png
 
-.. figure:: 0033.g3.png
-   :align: center
-
-   Folio 0033 Diagram 3
-
 .. picture:: 0033.g4.svg
    :alt: Calibrated vector diagram for 0033.g4.png
 
-.. figure:: 0033.g4.png
-   :align: center
-
-   Folio 0033 Diagram 4
-
 .. picture:: 0034.g1.svg
    :alt: Calibrated vector diagram for 0034.g1.png
-
-.. figure:: 0034.g1.png
-   :align: center
-
-   Folio 0034 Diagram 1

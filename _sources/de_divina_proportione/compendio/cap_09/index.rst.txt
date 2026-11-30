@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. IX
-:folio: 0026 (f. 5v)
+:folio: 0026
+:folios: 0026
 
 .. _compendio-cap_09:
 .. _compendio-cap_09-en:
@@ -10,9 +11,6 @@ Chapter IX: What the Root of a Number and of Any Other Quantity Is
 ==================================================================
 
 .. rubric:: What the Root of a Number and of Any Other Quantity Is
-
-.. folio:: 0026 (f. 5v)
-   :initial: 0026.c1.png
 
 Because in the course of our treatise we shall frequently have occasion to speak of **Roots** (*Radici*), it seems fitting to explain briefly here what that term signifies, even though we have treated of it at length in every way in our great work [*Summa*].
 

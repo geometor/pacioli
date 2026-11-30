@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXII
-:folio: 0030 (f. 7v)
+:folio: 0030
+:folios: 0030
 
 .. _compendio-cap_22:
 .. _compendio-cap_22-en:
@@ -10,9 +11,6 @@ Chapter XXII: On Its Thirteenth Most Worthy Effect
 ==================================================
 
 .. rubric:: On Its Thirteenth Most Worthy Effect
-
-.. folio:: 0030 (f. 7v)
-   :initial: 0030.c1.png
 
 .. enunciation::
 
