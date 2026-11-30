@@ -51,7 +51,7 @@ Table of Contents
 
 .. rubric:: Scholarly Apparatus
 
-:doc:`Bibliography & Cited Works </bibliography>` · :doc:`Index of Persons </people/index>` · :doc:`Technical Glossary <glossary>`
+:doc:`Bibliography & Cited Works </bibliography/index>` · :doc:`Index of Persons </people/index>` · :doc:`Technical Glossary <glossary>`
 
 .. toctree::
    :maxdepth: 1

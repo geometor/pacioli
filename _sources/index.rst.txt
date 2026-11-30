@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Pacioli, Leonardo da Vinci, Piero della Francesca, Euclid, Boethius, and Winterberg
-      * :doc:`Bibliography <bibliography>` — 1494 and 1509 Venetian prints and modern critical editions
+      * :doc:`Bibliography </bibliography/index>` — 1494 and 1509 Venetian prints and modern critical editions
       * :doc:`Divine Proportion Glossary <de_divina_proportione/glossary>` & :doc:`Summa Glossary <summa_1494/glossary>` — Renaissance Italian, Latin, and Greek terms
 
    .. container:: home-col
@@ -76,9 +76,10 @@ Reference & Project
    de_divina_proportione/index
    summa_1494/index
    people/index
-   bibliography
+   bibliography/index
    about/index
    usage/index
    demos/index
    log/index
    modules/index
+   concordance/index
