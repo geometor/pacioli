@@ -1,0 +1,2459 @@
+{
+  "edition": "de_divina_proportione",
+  "witness": "Paganino de' Paganini (Venice, June 1, 1509)",
+  "scan_dir": "paganini_1509",
+  "total_folios": 318,
+  "folios": {
+    "0001": {
+      "page": "Flyleaf 1r",
+      "section": "Front Matter and Dedications",
+      "kind": "blank",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0002": {
+      "page": "Flyleaf 1v",
+      "section": "Front Matter and Dedications",
+      "kind": "blank",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0003": {
+      "page": "Flyleaf 2r",
+      "section": "Front Matter and Dedications",
+      "kind": "blank",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0004": {
+      "page": "Flyleaf 2v",
+      "section": "Front Matter and Dedications",
+      "kind": "blank",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0005": {
+      "page": "A1r",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0006": {
+      "page": "A1v",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0007": {
+      "page": "A2r",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0008": {
+      "page": "A2v",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0009": {
+      "page": "A3r",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0010": {
+      "page": "A3v",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0011": {
+      "page": "A4r",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0012": {
+      "page": "A4v",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0013": {
+      "page": "A5r",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0014": {
+      "page": "A5v",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0015": {
+      "page": "A6r",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0016": {
+      "page": "A6v",
+      "section": "Front Matter and Dedications",
+      "kind": "front_matter",
+      "unit": "front_matter",
+      "language": "it"
+    },
+    "0017": {
+      "page": "f. 1r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_01",
+      "language": "it"
+    },
+    "0018": {
+      "page": "f. 1v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_01",
+      "language": "it",
+      "units": [
+        "compendio/cap_01",
+        "compendio/cap_02"
+      ]
+    },
+    "0019": {
+      "page": "f. 2r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_02",
+      "language": "it"
+    },
+    "0020": {
+      "page": "f. 2v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_02",
+      "language": "it"
+    },
+    "0021": {
+      "page": "f. 3r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_02",
+      "language": "it",
+      "units": [
+        "compendio/cap_02",
+        "compendio/cap_03"
+      ]
+    },
+    "0022": {
+      "page": "f. 3v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_03",
+      "language": "it",
+      "units": [
+        "compendio/cap_03",
+        "compendio/cap_04",
+        "compendio/cap_05"
+      ]
+    },
+    "0023": {
+      "page": "f. 4r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_05",
+      "language": "it",
+      "units": [
+        "compendio/cap_05",
+        "compendio/cap_06",
+        "compendio/cap_07"
+      ]
+    },
+    "0024": {
+      "page": "f. 4v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_07",
+      "language": "it"
+    },
+    "0025": {
+      "page": "f. 5r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_07",
+      "language": "it",
+      "units": [
+        "compendio/cap_07",
+        "compendio/cap_08"
+      ]
+    },
+    "0026": {
+      "page": "f. 5v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_09",
+      "language": "it",
+      "units": [
+        "compendio/cap_09",
+        "compendio/cap_10",
+        "compendio/cap_11"
+      ]
+    },
+    "0027": {
+      "page": "f. 6r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_12",
+      "language": "it",
+      "units": [
+        "compendio/cap_12",
+        "compendio/cap_13",
+        "compendio/cap_14",
+        "compendio/cap_15"
+      ]
+    },
+    "0028": {
+      "page": "f. 6v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_16",
+      "language": "it",
+      "units": [
+        "compendio/cap_16",
+        "compendio/cap_17",
+        "compendio/cap_18"
+      ]
+    },
+    "0029": {
+      "page": "f. 7r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_19",
+      "language": "it",
+      "units": [
+        "compendio/cap_19",
+        "compendio/cap_20",
+        "compendio/cap_21"
+      ]
+    },
+    "0030": {
+      "page": "f. 7v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_21",
+      "language": "it",
+      "units": [
+        "compendio/cap_21",
+        "compendio/cap_22",
+        "compendio/cap_23"
+      ]
+    },
+    "0031": {
+      "page": "f. 8r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_23",
+      "language": "it",
+      "units": [
+        "compendio/cap_23",
+        "compendio/cap_24",
+        "compendio/cap_25"
+      ]
+    },
+    "0032": {
+      "page": "f. 8v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_25",
+      "language": "it",
+      "units": [
+        "compendio/cap_25",
+        "compendio/cap_26",
+        "compendio/cap_27"
+      ]
+    },
+    "0033": {
+      "page": "f. 9r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_27",
+      "language": "it",
+      "units": [
+        "compendio/cap_27",
+        "compendio/cap_28"
+      ]
+    },
+    "0034": {
+      "page": "f. 9v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_28",
+      "language": "it",
+      "units": [
+        "compendio/cap_28",
+        "compendio/cap_29"
+      ]
+    },
+    "0035": {
+      "page": "f. 10r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_29",
+      "language": "it"
+    },
+    "0036": {
+      "page": "f. 10v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_29",
+      "language": "it",
+      "units": [
+        "compendio/cap_29",
+        "compendio/cap_30"
+      ]
+    },
+    "0037": {
+      "page": "f. 11r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_30",
+      "language": "it"
+    },
+    "0038": {
+      "page": "f. 11v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_30",
+      "language": "it",
+      "units": [
+        "compendio/cap_30",
+        "compendio/cap_31"
+      ]
+    },
+    "0039": {
+      "page": "f. 12r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_31",
+      "language": "it"
+    },
+    "0040": {
+      "page": "f. 12v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_31",
+      "language": "it",
+      "units": [
+        "compendio/cap_31",
+        "compendio/cap_32",
+        "compendio/cap_33"
+      ]
+    },
+    "0041": {
+      "page": "f. 13r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_33",
+      "language": "it",
+      "units": [
+        "compendio/cap_33",
+        "compendio/cap_34",
+        "compendio/cap_35",
+        "compendio/cap_36",
+        "compendio/cap_37"
+      ]
+    },
+    "0042": {
+      "page": "f. 13v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_38",
+      "language": "it",
+      "units": [
+        "compendio/cap_38",
+        "compendio/cap_39",
+        "compendio/cap_40",
+        "compendio/cap_41",
+        "compendio/cap_42",
+        "compendio/cap_43",
+        "compendio/cap_44"
+      ]
+    },
+    "0043": {
+      "page": "f. 14r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_45",
+      "language": "it",
+      "units": [
+        "compendio/cap_45",
+        "compendio/cap_46",
+        "compendio/cap_47",
+        "compendio/cap_48"
+      ]
+    },
+    "0044": {
+      "page": "f. 14v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_48",
+      "language": "it",
+      "units": [
+        "compendio/cap_48",
+        "compendio/cap_49",
+        "compendio/cap_50"
+      ]
+    },
+    "0045": {
+      "page": "f. 15r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_50",
+      "language": "it",
+      "units": [
+        "compendio/cap_50",
+        "compendio/cap_51",
+        "compendio/cap_52"
+      ]
+    },
+    "0046": {
+      "page": "f. 15v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_52",
+      "language": "it",
+      "units": [
+        "compendio/cap_52",
+        "compendio/cap_53"
+      ]
+    },
+    "0047": {
+      "page": "f. 16r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_53",
+      "language": "it",
+      "units": [
+        "compendio/cap_53",
+        "compendio/cap_54"
+      ]
+    },
+    "0048": {
+      "page": "f. 16v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_54",
+      "language": "it",
+      "units": [
+        "compendio/cap_54",
+        "compendio/cap_55"
+      ]
+    },
+    "0049": {
+      "page": "f. 17r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_55",
+      "language": "it",
+      "units": [
+        "compendio/cap_55",
+        "compendio/cap_56"
+      ]
+    },
+    "0050": {
+      "page": "f. 17v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_56",
+      "language": "it",
+      "units": [
+        "compendio/cap_56",
+        "compendio/cap_57"
+      ]
+    },
+    "0051": {
+      "page": "f. 18r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_57",
+      "language": "it",
+      "units": [
+        "compendio/cap_57",
+        "compendio/cap_58"
+      ]
+    },
+    "0052": {
+      "page": "f. 18v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_58",
+      "language": "it",
+      "units": [
+        "compendio/cap_58",
+        "compendio/cap_59",
+        "compendio/cap_60"
+      ]
+    },
+    "0053": {
+      "page": "f. 19r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_60",
+      "language": "it",
+      "units": [
+        "compendio/cap_60",
+        "compendio/cap_61",
+        "compendio/cap_62"
+      ]
+    },
+    "0054": {
+      "page": "f. 19v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_62",
+      "language": "it",
+      "units": [
+        "compendio/cap_62",
+        "compendio/cap_63"
+      ]
+    },
+    "0055": {
+      "page": "f. 20r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_64",
+      "language": "it",
+      "units": [
+        "compendio/cap_64",
+        "compendio/cap_65"
+      ]
+    },
+    "0056": {
+      "page": "f. 20v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_65",
+      "language": "it",
+      "units": [
+        "compendio/cap_65",
+        "compendio/cap_66",
+        "compendio/cap_67"
+      ]
+    },
+    "0057": {
+      "page": "f. 21r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_67",
+      "language": "it",
+      "units": [
+        "compendio/cap_67",
+        "compendio/cap_68"
+      ]
+    },
+    "0058": {
+      "page": "f. 21v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_68",
+      "language": "it",
+      "units": [
+        "compendio/cap_68",
+        "compendio/cap_69"
+      ]
+    },
+    "0059": {
+      "page": "f. 22r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_69",
+      "language": "it",
+      "units": [
+        "compendio/cap_69",
+        "compendio/cap_70",
+        "compendio/cap_71"
+      ]
+    },
+    "0060": {
+      "page": "f. 22v",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_71",
+      "language": "it"
+    },
+    "0061": {
+      "page": "f. 23r",
+      "section": "Part I: Compendio de Divina Proportione",
+      "kind": "body",
+      "unit": "compendio/cap_71",
+      "language": "it",
+      "units": [
+        "compendio/cap_71",
+        "architectura/dedication"
+      ]
+    },
+    "0062": {
+      "page": "f. 23v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/dedication",
+      "language": "it"
+    },
+    "0063": {
+      "page": "f. 24r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/dedication",
+      "language": "it"
+    },
+    "0064": {
+      "page": "f. 24v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/dedication",
+      "language": "it"
+    },
+    "0065": {
+      "page": "f. 25r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/dedication",
+      "language": "it",
+      "units": [
+        "architectura/dedication",
+        "architectura/cap_01"
+      ]
+    },
+    "0066": {
+      "page": "f. 25v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_01",
+      "language": "it"
+    },
+    "0067": {
+      "page": "f. 26r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_01",
+      "language": "it",
+      "units": [
+        "architectura/cap_01",
+        "architectura/cap_02"
+      ]
+    },
+    "0068": {
+      "page": "f. 26v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_02",
+      "language": "it",
+      "units": [
+        "architectura/cap_02",
+        "architectura/cap_03"
+      ]
+    },
+    "0069": {
+      "page": "f. 27r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_03",
+      "language": "it",
+      "units": [
+        "architectura/cap_03",
+        "architectura/cap_04"
+      ]
+    },
+    "0070": {
+      "page": "f. 27v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_04",
+      "language": "it"
+    },
+    "0071": {
+      "page": "f. 28r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_05",
+      "language": "it",
+      "units": [
+        "architectura/cap_05",
+        "architectura/cap_06"
+      ]
+    },
+    "0072": {
+      "page": "f. 28v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_06",
+      "language": "it"
+    },
+    "0073": {
+      "page": "f. 29r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_07",
+      "language": "it"
+    },
+    "0074": {
+      "page": "f. 29v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_07",
+      "language": "it",
+      "units": [
+        "architectura/cap_07",
+        "architectura/cap_08"
+      ]
+    },
+    "0075": {
+      "page": "f. 30r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_08",
+      "language": "it",
+      "units": [
+        "architectura/cap_08",
+        "architectura/cap_09"
+      ]
+    },
+    "0076": {
+      "page": "f. 30v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_09",
+      "language": "it",
+      "units": [
+        "architectura/cap_09",
+        "architectura/cap_10",
+        "architectura/cap_11"
+      ]
+    },
+    "0077": {
+      "page": "f. 31r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_12",
+      "language": "it"
+    },
+    "0078": {
+      "page": "f. 31v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_13",
+      "language": "it",
+      "units": [
+        "architectura/cap_13",
+        "architectura/cap_14"
+      ]
+    },
+    "0079": {
+      "page": "f. 32r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_15",
+      "language": "it",
+      "units": [
+        "architectura/cap_15",
+        "architectura/cap_16",
+        "architectura/cap_17"
+      ]
+    },
+    "0080": {
+      "page": "f. 32v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_18",
+      "language": "it",
+      "units": [
+        "architectura/cap_18",
+        "architectura/cap_19"
+      ]
+    },
+    "0081": {
+      "page": "f. 33r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_19",
+      "language": "it",
+      "units": [
+        "architectura/cap_19",
+        "architectura/cap_20"
+      ]
+    },
+    "0082": {
+      "page": "f. 33v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura/cap_20",
+      "language": "it"
+    },
+    "0083": {
+      "page": "f. 34r",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura",
+      "language": "it"
+    },
+    "0084": {
+      "page": "f. 34v",
+      "section": "Part II: Tractato de l'Architectura",
+      "kind": "body",
+      "unit": "architectura",
+      "language": "it"
+    },
+    "0085": {
+      "page": "Libellus f. 1r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0086": {
+      "page": "Libellus f. 1v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0087": {
+      "page": "Libellus f. 2r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0088": {
+      "page": "Libellus f. 2v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0089": {
+      "page": "Libellus f. 3r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0090": {
+      "page": "Libellus f. 3v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0091": {
+      "page": "Libellus f. 4r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0092": {
+      "page": "Libellus f. 4v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0093": {
+      "page": "Libellus f. 5r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0094": {
+      "page": "Libellus f. 5v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0095": {
+      "page": "Libellus f. 6r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0096": {
+      "page": "Libellus f. 6v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0097": {
+      "page": "Libellus f. 7r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0098": {
+      "page": "Libellus f. 7v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0099": {
+      "page": "Libellus f. 8r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0100": {
+      "page": "Libellus f. 8v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0101": {
+      "page": "Libellus f. 9r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0102": {
+      "page": "Libellus f. 9v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0103": {
+      "page": "Libellus f. 10r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0104": {
+      "page": "Libellus f. 10v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0105": {
+      "page": "Libellus f. 11r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0106": {
+      "page": "Libellus f. 11v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0107": {
+      "page": "Libellus f. 12r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0108": {
+      "page": "Libellus f. 12v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0109": {
+      "page": "Libellus f. 13r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0110": {
+      "page": "Libellus f. 13v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0111": {
+      "page": "Libellus f. 14r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0112": {
+      "page": "Libellus f. 14v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0113": {
+      "page": "Libellus f. 15r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0114": {
+      "page": "Libellus f. 15v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0115": {
+      "page": "Libellus f. 16r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0116": {
+      "page": "Libellus f. 16v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0117": {
+      "page": "Libellus f. 17r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0118": {
+      "page": "Libellus f. 17v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0119": {
+      "page": "Libellus f. 18r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0120": {
+      "page": "Libellus f. 18v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0121": {
+      "page": "Libellus f. 19r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0122": {
+      "page": "Libellus f. 19v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0123": {
+      "page": "Libellus f. 20r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0124": {
+      "page": "Libellus f. 20v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0125": {
+      "page": "Libellus f. 21r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0126": {
+      "page": "Libellus f. 21v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0127": {
+      "page": "Libellus f. 22r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0128": {
+      "page": "Libellus f. 22v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0129": {
+      "page": "Libellus f. 23r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0130": {
+      "page": "Libellus f. 23v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0131": {
+      "page": "Libellus f. 24r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0132": {
+      "page": "Libellus f. 24v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0133": {
+      "page": "Libellus f. 25r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0134": {
+      "page": "Libellus f. 25v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0135": {
+      "page": "Libellus f. 26r",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0136": {
+      "page": "Libellus f. 26v",
+      "section": "Part III: Libellus in tres partiales tractatus divisus",
+      "kind": "bound_with",
+      "unit": "libellus_piero",
+      "language": "la"
+    },
+    "0137": {
+      "page": "Plate Folio 0137 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/architectural/caput_humanum",
+      "language": "it"
+    },
+    "0138": {
+      "page": "Plate Folio 0138 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0139": {
+      "page": "Plate Folio 0139 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/a",
+      "language": "it"
+    },
+    "0140": {
+      "page": "Plate Folio 0140 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0141": {
+      "page": "Plate Folio 0141 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/b",
+      "language": "it"
+    },
+    "0142": {
+      "page": "Plate Folio 0142 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0143": {
+      "page": "Plate Folio 0143 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/c",
+      "language": "it"
+    },
+    "0144": {
+      "page": "Plate Folio 0144 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0145": {
+      "page": "Plate Folio 0145 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/d",
+      "language": "it"
+    },
+    "0146": {
+      "page": "Plate Folio 0146 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0147": {
+      "page": "Plate Folio 0147 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/e",
+      "language": "it"
+    },
+    "0148": {
+      "page": "Plate Folio 0148 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0149": {
+      "page": "Plate Folio 0149 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/f",
+      "language": "it"
+    },
+    "0150": {
+      "page": "Plate Folio 0150 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0151": {
+      "page": "Plate Folio 0151 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/g",
+      "language": "it"
+    },
+    "0152": {
+      "page": "Plate Folio 0152 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0153": {
+      "page": "Plate Folio 0153 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/h",
+      "language": "it"
+    },
+    "0154": {
+      "page": "Plate Folio 0154 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0155": {
+      "page": "Plate Folio 0155 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/i",
+      "language": "it"
+    },
+    "0156": {
+      "page": "Plate Folio 0156 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0157": {
+      "page": "Plate Folio 0157 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/k",
+      "language": "it"
+    },
+    "0158": {
+      "page": "Plate Folio 0158 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0159": {
+      "page": "Plate Folio 0159 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/l",
+      "language": "it"
+    },
+    "0160": {
+      "page": "Plate Folio 0160 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0161": {
+      "page": "Plate Folio 0161 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/m",
+      "language": "it"
+    },
+    "0162": {
+      "page": "Plate Folio 0162 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0163": {
+      "page": "Plate Folio 0163 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/n",
+      "language": "it"
+    },
+    "0164": {
+      "page": "Plate Folio 0164 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0165": {
+      "page": "Plate Folio 0165 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/o_1",
+      "language": "it"
+    },
+    "0166": {
+      "page": "Plate Folio 0166 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0167": {
+      "page": "Plate Folio 0167 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/o_2",
+      "language": "it"
+    },
+    "0168": {
+      "page": "Plate Folio 0168 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0169": {
+      "page": "Plate Folio 0169 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/p",
+      "language": "it"
+    },
+    "0170": {
+      "page": "Plate Folio 0170 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0171": {
+      "page": "Plate Folio 0171 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/q",
+      "language": "it"
+    },
+    "0172": {
+      "page": "Plate Folio 0172 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0173": {
+      "page": "Plate Folio 0173 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/r",
+      "language": "it"
+    },
+    "0174": {
+      "page": "Plate Folio 0174 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0175": {
+      "page": "Plate Folio 0175 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/s",
+      "language": "it"
+    },
+    "0176": {
+      "page": "Plate Folio 0176 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0177": {
+      "page": "Plate Folio 0177 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/t",
+      "language": "it"
+    },
+    "0178": {
+      "page": "Plate Folio 0178 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0179": {
+      "page": "Plate Folio 0179 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/v",
+      "language": "it"
+    },
+    "0180": {
+      "page": "Plate Folio 0180 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0181": {
+      "page": "Plate Folio 0181 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/x",
+      "language": "it"
+    },
+    "0182": {
+      "page": "Plate Folio 0182 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0183": {
+      "page": "Plate Folio 0183 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/alphabet/y",
+      "language": "it"
+    },
+    "0184": {
+      "page": "Plate Folio 0184 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0185": {
+      "page": "Plate Folio 0185 (recto)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "plate",
+      "unit": "plates/architectural/porta_speciosa",
+      "language": "it"
+    },
+    "0186": {
+      "page": "Plate Folio 0186 (verso)",
+      "section": "Appendix I: The Roman Geometric Alphabet",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "it"
+    },
+    "0187": {
+      "page": "Plate Folio 0187 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_01",
+      "language": "la"
+    },
+    "0188": {
+      "page": "Plate Folio 0188 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0189": {
+      "page": "Plate Folio 0189 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_02",
+      "language": "la"
+    },
+    "0190": {
+      "page": "Plate Folio 0190 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0191": {
+      "page": "Plate Folio 0191 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_03",
+      "language": "la"
+    },
+    "0192": {
+      "page": "Plate Folio 0192 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0193": {
+      "page": "Plate Folio 0193 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_04",
+      "language": "la"
+    },
+    "0194": {
+      "page": "Plate Folio 0194 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0195": {
+      "page": "Plate Folio 0195 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_05",
+      "language": "la"
+    },
+    "0196": {
+      "page": "Plate Folio 0196 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0197": {
+      "page": "Plate Folio 0197 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_06",
+      "language": "la"
+    },
+    "0198": {
+      "page": "Plate Folio 0198 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0199": {
+      "page": "Plate Folio 0199 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_07",
+      "language": "la"
+    },
+    "0200": {
+      "page": "Plate Folio 0200 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0201": {
+      "page": "Plate Folio 0201 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_08",
+      "language": "la"
+    },
+    "0202": {
+      "page": "Plate Folio 0202 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0203": {
+      "page": "Plate Folio 0203 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_09",
+      "language": "la"
+    },
+    "0204": {
+      "page": "Plate Folio 0204 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0205": {
+      "page": "Plate Folio 0205 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_10",
+      "language": "la"
+    },
+    "0206": {
+      "page": "Plate Folio 0206 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0207": {
+      "page": "Plate Folio 0207 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_11",
+      "language": "la"
+    },
+    "0208": {
+      "page": "Plate Folio 0208 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0209": {
+      "page": "Plate Folio 0209 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_12",
+      "language": "la"
+    },
+    "0210": {
+      "page": "Plate Folio 0210 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0211": {
+      "page": "Plate Folio 0211 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_13",
+      "language": "la"
+    },
+    "0212": {
+      "page": "Plate Folio 0212 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0213": {
+      "page": "Plate Folio 0213 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/architectural/colonna_corinta",
+      "language": "la"
+    },
+    "0214": {
+      "page": "Plate Folio 0214 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0215": {
+      "page": "Plate Folio 0215 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/architectural/epistilio_cornice",
+      "language": "la"
+    },
+    "0216": {
+      "page": "Plate Folio 0216 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0217": {
+      "page": "Plate Folio 0217 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_14",
+      "language": "la"
+    },
+    "0218": {
+      "page": "Plate Folio 0218 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0219": {
+      "page": "Plate Folio 0219 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_15",
+      "language": "la"
+    },
+    "0220": {
+      "page": "Plate Folio 0220 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0221": {
+      "page": "Plate Folio 0221 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_16",
+      "language": "la"
+    },
+    "0222": {
+      "page": "Plate Folio 0222 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0223": {
+      "page": "Plate Folio 0223 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_17",
+      "language": "la"
+    },
+    "0224": {
+      "page": "Plate Folio 0224 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0225": {
+      "page": "Plate Folio 0225 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_18",
+      "language": "la"
+    },
+    "0226": {
+      "page": "Plate Folio 0226 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0227": {
+      "page": "Plate Folio 0227 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_19",
+      "language": "la"
+    },
+    "0228": {
+      "page": "Plate Folio 0228 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0229": {
+      "page": "Plate Folio 0229 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_20",
+      "language": "la"
+    },
+    "0230": {
+      "page": "Plate Folio 0230 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0231": {
+      "page": "Plate Folio 0231 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_21",
+      "language": "la"
+    },
+    "0232": {
+      "page": "Plate Folio 0232 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0233": {
+      "page": "Plate Folio 0233 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_22",
+      "language": "la"
+    },
+    "0234": {
+      "page": "Plate Folio 0234 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0235": {
+      "page": "Plate Folio 0235 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_23",
+      "language": "la"
+    },
+    "0236": {
+      "page": "Plate Folio 0236 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0237": {
+      "page": "Plate Folio 0237 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_24",
+      "language": "la"
+    },
+    "0238": {
+      "page": "Plate Folio 0238 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0239": {
+      "page": "Plate Folio 0239 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_25",
+      "language": "la"
+    },
+    "0240": {
+      "page": "Plate Folio 0240 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0241": {
+      "page": "Plate Folio 0241 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_26",
+      "language": "la"
+    },
+    "0242": {
+      "page": "Plate Folio 0242 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0243": {
+      "page": "Plate Folio 0243 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_27",
+      "language": "la"
+    },
+    "0244": {
+      "page": "Plate Folio 0244 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0245": {
+      "page": "Plate Folio 0245 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_28",
+      "language": "la"
+    },
+    "0246": {
+      "page": "Plate Folio 0246 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0247": {
+      "page": "Plate Folio 0247 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_29",
+      "language": "la"
+    },
+    "0248": {
+      "page": "Plate Folio 0248 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0249": {
+      "page": "Plate Folio 0249 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_30",
+      "language": "la"
+    },
+    "0250": {
+      "page": "Plate Folio 0250 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0251": {
+      "page": "Plate Folio 0251 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_31",
+      "language": "la"
+    },
+    "0252": {
+      "page": "Plate Folio 0252 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0253": {
+      "page": "Plate Folio 0253 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_32",
+      "language": "la"
+    },
+    "0254": {
+      "page": "Plate Folio 0254 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0255": {
+      "page": "Plate Folio 0255 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_33",
+      "language": "la"
+    },
+    "0256": {
+      "page": "Plate Folio 0256 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0257": {
+      "page": "Plate Folio 0257 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_34",
+      "language": "la"
+    },
+    "0258": {
+      "page": "Plate Folio 0258 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0259": {
+      "page": "Plate Folio 0259 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_35",
+      "language": "la"
+    },
+    "0260": {
+      "page": "Plate Folio 0260 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0261": {
+      "page": "Plate Folio 0261 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_36",
+      "language": "la"
+    },
+    "0262": {
+      "page": "Plate Folio 0262 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0263": {
+      "page": "Plate Folio 0263 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_37",
+      "language": "la"
+    },
+    "0264": {
+      "page": "Plate Folio 0264 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0265": {
+      "page": "Plate Folio 0265 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_38",
+      "language": "la"
+    },
+    "0266": {
+      "page": "Plate Folio 0266 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0267": {
+      "page": "Plate Folio 0267 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_39",
+      "language": "la"
+    },
+    "0268": {
+      "page": "Plate Folio 0268 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0269": {
+      "page": "Plate Folio 0269 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_40",
+      "language": "la"
+    },
+    "0270": {
+      "page": "Plate Folio 0270 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0271": {
+      "page": "Plate Folio 0271 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_41",
+      "language": "la"
+    },
+    "0272": {
+      "page": "Plate Folio 0272 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0273": {
+      "page": "Plate Folio 0273 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_42",
+      "language": "la"
+    },
+    "0274": {
+      "page": "Plate Folio 0274 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0275": {
+      "page": "Plate Folio 0275 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_43",
+      "language": "la"
+    },
+    "0276": {
+      "page": "Plate Folio 0276 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0277": {
+      "page": "Plate Folio 0277 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_44",
+      "language": "la"
+    },
+    "0278": {
+      "page": "Plate Folio 0278 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0279": {
+      "page": "Plate Folio 0279 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_45",
+      "language": "la"
+    },
+    "0280": {
+      "page": "Plate Folio 0280 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0281": {
+      "page": "Plate Folio 0281 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_46",
+      "language": "la"
+    },
+    "0282": {
+      "page": "Plate Folio 0282 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0283": {
+      "page": "Plate Folio 0283 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_47",
+      "language": "la"
+    },
+    "0284": {
+      "page": "Plate Folio 0284 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0285": {
+      "page": "Plate Folio 0285 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_48",
+      "language": "la"
+    },
+    "0286": {
+      "page": "Plate Folio 0286 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0287": {
+      "page": "Plate Folio 0287 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_49",
+      "language": "la"
+    },
+    "0288": {
+      "page": "Plate Folio 0288 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0289": {
+      "page": "Plate Folio 0289 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_50",
+      "language": "la"
+    },
+    "0290": {
+      "page": "Plate Folio 0290 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0291": {
+      "page": "Plate Folio 0291 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_51",
+      "language": "la"
+    },
+    "0292": {
+      "page": "Plate Folio 0292 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0293": {
+      "page": "Plate Folio 0293 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_52",
+      "language": "la"
+    },
+    "0294": {
+      "page": "Plate Folio 0294 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0295": {
+      "page": "Plate Folio 0295 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_53",
+      "language": "la"
+    },
+    "0296": {
+      "page": "Plate Folio 0296 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0297": {
+      "page": "Plate Folio 0297 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_54",
+      "language": "la"
+    },
+    "0298": {
+      "page": "Plate Folio 0298 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0299": {
+      "page": "Plate Folio 0299 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_55",
+      "language": "la"
+    },
+    "0300": {
+      "page": "Plate Folio 0300 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0301": {
+      "page": "Plate Folio 0301 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_56",
+      "language": "la"
+    },
+    "0302": {
+      "page": "Plate Folio 0302 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0303": {
+      "page": "Plate Folio 0303 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_57",
+      "language": "la"
+    },
+    "0304": {
+      "page": "Plate Folio 0304 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0305": {
+      "page": "Plate Folio 0305 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_58",
+      "language": "la"
+    },
+    "0306": {
+      "page": "Plate Folio 0306 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0307": {
+      "page": "Plate Folio 0307 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_59",
+      "language": "la"
+    },
+    "0308": {
+      "page": "Plate Folio 0308 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0309": {
+      "page": "Plate Folio 0309 (recto)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_60",
+      "language": "la"
+    },
+    "0310": {
+      "page": "Plate Folio 0310 (verso)",
+      "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
+      "kind": "blank",
+      "unit": "plates/blank_verso",
+      "language": "la"
+    },
+    "0311": {
+      "page": "End Matter 0311 (recto)",
+      "section": "End Matter and Colophon",
+      "kind": "plate",
+      "unit": "plates/architectural/arbor_proportionis",
+      "language": "it"
+    },
+    "0312": {
+      "page": "End Matter 0312 (verso)",
+      "section": "End Matter and Colophon",
+      "kind": "blank",
+      "unit": "end_matter",
+      "language": "it"
+    },
+    "0313": {
+      "page": "End Matter 0313 (recto)",
+      "section": "End Matter and Colophon",
+      "kind": "blank",
+      "unit": "end_matter",
+      "language": "it"
+    },
+    "0314": {
+      "page": "End Matter 0314 (verso)",
+      "section": "End Matter and Colophon",
+      "kind": "blank",
+      "unit": "end_matter",
+      "language": "it"
+    },
+    "0315": {
+      "page": "End Matter 0315 (recto)",
+      "section": "End Matter and Colophon",
+      "kind": "blank",
+      "unit": "end_matter",
+      "language": "it"
+    },
+    "0316": {
+      "page": "End Matter 0316 (verso)",
+      "section": "End Matter and Colophon",
+      "kind": "blank",
+      "unit": "end_matter",
+      "language": "it"
+    },
+    "0317": {
+      "page": "End Matter 0317 (recto)",
+      "section": "End Matter and Colophon",
+      "kind": "blank",
+      "unit": "end_matter",
+      "language": "it"
+    },
+    "0318": {
+      "page": "End Matter 0318 (verso)",
+      "section": "End Matter and Colophon",
+      "kind": "blank",
+      "unit": "end_matter",
+      "language": "it"
+    }
+  }
+}

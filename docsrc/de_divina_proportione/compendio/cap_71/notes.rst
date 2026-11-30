@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXXI
-:folio: 0059–0061 (f. 22r–f. 23r)
+:folio: 0059
+:folios: 0059, 0060, 0061
 
 .. _compendio-cap_71-notes:
 
@@ -23,7 +24,6 @@ Constantin Winterberg's Commentary (1889 Edition)
 - :person:`Winterberg <winterberg>` Footnote 1 (Cap. LXXI, p. 274): Namely, regular polyhedra (*scil. reguläre*).
   (:person:`Winterberg <winterberg>` Fussnote 1 (Cap. LXXI, S. 274): *scil. reguläre.*)
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -31,3 +31,31 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/071_cap_LXXI.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/071_cap_LXXI.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0059``
+     - f. 22r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0059.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0059.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0059.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0059.json>`_
+   * - ``0060``
+     - f. 22v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0060.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0060.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0060.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0060.json>`_
+   * - ``0061``
+     - f. 23r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0061.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0061.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0061.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0061.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_71 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_71>`_.

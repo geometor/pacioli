@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XLVIII
-:folio: 0043–0044 (f. 14r–f. 14v)
+:folio: 0043
+:folios: 0043, 0044
 
 .. _compendio-cap_48:
 .. _compendio-cap_48-en:
@@ -10,9 +11,6 @@ Chapter XLVIII: Solid and Skeletal Forms of the Tetracedron, Regular, Truncated,
 =============================================================================================
 
 .. rubric:: On the Form and Disposition of the Plane (Solid) and Hollow (Skeletal) Tetracedron, Regular and Truncated (Plates I–IV), and Elevated (Plates V–VI).
-
-.. folio:: 0043–0044 (f. 14r–f. 14v)
-   :initial: 0043.c1.png
 
 Having demonstrated the theoretical generation, proportions, and mutual inscriptions of all five regular bodies, we now present to Your Ducal Highness's eyes their true perspective images—drawn by the hand of our :person:`**Leonardo da Vinci** <leonardo>`—together with their **truncated** (:term:`*abscisi* <abscisum>` or *tagliati*) and **elevated** (*elevati* or :term:`*pontuti* <elevatum>`) dependent bodies, beginning with the first regular body, the :term:`**tetracedron** <tetrahedron>` (:ref:`Plates I–VI <plates-polyhedra-en>`).
 

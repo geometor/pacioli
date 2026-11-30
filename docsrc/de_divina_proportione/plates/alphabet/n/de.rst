@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter N
 :folio: 0163
+:folios: 0163
 
 .. _plates-alphabet-n-de:
 
@@ -9,10 +10,9 @@ Buchstabe N (Folio 0163)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens N
 
-.. folio:: 0163
-
 .. figure:: 0163.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera N (Folio 0163)
 

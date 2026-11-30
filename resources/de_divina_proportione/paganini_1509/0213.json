@@ -12,7 +12,10 @@
       ],
       "white_point": 226,
       "caption": "Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata",
-      "type": "plate"
+      "type": "plate",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 213,

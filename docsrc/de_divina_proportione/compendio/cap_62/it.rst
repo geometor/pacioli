@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXII
-:folio: 0053–0054 (f. 19r–f. 19v)
+:folio: 0053
+:folios: 0053, 0054
 
 .. _compendio-cap_62-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LXII
 =============
 
 .. rubric:: Del modo a mesurare tutte sorte colonne e prima dele rotonde.
-
-.. folio:: 0053–0054 (f. 19r–f. 19v)
-   :initial: 0053.c2.png
 
 Conuenientemente ormai el modo asapere mesurare tutte sorte colonne me par se ponga, auenga che apieno de ciò nelopera nostra grande nabiam tractato. pur succincte qui per vn cenno a vostra celsitudine lo induro e prima de tutte le tonde per le quali questa sie regola generale. Prima se mesuri vna dele suoi basi recandola a quadrata secondo el modo proximano dal nobile Geometra :person:`Archimede <archimedes>` trouato posto nel suo volume sub rubrica de quadratura circuii, ein lopera nostra grande aducto con sua demostratione cioè cosi.
 
@@ -34,39 +32,14 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0053.g2.svg
    :alt: Calibrated vector diagram for 0053.g2.png
 
-.. figure:: 0053.g2.png
-   :align: center
-
-   Folio 0053 Diagram 2
-
 .. picture:: 0054.g1.svg
    :alt: Calibrated vector diagram for 0054.g1.png
-
-.. figure:: 0054.g1.png
-   :align: center
-
-   Folio 0054 Diagram 1
 
 .. picture:: 0054.g2.svg
    :alt: Calibrated vector diagram for 0054.g2.png
 
-.. figure:: 0054.g2.png
-   :align: center
-
-   Folio 0054 Diagram 2
-
 .. picture:: 0054.g3.svg
    :alt: Calibrated vector diagram for 0054.g3.png
 
-.. figure:: 0054.g3.png
-   :align: center
-
-   Folio 0054 Diagram 3
-
 .. picture:: 0054.g4.svg
    :alt: Calibrated vector diagram for 0054.g4.png
-
-.. figure:: 0054.g4.png
-   :align: center
-
-   Folio 0054 Diagram 4

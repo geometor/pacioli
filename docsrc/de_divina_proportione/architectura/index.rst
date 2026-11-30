@@ -1,4 +1,5 @@
 :title: Part II: Treatise on Architecture
+:tracks: Overview: index | Summary: summary
 :layout: book
 
 .. _architectura-index:
@@ -64,3 +65,9 @@ IV. Entablature, Porta Speciosa & Structural Harmony (Cap. XII–XX)
    :doc: cap_18/index
    :doc: cap_19/index
    :doc: cap_20/index
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

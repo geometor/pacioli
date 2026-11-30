@@ -17,7 +17,10 @@
       "plate_roman": "XXXVI",
       "title_la": "Vigintisex Basium Planum Vacuum",
       "title_gr": "Εἰκοσιεξάεδρον ἐπίπεδον κενόν",
-      "title_en": "Hollow 26-Base Body (Rhombicuboctahedron)"
+      "title_en": "Hollow 26-Base Body (Rhombicuboctahedron)",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 261,

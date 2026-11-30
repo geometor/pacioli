@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXV
-:folio: 0031–0032 (f. 8r–f. 8v)
+:folio: 0031
+:folios: 0031, 0032
 
 .. _compendio-cap_25:
 .. _compendio-cap_25-en:
@@ -10,9 +11,6 @@ Chapter XXV: How It Is Not Possible for There to Be More Than Five Regular Bodie
 ===========================================================================================
 
 .. rubric:: How It Is Not Possible for There to Be More Than Five Regular Bodies in Nature, and Why.
-
-.. folio:: 0031–0032 (f. 8r–f. 8v)
-   :initial: 0031.c2.png
 
 Having seen the sublime and marvelous effects of our :term:`Divine Proportion <divina-proportione>` in plane figures and lines, it now follows, most lofty Duke, to treat of the five regular solid bodies—which, as we said at the outset, are those that have equal sides, equal plane bases (faces), and equal :term:`solid angles <angulo-solido>`, and which, when placed in a sphere, touch its interior surface with all their vertices—and first to demonstrate why in the nature of things there cannot be more than five such bodies (:just:`XIII.18` Scholium; :just:`XI.21`).
 
@@ -53,8 +51,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0032.g1.svg
    :alt: Calibrated vector diagram for 0032.g1.png
-
-.. figure:: 0032.g1.png
-   :align: center
-
-   Folio 0032 Diagram 1

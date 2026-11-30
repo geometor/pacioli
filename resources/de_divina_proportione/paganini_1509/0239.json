@@ -17,7 +17,10 @@
       "plate_roman": "XXV",
       "title_la": "Icosahedron Elevatum Solidum",
       "title_gr": "Εἰκοσάεδρον ἐπηρμένον στερεόν",
-      "title_en": "Solid Elevated Icosahedron"
+      "title_en": "Solid Elevated Icosahedron",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 239,

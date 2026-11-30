@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Summa II, Dist. I–VIII
-:folio: Part II, fols. 1r–76r (Colophon Nov. 10, 1494)
+:folio: Part II fols. 1r–9v
+:folios: Part II fols. 1r–9v, Part II fol. 31r & fols. 34r–43v, Part II fols. 68v–70r & 76r
 
 .. _summa-unit-05:
 .. _summa-unit-05-en:
@@ -9,8 +10,6 @@ TRACTATUS GEOMETRIAE: HERON, SURFACE DIVISION & REGULAR SOLIDS
 ==============================================================
 
 .. rubric:: Part II, Distinctiones I–VIII: Plane Mensuration, Archimedes's Circle, *De Divisione Superficierum*, Inscribed Polyhedra & the 1494 Colophon (fols. 1r–76r)
-
-.. folio:: Part II, fols. 1r–9v
 
 .. rubric:: Distinctio Prima, Capitulum Octavum — Rule of :person:`Heron <heron>` on the `(13, 14, 15)` Triangle (`Part II, fol. 9v`)
 
@@ -35,8 +34,6 @@ Having first set down the foundational definitions and constructions of :person:
 
    And dividing double the area (:math:`168`) by base :g:`GB <summa.II.1.heron:/ G B />` (:math:`14`) yields :math:`12` for the :term:`cathetus <catetto>` :g:`AD <summa.II.1.heron:/ A D />`, falling at :g:`D <summa.II.1.heron:D>` with segments :g:`GD <summa.II.1.heron:/ G D />` :math:`= 5` (in right triangle :g:`GDA <summa.II.1.heron:< G D A >>`) and :g:`DB <summa.II.1.heron:/ D B />` :math:`= 9` (in right triangle :g:`DBA <summa.II.1.heron:< D B A >>`). Dividing area :math:`84` by semiperimeter :math:`21` gives the inscribed circle :g:`(IT) <summa.II.1.heron:( I T )>` centered at :g:`I <summa.II.1.heron:I>` of radius :g:`IT <summa.II.1.heron:/ I T />` :math:`= 4` (:just:`IV.4`).
 
-.. folio:: Part II, fol. 31r & fols. 34r–43v
-
 .. rubric:: Measurement of the Circle (`fol. 31r`), Division of Surfaces (`Dist. IV`) & Three Circles in a Triangle (`fol. 57r`)
 
 By :person:`Archimedes of Syracuse <archimedes>` in :cite:`*Dimensio circuli* <archimedes:dimensio-circuli>` (`fol. 31r`), by means of the :math:`96`-sided polygon within and without the circle, the circumference to the diameter is proved to be less than *tripla sesquisettima* (:math:`3\frac{1}{7}`) and greater than :math:`3\frac{10}{71}`. And in *Distinctio IV* (*De divisione superficierum*), we divide triangles, quadrilaterals, and circles in prescribed ratios :math:`p : q` both through vertices (:just:`VI.1`) and parallel to a side (:just:`VI.13`, :just:`VI.19`).
@@ -49,8 +46,6 @@ By :person:`Archimedes of Syracuse <archimedes>` in :cite:`*Dimensio circuli* <a
    To bisect the area (:math:`84`) of :g:`GBA <summa.II.4.divisione:< G B A >>` by a cut :g:`UV <summa.II.4.divisione:/ U V />` parallel to :g:`BA <summa.II.4.divisione:/ B A />`: erect perpendicular :g:`MS <summa.II.4.divisione:/ M S />` at midpoint :g:`M <summa.II.4.divisione:M>` of semicircle :g:`(MB) <summa.II.4.divisione:( M B )>` to meet the arc at :g:`S <summa.II.4.divisione:S>`, and transfer chord :g:`GS <summa.II.4.divisione:/ G S />` :math:`= \sqrt{14 \cdot 7} = \sqrt{98} = 7\sqrt{2}` via arc :g:`(GS) <summa.II.4.divisione:( G S )>` onto :g:`GB <summa.II.4.divisione:/ G B />` at :g:`U <summa.II.4.divisione:U>` (:eq:`equal <summa.II.4.divisione:/ G S / = summa.II.4.divisione:/ G B />`). Drawing :g:`UV <summa.II.4.divisione:/ U V />` parallel to :g:`BA <summa.II.4.divisione:/ B A />` cuts off similar sub-triangle :g:`GUV <summa.II.4.divisione:< G U V >>` of exact area :math:`\frac{98}{196} \cdot 84 = 42`.
 
 In *Distinctio V–VI* we gauge wine casks (:term:`botte <botte>`) and solve circle packings (`fol. 57r`): given a triangle whose two equal sides are each :math:`10` and whose base is :math:`12`, I wish to place inside it :math:`3` **equal circles**, the largest that can fit therein. Operating by the :term:`Rule of the Thing <cosa>`, you will arrive at :math:`5\frac{3}{4}` **censi and** :math:`16` **cose equal to** :math:`48`, whence the radius :math:`r = \frac{8\sqrt{85} - 32}{23}` is made manifest.
-
-.. folio:: Part II, fols. 68v–70r & 76r
 
 .. rubric:: *Distinctio Octava — De Corporibus Regularibus* & Venetian Colophon (November 10, 1494)
 

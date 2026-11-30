@@ -16,7 +16,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0124 Diagram 1",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -30,7 +33,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0124 Diagram 2",
-      "margin": "left"
+      "margin": "left",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "c1",
@@ -44,7 +50,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0124 Initial Cap 1"
+      "caption": "Folio 0124 Initial Cap 1",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     }
   ],
   "page_num": 124,

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter P
 :folio: 0169
+:folios: 0169
 
 .. _plates-alphabet-p-de:
 
@@ -9,10 +10,9 @@ Buchstabe P (Folio 0169)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens P
 
-.. folio:: 0169
-
 .. figure:: 0169.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera P (Folio 0169)
 

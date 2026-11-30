@@ -17,7 +17,10 @@
       "plate_roman": "XLVII-bis",
       "title_la": "Pyramis Laterata Quadrangula Solida (bis)",
       "title_gr": "Πυραμὶς πλευρώδης τετράγωνος στερεά",
-      "title_en": "Solid Quadrangular Pyramid (Duplicate Scan in Witness)"
+      "title_en": "Solid Quadrangular Pyramid (Duplicate Scan in Witness)",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 285,

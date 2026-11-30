@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXII
-:folio: 0040 (f. 12v)
+:folio: 0040
+:folios: 0040
 
 .. _compendio-cap_32:
 .. _compendio-cap_32-en:
@@ -10,9 +11,6 @@ Chapter XXXII: On the Proportion of the Five Regular Bodies to One Another (Icos
 ========================================================================================================
 
 .. rubric:: On the Proportion of the Said Regular Bodies to One Another, Especially that of the Ycocedron to the Duodecedron.
-
-.. folio:: 0040 (f. 12v)
-   :initial: 0040.c1.png
 
 Having compared the sides of all five regular bodies inscribed in the same sphere according to the thirteenth book, we now proceed to the **fourteenth book** of our philosopher—composed by **Hypsicles of Alexandria** (*Ypsicle Alexandrino*) following the discoveries of **Aristaeus** (*Aristeo*) and **Apollonius** (*Apollonio*) and commented upon by :person:`**Campanus** <campanus>`—which investigates the admirable proportions of the surfaces and solid volumes of these bodies, above all the :term:`**ycocedron** <icosahedron>` and the :term:`**duodecedron** <dodecahedron>` inscribed in the same sphere (:just:`XIV.2`, :just:`XIV.6`, :just:`XIV.7`, :just:`XIV.8`).
 

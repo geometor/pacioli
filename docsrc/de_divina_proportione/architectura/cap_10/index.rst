@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. X
-:folio: 0076 (f. 30v)
+:folio: 0076
+:folios: 0076
 
 .. _architectura-cap_10:
 .. _architectura-cap_10-en:
@@ -10,9 +11,6 @@ Chapter X: Round and Lateral Pyramids and Praise of Leonardo da Vinci's Drawings
 ================================================================================
 
 .. rubric:: On Round and Lateral Pyramids in Architecture, and Praise of Leonardo da Vinci's Incomparable Drawings.
-
-.. folio:: 0076 (f. 30v)
-   :initial: 0076.c1.png
 
 **Pyramids**, both **round** (cones) and **lateral** (polygonal pyramids and obelisks/spires), will likewise be easy for you to fashion and proportion from their corresponding columns, seeing that—as our :person:`Euclid <euclid>` proves demonstratively (:just:`XII.7`, :just:`XII.10`) and as we explained in :ref:`Chapters LXIV–LXVIII <compendio-cap_64-en>`—**every pyramid, whether in weight** (*al peso*) **or in solid measure** (*ala mesura*), **is always in every way exactly one-third** (:math:`\frac{1}{3}`) **of its cylinder or column** having the same base and height!
 

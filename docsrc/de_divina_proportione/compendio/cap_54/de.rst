@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LIV
-:folio: 0047–0048 (f. 16r–f. 16v)
+:folio: 0047
+:folios: 0047, 0048
 
 .. _compendio-cap_54-de:
 
@@ -10,9 +11,6 @@ CAPITEL LIV
 ===========
 
 .. rubric:: Vom ebenen, vollen oder hohlen Zweiundsiebzigflächner.
-
-.. folio:: 0047–0048 (f. 16r–f. 16v)
-   :initial: 0047.c1.png
 
 XXXIX. XL. Unter diesen, erhabener Herzog, ist passenderweise der Körper zu stellen, der Zweiundsiebzigflächner genannt wird, den unser Megaräer Philosoph in der vierzehnten seines zwölften genau beschreibt. Obwohl dieser seine Grenzflächen eben, eckig, von Winkeln begrenzt und ungleichförmig hat, so kann man nicht sagen, dass er von irgend einem der regulären Körper abhänge oder herzuleiten sei, sondern er bildet und erzeugt sich allein, wie es am genannten Orte unser Philosoph zeigt, mittelst des Dodekagons, d. h. des gleichseitigen ZwÖlfecks. Und von seinen vorgenannten Flächen sind 48 vierseitig ungleichseitig und ungleichwinkhg, und sie haben nur die zwei entgegengesetzten Seiten nach den beiden Polen oder, wir wollen sagen, der Spitze zu verlängert und unter sich gleich.
 

@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter C
 :folio: 0143
+:folios: 0143
 
 .. _plates-alphabet-c-de:
 
@@ -9,10 +10,9 @@ Buchstabe C (Folio 0143)
 
 .. rubric:: Konstruktive Proportionen des Buchstabens C
 
-.. folio:: 0143
-
 .. figure:: 0143.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera C (Folio 0143)
 

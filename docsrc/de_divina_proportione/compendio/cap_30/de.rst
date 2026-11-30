@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXX
-:folio: 0036–0038 (f. 10v–f. 11v)
+:folio: 0036
+:folios: 0036, 0037, 0038
 
 .. _compendio-cap_30-de:
 
@@ -10,8 +11,6 @@ CAPITEL XXX
 ===========
 
 .. rubric:: Den Körper aus zwölf gleichseitigen und gleichwinkligen Fünf- ecken herstellen zu können, so dass die angenommene Kugel ihn genau einschliesse.
-
-.. folio:: 0036–0038 (f. 10v–f. 11v)
 
 Die Seite des genannten Körpers wird offenbar irrational sein, was Rest genannt wird. Man zeichne einen Kubus auf die von uns gelehrte Art, so dass ihn die angenommene Kugel genau umgebe. Und es seien von diesem Kubuo die beiden Oberflächen ab und ac, und stellen wir uns jetzt vor, dass ab die obere davon, und die Fläche ac eine der Seitenflächen sei. Und die Linie ad sei diesen beiden Flächen gemeinsam. Man halbire nun in der Fläche ab die zwei gegenüberliegenden Seiten, nämlich bd und die ihr gegenüberstehende Seite und verbinde die Theilpunkte mittelst der Linie ef.
 

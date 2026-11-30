@@ -1,8 +1,9 @@
 :type: notes
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LII
-:folio: 0045–0046 (f. 15r–f. 15v)
+:folio: 0045
+:folios: 0045, 0046
 
 .. _compendio-cap_52-notes:
 
@@ -68,7 +69,6 @@ Aus einem derselben ergibt sich der :term:`reciproke Körper <reciproke-koerper>
 1. **Durch Verwandlung der Seitenflächen in Eckpunkte** (Aufsetzen oder Aushöhlen von Pyramiden, indem man deren Spitzen als die Ecken des neuen Körpers betrachtet; wird die Höhe der Pyramiden genau so bemessen, dass die Spitzen sämmtlicher Pyramiden um eine Ecke mit dieser Ecke genau in einer Ebene liegen, so umhüllt der neue Körper diejenige Kugel, welche dem ursprünglichen umschrieben ist).
 2. **Durch Verwandlung der Ecken in Ebenen**, d. h. durch Abschneiden der Ecken bis sich sämmtliche um die Ecken einer Seitenfläche geführten Schnitte im **Schwerpunkt dieser Figur** schneiden, so dass die Seitenflächen in Punkte übergehen (wobei der erhaltene Körper von derjenigen Kugel umhüllt wird, welche dem ursprünglichen Körper einbeschrieben ist).
 
-
 Philological and Folio Apparatus
 --------------------------------
 
@@ -76,3 +76,27 @@ Philological and Folio Apparatus
 - **Winterberg 1889 Italian Source**: ``winterberg/01_divina_proportione_italian/052_cap_LII.txt``
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/052_cap_LII.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0045``
+     - f. 15r
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0045.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0045.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0045.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0045.json>`_
+   * - ``0046``
+     - f. 15v
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/paganini_1509/0046.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0046.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0046.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/paganini_1509/0046.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_52 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_52>`_.

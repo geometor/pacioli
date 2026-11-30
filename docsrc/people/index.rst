@@ -4,6 +4,8 @@
 :breadcrumb_title: People
 
 .. _persons:
+.. _divina-persons:
+.. _summa-persons:
 
 People
 ======

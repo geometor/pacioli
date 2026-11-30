@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. IX
-:folio: 0075–0076 (f. 30r–f. 30v)
+:folio: 0075
+:folios: 0075, 0076
 
 .. _architectura-cap_09-it:
 
@@ -10,9 +11,6 @@ CAPITOLO IX
 ===========
 
 .. rubric:: Dele colonne laterate.
-
-.. folio:: 0075–0076 (f. 30r–f. 30v)
-   :initial: 0075.c1.png
 
 Con succinto discorso a vostra bastanza hauendo dicto dele :term:`colonne rotonde <colonna-rotonda>` me parso condecente ancora dele laterate alcuna cosa dire acio paia la loro fabrica fra laltre non essere inutile, conciosia che grandissima venusta oltra el sustegno del peso neu hedificii rendine neliaspecto, Dele quali in vero non diro altro senon quello che dele tonde finora habiam detto confidandome nelli vostri peregrini ingegni, e con quella parte, maxime a ogni operante necessaria qual da me hauete con diligentia intesa, cioè de numeri e misure con la pratica de loro proportioni: con lequali mi rendo certissimo che sempre le saperete proportionare con li vostri acomodati strumenti :term:`circino <circino>` e libella cioè mediante la linea recta e curua. con le quali comme sopra fo detto ogni operatione a degno fine se conduce.
 

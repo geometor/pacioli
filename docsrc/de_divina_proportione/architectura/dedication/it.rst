@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Prohemio
-:folio: 0061–0065 (f. 23r–f. 25r)
+:folio: 0061
+:folios: 0061, 0062, 0063, 0064, 0065
 
 .. _architectura-dedication-it:
 
@@ -10,9 +11,6 @@ PROHEMIO
 ========
 
 .. rubric:: Ali suoi carissimi discipuli e alieui Cesaro dal saxo. Cera del cera. Rainer Francesco de pippo. Bernardino e Marsilio da monte e Hieronymo del jecciarino e compagni de Borgo San Sepulchro degni lapicidi de scultura, e architectonica faculta solertissimi sectatori. Frate Luca paciuolo suo conteraneo ordinis Minorum et sacrae theologie professor. Si Placet Deo.
-
-.. folio:: 0061–0065 (f. 23r–f. 25r)
-   :initial: 0061.c2.png
 
 Essendo da voi più volte pregato che oltra la prathica de :term:`Arithmetica <arithmetica>` e :term:`Geometria <geometria>` datoui insiemi ancora con quelle dar viuolesse alcuna norma e modo a poter consequire el vostro disiato effecto delarchitectura non posso (quantunque occupatissimo per la commune vtilita deli presenti e futuri in la expeditione dele nostre opere e discipline Mathematici quali so con ogni solicitudine in procincto de loro impressione) che se non in tutto ma in parte non satisfacio ala vostra humana preghiera: maxime quanto cognoscero al proposito vostro necessario.
 

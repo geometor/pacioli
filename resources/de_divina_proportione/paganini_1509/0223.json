@@ -17,7 +17,10 @@
       "plate_roman": "XVII",
       "title_la": "Octahedron Abscisum Solidum",
       "title_gr": "Ὀκτάεδρον ἀποτετμημένον στερεόν",
-      "title_en": "Solid Truncated Octahedron"
+      "title_en": "Solid Truncated Octahedron",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 223,

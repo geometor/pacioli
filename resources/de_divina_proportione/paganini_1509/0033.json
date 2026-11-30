@@ -16,7 +16,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0033 Diagram 1",
-      "margin": "right"
+      "margin": "right",
+      "svg_file": "0033.g1.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -30,7 +33,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0033 Diagram 2",
-      "margin": "right"
+      "margin": "right",
+      "svg_file": "0033.g2.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g3",
@@ -44,7 +50,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0033 Diagram 3",
-      "margin": "right"
+      "margin": "right",
+      "svg_file": "0033.g3.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g4",
@@ -58,7 +67,10 @@
       ],
       "white_point": 226,
       "caption": "Folio 0033 Diagram 4",
-      "margin": "right"
+      "margin": "right",
+      "svg_file": "0033.g4.svg",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "c1",
@@ -72,7 +84,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0033 Initial Cap 1"
+      "caption": "Folio 0033 Initial Cap 1",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     }
   ],
   "page_num": 33,

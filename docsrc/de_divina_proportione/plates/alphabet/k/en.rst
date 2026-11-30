@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter K
 :folio: 0157
+:folios: 0157
 
 .. _plates-alphabet-k:
 .. _plates-alphabet-k-en:
@@ -10,10 +11,9 @@ Letter K (Folio 0157)
 
 .. rubric:: Constructive Proportions of Capital Letter K
 
-.. folio:: 0157
-
 .. figure:: 0157.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera K (Folio 0157)
 

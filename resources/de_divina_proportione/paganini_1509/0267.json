@@ -17,7 +17,10 @@
       "plate_roman": "XXXIX",
       "title_la": "Septuaginta Duarum Basium Solidum",
       "title_gr": "Ἑβδομηκονταδισσάεδρον στερεόν",
-      "title_en": "Solid 72-Base Body"
+      "title_en": "Solid 72-Base Body",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 267,

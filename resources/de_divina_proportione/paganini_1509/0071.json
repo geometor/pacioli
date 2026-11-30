@@ -42,7 +42,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0071 Initial Cap 1"
+      "caption": "Folio 0071 Initial Cap 1",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     },
     {
       "id": "c2",
@@ -56,7 +59,10 @@
         132
       ],
       "white_point": 226,
-      "caption": "Folio 0071 Initial Cap 2"
+      "caption": "Folio 0071 Initial Cap 2",
+      "svg_file": "",
+      "publish_png": false,
+      "invert_png": false
     }
   ],
   "page_num": 71,

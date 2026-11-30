@@ -227,6 +227,7 @@ def detect_margin_figures(image_path: Path, is_recto: bool) -> List[Dict[str, An
 
     - Odd (recto) folios: right outer margin (to the right of the main text column).
     - Even (verso) folios: left outer margin (to the left of the main text column).
+
     Never falls back to full-page text blocks.
     """
     if scipy is None:

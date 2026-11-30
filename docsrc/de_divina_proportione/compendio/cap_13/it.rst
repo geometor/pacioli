@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XIII
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_13-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XIII
 =============
 
 .. rubric:: Del quarto suo ineffabile effecto.
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c2.png
 
 Se vna quantità se diuide secondo la nostra diuina proportione se a tutta dieta quantità se agionga la sua magior parte sira poi dicto- congionto e dieta magior parte parti de vn altra quantità cosi diuisa. Eia magior parte de questa seconda quantità cosi diuisa sempre sira tutta la prima quantità. Verbi gratia. Sia la quantità secondo lunica nostra proportione diuisa io. che la magior sua parte sira R. i25m. 5, eia menore i5 m. R. i25.
 

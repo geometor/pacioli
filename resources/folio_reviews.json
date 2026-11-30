@@ -1,0 +1,1595 @@
+{
+  "edition": "de_divina_proportione",
+  "folios": {
+    "de_divina_proportione/paganini_1509/0001": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0002": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0003": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0004": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0005": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0006": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0007": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0008": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0009": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0010": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0011": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0012": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0013": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0014": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0015": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0016": {
+      "status": "reviewed",
+      "kind": "front_matter",
+      "unit": "front_matter"
+    },
+    "de_divina_proportione/paganini_1509/0017": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_01"
+    },
+    "de_divina_proportione/paganini_1509/0018": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_01"
+    },
+    "de_divina_proportione/paganini_1509/0019": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_02"
+    },
+    "de_divina_proportione/paganini_1509/0020": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_02"
+    },
+    "de_divina_proportione/paganini_1509/0021": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_02"
+    },
+    "de_divina_proportione/paganini_1509/0022": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_03"
+    },
+    "de_divina_proportione/paganini_1509/0023": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_05"
+    },
+    "de_divina_proportione/paganini_1509/0024": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_07"
+    },
+    "de_divina_proportione/paganini_1509/0025": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_07"
+    },
+    "de_divina_proportione/paganini_1509/0026": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_09"
+    },
+    "de_divina_proportione/paganini_1509/0027": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_12"
+    },
+    "de_divina_proportione/paganini_1509/0028": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_16"
+    },
+    "de_divina_proportione/paganini_1509/0029": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_19"
+    },
+    "de_divina_proportione/paganini_1509/0030": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_21"
+    },
+    "de_divina_proportione/paganini_1509/0031": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_23"
+    },
+    "de_divina_proportione/paganini_1509/0032": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_25"
+    },
+    "de_divina_proportione/paganini_1509/0033": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_27"
+    },
+    "de_divina_proportione/paganini_1509/0034": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_28"
+    },
+    "de_divina_proportione/paganini_1509/0035": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_29"
+    },
+    "de_divina_proportione/paganini_1509/0036": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_29"
+    },
+    "de_divina_proportione/paganini_1509/0037": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_30"
+    },
+    "de_divina_proportione/paganini_1509/0038": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_30"
+    },
+    "de_divina_proportione/paganini_1509/0039": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_31"
+    },
+    "de_divina_proportione/paganini_1509/0040": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_31"
+    },
+    "de_divina_proportione/paganini_1509/0041": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_33"
+    },
+    "de_divina_proportione/paganini_1509/0042": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_38"
+    },
+    "de_divina_proportione/paganini_1509/0043": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_45"
+    },
+    "de_divina_proportione/paganini_1509/0044": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_48"
+    },
+    "de_divina_proportione/paganini_1509/0045": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_50"
+    },
+    "de_divina_proportione/paganini_1509/0046": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_52"
+    },
+    "de_divina_proportione/paganini_1509/0047": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_53"
+    },
+    "de_divina_proportione/paganini_1509/0048": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_54"
+    },
+    "de_divina_proportione/paganini_1509/0049": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_55"
+    },
+    "de_divina_proportione/paganini_1509/0050": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_56"
+    },
+    "de_divina_proportione/paganini_1509/0051": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_57"
+    },
+    "de_divina_proportione/paganini_1509/0052": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_58"
+    },
+    "de_divina_proportione/paganini_1509/0053": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_60"
+    },
+    "de_divina_proportione/paganini_1509/0054": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_62"
+    },
+    "de_divina_proportione/paganini_1509/0055": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_64"
+    },
+    "de_divina_proportione/paganini_1509/0056": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_65"
+    },
+    "de_divina_proportione/paganini_1509/0057": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_67"
+    },
+    "de_divina_proportione/paganini_1509/0058": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_68"
+    },
+    "de_divina_proportione/paganini_1509/0059": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_69"
+    },
+    "de_divina_proportione/paganini_1509/0060": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_71"
+    },
+    "de_divina_proportione/paganini_1509/0061": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "compendio/cap_71"
+    },
+    "de_divina_proportione/paganini_1509/0062": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/dedication"
+    },
+    "de_divina_proportione/paganini_1509/0063": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/dedication"
+    },
+    "de_divina_proportione/paganini_1509/0064": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/dedication"
+    },
+    "de_divina_proportione/paganini_1509/0065": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/dedication"
+    },
+    "de_divina_proportione/paganini_1509/0066": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_01"
+    },
+    "de_divina_proportione/paganini_1509/0067": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_01"
+    },
+    "de_divina_proportione/paganini_1509/0068": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_02"
+    },
+    "de_divina_proportione/paganini_1509/0069": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_03"
+    },
+    "de_divina_proportione/paganini_1509/0070": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_04"
+    },
+    "de_divina_proportione/paganini_1509/0071": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_05"
+    },
+    "de_divina_proportione/paganini_1509/0072": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_06"
+    },
+    "de_divina_proportione/paganini_1509/0073": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_07"
+    },
+    "de_divina_proportione/paganini_1509/0074": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_07"
+    },
+    "de_divina_proportione/paganini_1509/0075": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_08"
+    },
+    "de_divina_proportione/paganini_1509/0076": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_09"
+    },
+    "de_divina_proportione/paganini_1509/0077": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_12"
+    },
+    "de_divina_proportione/paganini_1509/0078": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_13"
+    },
+    "de_divina_proportione/paganini_1509/0079": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_15"
+    },
+    "de_divina_proportione/paganini_1509/0080": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_18"
+    },
+    "de_divina_proportione/paganini_1509/0081": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_19"
+    },
+    "de_divina_proportione/paganini_1509/0082": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura/cap_20"
+    },
+    "de_divina_proportione/paganini_1509/0083": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura"
+    },
+    "de_divina_proportione/paganini_1509/0084": {
+      "status": "reviewed",
+      "kind": "body",
+      "unit": "architectura"
+    },
+    "de_divina_proportione/paganini_1509/0085": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0086": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0087": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0088": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0089": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0090": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0091": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0092": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0093": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0094": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0095": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0096": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0097": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0098": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0099": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0100": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0101": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0102": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0103": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0104": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0105": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0106": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0107": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0108": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0109": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0110": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0111": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0112": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0113": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0114": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0115": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0116": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0117": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0118": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0119": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0120": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0121": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0122": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0123": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0124": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0125": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0126": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0127": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0128": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0129": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0130": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0131": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0132": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0133": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0134": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0135": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0136": {
+      "status": "reviewed",
+      "kind": "bound_with",
+      "unit": "libellus_piero"
+    },
+    "de_divina_proportione/paganini_1509/0137": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/architectural/caput_humanum"
+    },
+    "de_divina_proportione/paganini_1509/0138": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0139": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/a"
+    },
+    "de_divina_proportione/paganini_1509/0140": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0141": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/b"
+    },
+    "de_divina_proportione/paganini_1509/0142": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0143": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/c"
+    },
+    "de_divina_proportione/paganini_1509/0144": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0145": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/d"
+    },
+    "de_divina_proportione/paganini_1509/0146": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0147": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/e"
+    },
+    "de_divina_proportione/paganini_1509/0148": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0149": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/f"
+    },
+    "de_divina_proportione/paganini_1509/0150": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0151": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/g"
+    },
+    "de_divina_proportione/paganini_1509/0152": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0153": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/h"
+    },
+    "de_divina_proportione/paganini_1509/0154": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0155": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/i"
+    },
+    "de_divina_proportione/paganini_1509/0156": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0157": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/k"
+    },
+    "de_divina_proportione/paganini_1509/0158": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0159": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/l"
+    },
+    "de_divina_proportione/paganini_1509/0160": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0161": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/m"
+    },
+    "de_divina_proportione/paganini_1509/0162": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0163": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/n"
+    },
+    "de_divina_proportione/paganini_1509/0164": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0165": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/o_1"
+    },
+    "de_divina_proportione/paganini_1509/0166": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0167": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/o_2"
+    },
+    "de_divina_proportione/paganini_1509/0168": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0169": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/p"
+    },
+    "de_divina_proportione/paganini_1509/0170": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0171": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/q"
+    },
+    "de_divina_proportione/paganini_1509/0172": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0173": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/r"
+    },
+    "de_divina_proportione/paganini_1509/0174": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0175": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/s"
+    },
+    "de_divina_proportione/paganini_1509/0176": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0177": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/t"
+    },
+    "de_divina_proportione/paganini_1509/0178": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0179": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/v"
+    },
+    "de_divina_proportione/paganini_1509/0180": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0181": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/x"
+    },
+    "de_divina_proportione/paganini_1509/0182": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0183": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/alphabet/y"
+    },
+    "de_divina_proportione/paganini_1509/0184": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0185": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/architectural/porta_speciosa"
+    },
+    "de_divina_proportione/paganini_1509/0186": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0187": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_01"
+    },
+    "de_divina_proportione/paganini_1509/0188": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0189": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_02"
+    },
+    "de_divina_proportione/paganini_1509/0190": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0191": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_03"
+    },
+    "de_divina_proportione/paganini_1509/0192": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0193": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_04"
+    },
+    "de_divina_proportione/paganini_1509/0194": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0195": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_05"
+    },
+    "de_divina_proportione/paganini_1509/0196": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0197": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_06"
+    },
+    "de_divina_proportione/paganini_1509/0198": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0199": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_07"
+    },
+    "de_divina_proportione/paganini_1509/0200": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0201": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_08"
+    },
+    "de_divina_proportione/paganini_1509/0202": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0203": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_09"
+    },
+    "de_divina_proportione/paganini_1509/0204": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0205": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_10"
+    },
+    "de_divina_proportione/paganini_1509/0206": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0207": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_11"
+    },
+    "de_divina_proportione/paganini_1509/0208": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0209": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_12"
+    },
+    "de_divina_proportione/paganini_1509/0210": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0211": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_13"
+    },
+    "de_divina_proportione/paganini_1509/0212": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0213": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/architectural/colonna_corinta"
+    },
+    "de_divina_proportione/paganini_1509/0214": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0215": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/architectural/epistilio_cornice"
+    },
+    "de_divina_proportione/paganini_1509/0216": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0217": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_14"
+    },
+    "de_divina_proportione/paganini_1509/0218": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0219": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_15"
+    },
+    "de_divina_proportione/paganini_1509/0220": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0221": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_16"
+    },
+    "de_divina_proportione/paganini_1509/0222": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0223": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_17"
+    },
+    "de_divina_proportione/paganini_1509/0224": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0225": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_18"
+    },
+    "de_divina_proportione/paganini_1509/0226": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0227": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_19"
+    },
+    "de_divina_proportione/paganini_1509/0228": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0229": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_20"
+    },
+    "de_divina_proportione/paganini_1509/0230": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0231": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_21"
+    },
+    "de_divina_proportione/paganini_1509/0232": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0233": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_22"
+    },
+    "de_divina_proportione/paganini_1509/0234": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0235": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_23"
+    },
+    "de_divina_proportione/paganini_1509/0236": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0237": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_24"
+    },
+    "de_divina_proportione/paganini_1509/0238": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0239": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_25"
+    },
+    "de_divina_proportione/paganini_1509/0240": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0241": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_26"
+    },
+    "de_divina_proportione/paganini_1509/0242": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0243": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_27"
+    },
+    "de_divina_proportione/paganini_1509/0244": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0245": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_28"
+    },
+    "de_divina_proportione/paganini_1509/0246": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0247": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_29"
+    },
+    "de_divina_proportione/paganini_1509/0248": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0249": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_30"
+    },
+    "de_divina_proportione/paganini_1509/0250": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0251": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_31"
+    },
+    "de_divina_proportione/paganini_1509/0252": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0253": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_32"
+    },
+    "de_divina_proportione/paganini_1509/0254": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0255": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_33"
+    },
+    "de_divina_proportione/paganini_1509/0256": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0257": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_34"
+    },
+    "de_divina_proportione/paganini_1509/0258": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0259": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_35"
+    },
+    "de_divina_proportione/paganini_1509/0260": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0261": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_36"
+    },
+    "de_divina_proportione/paganini_1509/0262": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0263": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_37"
+    },
+    "de_divina_proportione/paganini_1509/0264": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0265": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_38"
+    },
+    "de_divina_proportione/paganini_1509/0266": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0267": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_39"
+    },
+    "de_divina_proportione/paganini_1509/0268": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0269": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_40"
+    },
+    "de_divina_proportione/paganini_1509/0270": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0271": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_41"
+    },
+    "de_divina_proportione/paganini_1509/0272": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0273": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_42"
+    },
+    "de_divina_proportione/paganini_1509/0274": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0275": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_43"
+    },
+    "de_divina_proportione/paganini_1509/0276": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0277": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_44"
+    },
+    "de_divina_proportione/paganini_1509/0278": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0279": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_45"
+    },
+    "de_divina_proportione/paganini_1509/0280": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0281": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_46"
+    },
+    "de_divina_proportione/paganini_1509/0282": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0283": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_47"
+    },
+    "de_divina_proportione/paganini_1509/0284": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0285": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_48"
+    },
+    "de_divina_proportione/paganini_1509/0286": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0287": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_49"
+    },
+    "de_divina_proportione/paganini_1509/0288": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0289": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_50"
+    },
+    "de_divina_proportione/paganini_1509/0290": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0291": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_51"
+    },
+    "de_divina_proportione/paganini_1509/0292": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0293": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_52"
+    },
+    "de_divina_proportione/paganini_1509/0294": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0295": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_53"
+    },
+    "de_divina_proportione/paganini_1509/0296": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0297": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_54"
+    },
+    "de_divina_proportione/paganini_1509/0298": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0299": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_55"
+    },
+    "de_divina_proportione/paganini_1509/0300": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0301": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_56"
+    },
+    "de_divina_proportione/paganini_1509/0302": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0303": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_57"
+    },
+    "de_divina_proportione/paganini_1509/0304": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0305": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_58"
+    },
+    "de_divina_proportione/paganini_1509/0306": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0307": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_59"
+    },
+    "de_divina_proportione/paganini_1509/0308": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0309": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/polyhedra/plate_60"
+    },
+    "de_divina_proportione/paganini_1509/0310": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "plates/blank_verso"
+    },
+    "de_divina_proportione/paganini_1509/0311": {
+      "status": "reviewed",
+      "kind": "plate",
+      "unit": "plates/architectural/arbor_proportionis"
+    },
+    "de_divina_proportione/paganini_1509/0312": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "end_matter"
+    },
+    "de_divina_proportione/paganini_1509/0313": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "end_matter"
+    },
+    "de_divina_proportione/paganini_1509/0314": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "end_matter"
+    },
+    "de_divina_proportione/paganini_1509/0315": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "end_matter"
+    },
+    "de_divina_proportione/paganini_1509/0316": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "end_matter"
+    },
+    "de_divina_proportione/paganini_1509/0317": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "end_matter"
+    },
+    "de_divina_proportione/paganini_1509/0318": {
+      "status": "reviewed",
+      "kind": "blank",
+      "unit": "end_matter"
+    }
+  }
+}

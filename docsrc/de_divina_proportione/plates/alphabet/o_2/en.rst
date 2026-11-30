@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter O (Secondo Modo)
 :folio: 0167
+:folios: 0167
 
 .. _plates-alphabet-o_2:
 .. _plates-alphabet-o_2-en:
@@ -10,10 +11,9 @@ Letter O (Secondo Modo) (Folio 0167)
 
 .. rubric:: Constructive Proportions of Capital Letter O (Secondo Modo)
 
-.. folio:: 0167
-
 .. figure:: 0167.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera O (secondo modo) (Folio 0167)
 

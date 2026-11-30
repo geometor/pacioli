@@ -1,7 +1,8 @@
 :type: summary
 :layout: book
 :canonical_id: Summa I, Dist. II–V & VIII
-:folio: Part I, fols. 19r–67v, 112r–150r
+:folio: Part I fols. 19r–67v
+:folios: Part I fols. 19r–67v, Part I fols. 112r–125v, Part I fols. 145r–146r, Part I fols. 149v–150r
 
 .. _summa-unit-02-summary:
 

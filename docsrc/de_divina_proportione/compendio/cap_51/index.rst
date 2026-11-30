@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LI
-:folio: 0045 (f. 15r)
+:folio: 0045
+:folios: 0045
 
 .. _compendio-cap_51:
 .. _compendio-cap_51-en:
@@ -10,9 +11,6 @@ Chapter LI: Disposition of the Ycocedron: Regular, Truncated, and Elevated
 ==========================================================================
 
 .. rubric:: On the Disposition of the Ycocedron: Regular (Plates XIX–XX), Truncated (Plates XXI–XXII), and Elevated (Plates XXIII–XXIV).
-
-.. folio:: 0045 (f. 15r)
-   :initial: 0045.c1.png
 
 We come now to the fourth regular body, the :term:`**ycocedron** <icosahedron>` of twenty equilateral triangular bases, and its truncated (*absciso*) and elevated (*elevato*) dependent bodies in solid and hollow perspective (:ref:`Plates XIX–XXIV <plates-polyhedra-en>`).
 

@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXIII
-:folio: 0040–0041 (f. 12v–f. 13r)
+:folio: 0040
+:folios: 0040, 0041
 
 .. _compendio-cap_33:
 .. _compendio-cap_33-en:
@@ -10,9 +11,6 @@ Chapter XXXIII: On the Proportion of the Surfaces and Solid Volumes of All the R
 =============================================================================================
 
 .. rubric:: On the Proportion of the Surfaces and Solid Volumes of All the Regular Bodies to One Another.
-
-.. folio:: 0040–0041 (f. 12v–f. 13r)
-   :initial: 0040.c2.png
 
 Continuing with the fourteenth book of our author (with the additions and commentaries of :person:`Campanus <campanus>`), we summarize how the surfaces and volumes of the other regular bodies—the :term:`tetracedron <tetrahedron>`, the cube, and the :term:`octocedron <octahedron>`—are compared when inscribed in the same sphere (:just:`XIV.9`, :just:`XIV.10`).
 

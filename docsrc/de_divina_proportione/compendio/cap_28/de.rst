@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVIII
-:folio: 0033–0034 (f. 9r–f. 9v)
+:folio: 0033
+:folios: 0033, 0034
 
 .. _compendio-cap_28-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXVIII
 ==============
 
 .. rubric:: Wie das Oktaeder gebildet wird, welches genau in die Kugel sich beschreiben lässt, und sein Verhältniss zur Kugel.
-
-.. folio:: 0033–0034 (f. 9r–f. 9v)
-   :initial: 0033.c1.png
 
 Es ist drittens der aus acht Dreieckflächen bestehende Körper zu construiren, das sogenannte :term:`Oktaeder <octahedron>`, der ebenfalls von einer angenommenen Kugel genau umschlossen sein soll, von welcher Kugel allein der Durchmesser uns bekannt sei. Und das geschieht auf folgende Art: Man nehme den Durchmesser der Kugel, welches die Linie ab sei, die man im Punkte c halbire, und über der ganzen Linie schlage man den Halbkreis abd und ziehe cd senkrecht zur Linie ab; und sodann verbinde man den Punkt d mit dem Endpunkte des genannten Durchmessers, nämlich mit a und mit b. Sodann bilde man ein Quadrat, dessen sämmtliche Seiten gleich der Linie bd sind, und dies Quadrat sei efgh.
 
@@ -32,23 +30,8 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0033.g3.svg
    :alt: Calibrated vector diagram for 0033.g3.png
 
-.. figure:: 0033.g3.png
-   :align: center
-
-   Folio 0033 Diagram 3
-
 .. picture:: 0033.g4.svg
    :alt: Calibrated vector diagram for 0033.g4.png
 
-.. figure:: 0033.g4.png
-   :align: center
-
-   Folio 0033 Diagram 4
-
 .. picture:: 0034.g1.svg
    :alt: Calibrated vector diagram for 0034.g1.png
-
-.. figure:: 0034.g1.png
-   :align: center
-
-   Folio 0034 Diagram 1

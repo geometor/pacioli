@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VII
-:folio: 0073–0074 (f. 29r–f. 29v)
+:folio: 0073
+:folios: 0073, 0074
 
 .. _architectura-cap_07-it:
 
@@ -10,9 +11,6 @@ CAPITOLO VII
 ============
 
 .. rubric:: In quello sienno differenti le tre spetie de dicte colonne fra loro.
-
-.. folio:: 0073–0074 (f. 29r–f. 29v)
-   :initial: 0073.c1.png
 
 Ancora douete notare che dicte sorti de colonne cioè Jonica Dorica e corinta. tutte quanto olor basi, e :term:`stilobata <stilobata>` se fanno a vn medesimo modo. Ma li lor capitelli sonno diuersi.
 

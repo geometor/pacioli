@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XIX
-:folio: 0080–0081 (f. 32v–f. 33r)
+:folio: 0080
+:folios: 0080, 0081
 
 .. _architectura-cap_19-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XIX
 ============
 
 .. rubric:: Comme nelli luoghi angusti lo architetto se habia aregere in sua dispositione.
-
-.. folio:: 0080–0081 (f. 32v–f. 33r)
-   :initial: 0080.c2.png
 
 Bisogna multo alarchitecto essere a corto in consegliare altri in hedifitii e in la puntatione de lor modelli acio non in dachino adispendio inviile el patrone. Peroche el nostro :person:`Victruuio <vitruvius>` quando ben ha insegnato li debiti modi deli hedifitii con loro Symmetrie de loro proportioni dice. Interuira aleuolte langustie stretezza del luogo non permettara fabricare con tutte quelle solennità che alauera. Architectura se aspectano per lo impedimento del luogo che non lo permettara.
 

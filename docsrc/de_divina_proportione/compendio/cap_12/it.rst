@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XII
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_12-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XII
 ============
 
 .. rubric:: Del terzo suo singulare effecto.
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c1.png
 
 Se vna quantità fia diuisa secondo la nostra proportione se ala menor sua parte se agionga la mita dela magiore sira poi el quadrato sempre del congionto quincuplo al quadrato dela mita de dieta màgiore. Verbi gratia. Sia 10. la quantità diuisa secondo la nostra diuina proportione che luna parte cioè la magiore sira R, i25. m. 5 eia menor i5. m. R. i25. Dico se sopra 1 5. m. R. i25. che e la menore sagionga la mita de R. 125 ni. 5. che e la magiore el congionto poi dela menore e de (lieta mita in se multiplieato sira 5 tanto del quadrato dela mlta de dieta magìore e così apare.
 

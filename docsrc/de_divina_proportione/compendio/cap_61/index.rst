@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXI
-:folio: 0053 (f. 19r)
+:folio: 0053
+:folios: 0053
 
 .. _compendio-cap_61:
 .. _compendio-cap_61-en:
@@ -10,9 +11,6 @@ Chapter LXI: On Five-Sided Lateral Columns and How Lateral Columns Proceed to In
 ======================================================================================
 
 .. rubric:: On Five-Sided (Pentagonal) Lateral Columns and How the Species of Lateral Columns Proceed to Infinity (Plates XLIX–L).
-
-.. folio:: 0053 (f. 19r)
-   :initial: 0053.c1.png
 
 In the third place among lateral columns stand the **five-sided** or **pentagonal columns** (*colonne laterate pentagone*, :ref:`Plates XLIX–L <plates-polyhedra-en>`, and marginal diagram ``0054.g6.png``):
 
@@ -35,8 +33,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0053.g1.svg
    :alt: Calibrated vector diagram for 0053.g1.png
-
-.. figure:: 0053.g1.png
-   :align: center
-
-   Folio 0053 Diagram 1

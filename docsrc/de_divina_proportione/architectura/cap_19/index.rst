@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XIX
-:folio: 0080–0081 (f. 32v–f. 33r)
+:folio: 0080
+:folios: 0080, 0081
 
 .. _architectura-cap_19:
 .. _architectura-cap_19-en:
@@ -10,9 +11,6 @@ Chapter XIX: Cramped Sites, Continuous Proportion, and Piero della Francesca
 ============================================================================
 
 .. rubric:: How the Architect Must Govern Himself in Cramped and Irregular Sites, Why Continuous Geometric Proportion Is Wider Than Discrete Numerical Proportion, and Praise of Master Piero della Francesca.
-
-.. folio:: 0080–0081 (f. 32v–f. 33r)
-   :initial: 0080.c2.png
 
 An architect must be exceedingly prudent in advising patrons on buildings and in laying out their models (*in la puntatione de' lor modelli*), lest he lead his patron into useless and ruinous expense.
 

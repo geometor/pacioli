@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter E
 :folio: 0147
+:folios: 0147
 
 .. _plates-alphabet-e:
 .. _plates-alphabet-e-en:
@@ -10,10 +11,9 @@ Letter E (Folio 0147)
 
 .. rubric:: Constructive Proportions of Capital Letter E
 
-.. folio:: 0147
-
 .. figure:: 0147.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera E (Folio 0147)
 

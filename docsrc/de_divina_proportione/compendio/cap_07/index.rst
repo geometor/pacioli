@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. VII
-:folio: 0023–0025 (f. 4r–f. 5r)
+:folio: 0023
+:folios: 0023, 0024, 0025
 
 .. _compendio-cap_07:
 .. _compendio-cap_07-en:
@@ -10,9 +11,6 @@ Chapter VII: On the First Effect of a Line Divided According to Our Proportion
 ==============================================================================
 
 .. rubric:: On the First Effect of a Line Divided According to Our Proportion
-
-.. folio:: 0023–0025 (f. 4r–f. 5r)
-   :initial: 0023.c2.png
 
 .. enunciation::
 

@@ -1,7 +1,8 @@
 :type: it
 :layout: book
 :canonical_id: Summa I, Dist. VI
-:folio: Part I, fols. 68r–98r
+:folio: Part I fol. 68v
+:folios: Part I fol. 68v, Part I fols. 70r–73v, Part I fol. 74r
 
 .. _summa-unit-03-it:
 
@@ -10,13 +11,9 @@ TRACTATUS DE PROPORTIONIBUS ET PROPORTIONALITATIBUS (1494)
 
 .. rubric:: Trascrizione diplomatica da *Summa* Parte I, *Distinctio Sexta* (cc. 68v–83r, Venezia 1494)
 
-.. folio:: Part I, fol. 68v
-
 .. rubric:: Distinctio Sexta, Tractatus Primus, Articulus Secundus — Laude Universale della Proportione
 
 «Questa :term:`proportione <proportione>` Magnanimo Duca è quella cosa sola tra noi che a tutte le arti sia mestieri: senza lei non è possibile né philosophia né medicina né astrologia né musica né architettura né prospectiva potere bene intendere. Commo a pieno dimostra **el monarca a li tempi nostri de la pictura** :person:`Maestro Pietro de li Franceschi <piero-della-francesca>` nostro conterraneo del Borgo San Sepolchro nel suo degno libro :cite:`*De prospectiva pingendi* <piero-della-francesca:de-prospectiva-pingendi>`, e :person:`Messer Leon Baptista de li Alberti <alberti>` fiorentino, e :person:`Vitruvio <vitruvius>` nel terzo :cite:`*De Architectura* <vitruvius:de-architectura>` sopra la simmetria del corpo humano.»
-
-.. folio:: Part I, fols. 70r–73v
 
 .. rubric:: Cinque Generi delle Proportioni Rationali e Tre Medietà Principali
 
@@ -29,8 +26,6 @@ TRACTATUS DE PROPORTIONIBUS ET PROPORTIONALITATIBUS (1494)
 5. **Multiplex superpartiens**: commo *dupla supertripartiens quartas* (:math:`11:4`).
 
 (`fol. 73v`): Le :term:`proportionalità <proportionalita>` famose appresso li antichi filosofi (:person:`Pitagora <boethius>`, :person:`Platone <euclid>`, :person:`Aristotele <boethius>`) principalmente sonno tre: **Arithmetica** (dove sonno equali le differentie, commo :math:`9, 6\frac{1}{2}, 4`), **Geometrica** (dove sonno simili le proportioni, commo :math:`9, 6, 4`), e **Harmonica** (dove qual proportione ha el primo estremo al terzo, tale ha la differentia del primo e secondo a la differentia del secondo e terzo, commo :math:`9, 5\frac{7}{13}, 4`).»
-
-.. folio:: Part I, fol. 74r
 
 .. rubric:: *De sex speciebus sive modis arguendi proportionalitatum* (:just:`V.16`–:just:`V.22`)
 

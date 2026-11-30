@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Arch. Folio 0185
 :folio: 0185
+:folios: 0185
 
 .. _plates-architectural-porta_speciosa-it:
 
 Folio 0185: Porta Templi Domini Dicta Speciosa
 ==============================================
 
-.. folio:: 0185
-
 .. figure:: 0185.g1.png
    :align: center
+   :class: archival-plate
 
    :term:`Porta Templi Domini Dicta Speciosa <porta-speciosa>`
 

@@ -1,4 +1,5 @@
 :title: Part I: Compendium of the Divine Proportion
+:tracks: Overview: index | Summary: summary
 :layout: book
 
 .. _compendio-index:
@@ -114,3 +115,9 @@ IV. Sphere, Oblong Bodies, Mensuration, Plate Concordance & Glossary (Cap. LVIâ€
    :doc: cap_69/index
    :doc: cap_70/index
    :doc: cap_71/index
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   summary

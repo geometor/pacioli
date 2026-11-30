@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LIII
-:folio: 0046–0047 (f. 15v–f. 16r)
+:folio: 0046
+:folios: 0046, 0047
 
 .. _compendio-cap_53:
 .. _compendio-cap_53-en:
@@ -10,9 +11,6 @@ Chapter LIII: Formation and Origin of the Body of Twenty-Six Bases
 ==================================================================
 
 .. rubric:: On the Formation and Origin of the Body of Twenty-Six Bases: Eighteen Squares and Eight Equilateral Triangles (Plates XXXV–XXXVIII).
-
-.. folio:: 0046–0047 (f. 15v–f. 16r)
-   :initial: 0046.c1.png
 
 Beyond the immediate truncations and elevations of the five regular bodies, another most noble and useful dependent body is generated from the **cube**, called the :term:`**Vigintisex Basium** <vigintisex-basium>` (the **Body of Twenty-Six Bases**, modern :term:`**rhombicuboctahedron** <vigintisex-basium>`), shown both plain and elevated in :ref:`Plates XXXV–XXXVIII <plates-polyhedra-en>`.
 

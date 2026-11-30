@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. III
-:folio: 0068–0069 (f. 26v–f. 27r)
+:folio: 0068
+:folios: 0068, 0069
 
 .. _architectura-cap_03:
 .. _architectura-cap_03-en:
@@ -10,9 +11,6 @@ Chapter III: Whole Human Body Proportions and the Perfect Numbers 6, 10, and 16
 ===============================================================================
 
 .. rubric:: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth, and on the Perfect Numbers Six, Ten, and Sixteen.
-
-.. folio:: 0068–0069 (f. 26v–f. 27r)
-   :initial: 0068.c1.png
 
 Having treated sufficiently of the proportions of the head, we now set forth the proportions of the **entire human body** to its head and other exterior members—measured always on the **bare bone stripped of flesh** (*del puro osso netto dale carni*), since some men are corpulent and others lean, whereas the skeleton is firm and invariable—so that after this canon you may proportion your columns and buildings.
 
@@ -63,8 +61,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0069.g1.svg
    :alt: Calibrated vector diagram for 0069.g1.png
-
-.. figure:: 0069.g1.png
-   :align: center
-
-   Folio 0069 Diagram 1

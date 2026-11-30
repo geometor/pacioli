@@ -1,7 +1,8 @@
 :type: notes
 :layout: book
 :canonical_id: Summa I, Dist. I
-:folio: Prelim. fols. 1r–3r; Part I, fols. 1r–18v
+:folio: [prelim. fol. 1r–1v]
+:folios: [prelim. fol. 1r–1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
 
 .. _summa-unit-01-notes:
 

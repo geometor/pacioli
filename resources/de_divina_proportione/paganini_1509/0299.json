@@ -17,7 +17,10 @@
       "plate_roman": "LIIII",
       "title_la": "Columna Laterata Exagona Vacua",
       "title_gr": "Κίων πλευρώδης ἑξάγωνος κενός",
-      "title_en": "Hollow Hexagonal Prism"
+      "title_en": "Hollow Hexagonal Prism",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 299,

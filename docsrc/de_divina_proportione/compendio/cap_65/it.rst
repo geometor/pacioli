@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXV
-:folio: 0055–0056 (f. 20r–f. 20v)
+:folio: 0055
+:folios: 0055, 0056
 
 .. _compendio-cap_65-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LXV
 ============
 
 .. rubric:: Dele piramidi laterate e sue diuersita.
-
-.. folio:: 0055–0056 (f. 20r–f. 20v)
-   :initial: 0055.c2.png
 
 XLIII. XLIV. Le piramidi laterate excelso Duca sonno de infinite sorti si commo le varietà dele lor colonne donde hano origine commo apresso concluderemo. Ma prima del nostro philosopho poniamo sua dechiaratione nel suo 1 1. posta.
 
@@ -34,31 +32,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0055.g3.svg
    :alt: Calibrated vector diagram for 0055.g3.png
 
-.. figure:: 0055.g3.png
-   :align: center
-
-   Folio 0055 Diagram 3
-
 .. picture:: 0056.g1.svg
    :alt: Calibrated vector diagram for 0056.g1.png
-
-.. figure:: 0056.g1.png
-   :align: center
-
-   Folio 0056 Diagram 1
 
 .. picture:: 0056.g2.svg
    :alt: Calibrated vector diagram for 0056.g2.png
 
-.. figure:: 0056.g2.png
-   :align: center
-
-   Folio 0056 Diagram 2
-
 .. picture:: 0056.g3.svg
    :alt: Calibrated vector diagram for 0056.g3.png
-
-.. figure:: 0056.g3.png
-   :align: center
-
-   Folio 0056 Diagram 3

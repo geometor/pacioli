@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Tabula LVII
 :folio: 0305
+:folios: 0305
 
 .. _plates-polyhedra-plate_58-la:
 
@@ -9,9 +10,8 @@ Tabula LVII (Folio 0305) — Columna Rotunda Solida
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 
-.. folio:: 0305
-
 .. figure:: 0305.g1.png
    :align: center
+   :class: archival-plate
 
    :term:`*Columna Rotunda Solida* <colonna-rotonda>` (:term:`Κίων στρογγύλος <colonna-rotonda>` στερεός)

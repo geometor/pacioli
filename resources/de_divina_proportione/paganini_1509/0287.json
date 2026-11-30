@@ -17,7 +17,10 @@
       "plate_roman": "XLVIII",
       "title_la": "Pyramis Laterata Quadrangula Vacua",
       "title_gr": "Πυραμὶς πλευρώδης τετράγωνος κενή",
-      "title_en": "Hollow Quadrangular Pyramid"
+      "title_en": "Hollow Quadrangular Pyramid",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 287,

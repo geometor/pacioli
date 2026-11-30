@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XIV
-:folio: 0078 (f. 31v)
+:folio: 0078
+:folios: 0078
 
 .. _architectura-cap_14-de:
 
@@ -10,9 +11,6 @@ CAPITEL XIV
 ===========
 
 .. rubric:: Vom Epistyl oder Architrav nach den Modernen und seinem Zophoros, und Krönung oder Karnies, nach den Modernen.
-
-.. folio:: 0078 (f. 31v)
-   :initial: 0078.c1.png
 
 Wenn die Säulen nach dem Richtloth auf ihre Stilobaten oder Pilaster, nach den Unsrigen, mit ihren Basen und Capitellen mittelst ihrer sehr festen Eisen wie erforderlich gut senkrecht gestellt, so stellt man auf ihre Gapitells unserm :person:`Vitruv <vitruvius>` zufolge den Epistyl, von den Modernen Architrav genannt, zur Befestigung und Verkettung aller Säulen. Und dieser Epistyl muss auf folgende Art eingerichtet sein, nämlich: Zuerst macht man ihn so lang wie die Reihe der Säulen werden soll, die auf einen Punkt genau in grader Linie, auf ihren Pilastern und Stereobaten stehen, so dass sie auf keine Weise aus der graden Linie heraustreten.
 

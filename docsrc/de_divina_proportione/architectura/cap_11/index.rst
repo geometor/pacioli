@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XI
-:folio: 0076 (f. 30v)
+:folio: 0076
+:folios: 0076
 
 .. _architectura-cap_11:
 .. _architectura-cap_11-en:
@@ -10,9 +11,6 @@ Chapter XI: Origin of Letters, Egyptian Hieroglyphs, and Tribute to Galeotto del
 =========================================================================================
 
 .. rubric:: On the Origin of the Letters of Every Nation, Egyptian Hieroglyphs on Roman Obelisks, the Anecdote on the Piazza San Marco in Venice, and Tribute to the Late Cardinal Galeotto Franciotti della Rovere.
-
-.. folio:: 0076 (f. 30v)
-   :initial: 0076.c2.png
 
 As I recall telling you above (:ref:`Chapter VI <architectura-cap_06-en>`), I placed the **Ancient Roman Alphabet** in this volume (:ref:`Appendix I <plates-alphabet-en>`) to demonstrate to everyone that with no other instruments than the **straight line and the curved line** (*libella e circino*) one can construct to perfection not only the Latin alphabet, but the letters of **every nation**—whether **Hebrew, Greek, Chaldean, or Latin**—as I have many times asserted and proved in practice, even though I do not know all their languages!
 

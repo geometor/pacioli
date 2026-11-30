@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. L
-:folio: 0044–0045 (f. 14v–f. 15r)
+:folio: 0044
+:folios: 0044, 0045
 
 .. _compendio-cap_50:
 .. _compendio-cap_50-en:
@@ -10,9 +11,6 @@ Chapter L: Disposition of the Octocedron: Regular, Truncated, and Elevated
 ==========================================================================
 
 .. rubric:: On the Disposition of the Octocedron: Regular (Plates XIII–XIV), Truncated (Plates XV–XVI), and Elevated (Plates XVII–XVIII).
-
-.. folio:: 0044–0045 (f. 14v–f. 15r)
-   :initial: 0044.c2.png
 
 Next we describe the third regular body, the :term:`**octocedron** <octahedron>` of eight equilateral triangular bases, together with its truncated (*absciso*) and elevated (*elevato*) dependent bodies in solid and hollow perspective (:ref:`Plates XIII–XVIII <plates-polyhedra-en>`).
 

@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XII
-:folio: 0077 (f. 31r)
+:folio: 0077
+:folios: 0077
 
 .. _architectura-cap_12-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XII
 ============
 
 .. rubric:: De lordini dele colonne rotonde comme se debino nelli hedi- fitii fermare con lor basi.
-
-.. folio:: 0077 (f. 31r)
-   :initial: 0077.c1.png
 
 Veduto ediscorso asufficienza vostra comme se habino per scultura disponere le colonne tonde ale vostre mani conuostri instrumenti. Ora per quelli che le haranno amettere in opera qui sequente diremo lantico e moderno modo vsitato. hano li antichi costumato derizarle aliuello distanti vna da lalfra per vna sola sua grossezza ede queste in athene e alexandria de 'egipto per quelli che visonno stati se sonno trouate. Ancora vsitauano ponerle equidistanti per vna loro grossezza emeza che asai sene troua in roma. Altre sonno state leuate per doi sue grossezze. Altre per doi e mezza. Or tutte queste dal nostro :person:`Victruuio <vitruvius>` sonno state alor forteza commendate.
 
@@ -26,4 +24,4 @@ Ilche tutto lui el conchiude in questa aurea auctorita nei quinto libro posta fo
 
 Non minus si qua exiguitas copiarum Idest marmoris materie reliquarumque rerum que parantur in opere defuerint Paulum demere: aut adicere dum id ne nimium improbe fiat. Sed consensu non erit alienum. Hoc autem erit si architectus erit vsu peritus preterea ingenio nobili solertiaque non fuerit viduatus etc. Conchiude breuiter che oltra larte el buono architecto bisogna habia ingegno asuplire el dimenuto e smenuire el superfluo secondo la oportunita e dispositione deli luochi acio non parino loro edifitii monstruosi.
 
-E a questo effecto avoi a qualunchaltro mi son messo atrouare con grandissimi afanni e longhe vigilie le forme de tutti li 5 :term:`corpi regulari <corpi-regulari>`. con altri loro dependenti e quelli posti in questa nostra opera con suoi canoni afarne più con debita lor proportione acio in epso spechiandoue mirendo certo che voi ali vostri propositi li saprete acomodare. E li altri mecanici esientificine consequirano vtilita non poca e sieno dati ache arte misteri e sientie si vogliano comme nel suo Thymeo el diuin philosopho :person:`Platone <plato>` el rende manifesto,,
+E a questo effecto avoi a qualunchaltro mi son messo atrouare con grandissimi afanni e longhe vigilie le forme de tutti li 5 :term:`corpi regulari <corpi-regulari>`. con altri loro dependenti e quelli posti in questa nostra opera con suoi canoni afarne più con debita lor proportione acio in epso spechiandoue mirendo certo che voi ali vostri propositi li saprete acomodare. E li altri mecanici esientificine consequirano vtilita non poca e sieno dati ache arte misteri e sientie si vogliano comme nel suo Thymeo el diuin philosopho :person:`Platone <plato>` el rende manifesto.

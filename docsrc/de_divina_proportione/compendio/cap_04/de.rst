@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. IV
-:folio: 0022 (f. 3v)
+:folio: 0022
+:folios: 0022
 
 .. _compendio-cap_04-de:
 
@@ -10,9 +11,6 @@ CAPITEL IV
 ==========
 
 .. rubric:: Von den Dingen, welche der Leser zum Verständniss dieses Werkes zu beobachten habe.
-
-.. folio:: 0022 (f. 3v)
-   :initial: 0022.c1.png
 
 Nachdem ist zu weniger Ungelegenheit im Folgenden zu bemerken,, dass, wenn mitunter citirt werden wird: die erste des ersten, die vierte des zweiten, die zehnte des fünften, die zwanzigste des sechsten und so fortlaufend bis zum fünfzehnten, man unter der ersten Zahl stets die Zahl der Schlussfolgerungen zu verstehen habe. Und unter der zweiten Zahlenangabe die Anzahl der Bücher unseres Philosophen :person:`Euklid <euclid>`, dem wir überhaupt als Archimandriten dieser Fächer nachahmen. Nämlich, wenn man sagt: nach der fünften des ersten, so will das sagen: „nach der fünften Schlussfolgerung seines ersten Buches" und ebenso bezüglich der anderen einzelnen Bücher seines gesammten Werkes über die Elemente und ersten Principien der Arithmetik und Geometrie.
 

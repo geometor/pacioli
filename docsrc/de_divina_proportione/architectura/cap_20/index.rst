@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XX
-:folio: 0081–0082 (f. 33r–f. 33v)
+:folio: 0081
+:folios: 0081, 0082
 
 .. _architectura-cap_20:
 .. _architectura-cap_20-en:
@@ -10,9 +11,6 @@ Chapter XX: Superimposed Columns, the 1498 Sforza Disputation, and Venetian Colo
 ====================================================================================
 
 .. rubric:: On Columns Placed Above Other Columns in Multi-Story Buildings (Vitruvius Book V), the 1498 Disputation in the Castello Sforzesco with Count Onofrio Paganini of Brescia, and Colophon of the 1509 Venice Edition.
-
-.. folio:: 0081–0082 (f. 33r–f. 33v)
-   :initial: 0081.c1.png
 
 Because up to this point we have spoken only of columns standing on the ground floor, it remains to explain how **columns placed in a second story above other columns** (*colonne situate sopra altre colonne*, as in two-story cloisters, loggias, and basilicas—such as the noble cloister of our convent of **Santa Croce in Florence** and many other buildings in Italy) must be proportioned both for structural stability and for visual grace.
 

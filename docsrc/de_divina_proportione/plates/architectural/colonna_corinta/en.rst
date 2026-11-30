@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Arch. Folio 0213
 :folio: 0213
+:folios: 0213
 
 .. _plates-architectural-colonna_corinta:
 .. _plates-architectural-colonna_corinta-en:
@@ -8,10 +9,9 @@
 Folio 0213: Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata
 ==========================================================================
 
-.. folio:: 0213
-
 .. figure:: 0213.g1.png
    :align: center
+   :class: archival-plate
 
    Colonna Corinta, Jonica e :term:`Pulvinata <pulvinata>` con :term:`Stilobata <stilobata>` e :term:`Steriobata <steriobata>`
 

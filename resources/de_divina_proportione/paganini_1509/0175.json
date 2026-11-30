@@ -13,7 +13,10 @@
       "white_point": 226,
       "caption": "Roman Geometric Alphabet — Lettera S",
       "type": "plate",
-      "letter": "S"
+      "letter": "S",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 175,

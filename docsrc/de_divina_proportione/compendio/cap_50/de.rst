@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. L
-:folio: 0044–0045 (f. 14v–f. 15r)
+:folio: 0044
+:folios: 0044, 0045
 
 .. _compendio-cap_50-de:
 
@@ -10,9 +11,6 @@ CAPITEL L
 =========
 
 .. rubric:: Vom ebenen vollen oder hohlen, und abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Oktaeder.
-
-.. folio:: 0044–0045 (f. 14v–f. 15r)
-   :initial: 0044.c2.png
 
 XV. XVI. Das ebene volle oder hohle :term:`Oktaeder <octahedron>` enthält in sich zwölf Linien und 24 ebene Winkel, und von körperlichen hat er sechs und ist von acht gleichseitigen, und auch gleichwinkligen dreieckigen Ebenen umgrenzt, wie es sich in seiner vorgelegten materiellen Form uns darstellt.
 

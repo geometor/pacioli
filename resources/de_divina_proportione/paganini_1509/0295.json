@@ -17,7 +17,10 @@
       "plate_roman": "LII",
       "title_la": "Pyramis Laterata Penthagona Vacua",
       "title_gr": "Πυραμὶς πλευρώδης πεντάγωνος κενή",
-      "title_en": "Hollow Pentagonal Pyramid"
+      "title_en": "Hollow Pentagonal Pyramid",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 295,

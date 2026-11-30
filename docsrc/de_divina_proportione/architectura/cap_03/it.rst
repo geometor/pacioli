@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. III
-:folio: 0068–0069 (f. 26v–f. 27r)
+:folio: 0068
+:folios: 0068, 0069
 
 .. _architectura-cap_03-it:
 
@@ -10,9 +11,6 @@ CAPITOLO III
 ============
 
 .. rubric:: Dela proportione de tutto el corpo humano che sia ben disposto ala sua testa e altri membri secondo sua longhezza e larghezza.
-
-.. folio:: 0068–0069 (f. 26v–f. 27r)
-   :initial: 0068.c1.png
 
 Discorso a sufficientia la proportione dela testa ale sue parti essentiali dela sua larghezza e profilo ora diremo depsa testa sua habitudine respecto a tutto suo corpo e altri membri exteriori acio più facilmente si possa proportionare li vostri lauori maxime dele colonne a sustentamento de lor pesi e venusta delor siti nelli hedifitii poste comme desotto de loro se dira abastanza delo intento auoi. E pero diciamo conli antichi maxime nostro :person:`Victruuio <vitruvius>` la larghezza tutta del homo cioè dale piante de piedi base depsa corporal massa.
 
@@ -43,8 +41,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0069.g1.svg
    :alt: Calibrated vector diagram for 0069.g1.png
-
-.. figure:: 0069.g1.png
-   :align: center
-
-   Folio 0069 Diagram 1

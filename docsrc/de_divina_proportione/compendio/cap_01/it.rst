@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. I
-:folio: 0017–0018 (f. 1r–f. 1v)
+:folio: 0017
+:folios: 0017, 0018
 
 .. _compendio-cap_01-it:
 
@@ -10,9 +11,6 @@ CAPITOLO I
 ==========
 
 .. rubric:: Excellentissimo principi Ludouico mariae Sforza Angla Mediolanensium duci: pacis et belli ornamento fratris Lucae pacioli ex Burgo sancti Sepulchri ordinis Minorum: Sacrae theologiae professoris. De diuina proportione epistola.
-
-.. folio:: 0017–0018 (f. 1r–f. 1v)
-   :initial: 0017.c1.png
 
 Correndo glianni de nostra salute excelso Duca 1498 a di 9 de Febrario. Essendo nellinspugnabil arce delinclita vostra cita de milano dignissimo luogo de sua solita residentia ala presentia di quella constituto in lo laudabile e scientifico duella da molti de ogni grado celeberrimi sapientissimi accompagnata si religiosi commo seculari: deli quali assidue la sua magnifica corte habunda. Del cui numero oltra le reuerendissime signorie de Vescoui Protonotarii e abbati fuoron del nostro sacro seraphica ordine el reuerendo padre e sublime theologo :person:`Maestro Gometio <gometius>` dignissimo della sacra scriptura precone frate :person:`Domenico per cognomento ponzone <domenico-ponzone>`: el reuerendissimo Padre Maestro :person:`Francesco busti <francesco-busti>`. Al presente nel degno conuento nostro de Milano regente deputato.
 

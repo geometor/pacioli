@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. VI
-:folio: 0071–0072 (f. 28r–f. 28v)
+:folio: 0071
+:folios: 0071, 0072
 
 .. _architectura-cap_06-de:
 
@@ -10,9 +11,6 @@ CAPITEL VI
 ==========
 
 .. rubric:: Es folgt, wie die Anordnung des Stilobaten oder Pilaster, oder Basament der Säule getroffen werde.
-
-.. folio:: 0071–0072 (f. 28r–f. 28v)
-   :initial: 0071.c2.png
 
 Der Stilobat ist die Stütze der Säule, den wir Pilaster oder Basament der Säule nennen, wie ihr in der vierseitigen Figur C(ie/ seht/) welcher ebenfalls seine Basis abcd und sein Gapitell oder Gesims efnm, mit ihren Abstufungen, Plinthe, Polster, Scotien, Quadern nach Willkür gemacht und geschmückt erhält. Aber er selbst ist in der Breite genau begrenzt, um so viel wie die Länge der Plinthe der Basis der auf ihnen stehenden Säule beträgt, wie ihr die Plinthe der abgestumpften Säule hg gleich gross seht und daher mit der Breite des Stilobaten ef und cd im Loth, da er sonst das darauf stehende Gewicht nicht unterstützen würde, wenn er schief stünde.
 

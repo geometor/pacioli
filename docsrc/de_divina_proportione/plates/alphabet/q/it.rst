@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Letter Q
 :folio: 0171
+:folios: 0171
 
 .. _plates-alphabet-q-it:
 
@@ -9,10 +10,9 @@ Lettera Q (Folio 0171)
 
 .. rubric:: Proporzioni costruttive della lettera q
 
-.. folio:: 0171
-
 .. figure:: 0171.g1.png
    :align: center
+   :class: archival-plate
 
    Lettera Q (Folio 0171)
 

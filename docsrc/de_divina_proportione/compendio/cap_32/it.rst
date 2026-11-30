@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXXII
-:folio: 0040 (f. 12v)
+:folio: 0040
+:folios: 0040
 
 .. _compendio-cap_32-it:
 
@@ -10,9 +11,6 @@ CAPITOLO XXXII
 ==============
 
 .. rubric:: Dela proportione de dicti regulari fraloro elor dependenti.
-
-.. folio:: 0040 (f. 12v)
-   :initial: 0040.c1.png
 
 Hauendo inteso lasuffìcientia deli dicti 5 :term:`corpi regulari <corpi-regulari>` e mostrata la impossibilata a esserne più de 5 col modo in loro dependente aprocedere in infinito seque douer dar modo alor proportioni fraluno elaltro elaltro eluno e quanto acapacita e continentia equanto a loro superficie. E poi dele inclusioni de luno in laltro e per conuerso e prima de la loro aria corporale.
 

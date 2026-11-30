@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. III
-:folio: 0068–0069 (f. 26v–f. 27r)
+:folio: 0068
+:folios: 0068, 0069
 
 .. _architectura-cap_03-de:
 
@@ -10,9 +11,6 @@ CAPITEL III
 ===========
 
 .. rubric:: Vom Verhältniss des ganzen menschlichen Körpers, der zu seinem Kopfe und andern Gliedern seiner Länge und Breite nach wohl geordnet sei.
-
-.. folio:: 0068–0069 (f. 26v–f. 27r)
-   :initial: 0068.c1.png
 
 Nachdem wir zur Genüge das Verhältniss des Kopfes zu seinen wesentlichen Theilen seiner Breite und Profil nach besprochen, so werden wir jetzt vom Verhältniss eben des Kopfes mit Bezug auf seinen ganzen Körper und die andern äussern Glieder sprechen, damit eure Arbeiten sich leichter proportioniren können, besonders bei. den Säulen, die an den Gebäuden zur Unterstützung ihres Gewichts und Schönheit ihrer Anlage angebracht, wie weiter unten von ihnen noch genug die Rede sein wird, mit Bezug auf eure Absicht.
 
@@ -49,8 +47,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0069.g1.svg
    :alt: Calibrated vector diagram for 0069.g1.png
-
-.. figure:: 0069.g1.png
-   :align: center
-
-   Folio 0069 Diagram 1

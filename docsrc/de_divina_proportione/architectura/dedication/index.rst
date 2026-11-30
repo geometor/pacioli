@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Prohemio
-:folio: 0061–0065 (f. 23r–f. 25r)
+:folio: 0061
+:folios: 0061, 0062, 0063, 0064, 0065
 
 .. _architectura-dedication:
 .. _architectura-dedication-en:
@@ -10,9 +11,6 @@ Prohemio: Dedicatory Epistle to the Stonemasons of Borgo Sansepolcro
 ====================================================================
 
 .. rubric:: Epistle Dedicatory to His Dearest Disciples and Pupils—Cesare dal Sasso, Cera del Cera, Rainer Francesco di Pippo, Bernardino and Marsilio da Monte, Girolamo del Fecciarino, and Companions of Borgo Sansepolcro, Worthy Stonemasons and Zealous Followers of the Sculptural and Architectural Art—by Fra Luca Pacioli, Their Fellow Countryman of the Order of Friars Minor and Professor of Sacred Theology.
-
-.. folio:: 0061–0065 (f. 23r–f. 25r)
-   :initial: 0061.c2.png
 
 Having been entreated by you many times that, beyond the practical rules of Arithmetic and Geometry which I have already given you, I should also bestow upon you some rule and norm whereby you might attain your desired goal in **Architecture**, I cannot refuse—even though I am presently overburdened for the common utility of present and future generations in seeing our mathematical works through the printing press (*in procincto de loro impressione*)—to satisfy your humane request, if not in full, at least in that part which I know to be most necessary for your craft.
 

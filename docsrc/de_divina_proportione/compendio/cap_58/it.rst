@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LVIII
-:folio: 0051–0052 (f. 18r–f. 18v)
+:folio: 0051
+:folios: 0051, 0052
 
 .. _compendio-cap_58-it:
 
@@ -10,9 +11,6 @@ CAPITOLO LVIII
 ==============
 
 .. rubric:: De li corpi oblunghi cioè più longhi ouer alti che larghi.
-
-.. folio:: 0051–0052 (f. 18r–f. 18v)
-   :initial: 0051.c1.png
 
 Sequita excelso Duca apiena notitia di questo nostro tractato douerse alcuna cosa dire alor notitia deli corpi oblonghi cioè de quelli che sonno più longhi ouero alti che larghi. Si commo sonno colonne e lor pyramidi. Dele quali più sorte delune elaltre se trouano. E pero prima diremo dele colonne e suoi origine, poscia dele loro pyramidi. Le colonne sonno de doi facte cioè rotonde e laterate. si commo le figure piane altre sonno curuilinee. e sonno quelle che da linee curue ouer torte sonno contenute. E altre sonno dette rectilinee. e sonno quelle che da linee recte sonno contente.
 
@@ -33,8 +31,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0052.g1.svg
    :alt: Calibrated vector diagram for 0052.g1.png
-
-.. figure:: 0052.g1.png
-   :align: center
-
-   Folio 0052 Diagram 1

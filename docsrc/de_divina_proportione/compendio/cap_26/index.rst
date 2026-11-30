@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXVI
-:folio: 0032 (f. 8v)
+:folio: 0032
+:folios: 0032
 
 .. _compendio-cap_26:
 .. _compendio-cap_26-en:
@@ -10,8 +11,6 @@ Chapter XXVI: How the First Regular Body, Called the Tetracedron or Pyramid, Is 
 ====================================================================================================
 
 .. rubric:: How the First Regular Body, Called the Tetracedron or Pyramid of Four Triangular Bases, Is Formed and Placed in the Sphere.
-
-.. folio:: 0032 (f. 8v)
 
 Now that we have shown why there cannot be more than five regular bodies, we shall explain in order how each of them is formed from the given diameter of the sphere in which it is to be inscribed, beginning with the first, called the :term:`**tetracedron** <tetrahedron>` (:just:`XIII.13`).
 
@@ -46,8 +45,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0032.g2.svg
    :alt: Calibrated vector diagram for 0032.g2.png
-
-.. figure:: 0032.g2.png
-   :align: center
-
-   Folio 0032 Diagram 2

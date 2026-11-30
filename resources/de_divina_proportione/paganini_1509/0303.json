@@ -17,7 +17,10 @@
       "plate_roman": "LVI",
       "title_la": "Pyramis Laterata Triangula Inaequilatera Vacua",
       "title_gr": "Πυραμὶς πλευρώδης τρίγωνος ἀνισόπλευρος κενή",
-      "title_en": "Hollow Scalene Triangular Pyramid"
+      "title_en": "Hollow Scalene Triangular Pyramid",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 303,

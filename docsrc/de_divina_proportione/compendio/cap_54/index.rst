@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LIV
-:folio: 0047–0048 (f. 16r–f. 16v)
+:folio: 0047
+:folios: 0047, 0048
 
 .. _compendio-cap_54:
 .. _compendio-cap_54-en:
@@ -10,9 +11,6 @@ Chapter LIV: On the Body of Seventy-Two Bases (Septuaginta Duarum Basium) and It
 ===============================================================================================
 
 .. rubric:: On the Body of Seventy-Two Bases (*Septuaginta Duarum Basium*), Its Origin, and Its Architectural Use in Cupolas and Vaults (Plates XXXIX–XL).
-
-.. folio:: 0047–0048 (f. 16r–f. 16v)
-   :initial: 0047.c1.png
 
 Continuing further along this path toward the sphere, we arrive at the celebrated **Body of Seventy-Two Bases** (:term:`*Septuaginta Duarum Basium* <septuaginta-duarum-basium>`), depicted in solid and hollow perspective in :ref:`Plates XXXIX and XL <plates-polyhedra-en>`, which is of supreme utility in **architecture** for the coffered vaults of round temples, tribunes, and cupolas.
 

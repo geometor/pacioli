@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXI
-:folio: 0029–0030 (f. 7r–f. 7v)
+:folio: 0029
+:folios: 0029, 0030
 
 .. _compendio-cap_21-de:
 
@@ -10,9 +11,6 @@ CAPITEL XXI
 ===========
 
 .. rubric:: Von ihrer zwölften fast unbegreiflichen Wirkung.
-
-.. folio:: 0029–0030 (f. 7r–f. 7v)
-   :initial: 0029.c3.png
 
 Wenn eine Grösse nach unserer genannten Proportion getheilt wird, so verhält sich die Wurzel aus der Summe aus dem Quadrat der ganzen Grosse und dem Quadrat ihres grössern Abschnitts zur Wurzel der Summe aus dem Quadrat genannter Grösse und dem Quadrate ihres kleinern Abschnitts, wie die Seite des Kubus zur Seite des Dreiecks des zwanzigflächigen Körpers. Es sei beispielsweise 10 die nach der Proportion, welche einen mittleren und zwei äussere Abschnitte hat, getheilte Grösse, so dass der eine Theil, nämlich der grössere, wie mehrfach gesagt worden, \|Xi25 — 5 und der kleinere i5 — y 12b ist.
 
@@ -29,8 +27,3 @@ Marginal Woodcut Diagrams (Paganini 1509)
 
 .. picture:: 0029.g2.svg
    :alt: Calibrated vector diagram for 0029.g2.png
-
-.. figure:: 0029.g2.png
-   :align: center
-
-   Folio 0029 Diagram 2

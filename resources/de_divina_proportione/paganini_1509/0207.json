@@ -17,7 +17,10 @@
       "plate_roman": "XI",
       "title_la": "Exahedron Elevatum Solidum",
       "title_gr": "Ἑξάεδρον ἐπηρμένον στερεόν",
-      "title_en": "Solid Elevated Hexahedron"
+      "title_en": "Solid Elevated Hexahedron",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 207,

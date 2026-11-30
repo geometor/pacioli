@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XVI
-:folio: 0079 (f. 32r)
+:folio: 0079
+:folios: 0079
 
 .. _architectura-cap_16:
 .. _architectura-cap_16-en:
@@ -10,9 +11,6 @@ Chapter XVI: Composition and Mouldings of the Cornice (Cornicione)
 ==================================================================
 
 .. rubric:: On the Composition and Mouldings of the Cornice (*Cornicione*).
-
-.. folio:: 0079 (f. 32r)
-   :initial: 0079.c2.png
 
 Above the frieze (:term:`*zophoro* <zophoro>`, :math:`V`) is assembled the crowning upper block called the **cornice** (*cornice* by the Ancients, :term:`*cornicione* <cornicione>` by the Moderns, depicted with its letters :math:`k, l, m, o` in :ref:`Plate 0215 <plates-architectural-en>`).
 

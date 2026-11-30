@@ -1,8 +1,9 @@
 :type: it
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. VIII
-:folio: 0025 (f. 5r)
+:folio: 0025
+:folios: 0025
 
 .. _compendio-cap_08-it:
 
@@ -10,9 +11,6 @@ CAPITOLO VIII
 =============
 
 .. rubric:: Commo se intendi la quantità diuisa secondo la propor- tione hauente el mezzo e doi extrerai.
-
-.. folio:: 0025 (f. 5r)
-   :initial: 0025.c1.png
 
 Dobiamo sapere che queste cose ben notate a diuidere vna quantità secondo la proportione hauente el mezzo edoi extremi. voi dir di quella far doi tal parti inequali chel producto dela menore intutta dieta quantità indiuisa sia quanto el quadrato dela magior parte, comme per la 3. diffinitione del 6. dechiara el nostro philosopho. E pero quando mai nel caso non se nominasse diuidere dieta quantità.
 

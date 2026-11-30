@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XXIX
-:folio: 0034–0036 (f. 9v–f. 10v)
+:folio: 0034
+:folios: 0034, 0035, 0036
 
 .. _compendio-cap_29:
 .. _compendio-cap_29-en:
@@ -10,9 +11,6 @@ Chapter XXIX: How the Fourth Regular Body, Called the Ycocedron, Is Formed in th
 ========================================================================================
 
 .. rubric:: How the Fourth Regular Body, Called the Ycocedron of Twenty Triangular Bases, Is Formed in the Sphere.
-
-.. folio:: 0034–0036 (f. 9v–f. 10v)
-   :initial: 0034.c1.png
 
 Having constructed the first three regular bodies—whose edges are either commensurable in square with the sphere's diameter—we now come to the fourth regular body, called the :term:`**ycocedron** <icosahedron>`, bounded by twenty equilateral triangles meeting five by five at twelve :term:`solid angles <angulo-solido>` along thirty equal edges. As promised, its construction requires our :term:`**Divine Proportion** <divina-proportione>` (:just:`XIII.16`).
 
@@ -60,31 +58,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0034.g2.svg
    :alt: Calibrated vector diagram for 0034.g2.png
 
-.. figure:: 0034.g2.png
-   :align: center
-
-   Folio 0034 Diagram 2
-
 .. picture:: 0035.g1.svg
    :alt: Calibrated vector diagram for 0035.g1.png
-
-.. figure:: 0035.g1.png
-   :align: center
-
-   Folio 0035 Diagram 1
 
 .. picture:: 0035.g2.svg
    :alt: Calibrated vector diagram for 0035.g2.png
 
-.. figure:: 0035.g2.png
-   :align: center
-
-   Folio 0035 Diagram 2
-
 .. picture:: 0036.g1.svg
    :alt: Calibrated vector diagram for 0036.g1.png
-
-.. figure:: 0036.g1.png
-   :align: center
-
-   Folio 0036 Diagram 1

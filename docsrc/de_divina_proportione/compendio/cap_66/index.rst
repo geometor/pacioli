@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. LXVI
-:folio: 0056 (f. 20v)
+:folio: 0056
+:folios: 0056
 
 .. _compendio-cap_66:
 .. _compendio-cap_66-en:
@@ -10,9 +11,6 @@ Chapter LXVI: On the Way and Rule to Know How to Measure Every Complete Pyramid
 ===============================================================================
 
 .. rubric:: On the Way and Rule to Know How to Measure Every Complete Pyramid, Round or Lateral.
-
-.. folio:: 0056 (f. 20v)
-   :initial: 0056.c1.png
 
 The true and exact measure of every complete pyramid (*pyramide integra*), whether **round** (cone) or **lateral** (polygonal pyramid), is obtained from the volume of its corresponding column in the following universal manner (:just:`XII.7` Corollary, :just:`XII.10`):
 
@@ -50,31 +48,11 @@ Marginal Woodcut Diagrams (Paganini 1509)
 .. picture:: 0056.g4.svg
    :alt: Calibrated vector diagram for 0056.g4.png
 
-.. figure:: 0056.g4.png
-   :align: center
-
-   Folio 0056 Diagram 4
-
 .. picture:: 0056.g5.svg
    :alt: Calibrated vector diagram for 0056.g5.png
-
-.. figure:: 0056.g5.png
-   :align: center
-
-   Folio 0056 Diagram 5
 
 .. picture:: 0056.g6.svg
    :alt: Calibrated vector diagram for 0056.g6.png
 
-.. figure:: 0056.g6.png
-   :align: center
-
-   Folio 0056 Diagram 6
-
 .. picture:: 0056.g7.svg
    :alt: Calibrated vector diagram for 0056.g7.png
-
-.. figure:: 0056.g7.png
-   :align: center
-
-   Folio 0056 Diagram 7

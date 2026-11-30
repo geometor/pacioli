@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Arch. Folio 0213
 :folio: 0213
+:folios: 0213
 
 .. _plates-architectural-colonna_corinta-de:
 
 Folio 0213: Korinthische, ionische und pulvinierte Säule mit Stylobat und Stereobat
 ===================================================================================
 
-.. folio:: 0213
-
 .. figure:: 0213.g1.png
    :align: center
+   :class: archival-plate
 
    Colonna Corinta, Jonica e :term:`Pulvinata <pulvinata>` con :term:`Stilobata <stilobata>` e :term:`Steriobata <steriobata>`
 

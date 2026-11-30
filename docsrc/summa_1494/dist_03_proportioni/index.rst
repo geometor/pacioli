@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Summa I, Dist. VI
-:folio: Part I, fols. 68r–98r
+:folio: Part I fol. 68v
+:folios: Part I fol. 68v, Part I fols. 70r–73r 83r, Part I fols. 73v–74r, Part I Dist. VI & Part II Dist. VIII
 
 .. _summa-unit-03:
 .. _summa-unit-03-en:
@@ -10,13 +11,9 @@ TRACTATUS DE PROPORTIONIBUS ET PROPORTIONALITATIBUS
 
 .. rubric:: Part I, Distinctio VI: Universal Praise of Proportion, the Five Boethian Genera, Classical Means, Six Euclidean Modes & the Golden Ratio (fols. 68r–98r)
 
-.. folio:: Part I, fol. 68v
-
 .. rubric:: Distinctio Sexta, Tractatus Primus — Universal Praise of Proportion
 
 This :term:`proportion <proportione>`, Magnanimous Duke, is that one thing among us which is indispensable to every art: without it one can rightly understand neither philosophy, nor medicine, nor astrology, nor music, nor architecture, nor perspective—as is demonstrated in full by **the monarch of painting in our own times**, our fellow citizen of Borgo Sansepolcro :person:`Maestro Piero della Francesca <piero-della-francesca>`, in his worthy book :cite:`*De prospectiva pingendi* <piero-della-francesca:de-prospectiva-pingendi>`, as well as by the Florentine :person:`Messer Leon Battista Alberti <alberti>` (:cite:`*De Re Aedificatoria* <alberti:de-re-aedificatoria>`) and by :person:`Vitruvius <vitruvius>` in the Third Book :cite:`*De Architectura* <vitruvius:de-architectura>` upon the symmetry of the human body.
-
-.. folio:: Part I, fols. 70r–73r, 83r
 
 .. rubric:: The Five Genera of Rational Ratio & Compounded Ratios
 
@@ -29,8 +26,6 @@ Every quantity compared with another of the same kind is either **equal** (*equa
 5. **Multiplex superpartiens** (:math:`k n + r : n`, :math:`k \ge 2, 1 < r < n`): such as *dupla supertripartiens quartas* (:math:`11:4`).
 
 By compounding ratios (*proportioni composte*, `fol. 83r`), joining *sesquialtera* (:math:`3:2`) with *sesquitertia* (:math:`4:3`) yields *dupla* (:math:`\frac{3}{2} \cdot \frac{4}{3} = \frac{2}{1}`), whereas subtracting *sesquitertia* from *sesquialtera* leaves the tone *sesquioctava* (:math:`\frac{3/2}{4/3} = \frac{9}{8}`).
-
-.. folio:: Part I, fols. 73v–74r
 
 .. rubric:: The Three Principal Means (:just:`VI.13`) & Six Euclidean Modes (`fol. 74r`)
 
@@ -54,8 +49,6 @@ The celebrated :term:`proportionalities <proportionalita>` among the ancient phi
    showing that :math:`A > G > H` (:math:`\frac{13}{2} > 6 > \frac{72}{13}`) and :math:`G^2 = A \cdot H = 36`.
 
 Six are the :term:`modes of arguing <modi-arguendi>` (*De sex speciebus sive modis arguendi proportionalitatum*, `fol. 74r`) set down by :person:`Euclid <euclid>` in Book V and expounded by :person:`Campanus <campanus>` upon four proportional quantities :math:`a : b = c : d`: (1) **conversa** (:math:`b:a = d:c`, :just:`V.7.por`), (2) **permutata** (*alternando*, :math:`a:c = b:d`, :just:`V.16`), (3) **congionta** (*componendo*, :math:`(a+b):b = (c+d):d`, :just:`V.18`), (4) **disgiunta** (*dividendo*, :math:`(a-b):b = (c-d):d`, :just:`V.17`), (5) **eversa** (*convertendo*, :math:`a:(a-b) = c:(c-d)`, :just:`V.19.por`), and (6) **equa** (*ex aequali*, :math:`a:e = c:f` when :math:`b:e = d:f`, :just:`V.22`).
-
-.. folio:: Part I, Dist. VI & Part II, Dist. VIII
 
 .. rubric:: Division of :math:`10` in Extreme and Mean Ratio (:just:`II.11`, :just:`VI.30`, :just:`XIII.1`)
 

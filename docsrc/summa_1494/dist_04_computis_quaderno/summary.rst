@@ -1,7 +1,8 @@
 :type: summary
 :layout: book
 :canonical_id: Summa I, Dist. IX, Tract. X–XI
-:folio: Part I, fols. 197r–210v
+:folio: Part I fols. 197r–197v
+:folios: Part I fols. 197r–197v, Part I fols. 198v–210v
 
 .. _summa-unit-04-summary:
 

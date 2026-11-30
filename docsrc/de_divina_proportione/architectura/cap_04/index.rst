@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. IV
-:folio: 0069–0070 (f. 27r–f. 27v)
+:folio: 0069
+:folios: 0069, 0070
 
 .. _architectura-cap_04:
 .. _architectura-cap_04-en:
@@ -10,9 +11,6 @@ Chapter IV: Round Columns, Bases, Capitals, Pedestals, and the Corinthian Capita
 =================================================================================
 
 .. rubric:: On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates, and How the Corinthian Capital and Its Four Tetrants Are Constructed.
-
-.. folio:: 0069–0070 (f. 27r–f. 27v)
-   :initial: 0069.c1.png
 
 Wishing to give you concisely all that is needed for **round columns** (:term:`*colonne rotonde* <colonna-rotonda>`, depicted in full on :ref:`Plate 0213 <plates-architectural-en>`), I divide this treatment into two parts: first the **column with its base and capital**, and second its **pedestal or stylobate** (*stilobata ouer pilastrello*).
 

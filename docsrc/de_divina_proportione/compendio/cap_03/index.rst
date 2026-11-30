@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. III
-:folio: 0021–0022 (f. 3r–f. 3v)
+:folio: 0021
+:folios: 0021, 0022
 
 .. _compendio-cap_03:
 .. _compendio-cap_03-en:
@@ -10,9 +11,6 @@ Chapter III: What Is Meant by the Name 'Mathematical' (The Quadrivium)
 ======================================================================
 
 .. rubric:: The Preface Being Ended, There Follows an Explanation of What Is Meant by This Name 'Mathematical'
-
-.. folio:: 0021–0022 (f. 3r–f. 3v)
-   :initial: 0021.c1.png
 
 This word *Mathematical*, Most Exalted Duke, is Greek, derived from :math:`\mu\alpha\theta\eta\mu\alpha\tau\iota\kappa\acute{o}\varsigma` (*mathematikos* / :math:`\mu\alpha\theta\eta\tau\acute{o}\varsigma`), which in our tongue signifies *disciplinable* ("capable of being taught and learned"). And for our purpose, by the mathematical sciences and disciplines are understood **Arithmetic**, **Geometry**, **Astrology** [Astronomy], **Music**, **Perspective**, **Architecture**, and **Cosmography**, together with every other science dependent upon these.
 

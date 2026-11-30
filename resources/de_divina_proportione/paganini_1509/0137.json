@@ -12,7 +12,10 @@
       ],
       "white_point": 226,
       "caption": "Divina Proportio — Caput Humanum (Proportional Profile of the Human Head)",
-      "type": "plate"
+      "type": "plate",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 137,

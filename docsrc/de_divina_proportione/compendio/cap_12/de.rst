@@ -1,8 +1,9 @@
 :type: de
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XII
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_12-de:
 
@@ -10,9 +11,6 @@ CAPITEL XII
 ===========
 
 .. rubric:: Ueber ihre dritte besondere Wirkung.
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c1.png
 
 Wenn eine Grösse nach unserer Proportion getheilt ist, und wenn man dem kleinern Abschnitte die Hälfte des grösseren hinzufügt, so wird alsdann stets das Quadrat der Summe das fünffache des Quadrats der Hälfte des genannten grösseren Abschnittes sein. Es sei Beispielsweise lo die nach unserer :term:`göttlichen Proportion <divina-proportione>` getheilte Grösse, so dass der eine Abschnitt, nämlich der grössere ]/i25 — 3 und der kleinere i5 — ]/i25 sein wird.
 

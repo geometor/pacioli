@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XV
-:folio: 0079 (f. 32r)
+:folio: 0079
+:folios: 0079
 
 .. _architectura-cap_15:
 .. _architectura-cap_15-en:
@@ -10,9 +11,6 @@ Chapter XV: The Zophorus (Frieze) Above the Epistyle
 ====================================================
 
 .. rubric:: On the Zophorus (Frieze) Above the Epistyle.
-
-.. folio:: 0079 (f. 32r)
-   :initial: 0079.c1.png
 
 Directly upon the top taenia (:math:`h`) of the epistyle rests the **zophorus** (:term:`*zophoro* <zophoro>`, marked :math:`V` in :ref:`Plate 0215 <plates-architectural-en>`), which our modern craftsmen call the **frieze** (:term:`*fregio* <zophoro>`).
 

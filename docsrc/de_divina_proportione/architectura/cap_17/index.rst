@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Arch. Cap. XVII
-:folio: 0079 (f. 32r)
+:folio: 0079
+:folios: 0079
 
 .. _architectura-cap_17:
 .. _architectura-cap_17-en:
@@ -10,9 +11,6 @@ Chapter XVII: The Temple Portal Called Porta Speciosa (Plate 0185)
 ==================================================================
 
 .. rubric:: On the Site of the Triglyphs and the Union of All the Preceding Parts in the Temple Portal Called *Porta Speciosa* (Plate 0185).
-
-.. folio:: 0079 (f. 32r)
-   :initial: 0079.c3.png
 
 Above the epistyle and cornice (or in the Doric order along the frieze zone and attic parapet) are set the :term:`**triglyphs** <tygraphi>` (*tigrafi*)—small rectangular piers carved with **three vertical ribs (*tre coste*) and two channels (*doi canellati*)** like little grooved pilasters, spaced two or two and a half widths apart directly over the axes of the columns below. Between them stand solid stone slabs (*lastroni / metope*) like parapets, upon which are carved in relief **ox-skulls (*bucrania / teste de capi de buoi*), horse-heads, garlands (*ghirlande*), sacrificial paterae/basins (*bacili*), and rosettes (*rosoni*)**.
 

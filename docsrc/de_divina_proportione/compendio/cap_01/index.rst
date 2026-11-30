@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. I
-:folio: 0017–0018 (f. 1r–f. 1v)
+:folio: 0017
+:folios: 0017, 0018
 
 .. _compendio-cap_01:
 .. _compendio-cap_01-en:
@@ -10,9 +11,6 @@ Chapter I: Dedicatory Epistle on the Divine Proportion to Ludovico Maria Sforza
 ===============================================================================
 
 .. rubric:: Epistle on the Divine Proportion to the Most Excellent Prince Ludovico Maria Sforza Anglo, Duke of Milan, Ornament of Peace and War, by Brother Luca Pacioli of Borgo Sansepolcro of the Order of Minorites, Professor of Sacred Theology
-
-.. folio:: 0017–0018 (f. 1r–f. 1v)
-   :initial: 0017.c1.png
 
 In the course of the years of our salvation 1498, on the ninth day of February, Most Exalted Duke, when I was present before Your Excellency within the impregnable citadel of Your illustrious city of Milan—the most worthy seat of Your customary residence—at that laudable and scientific duel attended by so many most celebrated and wise men of every rank, both religious and secular, in whom Your magnificent court continually abounds:
 

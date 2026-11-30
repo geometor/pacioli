@@ -1,7 +1,8 @@
-:tracks: English: index | Italian: it | German: de | Notes: notes
+:tracks: English: index | Italian: it | German: de | Summary: summary | Notes: notes
 :layout: book
 :canonical_id: Cap. XV
-:folio: 0027 (f. 6r)
+:folio: 0027
+:folios: 0027
 
 .. _compendio-cap_15:
 .. _compendio-cap_15-en:
@@ -10,9 +11,6 @@ Chapter XV: On Its Sixth Inexpressible Effect
 =============================================
 
 .. rubric:: On Its Sixth Inexpressible Effect
-
-.. folio:: 0027 (f. 6r)
-   :initial: 0027.c4.png
 
 .. enunciation::
 

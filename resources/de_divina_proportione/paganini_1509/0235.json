@@ -17,7 +17,10 @@
       "plate_roman": "XXIII",
       "title_la": "Icosahedron Abscisum Solidum",
       "title_gr": "Εἰκοσάεδρον ἀποτετμημένον στερεόν",
-      "title_en": "Solid Truncated Icosahedron"
+      "title_en": "Solid Truncated Icosahedron",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
     }
   ],
   "page_num": 235,
