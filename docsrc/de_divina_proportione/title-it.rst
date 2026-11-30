@@ -39,6 +39,6 @@ Indice dell'Opera
 Apparato Critico
 ----------------
 
-* :doc:`Bibliografia </bibliography>`
+* :doc:`Bibliografia </bibliography/index>`
 * :doc:`Indice dei Nomi </people/index>`
 * :doc:`Glossario <glossary>`

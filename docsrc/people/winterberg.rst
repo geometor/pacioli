@@ -21,4 +21,4 @@ Winterberg provided an extensive scholarly introduction (*Einleitung*), detailed
 Book Codex Registers
 --------------------
 
-Detailed prosopographical entries, historical citations, and locus occurrences across both treatises are unified in the :doc:`Index of Persons <index>` and :doc:`Bibliography </bibliography>` apparatus pages.
+Detailed prosopographical entries, historical citations, and locus occurrences across both treatises are unified in the :doc:`Index of Persons <index>` and :doc:`Bibliography </bibliography/index>` apparatus pages.
