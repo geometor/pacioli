@@ -12,6 +12,9 @@
 :year: 1494
 :tracks: English: index | Italian: title-it
 :excerpt: Pacioli's monumental 1494 Venetian compendium of speculative arithmetic, Hindu–Arabic algorism, Cossic algebra, Euclidean proportion theory, double-entry bookkeeping, and practical geometry.
+:kicker: Venetian First Edition · 1494 · 5 Distinctions
+:description: The first printed encyclopedia of Renaissance mathematics, uniting speculative arithmetic, Cossic algebra, Euclidean proportion theory, practical geometry.
+:card_image: summa_1494/dist_01_dedication_arithmetica/fig_01_figurate_perfect.svg
 
 .. _summa-1494-index:
 

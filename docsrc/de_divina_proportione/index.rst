@@ -12,6 +12,9 @@
 :year: 1509
 :tracks: English: index | Italian: title-it
 :excerpt: Pacioli's 1509 Venetian treatise on the Divine Proportion, the thirteen marvelous effects of Euclid's Book XIII, Vitruvian architecture, the Roman alphabet, and the sixty Platonic and Archimedean solids drawn by Leonardo da Vinci.
+:kicker: Venetian First Edition · 1509 · 71 Chapters · 60 Leonardo Woodcut Plates
+:description: Explores the golden ratio and its "thirteen marvelous effects" from Euclid's Book XIII, Vitruvian architectural proportion, the geometric Roman alphabet.
+:card_image: de_divina_proportione/compendio/cap_55/0049.g1.svg
 
 .. _de-divina-proportione-index:
 .. _pacioli-index:
