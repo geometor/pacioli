@@ -3,6 +3,7 @@
 :canonical_id: Arch. Cap. III
 :folio: 0068
 :folios: 0068, 0069
+:excerpt: Skeletal proportions of the well-formed human body quoted verbatim from Vitruvius Book III, connected to Euclid's perfect number 6, Plato's 10, and the Roman architectural module 16.
 
 .. _architectura-cap_03:
 .. _architectura-cap_03-en:

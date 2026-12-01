@@ -41,10 +41,10 @@ Diese Folgerung ergibt sich, indem man sich die Linie :math:`ab` in :math:`c` ha
 
 .. _winterberg-note-3-de:
 
-Anmerkung 3 (Cap. XII, S. 203): Mathematischer Nachweis des dritten Effects (Euklid XIII.3)
--------------------------------------------------------------------------------------------
+Anmerkung 3 (Cap. XII, S. 203): Mathematischer Nachweis des dritten Effects
+---------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 12 <compendio-cap_12-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 12 <compendio-cap_12-en>` · **Euklid**: :ref:`Euklid XIII.3 <euclid:xiii.3>`
 
 Mathematisch ausgedrückt heisst dies mit Bezug auf die in :math:`b` stetig getheilte Linie :math:`ac`:
 
@@ -60,10 +60,10 @@ Mathematisch ausgedrückt heisst dies mit Bezug auf die in :math:`b` stetig geth
 
 .. _winterberg-note-4-de:
 
-Anmerkung 4 (Cap. XIII, S. 203): Mathematischer Nachweis des vierten Effects (Euklid XIII.5)
---------------------------------------------------------------------------------------------
+Anmerkung 4 (Cap. XIII, S. 203): Mathematischer Nachweis des vierten Effects
+----------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 13 <compendio-cap_13-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 13 <compendio-cap_13-en>` · **Euklid**: :ref:`Euklid XIII.5 <euclid:xiii.5>`
 
 In mathematischer Form (wenn :math:`bc` in :math:`d` stetig getheilt und :math:`ac = cd` angesetzt wird):
 
@@ -77,10 +77,10 @@ In mathematischer Form (wenn :math:`bc` in :math:`d` stetig getheilt und :math:`
 
 .. _winterberg-note-5-de:
 
-Anmerkung 5 (Cap. XIV, S. 204): Mathematischer Nachweis des fünften Effects (Euklid XIII.4)
--------------------------------------------------------------------------------------------
+Anmerkung 5 (Cap. XIV, S. 204): Mathematischer Nachweis des fünften Effects
+---------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 14 <compendio-cap_14-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 14 <compendio-cap_14-en>` · **Euklid**: :ref:`Euklid XIII.4 <euclid:xiii.4>`
 
 In allgemeiner Form unter der früheren Voraussetzung (:math:`cd^2 = bc \cdot bd`):
 
@@ -96,19 +96,19 @@ In allgemeiner Form unter der früheren Voraussetzung (:math:`cd^2 = bc \cdot bd
 
 .. _winterberg-note-6-de:
 
-Anmerkung 6 (Cap. XVI, S. 205): Siebenter Effect — Sechsecksseite und Zehnecksseite (Euklid XIII.9)
----------------------------------------------------------------------------------------------------
+Anmerkung 6 (Cap. XVI, S. 205): Siebenter Effect — Sechsecksseite und Zehnecksseite
+-----------------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 16 <compendio-cap_16-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 16 <compendio-cap_16-en>` · **Euklid**: :ref:`Euklid XIII.9 <euclid:xiii.9>`
 
 Dies folgt unmittelbar aus Anmerkung 4, wenn man berücksichtigt, dass die Zehnecksseite der grössere Abschnitt des stetig getheilten Radius (der Sechsecksseite) ist.
 
 .. _winterberg-note-7-de:
 
-Anmerkung 7 (Cap. XVIII, S. 206): Neunter Effect — Diagonalen des regulären Fünfecks (Euklid XIII.8)
-----------------------------------------------------------------------------------------------------
+Anmerkung 7 (Cap. XVIII, S. 206): Neunter Effect — Diagonalen des regulären Fünfecks
+------------------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 18 <compendio-cap_18-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 18 <compendio-cap_18-en>` · **Euklid**: :ref:`Euklid XIII.8 <euclid:xiii.8>`
 
 Der Beweis folgt aus der Aehnlichkeit der gleichschenkligen Dreiecke :math:`\triangle bca` und :math:`\triangle baf`, wonach sich unmittelbar ergibt:
 
@@ -163,10 +163,10 @@ Vgl. hierüber den :cite:`Tractat über die fünf regelmässigen Körper <piero:
 
 .. _winterberg-note-10-de:
 
-Anmerkung 10 (Cap. XXVI, S. 216): Theilung des Kugeldurchmessers beim regulären Tetraeder (Euklid XIII.13)
-----------------------------------------------------------------------------------------------------------
+Anmerkung 10 (Cap. XXVI, S. 216): Theilung des Kugeldurchmessers beim regulären Tetraeder
+-----------------------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 26 <compendio-cap_26-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 26 <compendio-cap_26-en>` · **Euklid**: :ref:`Euklid XIII.13 <euclid:xiii.13>`
 
 Bekanntlich verhalten sich in jedem regulären :term:`Tetraeder <tetrahedron>` die Abschnitte der Höhen, welche sich im Centrum der umschriebenen Kugel vom Radius :math:`r` schneiden, zu einander wie :math:`1 : 3`. Bezeichnet man nun den kleinern Abschnitt mit :math:`x` und denkt sich ferner eine der Höhen über die Grundfläche hinaus bis zum Durchschnitt mit der Kugel verlängert, so ergibt sich das Verhältniss dieser Verlängerung :math:`bc` zu der Höhe :math:`ac` des :term:`Tetraeders <tetrahedron>`:
 
@@ -178,10 +178,10 @@ Alles Uebrige ergibt sodann der Text von selber.
 
 .. _winterberg-note-11-de:
 
-Anmerkung 11 (Cap. XXVII, S. 217): Theilung des Kugeldurchmessers beim Kubus (Euklid XIII.15)
----------------------------------------------------------------------------------------------
+Anmerkung 11 (Cap. XXVII, S. 217): Theilung des Kugeldurchmessers beim Kubus
+----------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 27 <compendio-cap_27-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 27 <compendio-cap_27-en>` · **Euklid**: :ref:`Euklid XIII.15 <euclid:xiii.15>`
 
 Bekanntlich ist das Quadrat der :term:`Diagonale <diagonale>` eines Quadrats doppelt so gross als das Quadrat der Seite. Denkt man sich nun durch eine der drei Hauptaxen :math:`ab` des Kubus und eine Kante :math:`bd` eine Ebene gelegt, so schneidet sie die umschriebene Kugel in einem Kreise, dessen Durchmesser jene Axe :math:`ab` ist, während die zwei von ihren Endpunkten ausgehenden Sehnen die Seite :math:`bd` und Flächendiagonale :math:`ad` des Quadrats sind. Daher hat man nach bekannten Sätzen:
 
@@ -197,10 +197,10 @@ Somit, da :math:`ad^2 = 2\,bd^2` ist, erhält man durch Division vorstehender Gl
 
 .. _winterberg-note-12-de:
 
-Anmerkung 12 (Cap. XXIX, S. 220): Construction des regulären Ikosaeders in der Kugel (Euklid XIII.16)
------------------------------------------------------------------------------------------------------
+Anmerkung 12 (Cap. XXIX, S. 220): Construction des regulären Ikosaeders in der Kugel
+------------------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 29 <compendio-cap_29-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 29 <compendio-cap_29-en>` · **Euklid**: :ref:`Euklid XIII.16 <euclid:xiii.16>`
 
 Bekanntlich ist die Seite :math:`a` des regulären :term:`Ikosaeders <icosahedron>`, durch den Halbmesser :math:`r` der umschriebenen Kugel ausgedrückt:
 
@@ -224,10 +224,10 @@ d. h. es muss :math:`r'` genau gleich der Linie :math:`bd` des Textes und zuglei
 
 .. _winterberg-note-13-de:
 
-Anmerkung 13 (Cap. XXX, S. 224): Nachweis der Diagonalengleichung beim Dodekaeder (Euklid XIII.17)
---------------------------------------------------------------------------------------------------
+Anmerkung 13 (Cap. XXX, S. 224): Nachweis der Diagonalengleichung beim Dodekaeder
+---------------------------------------------------------------------------------
 
-**Zugehörige Kapitel**: :ref:`Cap. 30 <compendio-cap_30-en>`
+**Zugehörige Kapitel**: :ref:`Cap. 30 <compendio-cap_30-en>` · **Euklid**: :ref:`Euklid XIII.17 <euclid:xiii.17>`
 
 Dies ergibt sich unter Beibehaltung der Figur des Textes folgendermassen: Es ist der Construction zufolge (da :math:`an = 2\,kl` als Kante des Würfels gleich :math:`hn` u. s. w. ist):
 

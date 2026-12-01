@@ -2,6 +2,7 @@
 :canonical_id: Summa I, Dist. VI
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73r 83r, Part I fols. 73v–74r, Part I Dist. VI & Part II Dist. VIII
+:card_image: summa_1494/dist_03_proportioni/fig_04_three_means_semicircle.svg
 
 .. _summa-unit-03:
 .. _summa-unit-03-en:
@@ -48,7 +49,7 @@ The celebrated :term:`proportionalities <proportionalita>` among the ancient phi
 
    showing that :math:`A > G > H` (:math:`\frac{13}{2} > 6 > \frac{72}{13}`) and :math:`G^2 = A \cdot H = 36`.
 
-Six are the :term:`modes of arguing <modi-arguendi>` (*De sex speciebus sive modis arguendi proportionalitatum*, `fol. 74r`) set down by :person:`Euclid <euclid>` in Book V and expounded by :person:`Campanus <campanus>` upon four proportional quantities :math:`a : b = c : d`: (1) **conversa** (:math:`b:a = d:c`, :just:`V.7.por`), (2) **permutata** (*alternando*, :math:`a:c = b:d`, :just:`V.16`), (3) **congionta** (*componendo*, :math:`(a+b):b = (c+d):d`, :just:`V.18`), (4) **disgiunta** (*dividendo*, :math:`(a-b):b = (c-d):d`, :just:`V.17`), (5) **eversa** (*convertendo*, :math:`a:(a-b) = c:(c-d)`, :just:`V.19.por`), and (6) **equa** (*ex aequali*, :math:`a:e = c:f` when :math:`b:e = d:f`, :just:`V.22`).
+Six are the :term:`modes of arguing <modi-arguendi>` (*De sex speciebus sive modis arguendi proportionalitatum*, `fol. 74r`) set down by :person:`Euclid <euclid>` in :ref:`Book V <euclid:book-v>` and expounded by :person:`Campanus <campanus>` upon four proportional quantities :math:`a : b = c : d`: (1) **conversa** (:math:`b:a = d:c`, :just:`V.7.por`), (2) **permutata** (*alternando*, :math:`a:c = b:d`, :just:`V.16`), (3) **congionta** (*componendo*, :math:`(a+b):b = (c+d):d`, :just:`V.18`), (4) **disgiunta** (*dividendo*, :math:`(a-b):b = (c-d):d`, :just:`V.17`), (5) **eversa** (*convertendo*, :math:`a:(a-b) = c:(c-d)`, :just:`V.19.por`), and (6) **equa** (*ex aequali*, :math:`a:e = c:f` when :math:`b:e = d:f`, :just:`V.22`).
 
 .. rubric:: Division of :math:`10` in Extreme and Mean Ratio (:just:`II.11`, :just:`VI.30`, :just:`XIII.1`)
 

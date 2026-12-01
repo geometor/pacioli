@@ -2,6 +2,8 @@
 :canonical_id: Plate XXI
 :folio: 0231
 :folios: 0231
+:excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the regular icosahedron (twenty equilateral triangular faces), the Platonic solid of Water.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_21:
 .. _plates-polyhedra-plate_21-en:

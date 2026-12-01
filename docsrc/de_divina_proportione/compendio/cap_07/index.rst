@@ -3,6 +3,7 @@
 :canonical_id: Cap. VII
 :folio: 0023
 :folios: 0023, 0024, 0025
+:card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
 
 .. _compendio-cap_07:
 .. _compendio-cap_07-en:
@@ -18,14 +19,14 @@ Chapter VII: On the First Effect of a Line Divided According to Our Proportion
 
 Before proceeding further, we must explain how the said proportion is to be understood and interposed among quantities, and how it is named by the wisest authors in their volumes. I say, therefore, that it is called *proportio habens medium et duo extrema*—that is, "the proportion having a mean and two extremes"—which is a proper attribute (*propria passione*) of every ternary [triplet of terms]. For whatever ternary be assigned, it will always have a mean together with its two extremes, since a mean is never understood without extremes.
 
-In this manner :person:`Euclid <euclid>` teaches how to divide a quantity in the nineteenth [thirtieth] proposition of the Sixth Book (:just:`VI.30`), having first defined in the third definition of the Sixth Book (:just:`VI.def.3`) how such a division is to be understood; although in his Second Book, in the eleventh proposition (:just:`II.11`), he already demonstrated how to divide a line with the very same virtue and power, without however naming "proportion" until he had passed through the Fifth Book; and :person:`Campanus <campanus>` also adduces it among numbers in the sixteenth proposition of the Ninth Book (:just:`IX.16`). Let this suffice regarding its designation.
+In this manner :person:`Euclid <euclid>` teaches how to divide a quantity in the nineteenth [thirtieth] proposition of the Sixth Book (:just:`VI.30`), having first defined in the third definition of the Sixth Book (:just:`VI.def.3`) how such a division is to be understood; although in his Second Book, in the eleventh proposition (:just:`II.11`), he already demonstrated how to divide a line with the very same virtue and power, without however naming "proportion" until he had passed through the :ref:`Fifth Book <euclid:book-v>`; and :person:`Campanus <campanus>` also adduces it among numbers in the sixteenth proposition of the Ninth Book (:just:`IX.16`). Let this suffice regarding its designation.
 
 How Its Mean and Its Extremes Are to Be Understood
 --------------------------------------------------
 
 Having understood how our proportion is called by its particular name, it remains to explain how the said mean and extremes are to be understood in any quantity whatever, and how they must be conditioned so that the said :term:`Divine Proportion <divina-proportione>` may be found among them.
 
-To this end, one must know—as is set forth in the Fifth Book—that between any three terms of one and the same kind (*de un medesimo genere*) there are necessarily two relations or ratios (*habitudini o vogliam dire proportioni*): namely, one between the first term and the second, and another between the second term and the third.
+To this end, one must know—as is set forth in the :ref:`Fifth Book <euclid:book-v>`—that between any three terms of one and the same kind (*de un medesimo genere*) there are necessarily two relations or ratios (*habitudini o vogliam dire proportioni*): namely, one between the first term and the second, and another between the second term and the third.
 
 .. rubric:: Numerical Example of Continuous Proportion
 

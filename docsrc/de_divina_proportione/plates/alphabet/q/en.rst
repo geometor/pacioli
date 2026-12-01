@@ -2,6 +2,7 @@
 :canonical_id: Letter Q
 :folio: 0171
 :folios: 0171
+:media_style: dark-plate
 
 .. _plates-alphabet-q:
 .. _plates-alphabet-q-en:

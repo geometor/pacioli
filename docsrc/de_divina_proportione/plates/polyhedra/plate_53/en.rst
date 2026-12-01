@@ -2,6 +2,8 @@
 :canonical_id: Plate LII
 :folio: 0295
 :folios: 0295
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the pentagonal pyramid, showing its open pentagonal base and five converging edge beams.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_53:
 .. _plates-polyhedra-plate_53-en:

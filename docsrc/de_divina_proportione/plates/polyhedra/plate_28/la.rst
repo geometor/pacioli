@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXVIII
 :folio: 0245
 :folios: 0245
+:excerpt: Tabula XXVIII (1509): Dodecahedron planum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_28-la:
 

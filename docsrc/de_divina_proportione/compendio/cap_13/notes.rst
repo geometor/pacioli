@@ -15,7 +15,7 @@ CHAPTER XIII — Critical Commentary & Notes
 Historical and Philological Commentary
 --------------------------------------
 
-1. **Campanus XIII.4 vs. Heiberg Euclid XIII.5 (Ordering Inversion in Book XIII)**: In :person:`Campanus of Novara <campanus>`'s Latin edition of *Elements* Book XIII, Heiberg's Propositions 4 and 5 are transposed! Specifically:
+1. **Campanus XIII.4 vs. Heiberg** :ref:`Euclid XIII.5 <euclid:xiii.5>` **(Ordering Inversion in Book XIII)**: In :person:`Campanus of Novara <campanus>`'s Latin edition of *Elements* :ref:`Book XIII <euclid:book-xiii>`, Heiberg's Propositions :ref:`XIII.4 <euclid:xiii.4>` and :ref:`XIII.5 <euclid:xiii.5>` are transposed! Specifically:
 
    - :cite:`**Campanus XIII.4** <campanus:euclid:XIII.4>` (= Heiberg :cite:`Euclid XIII.5 <euclid:elements:XIII.5>`): If a straight line :math:`AB` is cut in :term:`extreme and mean ratio <extrema-et-media-ratio>` at :math:`C` (with greater segment :math:`AC`), and :math:`AD = AC` is added to :math:`AB`, then the whole :math:`BD = AB + AC` is cut in :term:`extreme and mean ratio <extrema-et-media-ratio>` at :math:`A`, with greater segment :math:`AB`.
    - :cite:`**Campanus XIII.5** <campanus:euclid:XIII.5>` (= Heiberg :cite:`Euclid XIII.4 <euclid:elements:XIII.4>`): If a straight line :math:`AB` is cut in :term:`extreme and mean ratio <extrema-et-media-ratio>`, the sum of the squares on the whole :math:`AB` and the lesser segment :math:`BC` is triple the square on the greater segment :math:`AC`.

@@ -2,6 +2,8 @@
 :canonical_id: Plate XLVII
 :folio: 0283
 :folios: 0283
+:excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the square-based lateral pyramid, representing architectural spires and obelisks.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_47:
 .. _plates-polyhedra-plate_47-en:

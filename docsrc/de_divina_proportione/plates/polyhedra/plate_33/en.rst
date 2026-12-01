@@ -2,6 +2,8 @@
 :canonical_id: Plate XXXIII
 :folio: 0255
 :folios: 0255
+:excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated truncated dodecahedron, erecting pyramids on all thirty-two pentagonal and triangular faces of the icosidodecahedron.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_33:
 .. _plates-polyhedra-plate_33-en:

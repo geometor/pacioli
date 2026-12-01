@@ -2,6 +2,8 @@
 :canonical_id: Plate XVIII
 :folio: 0225
 :folios: 0225
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the truncated octahedron, revealing its hexagonal and square face lattice.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_18:
 .. _plates-polyhedra-plate_18-en:

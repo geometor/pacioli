@@ -2,6 +2,7 @@
 :canonical_id: Letter N
 :folio: 0163
 :folios: 0163
+:media_style: dark-plate
 
 .. _plates-alphabet-n:
 .. _plates-alphabet-n-en:

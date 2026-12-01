@@ -2,6 +2,8 @@
 :canonical_id: Plate XXXII
 :folio: 0253
 :folios: 0253
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated dodecahedron, tracing twelve pentagonal star pyramids rising from an open core.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_32:
 .. _plates-polyhedra-plate_32-en:

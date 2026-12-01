@@ -2,6 +2,7 @@
 :canonical_id: Letter F
 :folio: 0149
 :folios: 0149
+:media_style: dark-plate
 
 .. _plates-alphabet-f:
 .. _plates-alphabet-f-en:

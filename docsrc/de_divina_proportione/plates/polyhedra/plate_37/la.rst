@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXXVII
 :folio: 0263
 :folios: 0263
+:excerpt: Tabula XXXVII (1509): Vigintisex basium abscisum elevatum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_37-la:
 

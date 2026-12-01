@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXXI
 :folio: 0251
 :folios: 0251
+:excerpt: Tabula XXXI (1509): Dodecahedron elevatum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_31-la:
 

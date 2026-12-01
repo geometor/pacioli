@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XIII
 :folio: 0078
 :folios: 0078
+:excerpt: Spacing and optical alignment of Doric triglyphs above the epistyle, coordinating axial rhythm across the entablature frieze with the supporting colonnade below.
+:card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_13:
 .. _architectura-cap_13-en:

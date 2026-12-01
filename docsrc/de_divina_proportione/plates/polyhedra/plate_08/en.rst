@@ -2,6 +2,8 @@
 :canonical_id: Plate VIII
 :folio: 0201
 :folios: 0201
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the regular cube, displaying its twelve edges and orthogonal face frames.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_08:
 .. _plates-polyhedra-plate_08-en:

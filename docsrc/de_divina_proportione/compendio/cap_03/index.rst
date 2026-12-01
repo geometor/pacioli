@@ -3,6 +3,9 @@
 :canonical_id: Cap. III
 :folio: 0021
 :folios: 0021, 0022
+:excerpt: Classification of the four classical mathematical disciplines—arithmetic, geometry, astronomy, and music—together with Pacioli's argument for elevating perspective alongside music as a sister science of visual harmony.
+:card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_03:
 .. _compendio-cap_03-en:

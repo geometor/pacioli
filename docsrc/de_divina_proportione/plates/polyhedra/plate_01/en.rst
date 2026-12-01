@@ -2,6 +2,8 @@
 :canonical_id: Plate I
 :folio: 0187
 :folios: 0187
+:excerpt: Leonardo da Vinci's 1509 perspective woodcut of the solid regular tetrahedron (four equilateral triangular faces), the Platonic solid of Fire.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_01:
 .. _plates-polyhedra-plate_01-en:

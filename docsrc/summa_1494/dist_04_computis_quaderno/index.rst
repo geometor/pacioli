@@ -2,6 +2,7 @@
 :canonical_id: Summa I, Dist. IX, Tract. X–XI
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fols. 198v–210v
+:card_image: summa_1494/dist_04_computis_quaderno/fig_06_quaderno_conservation.svg
 
 .. _summa-unit-04:
 .. _summa-unit-04-en:

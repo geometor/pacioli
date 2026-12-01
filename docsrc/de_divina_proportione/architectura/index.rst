@@ -1,6 +1,9 @@
 :title: Part II: Treatise on Architecture
 :tracks: Overview: index | Summary: summary
 :layout: book
+:excerpt: Dedicatory epistle and twenty chapters addressed to the stonemasons of Borgo Sansepolcro, uniting Vitruvian human proportions, the Doric, Ionic, and Corinthian column orders, entablatures, and architectural stereometry.
+:card_image: de_divina_proportione/plates/architectural/caput_humanum/0137.g1.png
+:media_style: dark-plate
 
 .. _architectura-index:
 

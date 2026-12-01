@@ -73,7 +73,7 @@ angulo acuto (angulo-acuto)
 
 **Language:** Italian / Latin | **Translation:** *Acute Angle (< 90°)*
 
-A plane angle smaller than a right angle (Euclid I.def.12; Compendio Cap. LX).
+A plane angle smaller than a right angle (:ref:`Euclid I.def.12 <euclid:i.def.12>`; Compendio Cap. LX).
 
 .. _term-angulo-dela-iustitia:
 
@@ -93,7 +93,7 @@ angulo obtuso (angulo-obtuso)
 
 **Language:** Italian / Latin | **Translation:** *Obtuse Angle (> 90°)*
 
-A plane angle greater than a right angle (Euclid I.def.11; Compendio Cap. LX).
+A plane angle greater than a right angle (:ref:`Euclid I.def.11 <euclid:i.def.11>`; Compendio Cap. LX).
 
 .. _term-angulo-recto:
 
@@ -102,7 +102,7 @@ angulo recto (angulo-recto)
 
 **Language:** Italian / Latin | **Translation:** *Right Angle (90°)*
 
-An angle formed when a straight line standing on another makes the adjacent angles equal (Euclid I.def.10); called by Pacioli the 'Angle of Justice' (Compendio Cap. LIV, LX).
+An angle formed when a straight line standing on another makes the adjacent angles equal (:ref:`Euclid I.def.10 <euclid:i.def.10>`); called by Pacioli the 'Angle of Justice' (Compendio Cap. LIV, LX).
 
 .. _term-angulo-solido:
 
@@ -111,7 +111,7 @@ angulo solido (angulo-solido)
 
 **Language:** Italian / Latin | **Translation:** *Solid Angle (Polyhedral Vertex)*
 
-An angle formed by the meeting of three or more plane angles at a single point not lying in the same plane; the sum of its plane angles must be strictly less than four right angles (360°, Euclid XI.21).
+An angle formed by the meeting of three or more plane angles at a single point not lying in the same plane; the sum of its plane angles must be strictly less than four right angles (360°, :ref:`Euclid XI.21 <euclid:xi.21>`).
 
 **Occurrences:** :doc:`Comp. Cap. 25 (EN) </de_divina_proportione/compendio/cap_25/index>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 25 (Notes) </de_divina_proportione/compendio/cap_25/notes>`, :doc:`Comp. Cap. 27 (EN) </de_divina_proportione/compendio/cap_27/index>`, :doc:`Comp. Cap. 28 (EN) </de_divina_proportione/compendio/cap_28/index>`, :doc:`Comp. Cap. 29 (EN) </de_divina_proportione/compendio/cap_29/index>`, :doc:`Comp. Cap. 30 (EN) </de_divina_proportione/compendio/cap_30/index>`, :doc:`Comp. Cap. 34 (EN) </de_divina_proportione/compendio/cap_34/index>`, :doc:`Comp. Cap. 35 (EN) </de_divina_proportione/compendio/cap_35/index>`, :doc:`Comp. Cap. 36 (IT) </de_divina_proportione/compendio/cap_36/it>`, :doc:`Comp. Cap. 37 (EN) </de_divina_proportione/compendio/cap_37/index>`, :doc:`Comp. Cap. 38 (EN) </de_divina_proportione/compendio/cap_38/index>`, :doc:`Comp. Cap. 40 (EN) </de_divina_proportione/compendio/cap_40/index>`, :doc:`Comp. Cap. 43 (EN) </de_divina_proportione/compendio/cap_43/index>`, :doc:`Comp. Cap. 45 (EN) </de_divina_proportione/compendio/cap_45/index>`, :doc:`Comp. Cap. 46 (EN) </de_divina_proportione/compendio/cap_46/index>`, :doc:`Comp. Cap. 48 (EN) </de_divina_proportione/compendio/cap_48/index>`, :doc:`Comp. Cap. 50 (IT) </de_divina_proportione/compendio/cap_50/it>`, :doc:`Comp. Cap. 50 (Notes) </de_divina_proportione/compendio/cap_50/notes>`, :doc:`Comp. Cap. 53 (EN) </de_divina_proportione/compendio/cap_53/index>`, :doc:`Comp. Cap. 55 (EN) </de_divina_proportione/compendio/cap_55/index>`, :doc:`Comp. Cap. 57 (EN) </de_divina_proportione/compendio/cap_57/index>`
 
@@ -182,7 +182,7 @@ binomio
 
 **Language:** Italian / Latin | **Translation:** *Binomial Irrational (a + √b)*
 
-The sum of two segments commensurable only in square (Euclid X.36, X.48–53), conjugate to the apotome (residuo).
+The sum of two segments commensurable only in square (:ref:`Euclid X.36 <euclid:x.36>`, :ref:`X.48 <euclid:x.48>`–:ref:`X.53 <euclid:x.53>`), conjugate to the apotome (residuo).
 
 .. _term-capitello:
 
@@ -286,7 +286,7 @@ circulo / cerchio (circulo)
 
 **Language:** Latin / Italian | **Translation:** *Circle*
 
-A plane figure bounded by a single curved line (circumference) such that all straight lines drawn to it from an interior center are equal (Euclid I.def.15).
+A plane figure bounded by a single curved line (circumference) such that all straight lines drawn to it from an interior center are equal (:ref:`Euclid I.def.15 <euclid:i.def.15>`).
 
 .. _term-colonna-corinthia:
 
@@ -386,7 +386,7 @@ corausto (coraustus) (corausto)
 
 **Language:** Latin / Italian | **Translation:** *Coraustus (Upper Horizontal Chord Joining Erected Perpendiculars)*
 
-Defined in Chapter LXXI (from Campanus on Euclid XIII.16): a straight line joining the upper extremities of two equal perpendiculars (catheti) erected upon a base plane, forming the upper horizontal ring of the icosahedron.
+Defined in Chapter LXXI (from Campanus on :ref:`Euclid XIII.16 <euclid:xiii.16>`): a straight line joining the upper extremities of two equal perpendiculars (catheti) erected upon a base plane, forming the upper horizontal ring of the icosahedron.
 
 **Occurrences:** :doc:`Comp. Cap. 26 (Notes) </de_divina_proportione/compendio/cap_26/notes>`, :doc:`Comp. Cap. 45 (EN) </de_divina_proportione/compendio/cap_45/index>`, :doc:`Comp. Cap. 48 (Notes) </de_divina_proportione/compendio/cap_48/notes>`, :doc:`Comp. Cap. 71 (EN) </de_divina_proportione/compendio/cap_71/index>`, :doc:`Comp. Cap. 71 (IT) </de_divina_proportione/compendio/cap_71/it>`, :doc:`Comp. index </de_divina_proportione/compendio/index>`
 
@@ -406,7 +406,7 @@ corda pentagonica (corda-pentagonica)
 
 **Language:** Italian | **Translation:** *Pentagonal Chord (Diagonal of a Regular Pentagon)*
 
-Defined in Chapters XVIII and LXXI: a straight line drawn inside a regular pentagon from any vertex to an opposite non-adjacent vertex; two intersecting pentagonal chords divide each other in the Divine Proportion (Euclid XIII.8).
+Defined in Chapters XVIII and LXXI: a straight line drawn inside a regular pentagon from any vertex to an opposite non-adjacent vertex; two intersecting pentagonal chords divide each other in the Divine Proportion (:ref:`Euclid XIII.8 <euclid:xiii.8>`).
 
 **Occurrences:** :doc:`Comp. Cap. 41 (EN) </de_divina_proportione/compendio/cap_41/index>`, :doc:`Comp. Cap. 46 (EN) </de_divina_proportione/compendio/cap_46/index>`, :doc:`Comp. Cap. 71 (IT) </de_divina_proportione/compendio/cap_71/it>`
 
@@ -450,7 +450,7 @@ corpi regulari (quinque corpora regularia) (corpi-regulari)
 
 **Language:** Italian / Latin | **Translation:** *The Five Regular (Platonic) Bodies*
 
-The five convex polyhedra bounded by congruent equilateral and equiangular polygons meeting in congruent solid angles, each inscribable and circumscribable in a sphere (Euclid XIII.18): tetrahedron, hexahedron (cube), octahedron, icosahedron, and dodecahedron.
+The five convex polyhedra bounded by congruent equilateral and equiangular polygons meeting in congruent solid angles, each inscribable and circumscribable in a sphere (:ref:`Euclid XIII.18 <euclid:xiii.18>`): tetrahedron, hexahedron (cube), octahedron, icosahedron, and dodecahedron.
 
 **Occurrences:** :doc:`Arch. Cap. 6 (IT) </de_divina_proportione/architectura/cap_06/it>`, :doc:`Arch. Cap. 9 (IT) </de_divina_proportione/architectura/cap_09/it>`, :doc:`Arch. Cap. 12 (IT) </de_divina_proportione/architectura/cap_12/it>`, :doc:`Comp. Cap. 5 (EN) </de_divina_proportione/compendio/cap_05/index>`, :doc:`Comp. Cap. 5 (IT) </de_divina_proportione/compendio/cap_05/it>`, :doc:`Comp. Cap. 19 (IT) </de_divina_proportione/compendio/cap_19/it>`, :doc:`Comp. Cap. 23 (IT) </de_divina_proportione/compendio/cap_23/it>`, :doc:`Comp. Cap. 24 (IT) </de_divina_proportione/compendio/cap_24/it>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 26 (IT) </de_divina_proportione/compendio/cap_26/it>`, :doc:`Comp. Cap. 32 (IT) </de_divina_proportione/compendio/cap_32/it>`, :doc:`Comp. Cap. 46 (IT) </de_divina_proportione/compendio/cap_46/it>`, :doc:`Comp. Cap. 47 (IT) </de_divina_proportione/compendio/cap_47/it>`, :doc:`Comp. Cap. 55 (IT) </de_divina_proportione/compendio/cap_55/it>`, :doc:`Comp. Cap. 57 (IT) </de_divina_proportione/compendio/cap_57/it>`, :doc:`Comp. Cap. 69 (IT) </de_divina_proportione/compendio/cap_69/it>`
 
@@ -461,7 +461,7 @@ corpo seratile (columna laterata triangula / σχῆμα πριστόν) (corpo-
 
 **Language:** Italian / Latin / Greek | **Translation:** *Triangular Prism (Sawn Body)*
 
-A five-faced prism with two parallel triangular bases and three rectangular lateral faces, called 'seratile' (from Latin serratus, 'sawn') because it is obtained by sawing a parallelepiped diagonally in half (Euclid XI.def.13, XII.7; Compendio Cap. LIX, LXVII; Plates XLI–XLII).
+A five-faced prism with two parallel triangular bases and three rectangular lateral faces, called 'seratile' (from Latin serratus, 'sawn') because it is obtained by sawing a parallelepiped diagonally in half (:ref:`Euclid XI.def.13 <euclid:xi.def.13>`, :ref:`XII.7 <euclid:xii.7>`; Compendio Cap. LIX, LXVII; Plates XLI–XLII).
 
 **Occurrences:** :doc:`Comp. Cap. 41 (IT) </de_divina_proportione/compendio/cap_41/it>`, :doc:`Comp. Cap. 59 (EN) </de_divina_proportione/compendio/cap_59/index>`, :doc:`Comp. Cap. 59 (IT) </de_divina_proportione/compendio/cap_59/it>`, :doc:`Comp. Cap. 59 (Notes) </de_divina_proportione/compendio/cap_59/notes>`, :doc:`Comp. Cap. 67 (EN) </de_divina_proportione/compendio/cap_67/index>`, :doc:`Comp. Cap. 67 (IT) </de_divina_proportione/compendio/cap_67/it>`, :doc:`Comp. Cap. 67 (Notes) </de_divina_proportione/compendio/cap_67/notes>`, :doc:`Plates: Polyhedra (EN) </de_divina_proportione/plates/polyhedra/index>`, :doc:`Plates: Polyhedra (LA) </de_divina_proportione/plates/polyhedra/index>`
 
@@ -472,7 +472,7 @@ corpo solido (solidum / στερεόν) (corpo-solido)
 
 **Language:** Italian / Latin / Greek | **Translation:** *Three-Dimensional Solid Body*
 
-That which has length, breadth, and depth (altitude), bounded by plane or curved surfaces (Euclid XI.def.1–2).
+That which has length, breadth, and depth (altitude), bounded by plane or curved surfaces (:ref:`Euclid XI.def.1 <euclid:xi.def.1>`–:ref:`XI.def.2 <euclid:xi.def.2>`).
 
 .. _term-cosa:
 
@@ -530,7 +530,7 @@ decagono equilatero (decagono)
 
 **Language:** Greek / Italian | **Translation:** *Regular Decagon*
 
-A ten-sided equilateral polygon inscribed in a circle; its side is the greater segment when the radius (side of the inscribed hexagon) is divided according to the Divine Proportion (Euclid XIII.9–10; Compendio Cap. XV–XVI, XXIX).
+A ten-sided equilateral polygon inscribed in a circle; its side is the greater segment when the radius (side of the inscribed hexagon) is divided according to the Divine Proportion (:ref:`Euclid XIII.9 <euclid:xiii.9>`–:ref:`XIII.10 <euclid:xiii.10>`; Compendio Cap. XV–XVI, XXIX).
 
 **Occurrences:** :doc:`Comp. Cap. 16 (IT) </de_divina_proportione/compendio/cap_16/it>`, :doc:`Comp. Cap. 17 (IT) </de_divina_proportione/compendio/cap_17/it>`, :doc:`Comp. Cap. 20 (IT) </de_divina_proportione/compendio/cap_20/it>`, :doc:`Comp. Cap. 29 (IT) </de_divina_proportione/compendio/cap_29/it>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`, :doc:`Comp. Cap. 71 (IT) </de_divina_proportione/compendio/cap_71/it>`
 
@@ -563,7 +563,7 @@ divina proportione (divina-proportione)
 
 **Language:** Italian / Latin | **Translation:** *Divine Proportion (Golden Ratio, φ = (1 + √5)/2)*
 
-Pacioli's theological and mathematical name for extreme and mean ratio (Euclid VI.def.3, II.11, VI.30, XIII.1–18), possessing five analogies with God: unity, trinity of terms, irrationality/ineffability, self-similarity (invariability), and formal generation of the cosmic dodecahedron and the five Platonic solids.
+Pacioli's theological and mathematical name for extreme and mean ratio (:ref:`Euclid VI.def.3 <euclid:vi.def.3>`, :ref:`II.11 <euclid:ii.11>`, :ref:`VI.30 <euclid:vi.30>`, :ref:`XIII.1 <euclid:xiii.1>`–:ref:`XIII.18 <euclid:xiii.18>`), possessing five analogies with God: unity, trinity of terms, irrationality/ineffability, self-similarity (invariability), and formal generation of the cosmic dodecahedron and the five Platonic solids.
 
 **Occurrences:** :doc:`Arch. Cap. 6 (DE) </de_divina_proportione/architectura/cap_06/de>`, :doc:`Arch. Cap. 18 (DE) </de_divina_proportione/architectura/cap_18/de>`, :doc:`Arch. Cap. 18 (EN) </de_divina_proportione/architectura/cap_18/index>`, :doc:`Arch. Cap. 19 (EN) </de_divina_proportione/architectura/cap_19/index>`, :doc:`Arch. Prohemio (DE) </de_divina_proportione/architectura/dedication/de>`, :doc:`Comp. Cap. 1 (DE) </de_divina_proportione/compendio/cap_01/de>`, :doc:`Comp. Cap. 5 (DE) </de_divina_proportione/compendio/cap_05/de>`, :doc:`Comp. Cap. 5 (Notes) </de_divina_proportione/compendio/cap_05/notes>`, :doc:`Comp. Cap. 7 (DE) </de_divina_proportione/compendio/cap_07/de>`, :doc:`Comp. Cap. 7 (EN) </de_divina_proportione/compendio/cap_07/index>`, :doc:`Comp. Cap. 12 (DE) </de_divina_proportione/compendio/cap_12/de>`, :doc:`Comp. Cap. 12 (EN) </de_divina_proportione/compendio/cap_12/index>`, :doc:`Comp. Cap. 13 (DE) </de_divina_proportione/compendio/cap_13/de>`, :doc:`Comp. Cap. 13 (EN) </de_divina_proportione/compendio/cap_13/index>`, :doc:`Comp. Cap. 20 (DE) </de_divina_proportione/compendio/cap_20/de>`, :doc:`Comp. Cap. 20 (EN) </de_divina_proportione/compendio/cap_20/index>`, :doc:`Comp. Cap. 22 (DE) </de_divina_proportione/compendio/cap_22/de>`, :doc:`Comp. Cap. 22 (EN) </de_divina_proportione/compendio/cap_22/index>`, :doc:`Comp. Cap. 24 (EN) </de_divina_proportione/compendio/cap_24/index>`, :doc:`Comp. Cap. 25 (EN) </de_divina_proportione/compendio/cap_25/index>`, :doc:`Comp. Cap. 29 (EN) </de_divina_proportione/compendio/cap_29/index>`, :doc:`Comp. Cap. 30 (EN) </de_divina_proportione/compendio/cap_30/index>`, :doc:`Comp. Cap. 31 (EN) </de_divina_proportione/compendio/cap_31/index>`, :doc:`Comp. Cap. 35 (Notes) </de_divina_proportione/compendio/cap_35/notes>`, *...and 12 more*
 
@@ -574,7 +574,7 @@ Dodecahedron / duodecedron (corpo de dodeci pentagoni) (dodecahedron)
 
 **Language:** Latin / Greek / Italian | **Translation:** *Regular Dodecahedron (12-Base Pentagonal Body, Figure of the Cosmos)*
 
-The fifth and noblest regular solid, bounded by 12 regular pentagons, 30 edges, and 20 three-valent solid angles; constructed in Euclid XIII.17 via the Divine Proportion (Compendio Cap. XXX, Plates XXVII–XXXIV) and assigned by Plato to the Fifth Essence (Heaven).
+The fifth and noblest regular solid, bounded by 12 regular pentagons, 30 edges, and 20 three-valent solid angles; constructed in :ref:`Euclid XIII.17 <euclid:xiii.17>` via the Divine Proportion (Compendio Cap. XXX, Plates XXVII–XXXIV) and assigned by Plato to the Fifth Essence (Heaven).
 
 **Occurrences:** :doc:`Comp. Cap. 4 (Notes) </de_divina_proportione/compendio/cap_04/notes>`, :doc:`Comp. Cap. 5 (DE) </de_divina_proportione/compendio/cap_05/de>`, :doc:`Comp. Cap. 5 (EN) </de_divina_proportione/compendio/cap_05/index>`, :doc:`Comp. Cap. 5 (IT) </de_divina_proportione/compendio/cap_05/it>`, :doc:`Comp. Cap. 5 (Notes) </de_divina_proportione/compendio/cap_05/notes>`, :doc:`Comp. Cap. 18 (Notes) </de_divina_proportione/compendio/cap_18/notes>`, :doc:`Comp. Cap. 19 (Notes) </de_divina_proportione/compendio/cap_19/notes>`, :doc:`Comp. Cap. 22 (DE) </de_divina_proportione/compendio/cap_22/de>`, :doc:`Comp. Cap. 22 (EN) </de_divina_proportione/compendio/cap_22/index>`, :doc:`Comp. Cap. 22 (IT) </de_divina_proportione/compendio/cap_22/it>`, :doc:`Comp. Cap. 24 (EN) </de_divina_proportione/compendio/cap_24/index>`, :doc:`Comp. Cap. 24 (Notes) </de_divina_proportione/compendio/cap_24/notes>`, :doc:`Comp. Cap. 25 (DE) </de_divina_proportione/compendio/cap_25/de>`, :doc:`Comp. Cap. 25 (EN) </de_divina_proportione/compendio/cap_25/index>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 30 (DE) </de_divina_proportione/compendio/cap_30/de>`, :doc:`Comp. Cap. 30 (EN) </de_divina_proportione/compendio/cap_30/index>`, :doc:`Comp. Cap. 30 (IT) </de_divina_proportione/compendio/cap_30/it>`, :doc:`Comp. Cap. 30 (Notes) </de_divina_proportione/compendio/cap_30/notes>`, :doc:`Comp. Cap. 31 (DE) </de_divina_proportione/compendio/cap_31/de>`, :doc:`Comp. Cap. 31 (EN) </de_divina_proportione/compendio/cap_31/index>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`, :doc:`Comp. Cap. 31 (Notes) </de_divina_proportione/compendio/cap_31/notes>`, :doc:`Comp. Cap. 32 (DE) </de_divina_proportione/compendio/cap_32/de>`, *...and 64 more*
 
@@ -640,7 +640,7 @@ effecto (effetto)
 
 **Language:** Italian | **Translation:** *Miraculous Mathematical Effect / Theorem*
 
-Pacioli's term in Chapters VII–XXIII for the thirteen passion-like mathematical properties ('mirabili, ineffabili, inestimabili effecti') of a line divided according to the Divine Proportion, derived from Euclid XIII.1–6 and XIV.2.
+Pacioli's term in Chapters VII–XXIII for the thirteen passion-like mathematical properties ('mirabili, ineffabili, inestimabili effecti') of a line divided according to the Divine Proportion, derived from :ref:`Euclid XIII.1 <euclid:xiii.1>`–:ref:`XIII.6 <euclid:xiii.6>` and :cite:`XIV.2 <euclid:elements:XIV.2>`.
 
 .. _term-elevatum:
 
@@ -693,7 +693,7 @@ equilatero (triangulo equilatero / ysopleuro) (equilatero)
 
 **Language:** Italian / Greek | **Translation:** *Equilateral Triangle (Isopleuron)*
 
-A three-sided plane figure with three equal sides and three 60° angles (Euclid I.1), serving as the elementary face of the tetrahedron, octahedron, and icosahedron, and as Plato's geometric atom of fire, air, and water (Compendio Cap. XXIV, XXV, LX).
+A three-sided plane figure with three equal sides and three 60° angles (:ref:`Euclid I.1 <euclid:i.1>`), serving as the elementary face of the tetrahedron, octahedron, and icosahedron, and as Plato's geometric atom of fire, air, and water (Compendio Cap. XXIV, XXV, LX).
 
 **Occurrences:** :doc:`Comp. Cap. 16 (IT) </de_divina_proportione/compendio/cap_16/it>`, :doc:`Comp. Cap. 17 (IT) </de_divina_proportione/compendio/cap_17/it>`, :doc:`Comp. Cap. 18 (IT) </de_divina_proportione/compendio/cap_18/it>`, :doc:`Comp. Cap. 20 (IT) </de_divina_proportione/compendio/cap_20/it>`, :doc:`Comp. Cap. 22 (IT) </de_divina_proportione/compendio/cap_22/it>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 26 (IT) </de_divina_proportione/compendio/cap_26/it>`, :doc:`Comp. Cap. 29 (IT) </de_divina_proportione/compendio/cap_29/it>`, :doc:`Comp. Cap. 30 (IT) </de_divina_proportione/compendio/cap_30/it>`, :doc:`Comp. Cap. 61 (IT) </de_divina_proportione/compendio/cap_61/it>`, :doc:`Plates: Architectural (IT) </de_divina_proportione/plates/architectural/index>`
 
@@ -704,7 +704,7 @@ exagono equilatero (exagono)
 
 **Language:** Greek / Italian | **Translation:** *Regular Hexagon*
 
-A six-sided equilateral polygon whose side equals the radius (semidiameter) of its circumscribed circle (Euclid IV.15); when the side of the hexagon is divided in the Divine Proportion, its greater segment is the side of the regular decagon in the same circle (Euclid XIII.9; Compendio Cap. XV–XVI).
+A six-sided equilateral polygon whose side equals the radius (semidiameter) of its circumscribed circle (:ref:`Euclid IV.15 <euclid:iv.15>`); when the side of the hexagon is divided in the Divine Proportion, its greater segment is the side of the regular decagon in the same circle (:ref:`Euclid XIII.9 <euclid:xiii.9>`; Compendio Cap. XV–XVI).
 
 **Occurrences:** :doc:`Comp. Cap. 16 (IT) </de_divina_proportione/compendio/cap_16/it>`, :doc:`Comp. Cap. 17 (IT) </de_divina_proportione/compendio/cap_17/it>`, :doc:`Comp. Cap. 20 (IT) </de_divina_proportione/compendio/cap_20/it>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 29 (IT) </de_divina_proportione/compendio/cap_29/it>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`, :doc:`Comp. Cap. 51 (IT) </de_divina_proportione/compendio/cap_51/it>`, :doc:`Comp. Cap. 71 (IT) </de_divina_proportione/compendio/cap_71/it>`
 
@@ -715,7 +715,7 @@ Exahedron sive Cubus / exacedron (cubo) (exahedron)
 
 **Language:** Latin / Greek / Italian | **Translation:** *Regular Hexahedron or Cube (6-Base Square Body, Figure of Earth)*
 
-The second regular solid, bounded by 6 square faces, 12 edges, and 8 three-valent solid angles; constructed in Euclid XIII.15 (Compendio Cap. XXVII, Plates VII–XIV) and assigned by Plato to the element of Earth.
+The second regular solid, bounded by 6 square faces, 12 edges, and 8 three-valent solid angles; constructed in :ref:`Euclid XIII.15 <euclid:xiii.15>` (Compendio Cap. XXVII, Plates VII–XIV) and assigned by Plato to the element of Earth.
 
 **Occurrences:** :doc:`Comp. Cap. 5 (DE) </de_divina_proportione/compendio/cap_05/de>`, :doc:`Comp. Cap. 5 (EN) </de_divina_proportione/compendio/cap_05/index>`, :doc:`Comp. Cap. 5 (IT) </de_divina_proportione/compendio/cap_05/it>`, :doc:`Comp. Cap. 25 (EN) </de_divina_proportione/compendio/cap_25/index>`, :doc:`Comp. Cap. 27 (EN) </de_divina_proportione/compendio/cap_27/index>`, :doc:`Comp. Cap. 30 (EN) </de_divina_proportione/compendio/cap_30/index>`, :doc:`Comp. Cap. 33 (DE) </de_divina_proportione/compendio/cap_33/de>`, :doc:`Comp. Cap. 33 (IT) </de_divina_proportione/compendio/cap_33/it>`, :doc:`Comp. Cap. 36 (DE) </de_divina_proportione/compendio/cap_36/de>`, :doc:`Comp. Cap. 36 (EN) </de_divina_proportione/compendio/cap_36/index>`, :doc:`Comp. Cap. 36 (IT) </de_divina_proportione/compendio/cap_36/it>`, :doc:`Comp. Cap. 37 (DE) </de_divina_proportione/compendio/cap_37/de>`, :doc:`Comp. Cap. 37 (EN) </de_divina_proportione/compendio/cap_37/index>`, :doc:`Comp. Cap. 37 (IT) </de_divina_proportione/compendio/cap_37/it>`, :doc:`Comp. Cap. 38 (EN) </de_divina_proportione/compendio/cap_38/index>`, :doc:`Comp. Cap. 41 (EN) </de_divina_proportione/compendio/cap_41/index>`, :doc:`Comp. Cap. 44 (EN) </de_divina_proportione/compendio/cap_44/index>`, :doc:`Comp. Cap. 46 (EN) </de_divina_proportione/compendio/cap_46/index>`, :doc:`Comp. Cap. 49 (DE) </de_divina_proportione/compendio/cap_49/de>`, :doc:`Comp. Cap. 49 (EN) </de_divina_proportione/compendio/cap_49/index>`, :doc:`Comp. Cap. 49 (IT) </de_divina_proportione/compendio/cap_49/it>`, :doc:`Comp. Cap. 49 (Notes) </de_divina_proportione/compendio/cap_49/notes>`, :doc:`Comp. Cap. 52 (EN) </de_divina_proportione/compendio/cap_52/index>`, :doc:`Comp. Cap. 53 (DE) </de_divina_proportione/compendio/cap_53/de>`, *...and 11 more*
 
@@ -759,7 +759,7 @@ proportione avente el mezzo e doi extremi (extrema-et-media-ratio)
 
 **Language:** Italian / Latin | **Translation:** *Proportion having a mean and two extremes (Extreme and Mean Ratio)*
 
-The technical Euclidean definition (Elements VI.def.3) whereby a magnitude AB is divided at C into unequal parts AC > CB such that AB : AC = AC : CB, and AB · CB = AC².
+The technical Euclidean definition (:ref:`Elements VI.def.3 <euclid:vi.def.3>`) whereby a magnitude AB is divided at C into unequal parts AC > CB such that AB : AC = AC : CB, and AB · CB = AC².
 
 **Occurrences:** :doc:`Comp. Cap. 5 (Notes) </de_divina_proportione/compendio/cap_05/notes>`, :doc:`Comp. Cap. 7 (Notes) </de_divina_proportione/compendio/cap_07/notes>`, :doc:`Comp. Cap. 8 (Notes) </de_divina_proportione/compendio/cap_08/notes>`, :doc:`Comp. Cap. 11 (Notes) </de_divina_proportione/compendio/cap_11/notes>`, :doc:`Comp. Cap. 12 (Notes) </de_divina_proportione/compendio/cap_12/notes>`, :doc:`Comp. Cap. 13 (Notes) </de_divina_proportione/compendio/cap_13/notes>`, :doc:`Comp. Cap. 14 (Notes) </de_divina_proportione/compendio/cap_14/notes>`, :doc:`Comp. Cap. 15 (Notes) </de_divina_proportione/compendio/cap_15/notes>`, :doc:`Comp. Cap. 16 (Notes) </de_divina_proportione/compendio/cap_16/notes>`, :doc:`Comp. Cap. 18 (Notes) </de_divina_proportione/compendio/cap_18/notes>`, :doc:`Comp. Cap. 20 (Notes) </de_divina_proportione/compendio/cap_20/notes>`, :doc:`Comp. Cap. 21 (Notes) </de_divina_proportione/compendio/cap_21/notes>`, :doc:`Comp. Cap. 24 (EN) </de_divina_proportione/compendio/cap_24/index>`, :doc:`Comp. Cap. 29 (Notes) </de_divina_proportione/compendio/cap_29/notes>`, :doc:`Comp. Cap. 30 (EN) </de_divina_proportione/compendio/cap_30/index>`, :doc:`Comp. Cap. 30 (Notes) </de_divina_proportione/compendio/cap_30/notes>`, :doc:`Comp. Cap. 44 (EN) </de_divina_proportione/compendio/cap_44/index>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>`, :doc:`Winterberg Anmerkungen (EN) </de_divina_proportione/plates/anmerkungen/index>`
 
@@ -803,7 +803,7 @@ gnomone (gnomon) (gnomone)
 
 **Language:** Greek / Italian | **Translation:** *Geometric Gnomon (L-Shaped Carpenter's Square Figure)*
 
-Defined in Euclid II.def.2 and used throughout Compendio Chapters X–XXII ( following Euclid XIII.1–5): the L-shaped figure composed of one of the two parallelograms about the diagonal of a square together with the two complements.
+Defined in :ref:`Euclid II.def.2 <euclid:ii.def.2>` and used throughout Compendio Chapters X–XXII (following :ref:`Euclid XIII.1 <euclid:xiii.1>`–:ref:`XIII.5 <euclid:xiii.5>`): the L-shaped figure composed of one of the two parallelograms about the diagonal of a square together with the two complements.
 
 .. _term-goldener-schnitt:
 
@@ -832,7 +832,7 @@ Icosahedron / ycocedron (corpo de vinti basi triangulari) (icosahedron)
 
 **Language:** Latin / Greek / Italian | **Translation:** *Regular Icosahedron (20-Base Triangular Body, Figure of Water)*
 
-The fourth regular solid, bounded by 20 equilateral triangles, 30 edges, and 12 five-valent solid angles; constructed in Euclid XIII.16 (Compendio Cap. XXIX, Plates XXI–XXVI) and assigned by Plato to the element of Water.
+The fourth regular solid, bounded by 20 equilateral triangles, 30 edges, and 12 five-valent solid angles; constructed in :ref:`Euclid XIII.16 <euclid:xiii.16>` (Compendio Cap. XXIX, Plates XXI–XXVI) and assigned by Plato to the element of Water.
 
 **Occurrences:** :doc:`Arch. Cap. 18 (DE) </de_divina_proportione/architectura/cap_18/de>`, :doc:`Arch. Cap. 18 (EN) </de_divina_proportione/architectura/cap_18/index>`, :doc:`Arch. index </de_divina_proportione/architectura/index>`, :doc:`Comp. Cap. 4 (Notes) </de_divina_proportione/compendio/cap_04/notes>`, :doc:`Comp. Cap. 5 (DE) </de_divina_proportione/compendio/cap_05/de>`, :doc:`Comp. Cap. 5 (EN) </de_divina_proportione/compendio/cap_05/index>`, :doc:`Comp. Cap. 5 (IT) </de_divina_proportione/compendio/cap_05/it>`, :doc:`Comp. Cap. 5 (Notes) </de_divina_proportione/compendio/cap_05/notes>`, :doc:`Comp. Cap. 19 (Notes) </de_divina_proportione/compendio/cap_19/notes>`, :doc:`Comp. Cap. 21 (Notes) </de_divina_proportione/compendio/cap_21/notes>`, :doc:`Comp. Cap. 24 (EN) </de_divina_proportione/compendio/cap_24/index>`, :doc:`Comp. Cap. 24 (Notes) </de_divina_proportione/compendio/cap_24/notes>`, :doc:`Comp. Cap. 25 (DE) </de_divina_proportione/compendio/cap_25/de>`, :doc:`Comp. Cap. 25 (EN) </de_divina_proportione/compendio/cap_25/index>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 28 (Notes) </de_divina_proportione/compendio/cap_28/notes>`, :doc:`Comp. Cap. 29 (DE) </de_divina_proportione/compendio/cap_29/de>`, :doc:`Comp. Cap. 29 (EN) </de_divina_proportione/compendio/cap_29/index>`, :doc:`Comp. Cap. 29 (IT) </de_divina_proportione/compendio/cap_29/it>`, :doc:`Comp. Cap. 29 (Notes) </de_divina_proportione/compendio/cap_29/notes>`, :doc:`Comp. Cap. 31 (DE) </de_divina_proportione/compendio/cap_31/de>`, :doc:`Comp. Cap. 31 (EN) </de_divina_proportione/compendio/cap_31/index>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`, :doc:`Comp. Cap. 31 (Notes) </de_divina_proportione/compendio/cap_31/notes>`, *...and 59 more*
 
@@ -885,7 +885,7 @@ irrationale / incommensurabile (irrationale)
 
 **Language:** Italian / Latin | **Translation:** *Irrational / Incommensurable Magnitude*
 
-A magnitude that has no common measure with a given rational unit (Euclid X.def.1–3) and cannot be expressed by a ratio of whole numbers.
+A magnitude that has no common measure with a given rational unit (:ref:`Euclid X.def.1 <euclid:x.def.1>`–:ref:`X.def.3 <euclid:x.def.3>`) and cannot be expressed by a ratio of whole numbers.
 
 **Occurrences:** :doc:`Arch. Cap. 1 (IT) </de_divina_proportione/architectura/cap_01/it>`, :doc:`Arch. Cap. 2 (DE) </de_divina_proportione/architectura/cap_02/de>`, :doc:`Arch. Cap. 2 (IT) </de_divina_proportione/architectura/cap_02/it>`, :doc:`Comp. Cap. 3 (IT) </de_divina_proportione/compendio/cap_03/it>`, :doc:`Comp. Cap. 5 (EN) </de_divina_proportione/compendio/cap_05/index>`, :doc:`Comp. Cap. 5 (IT) </de_divina_proportione/compendio/cap_05/it>`, :doc:`Comp. Cap. 6 (IT) </de_divina_proportione/compendio/cap_06/it>`, :doc:`Comp. Cap. 6 (Notes) </de_divina_proportione/compendio/cap_06/notes>`, :doc:`Comp. Cap. 7 (IT) </de_divina_proportione/compendio/cap_07/it>`, :doc:`Comp. Cap. 8 (IT) </de_divina_proportione/compendio/cap_08/it>`, :doc:`Comp. Cap. 9 (EN) </de_divina_proportione/compendio/cap_09/index>`, :doc:`Comp. Cap. 9 (IT) </de_divina_proportione/compendio/cap_09/it>`, :doc:`Comp. Cap. 29 (DE) </de_divina_proportione/compendio/cap_29/de>`, :doc:`Comp. Cap. 29 (IT) </de_divina_proportione/compendio/cap_29/it>`, :doc:`Comp. Cap. 30 (DE) </de_divina_proportione/compendio/cap_30/de>`, :doc:`Comp. Cap. 30 (IT) </de_divina_proportione/compendio/cap_30/it>`, :doc:`Comp. Cap. 33 (IT) </de_divina_proportione/compendio/cap_33/it>`, :doc:`Comp. Cap. 67 (IT) </de_divina_proportione/compendio/cap_67/it>`
 
@@ -896,7 +896,7 @@ isoscele (triangulo de doi lati equali) (isoscele)
 
 **Language:** Greek / Italian | **Translation:** *Isosceles Triangle*
 
-A triangle having two equal sides; in particular, the golden isosceles triangle of Euclid IV.10 (with base angles double the vertex angle, 72°–72°–36°), whose legs and base are in the Divine Proportion (Compendio Cap. XVII, LX).
+A triangle having two equal sides; in particular, the golden isosceles triangle of :ref:`Euclid IV.10 <euclid:iv.10>` (with base angles double the vertex angle, 72°–72°–36°), whose legs and base are in the Divine Proportion (Compendio Cap. XVII, LX).
 
 .. _term-kanon:
 
@@ -916,14 +916,14 @@ linea (γραμμή) (linea)
 
 **Language:** Italian / Latin / Greek | **Translation:** *Line (Length without Breadth)*
 
-Breadthless length whose extremities are points (Euclid I.def.2–3), divided by Pacioli into the straight line (ruler) and circular curve (compass).
+Breadthless length whose extremities are points (:ref:`Euclid I.def.2 <euclid:i.def.2>`–:ref:`I.def.3 <euclid:i.def.3>`), divided by Pacioli into the straight line (ruler) and circular curve (compass).
 
 .. _term-linea-minore:
 
 linea minore (minor) (linea-minore)
 -----------------------------------
 
-**Language:** Italian / Latin | **Translation:** *Minor Irrational Line (Euclid X.76, XIII.16)*
+**Language:** Italian / Latin | **Translation:** *Minor Irrational Line* (:ref:`Euclid X.76 <euclid:x.76>`, :ref:`XIII.16 <euclid:xiii.16>`)
 
 The fourth species of irrational line obtained by subtraction in Euclid Book X (X.76), proven in XIII.16 to be the edge of the regular icosahedron inscribed in a sphere of rational diameter.
 
@@ -985,7 +985,7 @@ Octahedron / octocedron (corpo de octo basi triangulari) (octahedron)
 
 **Language:** Latin / Greek / Italian | **Translation:** *Regular Octahedron (8-Base Triangular Body, Figure of Air)*
 
-The third regular solid, bounded by 8 equilateral triangles, 12 edges, and 6 four-valent solid angles; constructed in Euclid XIII.14 (Compendio Cap. XXVIII, Plates XV–XX) and assigned by Plato to the element of Air.
+The third regular solid, bounded by 8 equilateral triangles, 12 edges, and 6 four-valent solid angles; constructed in :ref:`Euclid XIII.14 <euclid:xiii.14>` (Compendio Cap. XXVIII, Plates XV–XX) and assigned by Plato to the element of Air.
 
 **Occurrences:** :doc:`Comp. Cap. 5 (EN) </de_divina_proportione/compendio/cap_05/index>`, :doc:`Comp. Cap. 5 (IT) </de_divina_proportione/compendio/cap_05/it>`, :doc:`Comp. Cap. 5 (Notes) </de_divina_proportione/compendio/cap_05/notes>`, :doc:`Comp. Cap. 25 (DE) </de_divina_proportione/compendio/cap_25/de>`, :doc:`Comp. Cap. 25 (EN) </de_divina_proportione/compendio/cap_25/index>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 27 (Notes) </de_divina_proportione/compendio/cap_27/notes>`, :doc:`Comp. Cap. 28 (DE) </de_divina_proportione/compendio/cap_28/de>`, :doc:`Comp. Cap. 28 (EN) </de_divina_proportione/compendio/cap_28/index>`, :doc:`Comp. Cap. 28 (IT) </de_divina_proportione/compendio/cap_28/it>`, :doc:`Comp. Cap. 28 (Notes) </de_divina_proportione/compendio/cap_28/notes>`, :doc:`Comp. Cap. 31 (DE) </de_divina_proportione/compendio/cap_31/de>`, :doc:`Comp. Cap. 31 (EN) </de_divina_proportione/compendio/cap_31/index>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`, :doc:`Comp. Cap. 31 (Notes) </de_divina_proportione/compendio/cap_31/notes>`, :doc:`Comp. Cap. 32 (DE) </de_divina_proportione/compendio/cap_32/de>`, :doc:`Comp. Cap. 32 (IT) </de_divina_proportione/compendio/cap_32/it>`, :doc:`Comp. Cap. 33 (DE) </de_divina_proportione/compendio/cap_33/de>`, :doc:`Comp. Cap. 33 (EN) </de_divina_proportione/compendio/cap_33/index>`, :doc:`Comp. Cap. 33 (IT) </de_divina_proportione/compendio/cap_33/it>`, :doc:`Comp. Cap. 34 (DE) </de_divina_proportione/compendio/cap_34/de>`, :doc:`Comp. Cap. 34 (EN) </de_divina_proportione/compendio/cap_34/index>`, :doc:`Comp. Cap. 34 (Notes) </de_divina_proportione/compendio/cap_34/notes>`, :doc:`Comp. Cap. 35 (EN) </de_divina_proportione/compendio/cap_35/index>`, *...and 48 more*
 
@@ -1018,7 +1018,7 @@ orthogonio (triangulo rectangulo) (orthogonio)
 
 **Language:** Greek / Italian | **Translation:** *Right-Angled Triangle (Orthogonion)*
 
-A triangle containing one 90° right angle, governed by the Pythagorean theorem (Euclid I.47) and producing the right circular cone when rotated about either of its perpendicular legs (Compendio Cap. LX, LXIV).
+A triangle containing one 90° right angle, governed by the Pythagorean theorem (:ref:`Euclid I.47 <euclid:i.47>`) and producing the right circular cone when rotated about either of its perpendicular legs (Compendio Cap. LX, LXIV).
 
 .. _term-oxigonio:
 
@@ -1036,7 +1036,7 @@ paralellogramo
 
 **Language:** Greek / Italian | **Translation:** *Parallelogram*
 
-Defined in Chapter LXXI: a four-sided plane figure whose opposite sides are parallel and equidistant (Euclid I.34).
+Defined in Chapter LXXI: a four-sided plane figure whose opposite sides are parallel and equidistant (:ref:`Euclid I.34 <euclid:i.34>`).
 
 **Occurrences:** :doc:`Comp. Cap. 5 (Notes) </de_divina_proportione/compendio/cap_05/notes>`, :doc:`Comp. Cap. 58 (EN) </de_divina_proportione/compendio/cap_58/index>`, :doc:`Comp. Cap. 71 (EN) </de_divina_proportione/compendio/cap_71/index>`, :doc:`Comp. index </de_divina_proportione/compendio/index>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>`
 
@@ -1047,7 +1047,7 @@ pentagono equilatero e equiangolo (pentagono)
 
 **Language:** Greek / Italian | **Translation:** *Regular Pentagon*
 
-The five-sided equilateral and equiangular polygon (Euclid IV.11, XIII.7–11), which cannot be constructed without the Divine Proportion and forms the twelve faces of the cosmic dodecahedron (Compendio Cap. V, XVIII–XX, XXX).
+The five-sided equilateral and equiangular polygon (:ref:`Euclid IV.11 <euclid:iv.11>`, :ref:`XIII.7 <euclid:xiii.7>`–:ref:`XIII.11 <euclid:xiii.11>`), which cannot be constructed without the Divine Proportion and forms the twelve faces of the cosmic dodecahedron (Compendio Cap. V, XVIII–XX, XXX).
 
 **Occurrences:** :doc:`Comp. Cap. 18 (IT) </de_divina_proportione/compendio/cap_18/it>`, :doc:`Comp. Cap. 20 (IT) </de_divina_proportione/compendio/cap_20/it>`, :doc:`Comp. Cap. 22 (IT) </de_divina_proportione/compendio/cap_22/it>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 29 (IT) </de_divina_proportione/compendio/cap_29/it>`, :doc:`Comp. Cap. 30 (IT) </de_divina_proportione/compendio/cap_30/it>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`, :doc:`Comp. Cap. 52 (IT) </de_divina_proportione/compendio/cap_52/it>`, :doc:`Comp. Cap. 61 (IT) </de_divina_proportione/compendio/cap_61/it>`
 
@@ -1122,7 +1122,7 @@ potentia
 
 **Language:** Latin / Italian | **Translation:** *Power / Square of a Line (δύναμις)*
 
-Defined by Pacioli in Chapter IV (after Euclid I.47 and X.def.2): 'the power (potentia) of a line is its square; what a line can do in power is its square.'
+Defined by Pacioli in Chapter IV (after :ref:`Euclid I.47 <euclid:i.47>` and :ref:`X.def.2 <euclid:x.def.2>`): 'the power (potentia) of a line is its square; what a line can do in power is its square.'
 
 **Occurrences:** :doc:`Comp. Cap. 4 (IT) </de_divina_proportione/compendio/cap_04/it>`, :doc:`Comp. Cap. 4 (Notes) </de_divina_proportione/compendio/cap_04/notes>`, :doc:`Comp. Cap. 6 (IT) </de_divina_proportione/compendio/cap_06/it>`, :doc:`Comp. Cap. 6 (Notes) </de_divina_proportione/compendio/cap_06/notes>`, :doc:`Comp. Cap. 21 (IT) </de_divina_proportione/compendio/cap_21/it>`, :doc:`Comp. Cap. 24 (IT) </de_divina_proportione/compendio/cap_24/it>`, :doc:`Comp. Cap. 27 (IT) </de_divina_proportione/compendio/cap_27/it>`, :doc:`Comp. Cap. 30 (IT) </de_divina_proportione/compendio/cap_30/it>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`
 
@@ -1133,7 +1133,7 @@ proportio / proportione (proportio)
 
 **Language:** Latin / Italian | **Translation:** *Ratio (proportio)*
 
-A determinate quantitative relation (habitudo) of two magnitudes of the same genus to one another (Euclid V.def.3).
+A determinate quantitative relation (habitudo) of two magnitudes of the same genus to one another (:ref:`Euclid V.def.3 <euclid:v.def.3>`).
 
 .. _term-proportionalitas:
 
@@ -1142,7 +1142,7 @@ proportionalitas / proportionalità (proportionalitas)
 
 **Language:** Latin / Italian | **Translation:** *Proportion / Similarity of Ratios (proportionalitas)*
 
-The equality or similitude of two or more ratios (Euclid V.def.6), requiring at least three terms (in continuous proportion) or four terms (in discontinuous proportion).
+The equality or similitude of two or more ratios (:ref:`Euclid V.def.6 <euclid:v.def.6>`), requiring at least three terms (in continuous proportion) or four terms (in discontinuous proportion).
 
 .. _term-proportione-continua:
 
@@ -1182,7 +1182,7 @@ punto (punctum / σημεῖον) (punto)
 
 **Language:** Italian / Latin / Greek | **Translation:** *Geometric Point*
 
-That which has no part (Euclid I.def.1), the indivisible principle and extremity of lines.
+That which has no part (:ref:`Euclid I.def.1 <euclid:i.def.1>`), the indivisible principle and extremity of lines.
 
 .. _term-pyramide-corta:
 
@@ -1211,7 +1211,7 @@ pyramide laterata (pyramis laterata / πυραμὶς πλευρώδης) (pyram
 
 **Language:** Italian / Latin / Greek | **Translation:** *Polygonal Pyramid*
 
-A solid bounded by a rectilinear polygonal base and triangular lateral faces meeting at a single apex, whose volume is exactly one-third that of the prism of equal base and altitude (Euclid XII.7; Compendio Cap. LXV–LXVII).
+A solid bounded by a rectilinear polygonal base and triangular lateral faces meeting at a single apex, whose volume is exactly one-third that of the prism of equal base and altitude (:ref:`Euclid XII.7 <euclid:xii.7>`; Compendio Cap. LXV–LXVII).
 
 **Occurrences:** :doc:`Comp. Cap. 49 (IT) </de_divina_proportione/compendio/cap_49/it>`, :doc:`Comp. Cap. 50 (IT) </de_divina_proportione/compendio/cap_50/it>`, :doc:`Comp. Cap. 51 (IT) </de_divina_proportione/compendio/cap_51/it>`, :doc:`Comp. Cap. 53 (IT) </de_divina_proportione/compendio/cap_53/it>`, :doc:`Comp. Cap. 64 (EN) </de_divina_proportione/compendio/cap_64/index>`, :doc:`Comp. Cap. 65 (EN) </de_divina_proportione/compendio/cap_65/index>`, :doc:`Comp. Cap. 65 (IT) </de_divina_proportione/compendio/cap_65/it>`
 
@@ -1242,7 +1242,7 @@ pyramide rotonda (pyramis rotunda / πυραμὶς στρογγύλη) (pyramid
 
 **Language:** Italian / Latin / Greek | **Translation:** *Round Pyramid / Right Circular Cone*
 
-A cone generated by rotating a right-angled triangle about one of its perpendicular legs, whose volume is one-third that of the cylinder of equal circular base and altitude (Euclid XII.10; Compendio Cap. LXIV, LXVI; Plate LVIII).
+A cone generated by rotating a right-angled triangle about one of its perpendicular legs, whose volume is one-third that of the cylinder of equal circular base and altitude (:ref:`Euclid XII.10 <euclid:xii.10>`; Compendio Cap. LXIV, LXVI; Plate LVIII).
 
 **Occurrences:** :doc:`Comp. Cap. 64 (EN) </de_divina_proportione/compendio/cap_64/index>`, :doc:`Comp. Cap. 64 (IT) </de_divina_proportione/compendio/cap_64/it>`, :doc:`Plates: Polyhedra (EN) </de_divina_proportione/plates/polyhedra/index>`, :doc:`Plates: Polyhedra (LA) </de_divina_proportione/plates/polyhedra/index>`
 
@@ -1337,7 +1337,7 @@ rationale / commensurabile (rationale)
 
 **Language:** Italian / Latin | **Translation:** *Rational / Commensurable Magnitude*
 
-A magnitude commensurable in length or in square (potentia) with an assigned unit line (Euclid X.def.3).
+A magnitude commensurable in length or in square (potentia) with an assigned unit line (:ref:`Euclid X.def.3 <euclid:x.def.3>`).
 
 .. _term-reciproke-koerper:
 
@@ -1357,7 +1357,7 @@ residuo (apotome) (residuo)
 
 **Language:** Italian / Latin | **Translation:** *Apotome / Binomial Residue (a − √b or √a − b)*
 
-An irrational difference of two terms commensurable only in square (Euclid X.73–78, X.85–90), such as the golden-section segments √125 − 5 (first apotome) and 15 − √125 (fourth apotome) of a rational line of length 10, or the edge of the regular dodecahedron (Euclid XIII.17).
+An irrational difference of two terms commensurable only in square (:ref:`Euclid X.73 <euclid:x.73>`–:ref:`X.78 <euclid:x.78>`, :ref:`X.85 <euclid:x.85>`–:ref:`X.90 <euclid:x.90>`), such as the golden-section segments √125 − 5 (first apotome) and 15 − √125 (fourth apotome) of a rational line of length 10, or the edge of the regular dodecahedron (:ref:`Euclid XIII.17 <euclid:xiii.17>`).
 
 **Occurrences:** :doc:`Comp. Cap. 2 (IT) </de_divina_proportione/compendio/cap_02/it>`, :doc:`Comp. Cap. 8 (Notes) </de_divina_proportione/compendio/cap_08/notes>`, :doc:`Comp. Cap. 13 (Notes) </de_divina_proportione/compendio/cap_13/notes>`, :doc:`Comp. Cap. 15 (EN) </de_divina_proportione/compendio/cap_15/index>`, :doc:`Comp. Cap. 15 (IT) </de_divina_proportione/compendio/cap_15/it>`, :doc:`Comp. Cap. 15 (Notes) </de_divina_proportione/compendio/cap_15/notes>`, :doc:`Comp. Cap. 18 (Notes) </de_divina_proportione/compendio/cap_18/notes>`, :doc:`Comp. Cap. 21 (Notes) </de_divina_proportione/compendio/cap_21/notes>`, :doc:`Comp. Cap. 30 (EN) </de_divina_proportione/compendio/cap_30/index>`, :doc:`Comp. Cap. 30 (IT) </de_divina_proportione/compendio/cap_30/it>`, :doc:`Comp. Cap. 30 (Notes) </de_divina_proportione/compendio/cap_30/notes>`
 
@@ -1432,7 +1432,7 @@ semicirculo / mezzo cerchio (semicirculo)
 
 **Language:** Latin / Italian | **Translation:** *Semicircle*
 
-The figure bounded by a diameter and the half-circumference cut off by it (Euclid I.def.18); used in Euclid XIII.13–18 to construct the edges of all five regular solids inside the sphere's diameter (Compendio Cap. XXVI–XXXI) and rotated in XI.def.14 to generate the sphere.
+The figure bounded by a diameter and the half-circumference cut off by it (:ref:`Euclid I.def.18 <euclid:i.def.18>`); used in :ref:`Euclid XIII.13 <euclid:xiii.13>`–:ref:`XIII.18 <euclid:xiii.18>` to construct the edges of all five regular solids inside the sphere's diameter (Compendio Cap. XXVI–XXXI) and rotated in :ref:`XI.def.14 <euclid:xi.def.14>` to generate the sphere.
 
 **Occurrences:** :doc:`Comp. Cap. 26 (IT) </de_divina_proportione/compendio/cap_26/it>`, :doc:`Comp. Cap. 27 (IT) </de_divina_proportione/compendio/cap_27/it>`, :doc:`Comp. Cap. 28 (IT) </de_divina_proportione/compendio/cap_28/it>`, :doc:`Comp. Cap. 29 (IT) </de_divina_proportione/compendio/cap_29/it>`, :doc:`Comp. Cap. 30 (IT) </de_divina_proportione/compendio/cap_30/it>`, :doc:`Comp. Cap. 31 (IT) </de_divina_proportione/compendio/cap_31/it>`, :doc:`Comp. Cap. 47 (IT) </de_divina_proportione/compendio/cap_47/it>`, :doc:`Comp. Cap. 56 (IT) </de_divina_proportione/compendio/cap_56/it>`
 
@@ -1560,7 +1560,7 @@ superficie (ἐπιφάνεια) (superficie)
 
 **Language:** Italian / Latin / Greek | **Translation:** *Surface (Length and Breadth without Depth)*
 
-That which has length and breadth only, and whose boundaries are lines (Euclid I.def.5–6).
+That which has length and breadth only, and whose boundaries are lines (:ref:`Euclid I.def.5 <euclid:i.def.5>`–:ref:`I.def.6 <euclid:i.def.6>`).
 
 .. _term-superparticularis:
 
@@ -1609,7 +1609,7 @@ Tetrahedron / tetracedron (corpo de quatro basi triangulari) (tetrahedron)
 
 **Language:** Latin / Greek / Italian | **Translation:** *Regular Tetrahedron (4-Base Triangular Pyramid, Figure of Fire)*
 
-The first regular solid, bounded by 4 equilateral triangles, 6 edges, and 4 three-valent solid angles; constructed in Euclid XIII.13 (Compendio Cap. XXVI, Plates I–VI) and assigned by Plato to the element of Fire.
+The first regular solid, bounded by 4 equilateral triangles, 6 edges, and 4 three-valent solid angles; constructed in :ref:`Euclid XIII.13 <euclid:xiii.13>` (Compendio Cap. XXVI, Plates I–VI) and assigned by Plato to the element of Fire.
 
 **Occurrences:** :doc:`Comp. Cap. 5 (DE) </de_divina_proportione/compendio/cap_05/de>`, :doc:`Comp. Cap. 5 (EN) </de_divina_proportione/compendio/cap_05/index>`, :doc:`Comp. Cap. 5 (IT) </de_divina_proportione/compendio/cap_05/it>`, :doc:`Comp. Cap. 5 (Notes) </de_divina_proportione/compendio/cap_05/notes>`, :doc:`Comp. Cap. 25 (DE) </de_divina_proportione/compendio/cap_25/de>`, :doc:`Comp. Cap. 25 (EN) </de_divina_proportione/compendio/cap_25/index>`, :doc:`Comp. Cap. 25 (IT) </de_divina_proportione/compendio/cap_25/it>`, :doc:`Comp. Cap. 26 (DE) </de_divina_proportione/compendio/cap_26/de>`, :doc:`Comp. Cap. 26 (EN) </de_divina_proportione/compendio/cap_26/index>`, :doc:`Comp. Cap. 26 (IT) </de_divina_proportione/compendio/cap_26/it>`, :doc:`Comp. Cap. 26 (Notes) </de_divina_proportione/compendio/cap_26/notes>`, :doc:`Comp. Cap. 27 (EN) </de_divina_proportione/compendio/cap_27/index>`, :doc:`Comp. Cap. 27 (Notes) </de_divina_proportione/compendio/cap_27/notes>`, :doc:`Comp. Cap. 31 (EN) </de_divina_proportione/compendio/cap_31/index>`, :doc:`Comp. Cap. 31 (Notes) </de_divina_proportione/compendio/cap_31/notes>`, :doc:`Comp. Cap. 32 (DE) </de_divina_proportione/compendio/cap_32/de>`, :doc:`Comp. Cap. 32 (IT) </de_divina_proportione/compendio/cap_32/it>`, :doc:`Comp. Cap. 33 (DE) </de_divina_proportione/compendio/cap_33/de>`, :doc:`Comp. Cap. 33 (EN) </de_divina_proportione/compendio/cap_33/index>`, :doc:`Comp. Cap. 33 (IT) </de_divina_proportione/compendio/cap_33/it>`, :doc:`Comp. Cap. 34 (DE) </de_divina_proportione/compendio/cap_34/de>`, :doc:`Comp. Cap. 34 (EN) </de_divina_proportione/compendio/cap_34/index>`, :doc:`Comp. Cap. 34 (IT) </de_divina_proportione/compendio/cap_34/it>`, :doc:`Comp. Cap. 34 (Notes) </de_divina_proportione/compendio/cap_34/notes>`, *...and 52 more*
 

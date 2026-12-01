@@ -3,6 +3,8 @@
 :canonical_id: Cap. XXXII
 :folio: 0040
 :folios: 0040
+:card_image: de_divina_proportione/plates/polyhedra/plate_22/0233.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_32:
 .. _compendio-cap_32-en:

@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLVI
 :folio: 0043
 :folios: 0043
+:excerpt: Summary tally of the twelve classical mutual inscriptions and Pacioli's Platonic argument denying additional inscriptions—including the octahedron-in-icosahedron claim later refuted by Tartaglia and Winterberg.
+:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_46:
 .. _compendio-cap_46-en:

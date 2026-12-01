@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXX
 :folio: 0249
 :folios: 0249
+:excerpt: Tabula XXX (1509): Dodecahedron abscisum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_30-la:
 

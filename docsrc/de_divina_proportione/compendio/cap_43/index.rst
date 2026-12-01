@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLIII
 :folio: 0042
 :folios: 0042
+:excerpt: Inscription of the regular tetrahedron inside the dodecahedron through the intermediate inscribed cube, completing all four Platonic inscriptions hosted by the dodecahedron (Campanus XV.10).
+:card_image: de_divina_proportione/plates/polyhedra/plate_27/0243.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_43:
 .. _compendio-cap_43-en:

@@ -2,6 +2,7 @@
 :canonical_id: Letter O (Secondo Modo)
 :folio: 0167
 :folios: 0167
+:media_style: dark-plate
 
 .. _plates-alphabet-o_2:
 .. _plates-alphabet-o_2-en:

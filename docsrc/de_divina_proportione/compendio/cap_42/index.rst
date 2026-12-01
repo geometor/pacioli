@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLII
 :folio: 0042
 :folios: 0042
+:excerpt: Inscription of the regular octahedron inside the dodecahedron via an intermediate inscribed cube, placing the octahedron's six vertices at the midpoints of six pairs of opposite dodecahedral edges (Campanus XV.9).
+:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_42:
 .. _compendio-cap_42-en:

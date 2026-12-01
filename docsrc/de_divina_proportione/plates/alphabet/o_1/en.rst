@@ -2,6 +2,8 @@
 :canonical_id: Letter O (Primo Modo)
 :folio: 0165
 :folios: 0165
+:media_style: dark-plate
+:excerpt: First 1509 geometric woodcut of the Roman capital letter O constructed from concentric and offset circles within the master square—praised by Pacioli as most perfect.
 
 .. _plates-alphabet-o_1:
 .. _plates-alphabet-o_1-en:

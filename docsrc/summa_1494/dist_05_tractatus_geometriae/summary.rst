@@ -21,8 +21,8 @@ GEOMETRIC & STEREOMETRIC SUMMARY
 2. Proportional Division of Triangles (`Part II, Dist. IV`)
 -----------------------------------------------------------
 
-- **Vertex Cevian (`VI.1`)**: Dividing :math:`GB` at :math:`K = \left(\frac{14p}{p+q}, 0\right)` splits area :math:`84` into :math:`\frac{84p}{p+q}` and :math:`\frac{84q}{p+q}` (for :math:`1:2`, :math:`K = \left(\frac{14}{3}, 0\right)`, areas :math:`28` and :math:`56`).
-- **Parallel Cut (`VI.13` + `VI.19`)**: Constructing geometric mean :math:`GU = \sqrt{14 \cdot \frac{14p}{p+q}}` on the semicircle over :math:`GB` cuts off :math:`\triangle GUV \sim \triangle GBA` of exact rational area :math:`\frac{84p}{p+q}` despite radical vertex coordinates :math:`U = (7\sqrt{2}, 0)`, :math:`V = \left(\frac{5\sqrt{2}}{2}, 6\sqrt{2}\right)` for :math:`p:q = 1:1`.
+- **Vertex Cevian** (:ref:`Euclid VI.1 <euclid:vi.1>`): Dividing :math:`GB` at :math:`K = \left(\frac{14p}{p+q}, 0\right)` splits area :math:`84` into :math:`\frac{84p}{p+q}` and :math:`\frac{84q}{p+q}` (for :math:`1:2`, :math:`K = \left(\frac{14}{3}, 0\right)`, areas :math:`28` and :math:`56`).
+- **Parallel Cut** (:ref:`Euclid VI.13 <euclid:vi.13>` + :ref:`VI.19 <euclid:vi.19>`): Constructing geometric mean :math:`GU = \sqrt{14 \cdot \frac{14p}{p+q}}` on the semicircle over :math:`GB` cuts off :math:`\triangle GUV \sim \triangle GBA` of exact rational area :math:`\frac{84p}{p+q}` despite radical vertex coordinates :math:`U = (7\sqrt{2}, 0)`, :math:`V = \left(\frac{5\sqrt{2}}{2}, 6\sqrt{2}\right)` for :math:`p:q = 1:1`.
 
 3. Regular & Archimedean Solids in Sphere of Diameter :math:`D = 6` (`fols. 68v–70r`)
 -------------------------------------------------------------------------------------
@@ -36,27 +36,27 @@ GEOMETRIC & STEREOMETRIC SUMMARY
      - Exact Edge (:math:`e`)
      - Surface Area
      - Exact Volume
-   * - **Tetrahedron** (`XIII.13`)
+   * - **Tetrahedron** (:ref:`XIII.13 <euclid:xiii.13>`)
      - :math:`24`
      - :math:`2\sqrt{6}`
      - :math:`24\sqrt{3}`
      - :math:`8\sqrt{3}`
-   * - **Cube** (`XIII.15`)
+   * - **Cube** (:ref:`XIII.15 <euclid:xiii.15>`)
      - :math:`12`
      - :math:`2\sqrt{3}`
      - :math:`72`
      - :math:`24\sqrt{3}`
-   * - **Octahedron** (`XIII.14`)
+   * - **Octahedron** (:ref:`XIII.14 <euclid:xiii.14>`)
      - :math:`18`
      - :math:`3\sqrt{2}`
      - :math:`36\sqrt{3}`
      - :math:`36`
-   * - **Icosahedron** (`XIII.16`)
+   * - **Icosahedron** (:ref:`XIII.16 <euclid:xiii.16>`)
      - :math:`\frac{18(5 - \sqrt{5})}{5}`
      - :math:`3\sqrt{\frac{10 - 2\sqrt{5}}{5}}`
      - :math:`18\sqrt{3}(5 - \sqrt{5})`
      - :math:`9\sqrt{10 + 2\sqrt{5}}`
-   * - **Dodecahedron** (`XIII.17`)
+   * - **Dodecahedron** (:ref:`XIII.17 <euclid:xiii.17>`)
      - :math:`18 - 6\sqrt{5}`
      - :math:`\sqrt{15} - \sqrt{3}`
      - :math:`18\sqrt{10(5 - \sqrt{5})}`

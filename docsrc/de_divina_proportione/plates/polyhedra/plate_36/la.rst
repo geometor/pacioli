@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXXVI
 :folio: 0261
 :folios: 0261
+:excerpt: Tabula XXXVI (1509): Vigintisex basium planum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_36-la:
 

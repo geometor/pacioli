@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLV
 :folio: 0279
 :folios: 0279
+:excerpt: Tabula XLV (1509): Columna laterata quadrangula solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_45-la:
 

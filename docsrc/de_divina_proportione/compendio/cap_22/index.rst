@@ -3,6 +3,7 @@
 :canonical_id: Cap. XXII
 :folio: 0030
 :folios: 0030
+:card_image: de_divina_proportione/compendio/cap_21/0029.g2.svg
 
 .. _compendio-cap_22:
 .. _compendio-cap_22-en:

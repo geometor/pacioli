@@ -3,6 +3,9 @@
 :canonical_id: Cap. LVII
 :folio: 0050
 :folios: 0050, 0051
+:excerpt: Practical workshop method enabling stonemasons to carve any of the five regular solids out of a spherical stone, accompanied by Pacioli's Roman anecdote of Count Girolamo Riario and Melozzo da Forli.
+:card_image: de_divina_proportione/plates/polyhedra/plate_60/0309.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_57:
 .. _compendio-cap_57-en:

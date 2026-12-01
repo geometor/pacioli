@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLVIII
 :folio: 0043
 :folios: 0043, 0044
+:excerpt: Catalog of the regular tetrahedron and its truncated and elevated derivatives rendered in solid and hollow skeletal perspective across Leonardo da Vinci's Plates I–VI.
+:card_image: de_divina_proportione/plates/polyhedra/plate_01/0187.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_48:
 .. _compendio-cap_48-en:

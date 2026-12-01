@@ -2,6 +2,8 @@
 :canonical_id: Tabula XII
 :folio: 0209
 :folios: 0209
+:excerpt: Tabula XII (1509): Exahedron elevatum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_12-la:
 

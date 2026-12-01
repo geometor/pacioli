@@ -2,6 +2,8 @@
 :canonical_id: Tabula III
 :folio: 0191
 :folios: 0191
+:excerpt: Tabula III (1509): Tetrahedron abscisum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_03-la:
 

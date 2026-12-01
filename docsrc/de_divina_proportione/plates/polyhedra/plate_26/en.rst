@@ -2,6 +2,8 @@
 :canonical_id: Plate XXVI
 :folio: 0241
 :folios: 0241
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated icosahedron, revealing twenty pyramidal spikes radiating from the icosahedral core.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_26:
 .. _plates-polyhedra-plate_26-en:

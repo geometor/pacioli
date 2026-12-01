@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XVIII
 :folio: 0080
 :folios: 0080
+:excerpt: Exhortation to architects and sculptors to adorn capitals, keystones, and vaults with regular and dependent polyhedra, citing Phidias's icosahedron in the Temple of Ceres in Rome.
+:card_image: de_divina_proportione/plates/polyhedra/plate_21/0231.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_18:
 .. _architectura-cap_18-en:

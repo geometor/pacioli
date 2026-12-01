@@ -2,6 +2,8 @@
 :canonical_id: Plate VIIII
 :folio: 0203
 :folios: 0203
+:excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated hexahedron (cuboctahedron), bounded by six squares and eight equilateral triangles.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_09:
 .. _plates-polyhedra-plate_09-en:

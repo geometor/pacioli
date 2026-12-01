@@ -3,6 +3,8 @@
 :canonical_id: Cap. LXVIII
 :folio: 0057
 :folios: 0057, 0058
+:card_image: de_divina_proportione/plates/polyhedra/plate_13/0211.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_68:
 .. _compendio-cap_68-en:

@@ -3,6 +3,9 @@
 :canonical_id: Cap. LXXI
 :folio: 0059
 :folios: 0059, 0060, 0061
+:excerpt: Twelve-entry mathematical glossary defining key geometric terms—including hypothesis, hypotenuse, corausto, pentagonal chord, cathetus, parallelogram, diagonal, and sagitta—closing Part I on December 14, 1498.
+:card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_71:
 .. _compendio-cap_71-en:

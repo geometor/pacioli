@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXV
 :folio: 0239
 :folios: 0239
+:excerpt: Tabula XXV (1509): Icosahedron elevatum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_25-la:
 

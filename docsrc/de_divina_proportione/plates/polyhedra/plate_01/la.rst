@@ -2,6 +2,8 @@
 :canonical_id: Tabula I
 :folio: 0187
 :folios: 0187
+:excerpt: Tabula I (1509): Tetrahedron planum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_01-la:
 

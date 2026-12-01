@@ -2,6 +2,8 @@
 :canonical_id: Tabula VIIII
 :folio: 0203
 :folios: 0203
+:excerpt: Tabula VIIII (1509): Exahedron abscisum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_09-la:
 

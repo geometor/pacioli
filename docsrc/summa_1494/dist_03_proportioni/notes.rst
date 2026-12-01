@@ -14,7 +14,7 @@ HISTORICAL, PHILOLOGICAL & DEDUCTIVE NOTES
 1. Renaissance Terminological Precision: *Proportione* vs. *Proportionalità*
 ----------------------------------------------------------------------------
 
-Throughout *Distinctio VI* (and in the title *Summa de arithmetica, geometria, proportioni et proportionalita* itself), Pacioli adheres strictly to :person:`Campanus of Novara's <campanus>` Latin rendering of :person:`Euclid <euclid>` Book V:
+Throughout *Distinctio VI* (and in the title *Summa de arithmetica, geometria, proportioni et proportionalita* itself), Pacioli adheres strictly to :person:`Campanus of Novara's <campanus>` Latin rendering of :person:`Euclid <euclid>` :ref:`Book V <euclid:book-v>`:
 
 - **Proportione** translates Greek *logos* / Latin *habitudo*—a single **ratio** :math:`a : b` between two homogeneous magnitudes.
 - **Proportionalità** translates Greek *analogia* / Latin *proportio*—a **similitude or equality of ratios** :math:`a : b :: c : d`.

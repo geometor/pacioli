@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. X
 :folio: 0076
 :folios: 0076
+:excerpt: Architectural stereometry of conical and polygonal spires, obelisks, and pyramidal roofs using Euclid's one-third volume and dead-weight law, paired with high praise of Leonardo da Vinci's drawings.
+:card_image: de_divina_proportione/plates/polyhedra/plate_47/0283.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_10:
 .. _architectura-cap_10-en:

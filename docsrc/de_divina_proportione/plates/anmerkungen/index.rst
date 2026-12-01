@@ -2,6 +2,8 @@
 :layout: book
 :canonical_id: Appendix IV
 :folio: Winterberg pp. 338–352
+:excerpt: Constantin Winterberg's seventeen substantive mathematical notes (1889) supplying modern algebraic proofs of Pacioli's golden-section theorems, correcting his octahedron-in-icosahedron claim, and classifying all twenty-one mutual inscriptions.
+:card_image: de_divina_proportione/compendio/cap_29/0036.g1.svg
 
 .. _plates-anmerkungen-en:
 .. _plates-anmerkungen:
@@ -47,10 +49,10 @@ This corollary (:cite:`Euclid XIII.1 <euclid:elements:XIII.1>` / :cite:`Euclid X
 
 .. _winterberg-note-3-en:
 
-Note 3 (Cap. XII): Algebraic Proof of the Third Effect (Euclid XIII.3)
-----------------------------------------------------------------------
+Note 3 (Cap. XII): Algebraic Proof of the Third Effect
+------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 12 <compendio-cap_12-en>`
+**Corresponding Chapters**: :ref:`Cap. 12 <compendio-cap_12-en>` · **Euclid**: :ref:`Euclid XIII.3 <euclid:xiii.3>`
 
 Expressed algebraically for the line :math:`ac` divided in :term:`extreme and mean ratio <extrema-et-media-ratio>` at :math:`b` (:math:`ab > bc`):
 
@@ -66,10 +68,10 @@ Expressed algebraically for the line :math:`ac` divided in :term:`extreme and me
 
 .. _winterberg-note-4-en:
 
-Note 4 (Cap. XIII): Algebraic Proof of the Fourth Effect (Euclid XIII.5)
-------------------------------------------------------------------------
+Note 4 (Cap. XIII): Algebraic Proof of the Fourth Effect
+--------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 13 <compendio-cap_13-en>`
+**Corresponding Chapters**: :ref:`Cap. 13 <compendio-cap_13-en>` · **Euclid**: :ref:`Euclid XIII.5 <euclid:xiii.5>`
 
 In algebraic form, let the segment :math:`bc` be divided in :term:`extreme and mean ratio <extrema-et-media-ratio>` at :math:`d` (:math:`cd > bd`), and let :math:`ac = cd` be adjoined to form the whole line :math:`ad = ac + bc`:
 
@@ -83,10 +85,10 @@ In algebraic form, let the segment :math:`bc` be divided in :term:`extreme and m
 
 .. _winterberg-note-5-en:
 
-Note 5 (Cap. XIV): Algebraic Proof of the Fifth Effect (Euclid XIII.4)
-----------------------------------------------------------------------
+Note 5 (Cap. XIV): Algebraic Proof of the Fifth Effect
+------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 14 <compendio-cap_14-en>`
+**Corresponding Chapters**: :ref:`Cap. 14 <compendio-cap_14-en>` · **Euclid**: :ref:`Euclid XIII.4 <euclid:xiii.4>`
 
 In general algebraic form, for the line :math:`bc` divided in :term:`extreme and mean ratio <extrema-et-media-ratio>` at :math:`d` (:math:`cd > bd`):
 
@@ -103,19 +105,19 @@ In general algebraic form, for the line :math:`bc` divided in :term:`extreme and
 
 .. _winterberg-note-6-en:
 
-Note 6 (Cap. XVI): Seventh Effect — Hexagon Side (Radius) and Decagon Side (Euclid XIII.9)
-------------------------------------------------------------------------------------------
+Note 6 (Cap. XVI): Seventh Effect — Hexagon Side (Radius) and Decagon Side
+--------------------------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 16 <compendio-cap_16-en>`
+**Corresponding Chapters**: :ref:`Cap. 16 <compendio-cap_16-en>` · **Euclid**: :ref:`Euclid XIII.9 <euclid:xiii.9>`
 
 This follows immediately from Note 4 (:cite:`Euclid XIII.5 <euclid:elements:XIII.5>`), once one observes that the side of the regular decagon inscribed in a circle is the greater segment of the radius (the hexagon side) divided in :term:`extreme and mean ratio <extrema-et-media-ratio>`.
 
 .. _winterberg-note-7-en:
 
-Note 7 (Cap. XVIII): Ninth Effect — Diagonals of the Regular Pentagon (Euclid XIII.8)
--------------------------------------------------------------------------------------
+Note 7 (Cap. XVIII): Ninth Effect — Diagonals of the Regular Pentagon
+---------------------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 18 <compendio-cap_18-en>`
+**Corresponding Chapters**: :ref:`Cap. 18 <compendio-cap_18-en>` · **Euclid**: :ref:`Euclid XIII.8 <euclid:xiii.8>`
 
 The proof follows immediately from the similarity of the isosceles triangles :math:`\triangle bca \sim \triangle baf` formed by the two intersecting chords :math:`ac` and :math:`be` (meeting at :math:`f`) of the regular pentagon:
 
@@ -167,10 +169,10 @@ Compare on this pentagon construction the :cite:`*Tractatus de Quinque Corporibu
 
 .. _winterberg-note-10-en:
 
-Note 10 (Cap. XXVI): Division of the Sphere Diameter by the Base of the Inscribed Tetrahedron (Euclid XIII.13)
---------------------------------------------------------------------------------------------------------------
+Note 10 (Cap. XXVI): Division of the Sphere Diameter by the Base of the Inscribed Tetrahedron
+---------------------------------------------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 26 <compendio-cap_26-en>`
+**Corresponding Chapters**: :ref:`Cap. 26 <compendio-cap_26-en>` · **Euclid**: :ref:`Euclid XIII.13 <euclid:xiii.13>`
 
 In every regular :term:`tetrahedron <tetrahedron>`, the four altitudes intersect at the center of the circumscribed sphere (of radius :math:`r`) in the ratio :math:`1 : 3`. Denoting the smaller segment (from the sphere center to the base plane) by :math:`x = \frac{r}{3}`, and extending the altitude :math:`ac = r + x` beyond the base plane to meet the sphere at :math:`b` (so that :math:`ab = 2r` is the sphere diameter and :math:`bc = r - x`), the ratio of the extension :math:`bc` to the :term:`tetrahedron <tetrahedron>` altitude :math:`ac` is:
 
@@ -180,10 +182,10 @@ In every regular :term:`tetrahedron <tetrahedron>`, the four altitudes intersect
 
 .. _winterberg-note-11-en:
 
-Note 11 (Cap. XXVII): Division of the Sphere Diameter by the Inscribed Cube (Euclid XIII.15)
---------------------------------------------------------------------------------------------
+Note 11 (Cap. XXVII): Division of the Sphere Diameter by the Inscribed Cube
+---------------------------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 27 <compendio-cap_27-en>`
+**Corresponding Chapters**: :ref:`Cap. 27 <compendio-cap_27-en>` · **Euclid**: :ref:`Euclid XIII.15 <euclid:xiii.15>`
 
 The square of the diagonal of a square is double the square of its side (:math:`ad^2 = 2\,bd^2`). Passing a plane through one of the three main space diagonals :math:`ab` of the cube and an edge :math:`bd`, this plane intersects the circumscribed sphere in a great circle whose diameter is :math:`ab`, while the two chords drawn from its endpoints to :math:`d` are the cube edge :math:`bd` and the face diagonal :math:`ad`. By the right-triangle projection theorem (:cite:`Euclid VI.8 <euclid:elements:VI.8>`):
 
@@ -199,10 +201,10 @@ Since :math:`ad^2 = 2\,bd^2`, dividing the two equations gives:
 
 .. _winterberg-note-12-en:
 
-Note 12 (Cap. XXIX): Construction of the Regular Icosahedron in the Sphere (Euclid XIII.16)
--------------------------------------------------------------------------------------------
+Note 12 (Cap. XXIX): Construction of the Regular Icosahedron in the Sphere
+--------------------------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 29 <compendio-cap_29-en>`
+**Corresponding Chapters**: :ref:`Cap. 29 <compendio-cap_29-en>` · **Euclid**: :ref:`Euclid XIII.16 <euclid:xiii.16>`
 
 The edge :math:`a` of the regular :term:`icosahedron <icosahedron>` in terms of the circumradius :math:`r` of the sphere is:
 
@@ -228,10 +230,10 @@ so the circumradius :math:`r'` of the pentagon circle equals both the line :math
 
 .. _winterberg-note-13-en:
 
-Note 13 (Cap. XXX): Verification of the Pentagon Diagonal in the Dodecahedron Construction (Euclid XIII.17)
------------------------------------------------------------------------------------------------------------
+Note 13 (Cap. XXX): Verification of the Pentagon Diagonal in the Dodecahedron Construction
+------------------------------------------------------------------------------------------
 
-**Corresponding Chapters**: :ref:`Cap. 30 <compendio-cap_30-en>`
+**Corresponding Chapters**: :ref:`Cap. 30 <compendio-cap_30-en>` · **Euclid**: :ref:`Euclid XIII.17 <euclid:xiii.17>`
 
 Retaining the lettering of the figure in Chapter XXX (where :math:`ke` is half the cube edge, divided in :term:`extreme and mean ratio <extrema-et-media-ratio>` at :math:`l` with :math:`kl > le`, and :math:`an = hn = 2\,kl` is the cube edge): by the three-dimensional Pythagorean projection,
 

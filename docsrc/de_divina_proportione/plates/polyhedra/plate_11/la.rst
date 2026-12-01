@@ -2,6 +2,8 @@
 :canonical_id: Tabula XI
 :folio: 0207
 :folios: 0207
+:excerpt: Tabula XI (1509): Exahedron elevatum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_11-la:
 

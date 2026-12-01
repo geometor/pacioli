@@ -2,6 +2,7 @@
 :canonical_id: Letter I / J
 :folio: 0155
 :folios: 0155
+:media_style: dark-plate
 
 .. _plates-alphabet-i:
 .. _plates-alphabet-i-en:

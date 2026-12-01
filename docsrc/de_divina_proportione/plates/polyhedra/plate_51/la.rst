@@ -2,6 +2,8 @@
 :canonical_id: Tabula L
 :folio: 0291
 :folios: 0291
+:excerpt: Tabula L (1509): Columna laterata penthagona vacua a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_51-la:
 

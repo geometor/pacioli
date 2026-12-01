@@ -2,6 +2,7 @@
 :canonical_id: Letter G
 :folio: 0151
 :folios: 0151
+:media_style: dark-plate
 
 .. _plates-alphabet-g:
 .. _plates-alphabet-g-en:

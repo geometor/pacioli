@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLIII
 :folio: 0275
 :folios: 0275
+:excerpt: Tabula XLIII (1509): Pyramis laterata triangula solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_43-la:
 

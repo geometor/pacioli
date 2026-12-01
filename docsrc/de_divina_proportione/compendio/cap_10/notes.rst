@@ -16,7 +16,7 @@ Historical and Philological Commentary
 --------------------------------------
 
 1. ***Restorare e rempire* (*al-jabr*)**: Notice Pacioli's technical use of the verb *restorare* ("to restore"): adding :math:`+5` cancels the subtracted :math:`-5` in :math:`\sqrt{125} - 5`, which is the literal meaning of the Arabic *al-jabr* (*restauratio*, restoring a deficient or subtracted quantity).
-2. **Correlation with Euclid Euclid XIII.1**: Algebraically, since :math:`a = \sqrt{5\left(\frac{a+b}{2}\right)^2} - \frac{a+b}{2}`, adding :math:`\frac{a+b}{2}` immediately isolates :math:`\sqrt{5}\left(\frac{a+b}{2}\right)`, whose square is :math:`5\left(\frac{a+b}{2}\right)^2`. Thus :person:`Pacioli <pacioli>` illuminates why :person:`Euclid <euclid>` begins Book XIII with :cite:`Euclid XIII.1 <euclid:elements:XIII.1>`: it is the geometric equivalent of completing the square on the golden ratio quadratic equation.
+2. **Correlation with** :ref:`Euclid XIII.1 <euclid:xiii.1>`: Algebraically, since :math:`a = \sqrt{5\left(\frac{a+b}{2}\right)^2} - \frac{a+b}{2}`, adding :math:`\frac{a+b}{2}` immediately isolates :math:`\sqrt{5}\left(\frac{a+b}{2}\right)`, whose square is :math:`5\left(\frac{a+b}{2}\right)^2`. Thus :person:`Pacioli <pacioli>` illuminates why :person:`Euclid <euclid>` begins :ref:`Book XIII <euclid:book-xiii>` with :cite:`Euclid XIII.1 <euclid:elements:XIII.1>`: it is the geometric equivalent of completing the square on the golden ratio quadratic equation.
 
 Philological and Folio Apparatus
 --------------------------------

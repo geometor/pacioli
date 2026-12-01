@@ -3,6 +3,9 @@
 :canonical_id: Cap. XL
 :folio: 0042
 :folios: 0042
+:excerpt: Reciprocal inscription of the regular icosahedron inside the dodecahedron by connecting the centers of the dodecahedron's twelve regular pentagonal faces (Campanus XV.7).
+:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_40:
 .. _compendio-cap_40-en:

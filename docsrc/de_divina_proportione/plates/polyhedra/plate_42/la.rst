@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLII
 :folio: 0273
 :folios: 0273
+:excerpt: Tabula XLII (1509): Columna laterata triangula vacua a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_42-la:
 

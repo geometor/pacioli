@@ -2,6 +2,7 @@
 :canonical_id: Letter A
 :folio: 0139
 :folios: 0139
+:media_style: dark-plate
 
 .. _plates-alphabet-a:
 .. _plates-alphabet-a-en:

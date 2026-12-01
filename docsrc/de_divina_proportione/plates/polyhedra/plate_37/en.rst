@@ -2,6 +2,8 @@
 :canonical_id: Plate XXXVII
 :folio: 0263
 :folios: 0263
+:excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated twenty-six-base body, formed by raising pyramids on all twenty-six faces of the rhombicuboctahedron.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_37:
 .. _plates-polyhedra-plate_37-en:

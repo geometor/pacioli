@@ -2,6 +2,8 @@
 :canonical_id: Tabula XIIII
 :folio: 0217
 :folios: 0217
+:excerpt: Tabula XIIII (1509): Exahedron abscisum elevatum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_14-la:
 

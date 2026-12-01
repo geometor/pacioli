@@ -3,6 +3,9 @@
 :canonical_id: Cap. VI
 :folio: 0023
 :folios: 0023
+:excerpt: Encomium on the preeminence of the Divine Proportion in philosophy and solid geometry, quoting Campanus of Novara on the irrational symphony reconciling the five regular solids inscribed in a sphere.
+:card_image: de_divina_proportione/plates/polyhedra/plate_22/0233.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_06:
 .. _compendio-cap_06-en:

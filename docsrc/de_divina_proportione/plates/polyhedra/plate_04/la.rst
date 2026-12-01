@@ -2,6 +2,8 @@
 :canonical_id: Tabula IIII
 :folio: 0193
 :folios: 0193
+:excerpt: Tabula IIII (1509): Tetrahedron abscisum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_04-la:
 

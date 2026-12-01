@@ -3,6 +3,7 @@
 :canonical_id: Cap. XXXI
 :folio: 0038
 :folios: 0038, 0039, 0040
+:card_image: de_divina_proportione/compendio/cap_29/0036.g1.svg
 
 .. _compendio-cap_31:
 .. _compendio-cap_31-en:

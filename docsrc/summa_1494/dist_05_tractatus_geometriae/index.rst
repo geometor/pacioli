@@ -2,6 +2,8 @@
 :canonical_id: Summa II, Dist. I–VIII
 :folio: Part II fols. 1r–9v
 :folios: Part II fols. 1r–9v, Part II fol. 31r & fols. 34r–43v, Part II fols. 68v–70r & 76r
+:excerpt: Part II (Tractatus Geometriae, fols. 1r–76r): Heron's (13, 14, 15) triangle, Archimedes's 96-gon circle bounds, proportional surface division, circle packings, polyhedra in a sphere of diameter 6, and the 1494 colophon.
+:card_image: summa_1494/dist_05_tractatus_geometriae/fig_07_heron_13_14_15.svg
 
 .. _summa-unit-05:
 .. _summa-unit-05-en:
@@ -13,7 +15,7 @@ TRACTATUS GEOMETRIAE: HERON, SURFACE DIVISION & REGULAR SOLIDS
 
 .. rubric:: Distinctio Prima, Capitulum Octavum — Rule of :person:`Heron <heron>` on the `(13, 14, 15)` Triangle (`Part II, fol. 9v`)
 
-Having first set down the foundational definitions and constructions of :person:`Euclid <euclid>` Books I, II, and VI (`fols. 1r–2r`), we turn to measuring the area, perpendicular :term:`cathetus (*catetto*) <catetto>`, and inscribed circle of a scalene triangle from its three sides alone, following :person:`Heron <heron>` and :person:`Leonardo Pisano's <leonardo-pisano>` :cite:`*Practica Geometriae* <leonardo-pisano:practica-geometriae>`.
+Having first set down the foundational definitions and constructions of :person:`Euclid <euclid>` :ref:`Books I <euclid:book-i>`, :ref:`II <euclid:book-ii>`, and :ref:`VI <euclid:book-vi>` (`fols. 1r–2r`), we turn to measuring the area, perpendicular :term:`cathetus (*catetto*) <catetto>`, and inscribed circle of a scalene triangle from its three sides alone, following :person:`Heron <heron>` and :person:`Leonardo Pisano's <leonardo-pisano>` :cite:`*Practica Geometriae* <leonardo-pisano:practica-geometriae>`.
 
 .. picture:: fig_07_heron_13_14_15.svg
    :alt: Heron's (13, 14, 15) triangle ABG on Part II fol. 9v with cathetus AD = 12 and incircle r = 4
