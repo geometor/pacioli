@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XII
 :folio: 0077
 :folios: 0077
+:excerpt: Classical column spacing (intercolumniations and tetrants) and Vitruvius Book V's principle for tempering ideal symmetry to practical site conditions and structural loads.
+:card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_12:
 .. _architectura-cap_12-en:

@@ -2,6 +2,7 @@
 :canonical_id: Letter P
 :folio: 0169
 :folios: 0169
+:media_style: dark-plate
 
 .. _plates-alphabet-p:
 .. _plates-alphabet-p-en:

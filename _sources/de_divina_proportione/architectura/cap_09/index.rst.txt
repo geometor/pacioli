@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. IX
 :folio: 0075
 :folios: 0075, 0076
+:excerpt: Structural and aesthetic treatment of faceted prismatic piers and pilasters (square, hexagonal, octagonal), closing with remarks on Archimedes and the quadrature of the circle.
+:card_image: de_divina_proportione/plates/polyhedra/plate_54/0297.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_09:
 .. _architectura-cap_09-en:

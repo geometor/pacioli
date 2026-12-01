@@ -3,6 +3,9 @@
 :canonical_id: Cap. LX
 :folio: 0052
 :folios: 0052, 0053
+:excerpt: Classification of quadrilateral prisms alongside the five Euclidean species of quadrilaterals in Campanus's Arabic-Latin terminology: square, oblong, rhombus (elmuaym), rhomboid, and trapezium (elmuariffe).
+:card_image: de_divina_proportione/plates/polyhedra/plate_46/0281.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_60:
 .. _compendio-cap_60-en:

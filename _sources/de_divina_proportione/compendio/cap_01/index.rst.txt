@@ -3,6 +3,9 @@
 :canonical_id: Cap. I
 :folio: 0017
 :folios: 0017, 0018
+:excerpt: Dedicatory epistle to Duke Ludovico Maria Sforza commemorating the February 1498 scientific duel at the Castello Sforzesco, Leonardo da Vinci's Last Supper and bronze horse, and the gift of sixty physical polyhedra models.
+:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_01:
 .. _compendio-cap_01-en:

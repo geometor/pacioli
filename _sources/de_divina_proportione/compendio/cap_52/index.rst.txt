@@ -3,6 +3,9 @@
 :canonical_id: Cap. LII
 :folio: 0045
 :folios: 0045, 0046
+:excerpt: Catalog of the dodecahedron in regular, truncated (icosidodecahedron), and elevated forms, together with the compounded elevated truncated cuboctahedron and icosidodecahedron (Plates XXV–XXXIV).
+:card_image: de_divina_proportione/plates/polyhedra/plate_32/0253.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_52:
 .. _compendio-cap_52-en:

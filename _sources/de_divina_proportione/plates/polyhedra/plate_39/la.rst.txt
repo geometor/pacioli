@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXXIX
 :folio: 0267
 :folios: 0267
+:excerpt: Tabula XXXIX (1509): Septuaginta duarum basium solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_39-la:
 

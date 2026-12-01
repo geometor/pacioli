@@ -2,6 +2,8 @@
 :canonical_id: Plate L
 :folio: 0291
 :folios: 0291
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the pentagonal prismatic column, revealing its parallel regular pentagonal end frames.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_51:
 .. _plates-polyhedra-plate_51-en:

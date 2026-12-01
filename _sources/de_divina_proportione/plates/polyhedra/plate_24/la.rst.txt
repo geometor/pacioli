@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXIIII
 :folio: 0237
 :folios: 0237
+:excerpt: Tabula XXIIII (1509): Icosahedron abscisum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_24-la:
 

@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXXII
 :folio: 0253
 :folios: 0253
+:excerpt: Tabula XXXII (1509): Dodecahedron elevatum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_32-la:
 

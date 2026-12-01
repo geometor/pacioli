@@ -3,6 +3,8 @@
 :canonical_id: Cap. XLVII
 :folio: 0043
 :folios: 0043
+:card_image: de_divina_proportione/plates/polyhedra/plate_19/0227.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_47:
 .. _compendio-cap_47-en:

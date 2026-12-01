@@ -3,6 +3,9 @@
 :canonical_id: Cap. V
 :folio: 0022
 :folios: 0022, 0023
+:excerpt: Pacioli's historic naming of extreme and mean ratio as the Divine Proportion, grounded in five Scholastic and Platonic analogies: unicity, trinity of terms, ineffable irrationality, self-similar invariance, and cosmic form.
+:card_image: de_divina_proportione/plates/polyhedra/plate_27/0243.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_05:
 .. _compendio-cap_05-en:

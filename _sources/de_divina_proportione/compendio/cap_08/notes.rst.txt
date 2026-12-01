@@ -25,14 +25,14 @@ Historical and Philological Commentary
 
       b = 10 - (\sqrt{125} - 5) = 15 - \sqrt{125}
 
-2. **Arithmetic of Apotomes (*Residui*, Euclid X.73)**: :person:`Pacioli <pacioli>` writes radicals in pure single-radical form so that :math:`10 \cdot \sqrt{125} = \sqrt{100 \cdot 125} = \sqrt{12500}`. Thus:
+2. **Arithmetic of Apotomes** (*Residui*, :ref:`Euclid X.73 <euclid:x.73>`): :person:`Pacioli <pacioli>` writes radicals in pure single-radical form so that :math:`10 \cdot \sqrt{125} = \sqrt{100 \cdot 125} = \sqrt{12500}`. Thus:
 
    - Product of extremes: :math:`10 \cdot (15 - \sqrt{125}) = 150 - \sqrt{12500}`.
    - Square of the mean: :math:`(\sqrt{125} - 5)^2 = 125 + 25 - 2 \cdot 5\sqrt{125} = 150 - \sqrt{12500}`.
 
    Notice also that in line 24 of the 1509 print (and :person:`Winterberg's <winterberg>` transcription), `15 m. R. 125` was twice misprinted as `o. m. R. 125`; our translation restores the mathematically exact `15 - \sqrt{125}`.
 
-3. **Campanus X.79 = Heiberg Euclid X.73**: In :person:`Euclid <euclid>`'s Book X, an :term:`apotome <residuo>` (:math:`\dot{\alpha}\pi\omicron\tau\omicron\mu\acute{\eta}`, rendered *residuum* by Gerard of Cremona and :person:`Campanus <campanus>`) is defined in :cite:`Euclid X.73 <euclid:elements:X.73>` (which is Proposition 79 in :person:`Campanus <campanus>`'s numbering because :person:`Campanus <campanus>` counted several lemmas as numbered propositions), followed by the six species of apotomes in X.79–84 (:cite:`Campanus X.85–90 <campanus:euclid:X.85–90>`). Specifically, :math:`\sqrt{125} - 5` is a *fourth apotome* (*residuum quartum*), and :math:`15 - \sqrt{125}` is a *first apotome* (*residuum primum*).
+3. **Campanus X.79 = Heiberg** :ref:`Euclid X.73 <euclid:x.73>`: In :person:`Euclid <euclid>`'s :ref:`Book X <euclid:book-x>`, an :term:`apotome <residuo>` (:math:`\dot{\alpha}\pi\omicron\tau\omicron\mu\acute{\eta}`, rendered *residuum* by Gerard of Cremona and :person:`Campanus <campanus>`) is defined in :cite:`Euclid X.73 <euclid:elements:X.73>` (which is Proposition 79 in :person:`Campanus <campanus>`'s numbering because :person:`Campanus <campanus>` counted several lemmas as numbered propositions), followed by the six species of apotomes in :ref:`X.79 <euclid:x.79>`–:ref:`X.84 <euclid:x.84>` (:cite:`Campanus X.85–90 <campanus:euclid:X.85–90>`). Specifically, :math:`\sqrt{125} - 5` is a *fourth apotome* (*residuum quartum*), and :math:`15 - \sqrt{125}` is a *first apotome* (*residuum primum*).
 
 Philological and Folio Apparatus
 --------------------------------

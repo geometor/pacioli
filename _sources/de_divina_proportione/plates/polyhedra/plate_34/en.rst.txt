@@ -2,6 +2,8 @@
 :canonical_id: Plate XXXIIII
 :folio: 0257
 :folios: 0257
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated icosidodecahedron, revealing its intricate network of one hundred twenty triangular star slopes.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_34:
 .. _plates-polyhedra-plate_34-en:

@@ -3,6 +3,7 @@
 :canonical_id: Cap. XIII
 :folio: 0027
 :folios: 0027
+:card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
 
 .. _compendio-cap_13:
 .. _compendio-cap_13-en:

@@ -3,6 +3,9 @@
 :canonical_id: Cap. XXXV
 :folio: 0041
 :folios: 0041
+:excerpt: Construction inscribing the regular tetrahedron inside a given cube by drawing six face diagonals across the cube's square faces (Campanus XV.1).
+:card_image: de_divina_proportione/plates/polyhedra/plate_08/0201.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_35:
 .. _compendio-cap_35-en:

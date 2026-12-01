@@ -2,6 +2,8 @@
 :canonical_id: Plate XIIII
 :folio: 0217
 :folios: 0217
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated cuboctahedron, exposing forty-eight outer triangular slopes around its hollow core.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_14:
 .. _plates-polyhedra-plate_14-en:

@@ -2,6 +2,8 @@
 :canonical_id: Tabula LII
 :folio: 0295
 :folios: 0295
+:excerpt: Tabula LII (1509): Pyramis laterata penthagona vacua a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_53-la:
 

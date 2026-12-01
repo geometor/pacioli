@@ -2,6 +2,7 @@
 :canonical_id: Letter Y
 :folio: 0183
 :folios: 0183
+:media_style: dark-plate
 
 .. _plates-alphabet-y:
 .. _plates-alphabet-y-en:

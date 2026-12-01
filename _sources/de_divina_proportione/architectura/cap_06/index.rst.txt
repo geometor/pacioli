@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. VI
 :folio: 0071
 :folios: 0071, 0072
+:excerpt: Construction of the column stylobate and stereobate, the 1:1 square rule linking pedestal to plinth, the Roman capital alphabet, and Pacioli's three sets of sixty polyhedra models made alongside Leonardo da Vinci.
+:card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_06:
 .. _architectura-cap_06-en:

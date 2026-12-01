@@ -2,6 +2,8 @@
 :canonical_id: Plate XXIII
 :folio: 0235
 :folios: 0235
+:excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated icosahedron, the iconic thirty-two-face Archimedean solid of twelve pentagons and twenty hexagons.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_23:
 .. _plates-polyhedra-plate_23-en:

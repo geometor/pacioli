@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XVII
 :folio: 0079
 :folios: 0079
+:excerpt: Placement of grooved triglyphs and synthesis of columns, stylobates, epistyle, frieze, and cornice in the monumental temple portal called Porta Speciosa (Plate 0185).
+:card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_17:
 .. _architectura-cap_17-en:

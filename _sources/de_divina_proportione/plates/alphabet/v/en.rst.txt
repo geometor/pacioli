@@ -2,6 +2,7 @@
 :canonical_id: Letter V
 :folio: 0179
 :folios: 0179
+:media_style: dark-plate
 
 .. _plates-alphabet-v:
 .. _plates-alphabet-v-en:

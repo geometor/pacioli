@@ -4,7 +4,7 @@
 :edition_year: 1230
 :card_ref: euclid:heath/index
 :citation_key: summa_bibliography
-:description: .. raw:: html <div id="cite-al-khwarizmi-algebra" class="apparatus-anchor"></div> Al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa'l-muqābala — al-Khwārizmī, Muḥammad ibn Mūsā (c. 780 – c. 850)…
+:description: Primary classical, medieval, and Renaissance mathematical authorities cited by Fra Luca Pacioli in the 1494 Summa de arithmetica, geometria, proportioni et proportionalita.
 
 .. _summa-bibliography:
 

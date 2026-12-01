@@ -19,7 +19,7 @@ Historical & Mathematical Commentary
 
   - **Plate XLIX** (``0289.rst``, Pentagonal Prism, solid) and **Plate L** (``0291.rst``, Pentagonal Prism, skeletal).
 
-- **Invocation of Euclid XIII.7**: :person:`Pacioli <pacioli>` deftly reminds the reader why in :ref:`Chapter XXI <compendio-cap_21-en>` (:cite:`Euclid XIII.7 <euclid:elements:XIII.7>`) he proved that an equilateral pentagon requires *three* equal angles to force equiangularity (since a non-regular equilateral pentagon—such as a house-shaped pentagon—can have five equal sides and two right angles without being regular).
+- **Invocation of** :ref:`Euclid XIII.7 <euclid:xiii.7>`: :person:`Pacioli <pacioli>` deftly reminds the reader why in :ref:`Chapter XXI <compendio-cap_21-en>` (:cite:`Euclid XIII.7 <euclid:elements:XIII.7>`) he proved that an equilateral pentagon requires *three* equal angles to force equiangularity (since a non-regular equilateral pentagon—such as a house-shaped pentagon—can have five equal sides and two right angles without being regular).
 
 Constantin Winterberg's Commentary (1889 Edition)
 -------------------------------------------------

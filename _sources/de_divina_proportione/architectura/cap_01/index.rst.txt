@@ -3,6 +3,7 @@
 :canonical_id: Arch. Cap. I
 :folio: 0065
 :folios: 0065, 0066, 0067
+:excerpt: Human proportions as the archetype of architecture, grounding design in the Vitruvian man within circle and square and the equilateral-triangle proportional canon of the human head.
 
 .. _architectura-cap_01:
 .. _architectura-cap_01-en:

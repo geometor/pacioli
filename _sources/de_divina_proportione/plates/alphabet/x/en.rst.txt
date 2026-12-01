@@ -2,6 +2,7 @@
 :canonical_id: Letter X
 :folio: 0181
 :folios: 0181
+:media_style: dark-plate
 
 .. _plates-alphabet-x:
 .. _plates-alphabet-x-en:

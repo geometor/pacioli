@@ -2,6 +2,8 @@
 :canonical_id: Tabula LIX
 :folio: 0309
 :folios: 0309
+:excerpt: Tabula LIX (1509): Sphera solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_60-la:
 

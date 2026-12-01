@@ -2,6 +2,8 @@
 :canonical_id: Tabula VIII
 :folio: 0201
 :folios: 0201
+:excerpt: Tabula VIII (1509): Exahedron planum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_08-la:
 

@@ -2,6 +2,8 @@
 :canonical_id: Tabula XVI
 :folio: 0221
 :folios: 0221
+:excerpt: Tabula XVI (1509): Octahedron planum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_16-la:
 

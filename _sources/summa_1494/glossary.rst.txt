@@ -44,7 +44,7 @@ binomio (binomialis) — Euclidean Binomial Irrational
 
 *Language:* Italian / Latin
 
-An additive compound irrational a + √b or √a + √b classified into six species following Euclid Book X, Definitions II.1–6 and Propositions X.36–X.72.
+An additive compound irrational a + √b or √a + √b classified into six species following :ref:`Euclid Book X <euclid:book-x>`, Definitions :ref:`II.1 <euclid:x.def.ii.1>`–:ref:`II.6 <euclid:x.def.ii.6>` and Propositions :ref:`X.36 <euclid:x.36>`–:ref:`X.72 <euclid:x.72>`.
 
 .. raw:: html
 
@@ -66,7 +66,7 @@ capitoli composti (tre canoni composti) — Three Compound Quadratic Canons
 
 *Language:* Italian
 
-The three positive-coefficient three-term quadratic forms on fol. 145r: (1) censo + cose = numero, (2) censo + numero = cose, and (3) cose + numero = censo, proved geometrically on fol. 146r by Euclid II.4–II.6.
+The three positive-coefficient three-term quadratic forms on fol. 145r: (1) censo + cose = numero, (2) censo + numero = cose, and (3) cose + numero = censo, proved geometrically on fol. 146r by :ref:`Euclid II.4 <euclid:ii.4>`–:ref:`II.6 <euclid:ii.6>`.
 
 .. raw:: html
 
@@ -187,7 +187,7 @@ proportione avente el mezzo e doi estremi — Extreme and Mean Ratio (Golden Sec
 
 *Language:* Italian
 
-Euclidean division of a magnitude AB at C so AB : AC = AC : CB (Euclid II.11, VI.def.3, VI.30, XIII.1), called 'Divina Proportione' in Pacioli's 1509 treatise.
+Euclidean division of a magnitude AB at C so AB : AC = AC : CB (:ref:`Euclid II.11 <euclid:ii.11>`, :ref:`VI.def.3 <euclid:vi.def.3>`, :ref:`VI.30 <euclid:vi.30>`, :ref:`XIII.1 <euclid:xiii.1>`), called 'Divina Proportione' in Pacioli's 1509 treatise.
 
 .. raw:: html
 
@@ -209,7 +209,7 @@ modi arguendi proportionalitatum — Six Euclidean Transformational Modes of Pro
 
 *Language:* Latin
 
-The six inference rules expounded on fol. 74r from Euclid Book V: conversa, permutata (alternando), congionta (componendo), disgiunta (dividendo), eversa (convertendo), and equa (ex aequali).
+The six inference rules expounded on fol. 74r from :ref:`Euclid Book V <euclid:book-v>`: conversa, permutata (alternando), congionta (componendo), disgiunta (dividendo), eversa (convertendo), and equa (ex aequali).
 
 .. raw:: html
 
@@ -231,7 +231,7 @@ numero perfetto — Perfect Number
 
 *Language:* Italian
 
-An integer equal to the sum of its proper aliquot divisors (6, 28, 496, 8128, ...), generated via Euclid IX.36 on Summa Part I, fol. 8r whenever the geometric sum 2^n - 1 is prime.
+An integer equal to the sum of its proper aliquot divisors (6, 28, 496, 8128, ...), generated via :ref:`Euclid IX.36 <euclid:ix.36>` on Summa Part I, fol. 8r whenever the geometric sum 2^n - 1 is prime.
 
 .. raw:: html
 
@@ -330,7 +330,7 @@ residuo (apotome) — Euclidean Apotome Irrational
 
 *Language:* Italian / Greek-Latin
 
-A subtractive compound irrational such as √125 − 5 or 15 − √125 (the two segments of 10 divided in extreme and mean ratio), classified into six species following Euclid X.73.
+A subtractive compound irrational such as √125 − 5 or 15 − √125 (the two segments of 10 divided in extreme and mean ratio), classified into six species following :ref:`Euclid X.73 <euclid:x.73>`.
 
 .. raw:: html
 

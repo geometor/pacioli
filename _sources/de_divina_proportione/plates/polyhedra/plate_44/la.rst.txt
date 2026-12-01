@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLIIII
 :folio: 0277
 :folios: 0277
+:excerpt: Tabula XLIIII (1509): Pyramis laterata triangula vacua a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_44-la:
 

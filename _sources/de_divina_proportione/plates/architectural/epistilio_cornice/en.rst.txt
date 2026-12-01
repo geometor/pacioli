@@ -2,6 +2,8 @@
 :canonical_id: Arch. Folio 0215
 :folio: 0215
 :folios: 0215
+:media_style: dark-plate
+:excerpt: Full-page 1509 architectural woodcut detailing the modular assembly of the classical entablature—epistyle (architrave), zophorus (frieze), and cornice mouldings (Architectura Chapters XIV–XVI).
 
 .. _plates-architectural-epistilio_cornice:
 .. _plates-architectural-epistilio_cornice-en:

@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLIV
 :folio: 0042
 :folios: 0042
+:excerpt: Inscription of the cube inside the regular icosahedron by composing the dual inscribed dodecahedron with the dodecahedron's own inscribed cube (Campanus XV.11).
+:card_image: de_divina_proportione/plates/polyhedra/plate_21/0231.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_44:
 .. _compendio-cap_44-en:

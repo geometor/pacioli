@@ -3,6 +3,7 @@
 :canonical_id: Cap. XV
 :folio: 0027
 :folios: 0027
+:card_image: summa_1494/dist_02_algebra_cosa/fig_03_book_x_binomial_apotome.svg
 
 .. _compendio-cap_15:
 .. _compendio-cap_15-en:

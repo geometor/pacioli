@@ -2,6 +2,7 @@
 :canonical_id: Letter T
 :folio: 0177
 :folios: 0177
+:media_style: dark-plate
 
 .. _plates-alphabet-t:
 .. _plates-alphabet-t-en:

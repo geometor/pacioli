@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXII
 :folio: 0233
 :folios: 0233
+:excerpt: Tabula XXII (1509): Icosahedron planum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_22-la:
 

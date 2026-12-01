@@ -2,6 +2,7 @@
 :canonical_id: Letter L
 :folio: 0159
 :folios: 0159
+:media_style: dark-plate
 
 .. _plates-alphabet-l:
 .. _plates-alphabet-l-en:

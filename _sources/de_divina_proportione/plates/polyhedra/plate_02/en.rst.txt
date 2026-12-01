@@ -2,6 +2,8 @@
 :canonical_id: Plate II
 :folio: 0189
 :folios: 0189
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal perspective woodcut of the regular tetrahedron, revealing its interior geometry through open edge beams.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_02:
 .. _plates-polyhedra-plate_02-en:

@@ -2,6 +2,8 @@
 :canonical_id: Plate XLIX
 :folio: 0289
 :folios: 0289
+:excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the pentagonal prismatic column (two regular pentagonal bases and five rectangular sides).
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_50:
 .. _plates-polyhedra-plate_50-en:

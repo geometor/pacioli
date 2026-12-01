@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XVI
 :folio: 0079
 :folios: 0079
+:excerpt: Ascending tectonic sequence of mouldings composing the classical cornice (cornicione) and Vitruvius's rule equating vertical cornice height with horizontal projection (ecphora).
+:card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_16:
 .. _architectura-cap_16-en:

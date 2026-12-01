@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. V
 :folio: 0071
 :folios: 0071
+:excerpt: Proportional rules for column height-to-diameter ratios (6:1, 7:1, 8:1), shaft diminution and entasis, and the step-by-step arithmetic of the Vitruvian Attic base (spira).
+:card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_05:
 .. _architectura-cap_05-en:

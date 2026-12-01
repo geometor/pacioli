@@ -2,6 +2,8 @@
 :canonical_id: Plate XXIX
 :folio: 0247
 :folios: 0247
+:excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated dodecahedron (icosidodecahedron), bounded by twelve regular pentagons and twenty equilateral triangles.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_29:
 .. _plates-polyhedra-plate_29-en:

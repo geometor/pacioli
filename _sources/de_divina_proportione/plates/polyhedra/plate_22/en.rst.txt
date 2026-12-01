@@ -2,6 +2,8 @@
 :canonical_id: Plate XXII
 :folio: 0233
 :folios: 0233
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the regular icosahedron, rendering its thirty edges and twelve five-valent vertices in open perspective.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_22:
 .. _plates-polyhedra-plate_22-en:

@@ -2,6 +2,8 @@
 :canonical_id: Plate XX
 :folio: 0229
 :folios: 0229
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated octahedron (stella octangula), showing its eight pointed tetrahedral spikes.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_20:
 .. _plates-polyhedra-plate_20-en:

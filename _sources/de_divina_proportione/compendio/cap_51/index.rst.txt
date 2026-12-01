@@ -3,6 +3,9 @@
 :canonical_id: Cap. LI
 :folio: 0045
 :folios: 0045
+:excerpt: Catalog of the twenty-faced regular icosahedron together with its truncated (soccer-ball) and pyramidally elevated forms in solid and skeletal perspectives (Plates XIX–XXIV).
+:card_image: de_divina_proportione/plates/polyhedra/plate_24/0237.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_51:
 .. _compendio-cap_51-en:

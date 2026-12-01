@@ -2,6 +2,8 @@
 :canonical_id: Plate XXX
 :folio: 0249
 :folios: 0249
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the icosidodecahedron (truncated dodecahedron), displaying its sixty edges and interlocking great-circle belts.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_30:
 .. _plates-polyhedra-plate_30-en:

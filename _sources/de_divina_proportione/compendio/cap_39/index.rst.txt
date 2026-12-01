@@ -3,6 +3,9 @@
 :canonical_id: Cap. XXXIX
 :folio: 0042
 :folios: 0042
+:excerpt: Inscription of the regular dodecahedron inside the icosahedron by placing its twenty vertices at the centroids of the icosahedron's twenty triangular faces, illustrating exact polyhedral duality (Campanus XV.6).
+:card_image: de_divina_proportione/plates/polyhedra/plate_22/0233.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_39:
 .. _compendio-cap_39-en:

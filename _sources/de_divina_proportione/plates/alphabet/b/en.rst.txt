@@ -2,6 +2,7 @@
 :canonical_id: Letter B
 :folio: 0141
 :folios: 0141
+:media_style: dark-plate
 
 .. _plates-alphabet-b:
 .. _plates-alphabet-b-en:

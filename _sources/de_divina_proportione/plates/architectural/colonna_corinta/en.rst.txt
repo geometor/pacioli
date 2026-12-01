@@ -2,6 +2,8 @@
 :canonical_id: Arch. Folio 0213
 :folio: 0213
 :folios: 0213
+:media_style: dark-plate
+:excerpt: Full-page 1509 architectural woodcut presenting the Corinthian, Ionic, and pulvinated column shaft with its Attic base, pedestal stylobate, and stereobate foundation (Architectura Chapters IV–VII).
 
 .. _plates-architectural-colonna_corinta:
 .. _plates-architectural-colonna_corinta-en:

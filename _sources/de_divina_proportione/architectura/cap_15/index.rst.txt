@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XV
 :folio: 0079
 :folios: 0079
+:excerpt: Proportions and sculptural ornament of the zophorus (frieze) crowning the epistyle, balancing visual height between plain bands and carved animal or foliate reliefs.
+:card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_15:
 .. _architectura-cap_15-en:

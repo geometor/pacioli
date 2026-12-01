@@ -2,6 +2,8 @@
 :canonical_id: Plate XV
 :folio: 0219
 :folios: 0219
+:excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the regular octahedron (eight equilateral triangular faces), the Platonic solid of Air.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_15:
 .. _plates-polyhedra-plate_15-en:

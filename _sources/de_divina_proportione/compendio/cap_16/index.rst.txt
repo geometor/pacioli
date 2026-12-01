@@ -3,6 +3,7 @@
 :canonical_id: Cap. XVI
 :folio: 0028
 :folios: 0028
+:card_image: de_divina_proportione/compendio/cap_17/0028.g1.svg
 
 .. _compendio-cap_16:
 .. _compendio-cap_16-en:

@@ -2,6 +2,7 @@
 :canonical_id: Letter S
 :folio: 0175
 :folios: 0175
+:media_style: dark-plate
 
 .. _plates-alphabet-s:
 .. _plates-alphabet-s-en:

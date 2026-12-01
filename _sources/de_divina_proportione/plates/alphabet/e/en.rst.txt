@@ -2,6 +2,7 @@
 :canonical_id: Letter E
 :folio: 0147
 :folios: 0147
+:media_style: dark-plate
 
 .. _plates-alphabet-e:
 .. _plates-alphabet-e-en:

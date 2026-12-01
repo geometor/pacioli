@@ -3,6 +3,7 @@
 :canonical_id: Cap. LV
 :folio: 0048
 :folios: 0048, 0049
+:excerpt: Demonstration that truncated and elevated polyhedral forms proceed to infinity, paired with Plato's Timaeus correspondence assigning the five regular solids to Earth, Fire, Air, Water, and the Heavens.
 
 .. _compendio-cap_55:
 .. _compendio-cap_55-en:

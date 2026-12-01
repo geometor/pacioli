@@ -2,6 +2,8 @@
 :canonical_id: Arch. Folio 0185
 :folio: 0185
 :folios: 0185
+:media_style: dark-plate
+:excerpt: Full-page 1509 woodcut of the Porta Speciosa temple portal uniting columns, stylobates, triglyphs, epistyle, frieze, and crowning cornice into one proportional ensemble (Architectura Chapter XVII).
 
 .. _plates-architectural-porta_speciosa:
 .. _plates-architectural-porta_speciosa-en:

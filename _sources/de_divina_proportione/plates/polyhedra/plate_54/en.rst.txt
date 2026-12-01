@@ -2,6 +2,8 @@
 :canonical_id: Plate LIII
 :folio: 0297
 :folios: 0297
+:excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the hexagonal prismatic column (two regular hexagonal bases and six rectangular faces).
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_54:
 .. _plates-polyhedra-plate_54-en:

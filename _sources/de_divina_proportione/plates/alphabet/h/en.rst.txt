@@ -2,6 +2,7 @@
 :canonical_id: Letter H
 :folio: 0153
 :folios: 0153
+:media_style: dark-plate
 
 .. _plates-alphabet-h:
 .. _plates-alphabet-h-en:

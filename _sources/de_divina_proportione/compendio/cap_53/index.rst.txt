@@ -3,6 +3,9 @@
 :canonical_id: Cap. LIII
 :folio: 0046
 :folios: 0046, 0047
+:excerpt: Construction and structural description of the twenty-six-base rhombicuboctahedron (eighteen squares and eight equilateral triangles) and its pyramidally elevated star derivative (Plates XXXV–XXXVIII).
+:card_image: de_divina_proportione/plates/polyhedra/plate_36/0261.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_53:
 .. _compendio-cap_53-en:

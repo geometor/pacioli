@@ -3,6 +3,7 @@
 :canonical_id: Cap. LXI
 :folio: 0053
 :folios: 0053
+:excerpt: Study of the pentagonal prism (Plates XLIX–L), recalling Euclid XIII.7 on equiangular pentagons and showing how polygonal prismatic columns extend to infinitely many sides.
 
 .. _compendio-cap_61:
 .. _compendio-cap_61-en:

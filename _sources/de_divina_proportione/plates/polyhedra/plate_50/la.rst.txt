@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLIX
 :folio: 0289
 :folios: 0289
+:excerpt: Tabula XLIX (1509): Columna laterata penthagona solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_50-la:
 

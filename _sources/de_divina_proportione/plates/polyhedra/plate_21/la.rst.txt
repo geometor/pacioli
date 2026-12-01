@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXI
 :folio: 0231
 :folios: 0231
+:excerpt: Tabula XXI (1509): Icosahedron planum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_21-la:
 

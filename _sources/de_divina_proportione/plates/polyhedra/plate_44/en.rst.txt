@@ -2,6 +2,8 @@
 :canonical_id: Plate XLIIII
 :folio: 0277
 :folios: 0277
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elongated triangular pyramid, showing its triangular base and three steep lateral ribs.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_44:
 .. _plates-polyhedra-plate_44-en:
