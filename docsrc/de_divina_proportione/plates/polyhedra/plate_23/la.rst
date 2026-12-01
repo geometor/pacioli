@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXIII
 :folio: 0235
 :folios: 0235
+:excerpt: Tabula XXIII (1509): Icosahedron abscisum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_23-la:
 

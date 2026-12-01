@@ -2,6 +2,8 @@
 :canonical_id: Tabula X
 :folio: 0205
 :folios: 0205
+:excerpt: Tabula X (1509): Exahedron abscisum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_10-la:
 

@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. II
 :folio: 0067
 :folios: 0067, 0068
+:excerpt: Horizontal profile-to-nape subdivisions of the human head, modular ratios of the eye and ear, and the painter's perspective grid (rete) used to transfer proportions faithfully.
+:card_image: de_divina_proportione/plates/architectural/caput_humanum/0137.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_02:
 .. _architectura-cap_02-en:

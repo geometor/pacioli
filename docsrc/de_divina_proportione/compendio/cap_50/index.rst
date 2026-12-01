@@ -3,6 +3,9 @@
 :canonical_id: Cap. L
 :folio: 0044
 :folios: 0044, 0045
+:excerpt: Catalog of the regular octahedron alongside its truncated Archimedean form and its stellated elevation, the stella octangula of twenty-four triangular faces (Plates XIII–XVIII).
+:card_image: de_divina_proportione/plates/polyhedra/plate_20/0229.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_50:
 .. _compendio-cap_50-en:

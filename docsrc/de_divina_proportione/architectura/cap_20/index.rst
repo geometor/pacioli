@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XX
 :folio: 0081
 :folios: 0081, 0082
+:excerpt: Vitruvian diminution rules for superimposed multi-story colonnades, recollections of the 1498 Milan disputation with Count Onofrio Paganini, and the June 1, 1509 Venice colophon.
+:card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_20:
 .. _architectura-cap_20-en:

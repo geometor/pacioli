@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXVI
 :folio: 0241
 :folios: 0241
+:excerpt: Tabula XXVI (1509): Icosahedron elevatum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_26-la:
 

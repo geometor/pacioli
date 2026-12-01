@@ -2,6 +2,8 @@
 :canonical_id: Plate XLI
 :folio: 0271
 :folios: 0271
+:excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the triangular prism (corpus seratile), bounded by two equilateral triangles and three rectangular faces.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_41:
 .. _plates-polyhedra-plate_41-en:

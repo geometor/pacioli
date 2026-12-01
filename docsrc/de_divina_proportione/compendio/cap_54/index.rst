@@ -3,6 +3,9 @@
 :canonical_id: Cap. LIV
 :folio: 0047
 :folios: 0047, 0048
+:excerpt: Construction of the seventy-two-base polyhedron (twenty-four triangles and forty-eight quadrilaterals) from Euclid XII.17, highlighting its application to Renaissance domes, vaults, and cupolas (Plates XXXIX–XL).
+:card_image: de_divina_proportione/plates/polyhedra/plate_40/0269.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_54:
 .. _compendio-cap_54-en:

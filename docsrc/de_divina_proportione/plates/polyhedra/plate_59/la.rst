@@ -2,6 +2,8 @@
 :canonical_id: Tabula LVIII
 :folio: 0307
 :folios: 0307
+:excerpt: Tabula LVIII (1509): Pyramis rotunda solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_59-la:
 

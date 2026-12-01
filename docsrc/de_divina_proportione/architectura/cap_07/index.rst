@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. VII
 :folio: 0073
 :folios: 0073, 0074
+:excerpt: Comparative distinctions among Doric, Ionic, and Corinthian shafts and capitals, quoting Vitruvius Book IV on the origins of the three orders and Callimachus's invention of the Corinthian acanthus basket.
+:card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_07:
 .. _architectura-cap_07-en:

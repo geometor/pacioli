@@ -2,6 +2,8 @@
 :canonical_id: Tabula XV
 :folio: 0219
 :folios: 0219
+:excerpt: Tabula XV (1509): Octahedron planum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_15-la:
 

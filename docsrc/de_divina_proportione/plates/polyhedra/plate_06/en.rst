@@ -2,6 +2,8 @@
 :canonical_id: Plate VI
 :folio: 0197
 :folios: 0197
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated (stellated) tetrahedron, highlighting its tetrahedral core and four pyramidal spikes.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_06:
 .. _plates-polyhedra-plate_06-en:

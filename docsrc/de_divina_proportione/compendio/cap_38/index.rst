@@ -3,6 +3,9 @@
 :canonical_id: Cap. XXXVIII
 :folio: 0042
 :folios: 0042
+:excerpt: Concise two-step inscription of the regular tetrahedron inside the octahedron by first inscribing the dual cube and then taking six face diagonals of that cube (Campanus XV.5).
+:card_image: de_divina_proportione/plates/polyhedra/plate_15/0219.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_38:
 .. _compendio-cap_38-en:

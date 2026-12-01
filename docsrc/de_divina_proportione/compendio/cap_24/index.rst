@@ -3,6 +3,8 @@
 :canonical_id: Cap. XXIV
 :folio: 0031
 :folios: 0031
+:excerpt: Opening transition to three-dimensional geometry, showing how the thirteen properties of the Divine Proportion unite to govern the construction, proportions, and mutual inscriptions of the five regular bodies.
+:card_image: summa_1494/dist_05_tractatus_geometriae/fig_09_inscribed_polyhedra.svg
 
 .. _compendio-cap_24:
 .. _compendio-cap_24-en:

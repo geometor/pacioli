@@ -3,6 +3,9 @@
 :canonical_id: Cap. LXX
 :folio: 0059
 :folios: 0059
+:excerpt: Master concordance table guiding readers across the chapter descriptions, Leonardo da Vinci's sixty perspective woodcut plates, and Pacioli's physical wooden models.
+:card_image: de_divina_proportione/plates/polyhedra/plate_30/0249.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_70:
 .. _compendio-cap_70-en:

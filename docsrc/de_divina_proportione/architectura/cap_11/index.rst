@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XI
 :folio: 0076
 :folios: 0076
+:excerpt: Geometric foundations of monumental lettering with straightedge and compass, Egyptian hieroglyphs on Roman obelisks, Pacioli's Piazza San Marco anecdote, and tribute to Cardinal Galeotto Franciotti della Rovere.
+:card_image: de_divina_proportione/plates/alphabet/a/0139.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_11:
 .. _architectura-cap_11-en:

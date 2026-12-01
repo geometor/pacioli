@@ -15,7 +15,7 @@ CHAPTER XVI — Critical Commentary & Notes
 Historical and Philological Commentary
 --------------------------------------
 
-1. **Hexagon and Decagon Inscribed in the Same Circle (Euclid XIII.9)**: By :cite:`Euclid IV.15 <euclid:elements:IV.15>`.p, the side :math:`s_6` of the regular hexagon inscribed in a circle of radius :math:`R` is equal to the radius itself (:math:`s_6 = R`, so the diameter is :math:`2R = 2(\sqrt{125}-5) = \sqrt{500}-10`). Proposition 9 of Book XIII proves that when :math:`s_6` and the side :math:`s_{10}` of the regular decagon inscribed in the same circle are placed in a straight line, the whole line :math:`s_6 + s_{10}` is cut in :term:`extreme and mean ratio <extrema-et-media-ratio>`, and :math:`s_6` is the greater segment:
+1. **Hexagon and Decagon Inscribed in the Same Circle** (:ref:`Euclid XIII.9 <euclid:xiii.9>`): By :cite:`Euclid IV.15 <euclid:elements:IV.15>`.p, the side :math:`s_6` of the regular hexagon inscribed in a circle of radius :math:`R` is equal to the radius itself (:math:`s_6 = R`, so the diameter is :math:`2R = 2(\sqrt{125}-5) = \sqrt{500}-10`). :ref:`Proposition 9 of Book XIII <euclid:xiii.9>` proves that when :math:`s_6` and the side :math:`s_{10}` of the regular decagon inscribed in the same circle are placed in a straight line, the whole line :math:`s_6 + s_{10}` is cut in :term:`extreme and mean ratio <extrema-et-media-ratio>`, and :math:`s_6` is the greater segment:
 
    .. math::
 

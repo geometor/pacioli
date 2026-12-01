@@ -2,6 +2,8 @@
 :canonical_id: Tabula II
 :folio: 0189
 :folios: 0189
+:excerpt: Tabula II (1509): Tetrahedron planum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_02-la:
 

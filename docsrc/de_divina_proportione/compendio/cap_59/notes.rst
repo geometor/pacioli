@@ -19,7 +19,7 @@ Historical & Mathematical Commentary
 
   - **Plate XLV** (``0281.rst``, *Laterato Solido* / Triangular Prism, solid) and **Plate XLVI** (``0283.rst``, *Laterato Vacuo* / Triangular Prism, skeletal).
 
-- **Etymology of *:term:`Corpo Seratile <corpo-seratile>`***: In the medieval Gerard of Cremona and Campanus translations of Euclid Books XI–XII, a triangular prism (:g:`prisma`) is rendered *corpus serratile* ("sawed body").
+- **Etymology of *:term:`Corpo Seratile <corpo-seratile>`***: In the medieval Gerard of Cremona and Campanus translations of :ref:`Euclid Books XI <euclid:book-xi>`–:ref:`XII <euclid:book-xii>`, a triangular prism (:g:`prisma`) is rendered *corpus serratile* ("sawed body").
 
 Constantin Winterberg's Commentary (1889 Edition)
 -------------------------------------------------

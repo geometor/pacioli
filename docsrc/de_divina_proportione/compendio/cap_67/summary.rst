@@ -10,7 +10,7 @@
 Chapter LXVII — Summary
 =======================
 
-.. rubric:: Proof of the One-Third Prism–Pyramid Ratio via Polygon Triangulation (:just:`XII.7`, :just:`I.32`) and Praise of Euclid's Book X
+.. rubric:: Proof of the One-Third Prism–Pyramid Ratio via Polygon Triangulation (:just:`XII.7`, :just:`I.32`) and Praise of Euclid's :ref:`Book X <euclid:book-x>`
 
 To demonstrate why every lateral pyramid is strictly one-third (*subtripla*) of its prism, :person:`Pacioli <pacioli>` combines Euclid's dissection of a triangular prism (:term:`*corpo seratile* <corpo-seratile>`) into three equal triangular pyramids (:just:`XII.7`, :cite:`Campanus XII.6 <campanus:euclid:XII.6>`) with the general triangulation corollary to :just:`I.32`. Drawing diagonals from one vertex resolves any :math:`n`-sided polygon into :math:`n - 2` triangles (2 for a quadrilateral, 3 for a pentagon, 4 for a hexagon), which slices the corresponding :math:`n`-sided prism into :math:`n - 2` triangular prisms, each triple its respective triangular pyramid.
 

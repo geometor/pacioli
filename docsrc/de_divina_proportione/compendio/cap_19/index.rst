@@ -3,6 +3,7 @@
 :canonical_id: Cap. XIX
 :folio: 0029
 :folios: 0029
+:card_image: summa_1494/dist_03_proportioni/fig_04_three_means_semicircle.svg
 
 .. _compendio-cap_19:
 .. _compendio-cap_19-en:

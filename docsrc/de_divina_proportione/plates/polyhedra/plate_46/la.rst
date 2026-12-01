@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLVI
 :folio: 0281
 :folios: 0281
+:excerpt: Tabula XLVI (1509): Columna laterata quadrangula vacua a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_46-la:
 

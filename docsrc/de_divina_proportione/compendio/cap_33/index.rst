@@ -3,6 +3,8 @@
 :canonical_id: Cap. XXXIII
 :folio: 0040
 :folios: 0040, 0041
+:excerpt: Comparison of surface areas and solid volumes among the regular polyhedra inscribed in the same sphere, extending Hypsicles' Book XIV relations to the tetrahedron, cube, octahedron, icosahedron, and dodecahedron.
+:card_image: summa_1494/dist_05_tractatus_geometriae/fig_09_inscribed_polyhedra.svg
 
 .. _compendio-cap_33:
 .. _compendio-cap_33-en:

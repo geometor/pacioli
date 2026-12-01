@@ -2,6 +2,8 @@
 :canonical_id: Plate XLVI
 :folio: 0281
 :folios: 0281
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the quadrangular prismatic column, displaying its square end frames and four vertical struts.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_46:
 .. _plates-polyhedra-plate_46-en:

@@ -2,6 +2,7 @@
 :canonical_id: Letter R
 :folio: 0173
 :folios: 0173
+:media_style: dark-plate
 
 .. _plates-alphabet-r:
 .. _plates-alphabet-r-en:

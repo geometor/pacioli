@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLV
 :folio: 0043
 :folios: 0043
+:excerpt: Final inscription of the Campanus Book XV series: placing the regular tetrahedron inside the icosahedron through the nested dodecahedron and cube (Campanus XV.12).
+:card_image: de_divina_proportione/plates/polyhedra/plate_22/0233.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_45:
 .. _compendio-cap_45-en:

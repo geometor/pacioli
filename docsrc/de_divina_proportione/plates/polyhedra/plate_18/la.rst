@@ -2,6 +2,8 @@
 :canonical_id: Tabula XVIII
 :folio: 0225
 :folios: 0225
+:excerpt: Tabula XVIII (1509): Octahedron abscisum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_18-la:
 

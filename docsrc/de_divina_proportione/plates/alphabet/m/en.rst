@@ -2,6 +2,7 @@
 :canonical_id: Letter M
 :folio: 0161
 :folios: 0161
+:media_style: dark-plate
 
 .. _plates-alphabet-m:
 .. _plates-alphabet-m-en:

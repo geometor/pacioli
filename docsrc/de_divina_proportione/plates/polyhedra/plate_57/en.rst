@@ -2,6 +2,8 @@
 :canonical_id: Plate LVI
 :folio: 0303
 :folios: 0303
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the scalene triangular pyramid, showing its unequal triangular base and three lateral ribs.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_57:
 .. _plates-polyhedra-plate_57-en:

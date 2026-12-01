@@ -2,6 +2,8 @@
 :canonical_id: Tabula LVII
 :folio: 0305
 :folios: 0305
+:excerpt: Tabula LVII (1509): Columna rotunda solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_58-la:
 

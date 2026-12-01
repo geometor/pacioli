@@ -3,6 +3,8 @@
 :canonical_id: Cap. X
 :folio: 0026
 :folios: 0026
+:excerpt: Numerical demonstration of the First Effect (Euclid XIII.1) on a segment of length 10, showing directly that adding half the whole to the greater golden segment produces a square five times the square of that half.
+:card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
 
 .. _compendio-cap_10:
 .. _compendio-cap_10-en:

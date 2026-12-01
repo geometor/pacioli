@@ -2,6 +2,7 @@
 :canonical_id: Letter C
 :folio: 0143
 :folios: 0143
+:media_style: dark-plate
 
 .. _plates-alphabet-c:
 .. _plates-alphabet-c-en:

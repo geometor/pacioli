@@ -2,6 +2,7 @@
 :canonical_id: Letter D
 :folio: 0145
 :folios: 0145
+:media_style: dark-plate
 
 .. _plates-alphabet-d:
 .. _plates-alphabet-d-en:

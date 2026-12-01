@@ -2,6 +2,8 @@
 :canonical_id: Plate XL
 :folio: 0269
 :folios: 0269
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the seventy-two-base polyhedron, illuminating its latitude-and-meridian cupola ribbing.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_40:
 .. _plates-polyhedra-plate_40-en:

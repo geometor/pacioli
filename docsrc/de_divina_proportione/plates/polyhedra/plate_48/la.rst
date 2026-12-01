@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLVII
 :folio: 0285
 :folios: 0285
+:excerpt: Tabula XLVII-bis (1509): Pyramis laterata quadrangula solida (duplicata) a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_48-la:
 

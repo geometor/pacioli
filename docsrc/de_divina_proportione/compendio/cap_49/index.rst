@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLIX
 :folio: 0044
 :folios: 0044
+:excerpt: Catalog of the cube or hexahedron in regular, truncated (cuboctahedron), and elevated forms across solid and skeletal perspective views (Plates VII–XII).
+:card_image: de_divina_proportione/plates/polyhedra/plate_09/0203.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_49:
 .. _compendio-cap_49-en:

@@ -2,6 +2,8 @@
 :canonical_id: Tabula XIX
 :folio: 0227
 :folios: 0227
+:excerpt: Tabula XIX (1509): Octahedron elevatum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_19-la:
 

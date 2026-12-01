@@ -3,6 +3,9 @@
 :canonical_id: Arch. Prohemio
 :folio: 0061
 :folios: 0061, 0062, 0063, 0064, 0065
+:excerpt: Venetian epistle of May 1, 1509 dedicating the Treatise on Architecture to Pacioli's stonemason pupils of Borgo Sansepolcro, framing architecture under Vitruvius's triad of defense, religion, and civil habitation.
+:card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
+:media_style: dark-plate
 
 .. _architectura-dedication:
 .. _architectura-dedication-en:

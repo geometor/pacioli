@@ -2,6 +2,8 @@
 :canonical_id: Plate V
 :folio: 0195
 :folios: 0195
+:excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated (stellated) tetrahedron formed by erecting equilateral triangular pyramids on all four faces.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_05:
 .. _plates-polyhedra-plate_05-en:

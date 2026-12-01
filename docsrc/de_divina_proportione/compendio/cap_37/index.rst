@@ -3,6 +3,9 @@
 :canonical_id: Cap. XXXVII
 :folio: 0041
 :folios: 0041
+:excerpt: Dual construction inscribing the regular cube inside a given octahedron by placing its eight vertices at the centroids of the octahedron's eight equilateral triangular faces (Campanus XV.4).
+:card_image: de_divina_proportione/plates/polyhedra/plate_07/0199.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_37:
 .. _compendio-cap_37-en:

@@ -15,7 +15,7 @@ CHAPTER XIV — Critical Commentary & Notes
 Historical and Philological Commentary
 --------------------------------------
 
-1. **Algebraic Identity Behind the Fifth Effect (Euclid XIII.4)**: Since :math:`b(a+b) = a^2` and :math:`b = (a+b) - a`, we have:
+1. **Algebraic Identity Behind the Fifth Effect** (:ref:`Euclid XIII.4 <euclid:xiii.4>`): Since :math:`b(a+b) = a^2` and :math:`b = (a+b) - a`, we have:
 
    .. math::
 

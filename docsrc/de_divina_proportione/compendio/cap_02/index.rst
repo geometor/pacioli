@@ -3,6 +3,9 @@
 :canonical_id: Cap. II
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
+:excerpt: Author's preface rooting philosophy in wonder and sight, defending mathematical certainty across theology, law, and the arts, and recounting Pacioli's public mathematical lectures in Milan.
+:card_image: de_divina_proportione/plates/polyhedra/plate_36/0261.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_02:
 .. _compendio-cap_02-en:

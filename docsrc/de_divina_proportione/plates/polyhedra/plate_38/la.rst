@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXXVIII
 :folio: 0265
 :folios: 0265
+:excerpt: Tabula XXXVIII (1509): Vigintisex basium abscisum elevatum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_38-la:
 

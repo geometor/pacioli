@@ -2,6 +2,8 @@
 :canonical_id: Tabula XX
 :folio: 0229
 :folios: 0229
+:excerpt: Tabula XX (1509): Octahedron elevatum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_20-la:
 

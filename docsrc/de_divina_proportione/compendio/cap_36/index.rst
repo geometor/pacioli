@@ -3,6 +3,9 @@
 :canonical_id: Cap. XXXVI
 :folio: 0041
 :folios: 0041
+:excerpt: Inscription of the regular octahedron inside a given cube by joining the centers of the six square faces through the intermediate inscribed tetrahedron (Campanus XV.3).
+:card_image: de_divina_proportione/plates/polyhedra/plate_16/0221.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_36:
 .. _compendio-cap_36-en:

@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XIX
 :folio: 0080
 :folios: 0080, 0081
+:excerpt: Design rules for cramped urban sites using the square, circle, and continuous geometric proportion (Euclid Books V and X), concluding with a warm tribute to Piero della Francesca.
+:card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_19:
 .. _architectura-cap_19-en:
@@ -21,9 +24,9 @@ An architect must be exceedingly prudent in advising patrons on buildings and in
    1. As our :person:`**Vitruvius** <vitruvius>` warns (V.6.7, VI.2), it often happens that the **narrowness or irregularity of the site** (*l'angustia e strettezza del luogo*) prevents the architect from executing all the theoretical symmetries that belong to a free-standing temple or palace.
    2. Whenever you are thus constrained by an irregular site, **hold fast as closely as possible to the Square and the Circle** (*tenerse al quadro e al tondo*)—the two primary figures born of the **straight line** and the **curved line**!
    3. If the site does not allow a complete square or complete circle, take **known aliquot parts** of them—such as a **half** (:math:`\frac{1}{2}`), a **third** (:math:`\frac{1}{3}`), **two-thirds** (:math:`\frac{2}{3}`), **three-fourths** (:math:`\frac{3}{4}`), **four-fifths** (:math:`\frac{4}{5}`), and so on—of their perimeter or diameter, proportioning them in rational numbers wherever possible.
-   4. **Where Irrationality Enters (Continuous vs. Discrete Quantity, Euclid Book V)**:
+   4. **Where Irrationality Enters** (Continuous vs. Discrete Quantity, :ref:`Euclid Book V <euclid:book-v>`):
       And where you are compelled by **irrationality** (*constretti dala irrationalita*)—as in the ratio between the **diagonal of a square and its side** (:math:`\sqrt{2} : 1`), or in our :term:`**Divine Proportion** <divina-proportione>` (:math:`\frac{\sqrt{5}+1}{2} : 1`)—mark their exact bounds **geometrically in lines using your try-square (*:term:`squadra <norma>`*) and compass (*sexto*)**!
-      For even though such ratios **can never be named by rational numbers**, **nothing ever prevents them from being assigned with absolute precision by straight lines and plane surfaces**! This is because, as we proved in :ref:`Chapter VI of Part I <compendio-cap_06-en>`, **proportion is far wider and more comprehensive in continuous quantity (geometry) than in discrete quantity (arithmetic)**: the arithmetician considers only **rationality**, whereas the geometer considers **both rationality and irrationality**, as our :person:`**Euclid** <euclid>` sets forth in full in the **fifth book** (and tenth book) of his *Elements*, and as we explained in theory and practice in our great work, *Summa de Arithmetica, Geometria, Proportioni e Proportionalita* (Distinction VI, Tractate 1, Article 1, printed at Venice in 1494 and dedicated to the Magnanimous Duke of Urbino), to which I refer you for every need.
+      For even though such ratios **can never be named by rational numbers**, **nothing ever prevents them from being assigned with absolute precision by straight lines and plane surfaces**! This is because, as we proved in :ref:`Chapter VI of Part I <compendio-cap_06-en>`, **proportion is far wider and more comprehensive in continuous quantity (geometry) than in discrete quantity (arithmetic)**: the arithmetician considers only **rationality**, whereas the geometer considers **both rationality and irrationality**, as our :person:`**Euclid** <euclid>` sets forth in full in the :ref:`fifth book <euclid:book-v>` (and :ref:`tenth book <euclid:book-x>`) of his *Elements*, and as we explained in theory and practice in our great work, *Summa de Arithmetica, Geometria, Proportioni e Proportionalita* (Distinction VI, Tractate 1, Article 1, printed at Venice in 1494 and dedicated to the Magnanimous Duke of Urbino), to which I refer you for every need.
 
 .. rubric:: Ancient Bronze Inscriptions in Rome and Final Tribute to Master Piero della Francesca of Borgo Sansepolcro
 

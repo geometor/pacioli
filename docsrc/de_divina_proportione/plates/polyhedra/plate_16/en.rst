@@ -2,6 +2,8 @@
 :canonical_id: Plate XVI
 :folio: 0221
 :folios: 0221
+:excerpt: Leonardo da Vinci's 1509 hollow skeletal perspective woodcut of the regular octahedron, showing its twelve edges and six four-valent vertices.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_16:
 .. _plates-polyhedra-plate_16-en:

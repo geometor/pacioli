@@ -3,6 +3,9 @@
 :canonical_id: Cap. LXIX
 :folio: 0058
 :folios: 0058, 0059
+:excerpt: Measurement of regular and dependent polyhedra by decomposition into central pyramids, closing with a panegyric to Duke Ludovico Maria Sforza and the 1498 Franciscan General Chapter in Milan.
+:card_image: de_divina_proportione/plates/polyhedra/plate_35/0259.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_69:
 .. _compendio-cap_69-en:

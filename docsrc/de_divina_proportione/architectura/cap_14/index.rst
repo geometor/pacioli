@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. XIV
 :folio: 0078
 :folios: 0078
+:excerpt: Modular proportions and doweling of the epistyle (architrave), citing Vitruvius Book III to explain why excessive intercolumniations cause stone lintels to fracture under load.
+:card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_14:
 .. _architectura-cap_14-en:

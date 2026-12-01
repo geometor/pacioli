@@ -2,6 +2,8 @@
 :canonical_id: Tabula VI
 :folio: 0197
 :folios: 0197
+:excerpt: Tabula VI (1509): Tetrahedron elevatum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_06-la:
 

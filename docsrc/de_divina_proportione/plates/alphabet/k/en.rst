@@ -2,6 +2,7 @@
 :canonical_id: Letter K
 :folio: 0157
 :folios: 0157
+:media_style: dark-plate
 
 .. _plates-alphabet-k:
 .. _plates-alphabet-k-en:

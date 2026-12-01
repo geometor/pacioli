@@ -3,6 +3,9 @@
 :canonical_id: Cap. XLI
 :folio: 0042
 :folios: 0042
+:excerpt: Inscription of the cube inside the regular dodecahedron by drawing twelve pentagonal diagonals—inverting Euclid's hipped-roof construction of the dodecahedron on a cube (Campanus XV.8).
+:card_image: de_divina_proportione/plates/polyhedra/plate_27/0243.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_41:
 .. _compendio-cap_41-en:

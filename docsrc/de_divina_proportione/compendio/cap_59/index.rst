@@ -3,6 +3,9 @@
 :canonical_id: Cap. LIX
 :folio: 0052
 :folios: 0052
+:excerpt: Introduction to faceted prismatic columns, beginning with the triangular prism or serratile body formed by sawing a parallelepiped diagonally in half (Plates XLI–XLII).
+:card_image: de_divina_proportione/plates/polyhedra/plate_42/0273.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_59:
 .. _compendio-cap_59-en:

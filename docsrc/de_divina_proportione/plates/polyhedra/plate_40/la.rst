@@ -2,6 +2,8 @@
 :canonical_id: Tabula XL
 :folio: 0269
 :folios: 0269
+:excerpt: Tabula XL (1509): Septuaginta duarum basium vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_40-la:
 

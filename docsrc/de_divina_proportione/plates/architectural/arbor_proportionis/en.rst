@@ -2,6 +2,8 @@
 :canonical_id: Arch. Folio 0311
 :folio: 0311
 :folios: 0311
+:media_style: dark-plate
+:excerpt: Full-page 1509 woodcut of the Arbor Proportionis et Proportionalitatis charting the classical taxonomy of rational and irrational ratios from continuous proportion down through the Boethian genera.
 
 .. _plates-architectural-arbor_proportionis:
 .. _plates-architectural-arbor_proportionis-en:

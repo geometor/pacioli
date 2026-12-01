@@ -2,6 +2,8 @@
 :canonical_id: Tabula XXXV
 :folio: 0259
 :folios: 0259
+:excerpt: Tabula XXXV (1509): Vigintisex basium planum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_35-la:
 

@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. IV
 :folio: 0069
 :folios: 0069, 0070
+:excerpt: Introduction to classical round columns, clarifying the Ionic, Doric, and Corinthian orders and detailing the geometric construction of the Corinthian capital and its four tetrants.
+:card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_04:
 .. _architectura-cap_04-en:

@@ -2,6 +2,7 @@
 :canonical_id: Summa I, Dist. I
 :folio: [prelim. fol. 1r–1v]
 :folios: [prelim. fol. 1r–1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
+:card_image: summa_1494/dist_01_dedication_arithmetica/fig_01_figurate_perfect.svg
 
 .. _summa-unit-01:
 .. _summa-unit-01-en:
@@ -50,7 +51,7 @@ A **perfect number** is one that is precisely equal to all its aliquot parts add
 
 .. assertion:: [Euclid IX.36] <IX.36>
 
-   All perfect numbers arise in the order given by :person:`Euclid <euclid>` in the final proposition of Book IX (:just:`IX.36`), setting out continuous double numbers beginning from the unit:
+   All perfect numbers arise in the order given by :person:`Euclid <euclid>` in the final proposition of :ref:`Book IX <euclid:book-ix>` (:just:`IX.36 <euclid:ix.36>`), setting out continuous double numbers beginning from the unit:
 
    .. math::
 

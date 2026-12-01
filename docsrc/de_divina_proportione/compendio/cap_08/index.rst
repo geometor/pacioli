@@ -3,6 +3,8 @@
 :canonical_id: Cap. VIII
 :folio: 0025
 :folios: 0025
+:excerpt: Worked Cossic numerical exemplar dividing the rational magnitude 10 in extreme and mean ratio into the apotomes sqrt(125) - 5 and 15 - sqrt(125), verifying that the product of the extremes equals the square of the mean.
+:card_image: summa_1494/dist_02_algebra_cosa/fig_03_book_x_binomial_apotome.svg
 
 .. _compendio-cap_08:
 .. _compendio-cap_08-en:

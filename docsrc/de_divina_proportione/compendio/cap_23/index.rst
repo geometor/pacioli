@@ -3,6 +3,9 @@
 :canonical_id: Cap. XXIII
 :folio: 0030
 :folios: 0030, 0031
+:excerpt: Closing meditation halting the enumeration at thirteen effects in reverence for Christ and the Twelve Apostles, while bridging from plane polygons to the stereometric construction of the five regular solids.
+:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_23:
 .. _compendio-cap_23-en:

@@ -2,6 +2,8 @@
 :canonical_id: Tabula XVII
 :folio: 0223
 :folios: 0223
+:excerpt: Tabula XVII (1509): Octahedron abscisum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_17-la:
 

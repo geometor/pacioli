@@ -2,6 +2,8 @@
 :canonical_id: Tabula LV
 :folio: 0301
 :folios: 0301
+:excerpt: Tabula LV (1509): Pyramis laterata triangula inaequilatera solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_56-la:
 

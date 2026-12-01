@@ -2,6 +2,8 @@
 :canonical_id: Tabula LIII
 :folio: 0297
 :folios: 0297
+:excerpt: Tabula LIII (1509): Columna laterata exagona solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_54-la:
 

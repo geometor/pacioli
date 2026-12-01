@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLI
 :folio: 0271
 :folios: 0271
+:excerpt: Tabula XLI (1509): Columna laterata triangula solida a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_41-la:
 

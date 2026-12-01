@@ -2,6 +2,8 @@
 :canonical_id: Tabula V
 :folio: 0195
 :folios: 0195
+:excerpt: Tabula V (1509): Tetrahedron elevatum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_05-la:
 

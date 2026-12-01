@@ -3,6 +3,9 @@
 :canonical_id: Arch. Cap. VIII
 :folio: 0074
 :folios: 0074, 0075
+:excerpt: Survey of exemplary ancient and Renaissance columns in Italy, Pacioli's reminiscence of lodging in Rome with Leon Battista Alberti, and praise of the Corinthian columns of the Frari in Venice.
+:card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
+:media_style: dark-plate
 
 .. _architectura-cap_08:
 .. _architectura-cap_08-en:

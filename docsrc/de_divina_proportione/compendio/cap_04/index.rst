@@ -3,6 +3,8 @@
 :canonical_id: Cap. IV
 :folio: 0022
 :folios: 0022
+:excerpt: Reading conventions for the treatise, explaining Pacioli's Euclidean citation shorthand, syncopated Cossic algebraic abbreviations, and the equivalence of numerical multiplication and square with geometric rectangle and power.
+:card_image: summa_1494/dist_02_algebra_cosa/fig_02_cossic_gnomon.svg
 
 .. _compendio-cap_04:
 .. _compendio-cap_04-en:

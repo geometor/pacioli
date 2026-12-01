@@ -2,6 +2,8 @@
 :canonical_id: Tabula XLVIII
 :folio: 0287
 :folios: 0287
+:excerpt: Tabula XLVIII (1509): Pyramis laterata quadrangula vacua a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_49-la:
 

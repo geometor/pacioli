@@ -2,6 +2,8 @@
 :canonical_id: Tabula LIIII
 :folio: 0299
 :folios: 0299
+:excerpt: Tabula LIIII (1509): Columna laterata exagona vacua a Leonardo Vincio delineata.
+:media_style: dark-plate
 
 .. _plates-polyhedra-plate_55-la:
 

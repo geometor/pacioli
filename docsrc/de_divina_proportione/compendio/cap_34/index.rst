@@ -3,6 +3,9 @@
 :canonical_id: Cap. XXXIV
 :folio: 0041
 :folios: 0041
+:excerpt: Introduction to the twelve classical mutual inscriptions among the five Platonic solids (Campanus Book XV), opening with the inscription of the regular octahedron inside the tetrahedron via the six edge midpoints.
+:card_image: de_divina_proportione/plates/polyhedra/plate_02/0189.g1.png
+:media_style: dark-plate
 
 .. _compendio-cap_34:
 .. _compendio-cap_34-en:
