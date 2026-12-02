@@ -2455,5 +2455,189 @@
       "unit": "end_matter",
       "language": "it"
     }
-  }
+  },
+  "collections": [
+    {
+      "path": "architectura",
+      "meta": {
+        "title": "Part II: Treatise on Architecture",
+        "tracks": "Overview: index | Summary: summary",
+        "layout": "book",
+        "excerpt": "Dedicatory epistle and twenty chapters addressed to the stonemasons of Borgo Sansepolcro, uniting Vitruvian human proportions, the Doric, Ionic, and Corinthian column orders, entablatures, and architectural stereometry.",
+        "card_image": "de_divina_proportione/plates/architectural/caput_humanum/0137.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "architectura-index"
+      ],
+      "title": "Part II: Treatise on Architecture",
+      "rubric": "*Tractato de l'Architectura* — Prohemio & Chapters I–XX · Dedicated to the Stonemasons & Disciples of Borgo Sansepolcro (1509)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Printed at Venice in 1509 (*Folios 0061–0082, f. 23r–33v*). Opening any chapter provides synchronized switching across **English**, **Italian**, **German**, and **Notes**.\n\n----\n\nOutline of Chapters\n-------------------\n\n.. _architectura-sec-1:\n\nI. Prohemio — Dedication to Borgo Sansepolcro\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: dedication/index\n.. _architectura-sec-2:\n\nII. Vitruvian Human Proportions (Cap. I–III)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: cap_01/index\n   :doc: cap_02/index\n   :doc: cap_03/index\n.. _architectura-sec-3:\n\nIII. Columns, Classical Orders & Architectural Solids (Cap. IV–XI)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: cap_04/index\n   :doc: cap_05/index\n   :doc: cap_06/index\n   :doc: cap_07/index\n   :doc: cap_08/index\n   :doc: cap_09/index\n   :doc: cap_10/index\n   :doc: cap_11/index\n.. _architectura-sec-4:\n\nIV. Entablature, Porta Speciosa & Structural Harmony (Cap. XII–XX)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: cap_12/index\n   :doc: cap_13/index\n   :doc: cap_14/index\n   :doc: cap_15/index\n   :doc: cap_16/index\n   :doc: cap_17/index\n   :doc: cap_18/index\n   :doc: cap_19/index\n   :doc: cap_20/index\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "compendio",
+      "meta": {
+        "title": "Part I: Compendium of the Divine Proportion",
+        "tracks": "Overview: index | Summary: summary",
+        "layout": "book",
+        "excerpt": "Seventy-one chapters dedicated to Ludovico Maria Sforza, moving from five theological attributes and thirteen effects of the golden ratio to the five regular solids, twelve mutual inscriptions, dependent polyhedra, and stereometry.",
+        "card_image": "de_divina_proportione/compendio/cap_29/0034.g2.svg"
+      },
+      "anchors": [
+        "compendio-index"
+      ],
+      "title": "Part I: Compendium of the Divine Proportion",
+      "rubric": "*Compendio de Divina Proportione* — Chapters I–LXXI · Dedicated to Ludovico Maria Sforza, Duke of Milan (Milan, 1498 / Venice, 1509)",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Completed at Milan on December 14, 1498 and printed at Venice by :person:`Paganino de' Paganini <paganino-de-paganini>` on June 1, 1509 (*Folios 0017–0061, f. 1r–23r*). Opening any chapter provides synchronized switching across **English**, **Italian**, **German**, and **Notes**.\n\n----\n\nOutline of Chapters\n-------------------\n\n.. _compendio-sec-1:\n\nI. Dedication, Preface & Nature of the Mathematical Sciences (Cap. I–VI)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: cap_01/index\n   :doc: cap_02/index\n   :doc: cap_03/index\n   :doc: cap_04/index\n   :doc: cap_05/index\n   :doc: cap_06/index\n.. _compendio-sec-2:\n\nII. The Thirteen Marvelous Effects in Lines & Regular Polygons (Cap. VII–XXIII)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: cap_07/index\n   :doc: cap_08/index\n   :doc: cap_09/index\n   :doc: cap_10/index\n   :doc: cap_11/index\n   :doc: cap_12/index\n   :doc: cap_13/index\n   :doc: cap_14/index\n   :doc: cap_15/index\n   :doc: cap_16/index\n   :doc: cap_17/index\n   :doc: cap_18/index\n   :doc: cap_19/index\n   :doc: cap_20/index\n   :doc: cap_21/index\n   :doc: cap_22/index\n   :doc: cap_23/index\n.. _compendio-sec-3:\n\nIII. The Five Regular Bodies, Mutual Inscriptions & Dependent Solids (Cap. XXIV–LV)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: cap_24/index\n   :doc: cap_25/index\n   :doc: cap_26/index\n   :doc: cap_27/index\n   :doc: cap_28/index\n   :doc: cap_29/index\n   :doc: cap_30/index\n   :doc: cap_31/index\n   :doc: cap_32/index\n   :doc: cap_33/index\n   :doc: cap_34/index\n   :doc: cap_35/index\n   :doc: cap_36/index\n   :doc: cap_37/index\n   :doc: cap_38/index\n   :doc: cap_39/index\n   :doc: cap_40/index\n   :doc: cap_41/index\n   :doc: cap_42/index\n   :doc: cap_43/index\n   :doc: cap_44/index\n   :doc: cap_45/index\n   :doc: cap_46/index\n   :doc: cap_47/index\n   :doc: cap_48/index\n   :doc: cap_49/index\n   :doc: cap_50/index\n   :doc: cap_51/index\n   :doc: cap_52/index\n   :doc: cap_53/index\n   :doc: cap_54/index\n   :doc: cap_55/index\n.. _compendio-sec-4:\n\nIV. Sphere, Oblong Bodies, Mensuration, Plate Concordance & Glossary (Cap. LVI–LXXI)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n.. collection::\n\n   :doc: cap_56/index\n   :doc: cap_57/index\n   :doc: cap_58/index\n   :doc: cap_59/index\n   :doc: cap_60/index\n   :doc: cap_61/index\n   :doc: cap_62/index\n   :doc: cap_63/index\n   :doc: cap_64/index\n   :doc: cap_65/index\n   :doc: cap_66/index\n   :doc: cap_67/index\n   :doc: cap_68/index\n   :doc: cap_69/index\n   :doc: cap_70/index\n   :doc: cap_71/index\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "",
+      "meta": {
+        "navigation": "header",
+        "order": "1",
+        "type": "book",
+        "title": "On the Divine Proportion",
+        "nav_title": "Divine Proportion",
+        "breadcrumb_title": "Divine Proportion",
+        "layout": "book",
+        "book_title": "On the Divine Proportion",
+        "book_subtitle": "De Divina Proportione — Fra Luca Pacioli & Leonardo da Vinci (Venice, 1509)",
+        "author": "Fra Luca Pacioli",
+        "publisher": "Paganinus de Paganinis de Brixia (Venice, 1509)",
+        "year": "1509",
+        "tracks": "English: index | Italian: title-it | Summary: summary",
+        "excerpt": "Pacioli's 1509 Venetian treatise on the Divine Proportion, the thirteen marvelous effects of Euclid's Book XIII, Vitruvian architecture, the Roman alphabet, and the sixty Platonic and Archimedean solids drawn by Leonardo da Vinci.",
+        "kicker": "Venetian First Edition · 1509 · 71 Chapters · 60 Leonardo Woodcut Plates",
+        "description": "Explores the golden ratio and its \"thirteen marvelous effects\" from Euclid's Book XIII, Vitruvian architectural proportion, the geometric Roman alphabet.",
+        "card_image": "de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "de-divina-proportione-index",
+        "pacioli-index"
+      ],
+      "title": "On the Divine Proportion",
+      "rubric": "*De Divina Proportione* — Fra Luca Pacioli & Leonardo da Vinci (Venice, 1509)",
+      "title_page_lines": [
+        "| **Author:** :person:`Fra Luca Pacioli <pacioli>`, O.F.M. (c. 1447–1517)",
+        "| **Illustrator:** :person:`Leonardo da Vinci <leonardo>` (1452–1519)",
+        "| **Printer:** :person:`Paganino de' Paganini <paganino-de-paganini>` (Venice, June 1, 1509)",
+        "| **Critical Edition:** :person:`Constantin Winterberg <winterberg>` (Vienna, 1889)"
+      ],
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "----\n\n.. _table-of-contents:\n\nTable of Contents\n-----------------\n\n.. collection::\n\n   :doc: intro/index\n   :doc: compendio/index\n   :doc: architectura/index\n   :doc: plates/index\n\n----\n\n.. rubric:: Scholarly Apparatus\n\n:doc:`Bibliography & Cited Works </bibliography/index>` · :doc:`Index of Persons </people/index>` · :doc:`Technical Glossary <glossary>`\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   glossary\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Companion Tracks\n\n   title-it\n   summary"
+      ]
+    },
+    {
+      "path": "plates/alphabet",
+      "meta": {
+        "title": "Appendix I: The Roman Geometric Alphabet",
+        "tracks": "Overview: index | Summary: summary",
+        "layout": "book",
+        "canonical_id": "Appendix I",
+        "folio": "0139–0183",
+        "excerpt": "Twenty-three full-page 1509 woodcut constructions of the classical Roman capital alphabet (A through Y) built solely with straightedge and compass inside a nine-part subdivided square and inscribed circle.",
+        "card_image": "de_divina_proportione/plates/alphabet/a/0139.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "plates-alphabet-index",
+        "plates-alphabet",
+        "plates-alphabet-en",
+        "plates-alphabet-it",
+        "plates-alphabet-de"
+      ],
+      "title": "Appendix I: The Roman Geometric Alphabet",
+      "rubric": "Constructive Proportions of the Twenty-Three Classical Capitals from the Circle and Square",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "In Part II (*Tractato de l'Architectura*, Cap. VI and XI), Fra Luca Pacioli explains that the ancient imperial capitals can be constructed to mathematical perfection with only two Euclidean instruments—the straightedge (*libella*, straight line) and compass (*circino*, curved line)—within a master square subdivided into nine and ten parts. The twenty-three full-page woodcuts printed at Venice by Paganino de' Paganini in 1509 are presented below as atomic units with synchronized English, Italian (1509), and German (Winterberg 1889) commentary.\n\n----\n\n.. collection::\n\n   :doc: a/en\n   :doc: b/en\n   :doc: c/en\n   :doc: d/en\n   :doc: e/en\n   :doc: f/en\n   :doc: g/en\n   :doc: h/en\n   :doc: i/en\n   :doc: k/en\n   :doc: l/en\n   :doc: m/en\n   :doc: n/en\n   :doc: o_1/en\n   :doc: o_2/en\n   :doc: p/en\n   :doc: q/en\n   :doc: r/en\n   :doc: s/en\n   :doc: t/en\n   :doc: v/en\n   :doc: x/en\n   :doc: y/en\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Alphabet (English Edition)\n\n   a/en\n   b/en\n   c/en\n   d/en\n   e/en\n   f/en\n   g/en\n   h/en\n   i/en\n   k/en\n   l/en\n   m/en\n   n/en\n   o_1/en\n   o_2/en\n   p/en\n   q/en\n   r/en\n   s/en\n   t/en\n   v/en\n   x/en\n   y/en\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Alfabeto (Italiano 1509)\n\n   a/it\n   b/it\n   c/it\n   d/it\n   e/it\n   f/it\n   g/it\n   h/it\n   i/it\n   k/it\n   l/it\n   m/it\n   n/it\n   o_1/it\n   o_2/it\n   p/it\n   q/it\n   r/it\n   s/it\n   t/it\n   v/it\n   x/it\n   y/it\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Alphabet (Deutsch 1889)\n\n   a/de\n   b/de\n   c/de\n   d/de\n   e/de\n   f/de\n   g/de\n   h/de\n   i/de\n   k/de\n   l/de\n   m/de\n   n/de\n   o_1/de\n   o_2/de\n   p/de\n   q/de\n   r/de\n   s/de\n   t/de\n   v/de\n   x/de\n   y/de\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "plates/architectural",
+      "meta": {
+        "title": "Appendix II: Architectural Plates & Arbor Proportionis",
+        "tracks": "Overview: index | Summary: summary",
+        "layout": "book",
+        "canonical_id": "Appendix II",
+        "folio": "0137, 0185, 0213, 0215, 0311",
+        "excerpt": "Five full-page 1509 architectural and diagrammatic woodcuts depicting the human head profile, the Porta Speciosa temple portal, classical column and entablature canons, and the Boethian Tree of Proportions.",
+        "card_image": "de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "plates-architectural-index",
+        "plates-architectural",
+        "plates-architectural-en",
+        "plates-architectural-it",
+        "plates-architectural-de"
+      ],
+      "title": "Appendix II: Architectural Plates & Arbor Proportionis",
+      "rubric": "Human Profile, Porta Speciosa, Corinthian/Ionic Column, Entablature, and the Tree of Proportions",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Five full-page architectural woodcuts printed at Venice in 1509 illustrating the proportional canons of Vitruvius, the human profile in the equilateral triangle, the Temple Portal (*Porta Speciosa*), the classical orders and mouldings, and the Boethian Tree of Proportions (*Arbor Proportionis et Proportionalitatis*).\n\n----\n\n.. collection::\n\n   :doc: caput_humanum/en\n   :doc: porta_speciosa/en\n   :doc: colonna_corinta/en\n   :doc: epistilio_cornice/en\n   :doc: arbor_proportionis/en\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Architectural Plates (English Edition)\n\n   caput_humanum/en\n   porta_speciosa/en\n   colonna_corinta/en\n   epistilio_cornice/en\n   arbor_proportionis/en\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Tavole d'Architettura (Italiano 1509)\n\n   caput_humanum/it\n   porta_speciosa/it\n   colonna_corinta/it\n   epistilio_cornice/it\n   arbor_proportionis/it\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Architektonische Tafeln (Deutsch 1889)\n\n   caput_humanum/de\n   porta_speciosa/de\n   colonna_corinta/de\n   epistilio_cornice/de\n   arbor_proportionis/de\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "plates",
+      "meta": {
+        "title": "Appendices: Woodcut Plates & Mathematical Commentary",
+        "tracks": "Overview: index | Summary: summary",
+        "layout": "book",
+        "excerpt": "The complete 1509 Paganini woodcut corpus—twenty-three geometric Roman capitals, five architectural plates, and Leonardo da Vinci's sixty perspective polyhedra—paired with Constantin Winterberg's seventeen mathematical notes.",
+        "card_image": "de_divina_proportione/plates/polyhedra/plate_36/0261.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "plates-index"
+      ],
+      "title": "Appendices: Woodcut Plates & Mathematical Commentary",
+      "rubric": "Roman Geometric Alphabet, Architectural Plates, Leonardo da Vinci's Sixty Polyhedra & Winterberg's Sachliche Anmerkungen",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "----\n\n.. collection::\n\n   :doc: alphabet/index\n   :doc: architectural/index\n   :doc: polyhedra/index\n   :doc: anmerkungen/index\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Companion Tracks\n\n   summary\n   anmerkungen/de\n   anmerkungen/summary"
+      ]
+    },
+    {
+      "path": "plates/polyhedra",
+      "meta": {
+        "title": "Appendix III: Polyhedra Plates by Leonardo da Vinci",
+        "tracks": "Overview: index | Summary: summary",
+        "layout": "book",
+        "canonical_id": "Appendix III",
+        "folio": "0187–0309",
+        "excerpt": "Sixty full-page perspective woodcuts drawn from physical models by Leonardo da Vinci in Milan, depicting the five Platonic solids and their truncated, elevated, and dependent derivatives in solid and hollow skeletal views.",
+        "card_image": "de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png",
+        "media_style": "dark-plate"
+      },
+      "anchors": [
+        "plates-polyhedra-index",
+        "plates-polyhedra",
+        "plates-polyhedra-en",
+        "plates-polyhedra-la"
+      ],
+      "title": "Appendix III: Polyhedra Plates by Leonardo da Vinci",
+      "rubric": "Sixty Perspective Woodcuts of the Regular and Dependent Solids in Solid and Skeletal Views",
+      "separator_before_collection": false,
+      "collection": false,
+      "extra_blocks": [
+        "Sixty full-page woodcut plates of the Five Regular Platonic Solids and their Truncated (*abscisa*), Elevated/Stellated (*elevata*), and Prismatic/Pyramidal/Spherical Dependent Bodies in Solid (*planum/solidum*) and Skeletal (:term:`*vacuum* <vacuum>`) perspective views, drawn at Milan by :person:`**Leonardo da Vinci** <leonardo>` (*per mano del nostro Lionardo da Vinci Fiorentino*). Opening any plate provides synchronized switching between Leonardo's English descriptive commentary and the original 1509 Latin and Greek woodcut cartouches.\n\n----\n\n.. collection::\n\n   :doc: plate_01/en\n   :doc: plate_02/en\n   :doc: plate_03/en\n   :doc: plate_04/en\n   :doc: plate_05/en\n   :doc: plate_06/en\n   :doc: plate_07/en\n   :doc: plate_08/en\n   :doc: plate_09/en\n   :doc: plate_10/en\n   :doc: plate_11/en\n   :doc: plate_12/en\n   :doc: plate_13/en\n   :doc: plate_14/en\n   :doc: plate_15/en\n   :doc: plate_16/en\n   :doc: plate_17/en\n   :doc: plate_18/en\n   :doc: plate_19/en\n   :doc: plate_20/en\n   :doc: plate_21/en\n   :doc: plate_22/en\n   :doc: plate_23/en\n   :doc: plate_24/en\n   :doc: plate_25/en\n   :doc: plate_26/en\n   :doc: plate_27/en\n   :doc: plate_28/en\n   :doc: plate_29/en\n   :doc: plate_30/en\n   :doc: plate_31/en\n   :doc: plate_32/en\n   :doc: plate_33/en\n   :doc: plate_34/en\n   :doc: plate_35/en\n   :doc: plate_36/en\n   :doc: plate_37/en\n   :doc: plate_38/en\n   :doc: plate_39/en\n   :doc: plate_40/en\n   :doc: plate_41/en\n   :doc: plate_42/en\n   :doc: plate_43/en\n   :doc: plate_44/en\n   :doc: plate_45/en\n   :doc: plate_46/en\n   :doc: plate_47/en\n   :doc: plate_48/en\n   :doc: plate_49/en\n   :doc: plate_50/en\n   :doc: plate_51/en\n   :doc: plate_52/en\n   :doc: plate_53/en\n   :doc: plate_54/en\n   :doc: plate_55/en\n   :doc: plate_56/en\n   :doc: plate_57/en\n   :doc: plate_58/en\n   :doc: plate_59/en\n   :doc: plate_60/en\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Polyhedra Plates (English)\n\n   plate_01/en\n   plate_02/en\n   plate_03/en\n   plate_04/en\n   plate_05/en\n   plate_06/en\n   plate_07/en\n   plate_08/en\n   plate_09/en\n   plate_10/en\n   plate_11/en\n   plate_12/en\n   plate_13/en\n   plate_14/en\n   plate_15/en\n   plate_16/en\n   plate_17/en\n   plate_18/en\n   plate_19/en\n   plate_20/en\n   plate_21/en\n   plate_22/en\n   plate_23/en\n   plate_24/en\n   plate_25/en\n   plate_26/en\n   plate_27/en\n   plate_28/en\n   plate_29/en\n   plate_30/en\n   plate_31/en\n   plate_32/en\n   plate_33/en\n   plate_34/en\n   plate_35/en\n   plate_36/en\n   plate_37/en\n   plate_38/en\n   plate_39/en\n   plate_40/en\n   plate_41/en\n   plate_42/en\n   plate_43/en\n   plate_44/en\n   plate_45/en\n   plate_46/en\n   plate_47/en\n   plate_48/en\n   plate_49/en\n   plate_50/en\n   plate_51/en\n   plate_52/en\n   plate_53/en\n   plate_54/en\n   plate_55/en\n   plate_56/en\n   plate_57/en\n   plate_58/en\n   plate_59/en\n   plate_60/en\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Tabulae Corporum (Latine / Graece 1509)\n\n   plate_01/la\n   plate_02/la\n   plate_03/la\n   plate_04/la\n   plate_05/la\n   plate_06/la\n   plate_07/la\n   plate_08/la\n   plate_09/la\n   plate_10/la\n   plate_11/la\n   plate_12/la\n   plate_13/la\n   plate_14/la\n   plate_15/la\n   plate_16/la\n   plate_17/la\n   plate_18/la\n   plate_19/la\n   plate_20/la\n   plate_21/la\n   plate_22/la\n   plate_23/la\n   plate_24/la\n   plate_25/la\n   plate_26/la\n   plate_27/la\n   plate_28/la\n   plate_29/la\n   plate_30/la\n   plate_31/la\n   plate_32/la\n   plate_33/la\n   plate_34/la\n   plate_35/la\n   plate_36/la\n   plate_37/la\n   plate_38/la\n   plate_39/la\n   plate_40/la\n   plate_41/la\n   plate_42/la\n   plate_43/la\n   plate_44/la\n   plate_45/la\n   plate_46/la\n   plate_47/la\n   plate_48/la\n   plate_49/la\n   plate_50/la\n   plate_51/la\n   plate_52/la\n   plate_53/la\n   plate_54/la\n   plate_55/la\n   plate_56/la\n   plate_57/la\n   plate_58/la\n   plate_59/la\n   plate_60/la\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n\n   summary"
+      ]
+    }
+  ]
 }

@@ -1,28 +1,27 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
-:title: On the Divine Proportion
 :nav_title: Divine Proportion
 :breadcrumb_title: Divine Proportion
-:layout: book
+:title: On the Divine Proportion
 :book_title: On the Divine Proportion
 :book_subtitle: De Divina Proportione — Fra Luca Pacioli & Leonardo da Vinci (Venice, 1509)
 :author: Fra Luca Pacioli
 :publisher: Paganinus de Paganinis de Brixia (Venice, 1509)
 :year: 1509
 :tracks: English: index | Italian: title-it | Summary: summary
-:excerpt: Pacioli's 1509 Venetian treatise on the Divine Proportion, the thirteen marvelous effects of Euclid's Book XIII, Vitruvian architecture, the Roman alphabet, and the sixty Platonic and Archimedean solids drawn by Leonardo da Vinci.
 :kicker: Venetian First Edition · 1509 · 71 Chapters · 60 Leonardo Woodcut Plates
 :description: Explores the golden ratio and its "thirteen marvelous effects" from Euclid's Book XIII, Vitruvian architectural proportion, the geometric Roman alphabet.
+:excerpt: Pacioli's 1509 Venetian treatise on the Divine Proportion, the thirteen marvelous effects of Euclid's Book XIII, Vitruvian architecture, the Roman alphabet, and the sixty Platonic and Archimedean solids drawn by Leonardo da Vinci.
 :card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
 :media_style: dark-plate
 
 .. _de-divina-proportione-index:
 .. _pacioli-index:
 
-=========================
 On the Divine Proportion
-=========================
+========================
 
 .. rubric:: *De Divina Proportione* — Fra Luca Pacioli & Leonardo da Vinci (Venice, 1509)
 

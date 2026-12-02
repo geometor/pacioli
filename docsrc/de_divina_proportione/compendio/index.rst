@@ -1,6 +1,6 @@
+:layout: book
 :title: Part I: Compendium of the Divine Proportion
 :tracks: Overview: index | Summary: summary
-:layout: book
 :excerpt: Seventy-one chapters dedicated to Ludovico Maria Sforza, moving from five theological attributes and thirteen effects of the golden ratio to the five regular solids, twelve mutual inscriptions, dependent polyhedra, and stereometry.
 :card_image: de_divina_proportione/compendio/cap_29/0034.g2.svg
 

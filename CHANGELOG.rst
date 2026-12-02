@@ -1,3 +1,8 @@
+0.5.2 (2026-12-01)
+------------------
+
+- **Declarative Collection Container Assembly**: Wired all 7 Book Codex ``.. collection::`` container pages into ``structure_map.json["collections"]`` so ``publish assemble`` deterministically builds every book/chapter container and live ``docsrc/sources/_stats.rst.inc`` coverage stats from source (0 diffs under ``--check``).
+
 0.5.1 (2026-12-01)
 ------------------
 
