@@ -23629,12 +23629,12 @@
         "cite-carus-proportionslehre"
       ]
     },
-    "sources/divina-bibliography": {
-      "id": "sources/divina-bibliography",
-      "docname": "sources/divina-bibliography",
+    "sources/de_divina_proportione/divina-bibliography": {
+      "id": "sources/de_divina_proportione/divina-bibliography",
+      "docname": "sources/de_divina_proportione/divina-bibliography",
       "type": "source_record",
       "title": "Sources Cited in De Divina Proportione (1509)",
-      "url": "https://geometor.github.io/pacioli/sources/divina-bibliography.html",
+      "url": "https://geometor.github.io/pacioli/sources/de_divina_proportione/divina-bibliography.html",
       "kicker": "GEOMETOR • pacioli",
       "description": "Sources Cited in De Divina Proportione (1509) ———————————————–",
       "description_source": "meta",
@@ -23650,6 +23650,59 @@
       },
       "labels": [
         "divina-bibliography"
+      ]
+    },
+    "sources/de_divina_proportione/index": {
+      "id": "sources/de_divina_proportione/index",
+      "docname": "sources/de_divina_proportione/index",
+      "type": "source_record",
+      "title": "On the Divine Proportion — Sources & Build",
+      "url": "https://geometor.github.io/pacioli/sources/de_divina_proportione/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "Explores the golden ratio and its “thirteen marvelous effects” from Euclid’s Book XIII, Vitruvian architectural proportion, the geometric Roman alphabet.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
+      "image_alt": "On the Divine Proportion — Sources & Build",
+      "media_style": "dark-plate",
+      "facets": {
+        "author": "Fra Luca Pacioli",
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509"
+      },
+      "labels": [
+        "sources-de-divina-proportione"
+      ]
+    },
+    "sources/de_divina_proportione/paganini-1509": {
+      "id": "sources/de_divina_proportione/paganini-1509",
+      "docname": "sources/de_divina_proportione/paganini-1509",
+      "type": "source_record",
+      "title": "De Divina Proportione (Venice, 1509)",
+      "url": "https://geometor.github.io/pacioli/sources/de_divina_proportione/paganini-1509.html",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "1509 Venice editio princeps with Leonardo da Vinci’s 60 polyhedra, 318 pp., Getty copy on Internet Archive.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image_alt": "De Divina Proportione (Venice, 1509)",
+      "facets": {
+        "author": "Fra Luca Pacioli",
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509",
+        "era": "Internet Archive",
+        "site_url": "https://archive.org/details/divinaproportion00paci",
+        "languages": [
+          "Italian",
+          "Latin"
+        ]
+      },
+      "bib": {
+        "citation_key": "paganini_1509"
+      },
+      "labels": [
+        "source-paganini-1509"
       ]
     },
     "sources/euclid-elements": {
@@ -23710,42 +23763,12 @@
       "title": "Sources",
       "url": "https://geometor.github.io/pacioli/sources/",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Catalog of primary Renaissance printed witnesses, archival folio scans, and nineteenth-century critical editions underlying the GEOMETOR Pacioli digital archive.",
-      "description_source": "meta",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
         "sources"
-      ]
-    },
-    "sources/paganini-1509": {
-      "id": "sources/paganini-1509",
-      "docname": "sources/paganini-1509",
-      "type": "source_record",
-      "title": "De Divina Proportione (Venice, 1509)",
-      "url": "https://geometor.github.io/pacioli/sources/paganini-1509.html",
-      "kicker": "GEOMETOR • pacioli",
-      "description": "1509 Venice editio princeps with Leonardo da Vinci’s 60 polyhedra, 318 pp., Getty copy on Internet Archive.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "De Divina Proportione (Venice, 1509)",
-      "facets": {
-        "author": "Fra Luca Pacioli",
-        "year": "1509",
-        "year_sort": 1509,
-        "year_display": "1509",
-        "era": "Internet Archive",
-        "site_url": "https://archive.org/details/divinaproportion00paci",
-        "languages": [
-          "Italian",
-          "Latin"
-        ]
-      },
-      "bib": {
-        "citation_key": "paganini_1509"
-      },
-      "labels": [
-        "source-paganini-1509"
       ]
     },
     "sources/quetelet-anthropometrie": {
@@ -23796,12 +23819,34 @@
         "cite-schmidt-proportionsschluessel"
       ]
     },
-    "sources/summa-bibliography": {
-      "id": "sources/summa-bibliography",
-      "docname": "sources/summa-bibliography",
+    "sources/summa_1494/index": {
+      "id": "sources/summa_1494/index",
+      "docname": "sources/summa_1494/index",
+      "type": "source_record",
+      "title": "Summary of Arithmetic, Geometry, Proportions and Proportionality — Sources & Build",
+      "url": "https://geometor.github.io/pacioli/sources/summa_1494/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "The first printed encyclopedia of Renaissance mathematics, uniting speculative arithmetic, Cossic algebra, Euclidean proportion theory, practical geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image": "https://geometor.github.io/pacioli/summa_1494/dist_01_dedication_arithmetica/fig_01_figurate_perfect.svg",
+      "image_alt": "Summary of Arithmetic, Geometry, Proportions and Proportionality — Sources & Build",
+      "facets": {
+        "author": "Fra Luca Pacioli",
+        "year": "1494",
+        "year_sort": 1494,
+        "year_display": "1494"
+      },
+      "labels": [
+        "sources-summa-1494"
+      ]
+    },
+    "sources/summa_1494/summa-bibliography": {
+      "id": "sources/summa_1494/summa-bibliography",
+      "docname": "sources/summa_1494/summa-bibliography",
       "type": "source_record",
       "title": "Sources Cited in Summa de Arithmetica (1494)",
-      "url": "https://geometor.github.io/pacioli/sources/summa-bibliography.html",
+      "url": "https://geometor.github.io/pacioli/sources/summa_1494/summa-bibliography.html",
       "kicker": "GEOMETOR • pacioli",
       "description": "Primary classical, medieval, and Renaissance mathematical authorities cited by Fra Luca Pacioli in the 1494 Summa de arithmetica, geometria, proportioni et proportionalita.",
       "description_source": "meta",
@@ -25965,18 +26010,20 @@
     "cite-caro-apologia": "sources/caro-apologia",
     "work-carus-proportionslehre": "sources/carus-proportionslehre",
     "cite-carus-proportionslehre": "sources/carus-proportionslehre",
-    "divina-bibliography": "sources/divina-bibliography",
+    "divina-bibliography": "sources/de_divina_proportione/divina-bibliography",
+    "sources-de-divina-proportione": "sources/de_divina_proportione/index",
+    "source-paganini-1509": "sources/de_divina_proportione/paganini-1509",
     "work-euclid-elements": "sources/euclid-elements",
     "cite-euclid-elements": "sources/euclid-elements",
     "work-harless-anatomie": "sources/harless-anatomie",
     "cite-harless-anatomie": "sources/harless-anatomie",
     "sources": "sources/index",
-    "source-paganini-1509": "sources/paganini-1509",
     "work-quetelet-anthropometrie": "sources/quetelet-anthropometrie",
     "cite-quetelet-anthropometrie": "sources/quetelet-anthropometrie",
     "work-schmidt-proportionsschluessel": "sources/schmidt-proportionsschluessel",
     "cite-schmidt-proportionsschluessel": "sources/schmidt-proportionsschluessel",
-    "summa-bibliography": "sources/summa-bibliography",
+    "sources-summa-1494": "sources/summa_1494/index",
+    "summa-bibliography": "sources/summa_1494/summa-bibliography",
     "work-tartaglia-general-trattato": "sources/tartaglia-general-trattato",
     "cite-tartaglia-general-trattato": "sources/tartaglia-general-trattato",
     "work-trost-proportionslehre": "sources/trost-proportionslehre",
