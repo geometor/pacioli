@@ -1,11 +1,11 @@
+:layout: book
 :title: Appendix III: Polyhedra Plates by Leonardo da Vinci
 :tracks: Overview: index | Summary: summary
-:layout: book
-:canonical_id: Appendix III
 :folio: 0187–0309
 :excerpt: Sixty full-page perspective woodcuts drawn from physical models by Leonardo da Vinci in Milan, depicting the five Platonic solids and their truncated, elevated, and dependent derivatives in solid and hollow skeletal views.
 :card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
 :media_style: dark-plate
+:canonical_id: Appendix III
 
 .. _plates-polyhedra-index:
 .. _plates-polyhedra:

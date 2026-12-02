@@ -1,6 +1,6 @@
+:layout: book
 :title: Appendices: Woodcut Plates & Mathematical Commentary
 :tracks: Overview: index | Summary: summary
-:layout: book
 :excerpt: The complete 1509 Paganini woodcut corpus—twenty-three geometric Roman capitals, five architectural plates, and Leonardo da Vinci's sixty perspective polyhedra—paired with Constantin Winterberg's seventeen mathematical notes.
 :card_image: de_divina_proportione/plates/polyhedra/plate_36/0261.g1.png
 :media_style: dark-plate

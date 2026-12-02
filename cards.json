@@ -3934,13 +3934,13 @@
       "id": "changelog",
       "docname": "changelog",
       "type": "article",
-      "title": "0.5.1 (2026-12-01)",
+      "title": "0.5.2 (2026-12-01)",
       "url": "https://geometor.github.io/pacioli/changelog.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "changed: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text :excerpt: descriptions and representative…",
+      "description": "Declarative Collection Container Assembly: Wired all 7 Book Codex .. collection:: container pages into structure_map.json[\"collections\"] so publish assemble deterministically builds every book/chapter container and live…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "0.5.1 (2026-12-01)"
+      "image_alt": "0.5.2 (2026-12-01)"
     },
     "concordance/bib-adolf-zeising": {
       "id": "concordance/bib-adolf-zeising",
