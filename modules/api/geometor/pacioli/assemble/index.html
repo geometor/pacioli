@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/pacioli/modules/api/geometor/pacioli/assemble/" />
-  <meta name="description" content="Deterministic folio-to-codex assembler for Fra Luca Pacioli’s De Divina Proportione (1509)." />
+  <meta name="description" content="Source-first deterministic folio-to-codex assembler for Fra Luca Pacioli." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="geometor.pacioli.assemble — Fra Luca Pacioli • GEOMETOR" />
-  <meta property="og:description" content="Deterministic folio-to-codex assembler for Fra Luca Pacioli’s De Divina Proportione (1509)." />
+  <meta property="og:description" content="Source-first deterministic folio-to-codex assembler for Fra Luca Pacioli." />
   <meta property="og:url" content="https://geometor.github.io/pacioli/modules/api/geometor/pacioli/assemble/" />
   <meta property="og:image" content="https://geometor.github.io/pacioli/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Fra Luca Pacioli — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="geometor.pacioli.assemble — Fra Luca Pacioli • GEOMETOR" />
-  <meta name="twitter:description" content="Deterministic folio-to-codex assembler for Fra Luca Pacioli’s De Divina Proportione (1509)." />
+  <meta name="twitter:description" content="Source-first deterministic folio-to-codex assembler for Fra Luca Pacioli." />
   <meta name="twitter:image" content="https://geometor.github.io/pacioli/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Fra Luca Pacioli — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/custom.css?v=07535334" />
@@ -112,22 +112,25 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-geometor.pacioli.assemble">
         <span id="geometor-pacioli-assemble"></span><h1>geometor.pacioli.assemble<a class="headerlink" href="#module-geometor.pacioli.assemble" title="Link to this heading">¶</a></h1>
-        <p>Deterministic folio-to-codex assembler for Fra Luca Pacioli’s <em>De Divina Proportione</em> (1509).</p>
-        <p>Verifies and compiles the folio layer under <code class="docutils literal notranslate"><span class="pre">resources/de_divina_proportione/</span></code> into the
-        multi-track Book Codex under <code class="docutils literal notranslate"><span class="pre">docsrc/de_divina_proportione/</span></code> (and footer-only folio
-        provenance across <code class="docutils literal notranslate"><span class="pre">docsrc/summa_1494/</span></code>):</p>
+        <p>Source-first deterministic folio-to-codex assembler for Fra Luca Pacioli.</p>
+        <p>Deterministically compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/de_divina_proportione/</span></code> strictly from
+        the canonical source-first tree under <code class="docutils literal notranslate"><span class="pre">resources/de_divina_proportione/</span></code> (and
+        maintains footer-only folio provenance across <code class="docutils literal notranslate"><span class="pre">docsrc/summa_1494/</span></code>):</p>
         <ul class="simple">
-        <li><p>Audits <code class="docutils literal notranslate"><span class="pre">resources/de_divina_proportione/structure_map.json</span></code> against all 318 Paganini 1509 scans.</p></li>
-        <li><p>Syncs all 42 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> vector SVGs from <code class="docutils literal notranslate"><span class="pre">paganini_1509/</span></code> into chapter
-        directories, pruning superseded routine diagram PNGs and unreferenced initial drop-cap PNGs
-        from <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> while preserving 100% of archival crops untouched in <code class="docutils literal notranslate"><span class="pre">resources/</span></code>.</p></li>
-        <li><p>Inverts all 88 curated full-page Renaissance woodcut art plates (23 Roman geometric alphabet
-        plates, 5 architectural plates, and Leonardo da Vinci’s 60 polyhedra plates) white-on-black
-        into <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> with <code class="docutils literal notranslate"><span class="pre">:class:</span> <span class="pre">archival-plate</span></code> and removes orphaned root duplicates.</p></li>
-        <li><p>Migrates all inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> directives into <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter for the bottom
-        navigation bar (<code class="docutils literal notranslate"><span class="pre">nav.book-footer-folios</span></code>), keeping prose seamless and unbroken.</p></li>
-        <li><p>Injects auditable GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code> tables into every
-        chapter’s <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code> — classifies all 318 Paganini 1509 scans (168 content,
+        150 non-content) and declares all 7 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container pages.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/</span></code> — 318 300-DPI scans, <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.notes.rst</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.json</span></code>, 42 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> vector SVGs, and 88
+        full-page Renaissance woodcut art plates (23 Roman geometric alphabet plates,
+        5 architectural plates, and Leonardo da Vinci’s 60 polyhedra plates).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">en/</span></code>, <code class="docutils literal notranslate"><span class="pre">it/</span></code>, <code class="docutils literal notranslate"><span class="pre">de/</span></code>, <code class="docutils literal notranslate"><span class="pre">la/</span></code> — synchronized editorial reading tracks for
+        all 92 treatise chapters, 2 Winterberg commentary units, and 88 art plates.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summaries/</span></code> — 101 summaries (7 container summaries + 94 unit summaries).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes/</span></code> — 92 clean critical commentary prose sources augmented at assembly
+        time with auditable GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code>
+        tables pointing to <code class="docutils literal notranslate"><span class="pre">resources/de_divina_proportione/folios/&lt;NNNN&gt;.*</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">frontmatter/</span></code> — standalone edition root pages (<code class="docutils literal notranslate"><span class="pre">title-it.rst</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>).</p></li>
         </ul>
         <section class="level-2" id="attributes">
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
@@ -136,13 +139,13 @@
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.EDITION_SLUG" title="geometor.pacioli.assemble.EDITION_SLUG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITION_SLUG</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.GH_ORG" title="geometor.pacioli.assemble.GH_ORG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GH_ORG</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.COMMENTARY_UNITS" title="geometor.pacioli.assemble.COMMENTARY_UNITS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">COMMENTARY_UNITS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.GH_REPO" title="geometor.pacioli.assemble.GH_REPO"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GH_REPO</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.PLATE_TRACK_SPECS" title="geometor.pacioli.assemble.PLATE_TRACK_SPECS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PLATE_TRACK_SPECS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.GH_BRANCH" title="geometor.pacioli.assemble.GH_BRANCH"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GH_BRANCH</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.PROVENANCE_HEADING" title="geometor.pacioli.assemble.PROVENANCE_HEADING"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_HEADING</span></code></a></p></td>
         <td><p></p></td>
         </tr>
         </tbody>
@@ -152,8 +155,14 @@
         <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.discover_chapter_units" title="geometor.pacioli.assemble.discover_chapter_units"><code class="xref py py-obj docutils literal notranslate"><span class="pre">discover_chapter_units</span></code></a>(smap) → list[tuple[str, list[str]]]</p></td>
+        <td><p>Return ordered <code class="docutils literal notranslate"><span class="pre">(rel_unit,</span> <span class="pre">folio_ids)</span></code> pairs for all treatise chapters from <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.discover_plate_units" title="geometor.pacioli.assemble.discover_plate_units"><code class="xref py py-obj docutils literal notranslate"><span class="pre">discover_plate_units</span></code></a>(smap) → list[tuple[str, str, str]]</p></td>
+        <td><p>Return ordered <code class="docutils literal notranslate"><span class="pre">(rel_unit,</span> <span class="pre">category,</span> <span class="pre">folio_id)</span></code> tuples for all curated art plates.</p></td>
+        </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.assemble_edition" title="geometor.pacioli.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, check, notes_only]) → dict[str, Any]</p></td>
-        <td><p>Assemble and verify the Pacioli Book Codices deterministically.</p></td>
+        <td><p>Assemble and verify the Pacioli Book Codices deterministically from source.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.pacioli.assemble.main" title="geometor.pacioli.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
         <td><p>CLI entry point for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.pacioli.assemble</span></code>.</p></td>
@@ -169,24 +178,36 @@
         <dd></dd></dl>
 
         <dl class="py data">
-        <dt class="sig sig-object py" id="geometor.pacioli.assemble.GH_ORG">
-        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">GH_ORG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'geometor'</span></span><a class="headerlink" href="#geometor.pacioli.assemble.GH_ORG" title="Link to this definition">¶</a></dt>
+        <dt class="sig sig-object py" id="geometor.pacioli.assemble.COMMENTARY_UNITS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">COMMENTARY_UNITS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('intro',</span> <span class="pre">'plates/anmerkungen')</span></span><a class="headerlink" href="#geometor.pacioli.assemble.COMMENTARY_UNITS" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py data">
-        <dt class="sig sig-object py" id="geometor.pacioli.assemble.GH_REPO">
-        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">GH_REPO</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'pacioli'</span></span><a class="headerlink" href="#geometor.pacioli.assemble.GH_REPO" title="Link to this definition">¶</a></dt>
+        <dt class="sig sig-object py" id="geometor.pacioli.assemble.PLATE_TRACK_SPECS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">PLATE_TRACK_SPECS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.pacioli.assemble.PLATE_TRACK_SPECS" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py data">
-        <dt class="sig sig-object py" id="geometor.pacioli.assemble.GH_BRANCH">
-        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">GH_BRANCH</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'main'</span></span><a class="headerlink" href="#geometor.pacioli.assemble.GH_BRANCH" title="Link to this definition">¶</a></dt>
+        <dt class="sig sig-object py" id="geometor.pacioli.assemble.PROVENANCE_HEADING">
+        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_HEADING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance'</span></span><a class="headerlink" href="#geometor.pacioli.assemble.PROVENANCE_HEADING" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.pacioli.assemble.discover_chapter_units">
+        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">discover_chapter_units</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">smap</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.pacioli.assemble.discover_chapter_units" title="Link to this definition">¶</a></dt>
+        <dd><p>Return ordered <code class="docutils literal notranslate"><span class="pre">(rel_unit,</span> <span class="pre">folio_ids)</span></code> pairs for all treatise chapters from <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.pacioli.assemble.discover_plate_units">
+        <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">discover_plate_units</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">smap</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.pacioli.assemble.discover_plate_units" title="Link to this definition">¶</a></dt>
+        <dd><p>Return ordered <code class="docutils literal notranslate"><span class="pre">(rel_unit,</span> <span class="pre">category,</span> <span class="pre">folio_id)</span></code> tuples for all curated art plates.</p>
+        </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.pacioli.assemble.assemble_edition">
         <span class="sig-prename descclassname"><span class="pre">geometor.pacioli.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.pacioli.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
-        <dd><p>Assemble and verify the Pacioli Book Codices deterministically.</p>
+        <dd><p>Assemble and verify the Pacioli Book Codices deterministically from source.</p>
         <dl class="field-list simple">
         <dt class="field-odd">Parameters<span class="colon">:</span></dt>
         <dd class="field-odd"><ul class="simple">
@@ -311,13 +332,14 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=8e576371"></script>
+  <script src="../../../../../_static/documentation_options.js?v=2a2fe768"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 

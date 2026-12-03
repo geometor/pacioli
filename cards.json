@@ -3934,13 +3934,13 @@
       "id": "changelog",
       "docname": "changelog",
       "type": "article",
-      "title": "0.5.2 (2026-12-01)",
+      "title": "0.5.3 (2026-12-03)",
       "url": "https://geometor.github.io/pacioli/changelog.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Declarative Collection Container Assembly: Wired all 7 Book Codex .. collection:: container pages into structure_map.json[\"collections\"] so publish assemble deterministically builds every book/chapter container and live…",
+      "description": "Canonical Flat folios/ & Source-First Assembly Architecture: - Normalized resources/de_divina_proportione/paganini_1509/ into the canonical flat resources/de_divina_proportione/folios/ directory (removing the legacy volume_I symlink) so…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "0.5.2 (2026-12-01)"
+      "image_alt": "0.5.3 (2026-12-03)"
     },
     "concordance/bib-adolf-zeising": {
       "id": "concordance/bib-adolf-zeising",
@@ -20322,7 +20322,7 @@
       "title": "geometor.pacioli.assemble",
       "url": "https://geometor.github.io/pacioli/modules/api/geometor/pacioli/assemble/",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Deterministic folio-to-codex assembler for Fra Luca Pacioli’s De Divina Proportione (1509).",
+      "description": "Source-first deterministic folio-to-codex assembler for Fra Luca Pacioli.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image_alt": "geometor.pacioli.assemble"
