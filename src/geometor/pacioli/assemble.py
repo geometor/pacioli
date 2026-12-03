@@ -1,20 +1,23 @@
-"""Deterministic folio-to-codex assembler for Fra Luca Pacioli's *De Divina Proportione* (1509).
+"""Source-first deterministic folio-to-codex assembler for Fra Luca Pacioli.
 
-Verifies and compiles the folio layer under ``resources/de_divina_proportione/`` into the
-multi-track Book Codex under ``docsrc/de_divina_proportione/`` (and footer-only folio
-provenance across ``docsrc/summa_1494/``):
+Deterministically compiles 100% of ``docsrc/de_divina_proportione/`` strictly from
+the canonical source-first tree under ``resources/de_divina_proportione/`` (and
+maintains footer-only folio provenance across ``docsrc/summa_1494/``):
 
-- Audits ``resources/de_divina_proportione/structure_map.json`` against all 318 Paganini 1509 scans.
-- Syncs all 42 calibrated ``.euclid-graphic`` vector SVGs from ``paganini_1509/`` into chapter
-  directories, pruning superseded routine diagram PNGs and unreferenced initial drop-cap PNGs
-  from ``docsrc/`` while preserving 100% of archival crops untouched in ``resources/``.
-- Inverts all 88 curated full-page Renaissance woodcut art plates (23 Roman geometric alphabet
-  plates, 5 architectural plates, and Leonardo da Vinci's 60 polyhedra plates) white-on-black
-  into ``docsrc/`` with ``:class: archival-plate`` and removes orphaned root duplicates.
-- Migrates all inline ``.. folio::`` directives into ``:folios:`` frontmatter for the bottom
-  navigation bar (``nav.book-footer-folios``), keeping prose seamless and unbroken.
-- Injects auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
-  chapter's ``notes.rst``.
+- ``structure_map.json`` — classifies all 318 Paganini 1509 scans (168 content,
+  150 non-content) and declares all 7 ``.. collection::`` container pages.
+- ``folios/`` — 318 300-DPI scans, ``<NNNN>.rst``, ``<NNNN>.notes.rst``,
+  ``<NNNN>.json``, 42 calibrated ``.euclid-graphic`` vector SVGs, and 88
+  full-page Renaissance woodcut art plates (23 Roman geometric alphabet plates,
+  5 architectural plates, and Leonardo da Vinci's 60 polyhedra plates).
+- ``en/``, ``it/``, ``de/``, ``la/`` — synchronized editorial reading tracks for
+  all 92 treatise chapters, 2 Winterberg commentary units, and 88 art plates.
+- ``summaries/`` — 101 summaries (7 container summaries + 94 unit summaries).
+- ``notes/`` — 92 clean critical commentary prose sources augmented at assembly
+  time with auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance``
+  tables pointing to ``resources/de_divina_proportione/folios/<NNNN>.*``.
+- ``frontmatter/`` — standalone edition root pages (``title-it.rst``,
+  ``glossary.rst``).
 """
 
 from __future__ import annotations
@@ -32,6 +35,7 @@ from typing import Any
 try:
     from photon_platform.publish.folio_assemble import (
         FolioRecord,
+        assemble_collection_containers,
         audit_edition_structure,
         invert_archival_plate,
         load_structure_map,
@@ -45,6 +49,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
         FolioRecord,
+        assemble_collection_containers,
         audit_edition_structure,
         invert_archival_plate,
         load_structure_map,
@@ -53,17 +58,46 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         render_provenance_table,
     )
 
+__all__ = [
+    "COMMENTARY_UNITS",
+    "EDITION_SLUG",
+    "PLATE_TRACK_SPECS",
+    "PROVENANCE_HEADING",
+    "assemble_edition",
+    "discover_chapter_units",
+    "discover_plate_units",
+    "main",
+]
+
 EDITION_SLUG = "de_divina_proportione"
 GH_ORG = "geometor"
 GH_REPO = "pacioli"
 GH_BRANCH = "main"
+
+COMMENTARY_UNITS: tuple[str, ...] = ("intro", "plates/anmerkungen")
+
+PLATE_TRACK_SPECS: dict[str, tuple[tuple[str, str], ...]] = {
+    "alphabet": (("en", "en.rst"), ("it", "it.rst"), ("de", "de.rst")),
+    "architectural": (("en", "en.rst"), ("it", "it.rst"), ("de", "de.rst")),
+    "polyhedra": (("en", "en.rst"), ("la", "la.rst")),
+}
+_PLATE_CATEGORY_ORDER: dict[str, int] = {
+    "alphabet": 0,
+    "architectural": 1,
+    "polyhedra": 2,
+}
+
+PROVENANCE_HEADING = "Folio Audit Trail & Scholarly Provenance"
 
 _FIGURE_PNG_BLOCK_RE = re.compile(
     r"(?:^|\n)\.\.\s+figure::\s+(?P<file>\d{4}\.g\d+\.png)\n(?P<body>(?:[ \t]+.*\n|\n)*)",
     re.MULTILINE,
 )
 _INLINE_FOLIO_RE = re.compile(r"^\.\.\s+folio::\s*(.+?)\s*$", re.MULTILINE)
-_PROVENANCE_HEADING = "Folio Audit Trail & Scholarly Provenance"
+_LOCAL_SVG_DIRECTIVE_RE = re.compile(
+    r"^\.\.\s+(?:picture|figure|image)::\s+(\d{4}\.g\d+\.svg)\s*$",
+    re.MULTILINE,
+)
 
 
 def _sha256_bytes(data: bytes) -> str:
@@ -74,6 +108,42 @@ def _sha256_bytes(data: bytes) -> str:
 def _sha256_file(path: Path) -> str:
     """Return hex SHA-256 digest of file contents."""
     return _sha256_bytes(path.read_bytes())
+
+
+def discover_chapter_units(smap: dict[str, Any]) -> list[tuple[str, list[str]]]:
+    """Return ordered ``(rel_unit, folio_ids)`` pairs for all treatise chapters from ``structure_map.json``."""
+    ordered: list[str] = []
+    by_unit: dict[str, list[str]] = {}
+    folios_map = smap.get("folios", {}) if isinstance(smap, dict) else {}
+    for fid, info in sorted(folios_map.items()):
+        if not isinstance(info, dict):
+            continue
+        raw_units = info.get("units") or ([info["unit"]] if info.get("unit") else [])
+        for raw_u in raw_units:
+            unit = str(raw_u).strip().strip("/")
+            if not unit.startswith(("compendio/", "architectura/")):
+                continue
+            if unit not in by_unit:
+                ordered.append(unit)
+                by_unit[unit] = []
+            if fid not in by_unit[unit]:
+                by_unit[unit].append(fid)
+    return [(unit, by_unit[unit]) for unit in ordered]
+
+
+def discover_plate_units(smap: dict[str, Any]) -> list[tuple[str, str, str]]:
+    """Return ordered ``(rel_unit, category, folio_id)`` tuples for all curated art plates."""
+    plates: list[tuple[str, str, str]] = []
+    folios_map = smap.get("folios", {}) if isinstance(smap, dict) else {}
+    for fid, info in sorted(folios_map.items()):
+        if not isinstance(info, dict) or info.get("kind") != "plate":
+            continue
+        unit = str(info.get("unit") or "").strip().strip("/")
+        parts = unit.split("/")
+        if len(parts) == 3 and parts[0] == "plates" and parts[1] in PLATE_TRACK_SPECS:
+            plates.append((unit, parts[1], fid))
+    plates.sort(key=lambda item: (_PLATE_CATEGORY_ORDER[item[1]], item[0]))
+    return plates
 
 
 def _strip_superseded_figure_blocks(rst_text: str, svg_stems: set[str]) -> str:
@@ -121,13 +191,20 @@ def _update_notes_provenance(
     provenance_block: str,
 ) -> str:
     """Replace or append the auditable GitHub PR provenance table in a chapter's ``notes.rst``."""
-    marker = f"\n{_PROVENANCE_HEADING}\n"
+    marker = f"\n{PROVENANCE_HEADING}\n"
     if marker in notes_text:
         head = notes_text.split(marker, 1)[0].rstrip()
         return f"{head}\n\n{provenance_block.strip()}\n"
-    if notes_text.startswith(f"{_PROVENANCE_HEADING}\n"):
+    if notes_text.startswith(f"{PROVENANCE_HEADING}\n"):
         return f"{provenance_block.strip()}\n"
     return f"{notes_text.rstrip()}\n\n{provenance_block.strip()}\n"
+
+
+def _normalize_optional_inline_folios(rst_text: str) -> str:
+    """Migrate inline ``.. folio::`` directives only when present so non-numeric ``:folio:`` spans stay intact."""
+    if _INLINE_FOLIO_RE.search(rst_text):
+        return migrate_inline_folios_to_frontmatter(rst_text)
+    return rst_text
 
 
 def _normalize_summa_folio_token(raw: str) -> str:
@@ -194,6 +271,9 @@ def _sync_inverted_plate(
     tmp_dir: Path,
 ) -> bool:
     """Invert archival woodcut ``src_png`` into ``dst_png`` or verify byte match in ``check`` mode."""
+    if check and not dst_png.is_file():
+        diffs.append(f"plate_drift:{dst_png.relative_to(rel_root).as_posix()}")
+        return False
     staged = tmp_dir / f"inv_{src_png.name}"
     did_invert = invert_archival_plate(src_png, staged)
     same = dst_png.is_file() and _sha256_file(staged) == _sha256_file(dst_png)
@@ -212,7 +292,7 @@ def assemble_edition(
     check: bool = False,
     notes_only: bool = False,
 ) -> dict[str, Any]:
-    """Assemble and verify the Pacioli Book Codices deterministically.
+    """Assemble and verify the Pacioli Book Codices deterministically from source.
 
     Args:
         repo_root: Repository root directory (defaults to package ancestor).
@@ -228,66 +308,130 @@ def assemble_edition(
         else Path(__file__).resolve().parents[3]
     )
     res_dir = root / "resources" / EDITION_SLUG
-    pag_dir = res_dir / "paganini_1509"
+    folios_dir = res_dir / "folios"
+    en_dir = res_dir / "en"
+    it_dir = res_dir / "it"
+    de_dir = res_dir / "de"
+    la_dir = res_dir / "la"
+    summaries_dir = res_dir / "summaries"
+    notes_dir = res_dir / "notes"
+    frontmatter_dir = res_dir / "frontmatter"
+
     docsrc = root / "docsrc"
     book_dir = docsrc / EDITION_SLUG
 
     audit = audit_edition_structure(res_dir)
     smap = load_structure_map(res_dir)
     folios_map: dict[str, Any] = smap.get("folios", {}) if isinstance(smap, dict) else {}
-    conc = json.loads((pag_dir / "concordance.json").read_text(encoding="utf-8"))
 
     diffs: list[str] = []
+    collections: list[dict[str, Any]] = []
+    frontmatter_files: list[str] = []
+    container_summaries: list[str] = []
     units_summary: list[dict[str, Any]] = []
     inverted_plates = 0
     synced_svgs = 0
     pruned_pngs = 0
 
-    # Parse FolioRecords on demand
     record_cache: dict[str, FolioRecord] = {}
 
     def _get_record(fid: str) -> FolioRecord:
         if fid not in record_cache:
-            rst_path = pag_dir / f"{fid}.rst"
+            rst_path = folios_dir / f"{fid}.rst"
             record_cache[fid] = parse_folio_rst(
                 rst_path,
                 structure_entry=folios_map.get(fid, {}),
             )
         return record_cache[fid]
 
-    # 1. Remove orphaned stale root PNG duplicates under docsrc/de_divina_proportione/plates/*.png
-    plates_root = book_dir / "plates"
-    if not notes_only and plates_root.is_dir():
-        for orphan_png in sorted(plates_root.glob("*.png")):
-            pruned_pngs += 1
-            if check:
-                diffs.append(f"orphan_png:{orphan_png.relative_to(root).as_posix()}")
-            else:
-                orphan_png.unlink()
+    if not notes_only:
+        # 1. Compile all declarative `.. collection::` container index.rst pages from structure_map.json
+        collections = assemble_collection_containers(res_dir, book_dir, write=not check)
+        if check:
+            for item in collections:
+                if item.get("changed"):
+                    diffs.append(f"collection_drift:docsrc/{EDITION_SLUG}/{item['path']}")
 
-    # 2. Process all Compendio (71) and Architectura (21) chapter units
-    for part_key in ("compendio", "architectura"):
-        for ch in conc["chapters"][part_key]:
-            slug = str(ch["slug"])
-            ch_dir = book_dir / part_key / slug
-            if not ch_dir.is_dir():
-                continue
-            ch_folios = [str(f) for f in ch.get("folios", [])]
-            records = [_get_record(fid) for fid in ch_folios if (pag_dir / f"{fid}.rst").is_file()]
+        # 2. Sync standalone frontmatter/apparatus pages (title-it.rst, glossary.rst)
+        if frontmatter_dir.is_dir():
+            for fm_src in sorted(frontmatter_dir.rglob("*.rst")):
+                rel_fm = fm_src.relative_to(frontmatter_dir)
+                fm_text = _normalize_optional_inline_folios(fm_src.read_text(encoding="utf-8"))
+                _sync_file_text(book_dir / rel_fm, fm_text, check=check, diffs=diffs, rel_root=root)
+                frontmatter_files.append(rel_fm.as_posix())
 
-            # Identify calibrated SVGs belonging to this chapter
-            svg_files_in_dir = sorted(p.name for p in ch_dir.glob("*.svg"))
-            svg_stems = {Path(name).stem for name in svg_files_in_dir}
+        # 3. Sync container summary.rst pages for all 7 declarative collections
+        for coll in smap.get("collections") or []:
+            rel_c = str(coll.get("path") or "").strip().strip("/")
+            sum_src = (summaries_dir / rel_c / "index.rst") if rel_c else (summaries_dir / "index.rst")
+            if not sum_src.is_file():
+                raise FileNotFoundError(f"Missing container summary source: {sum_src}")
+            sum_dst = (book_dir / rel_c / "summary.rst") if rel_c else (book_dir / "summary.rst")
+            sum_text = _normalize_optional_inline_folios(sum_src.read_text(encoding="utf-8"))
+            _sync_file_text(sum_dst, sum_text, check=check, diffs=diffs, rel_root=root)
+            container_summaries.append(sum_dst.relative_to(book_dir).as_posix())
 
-            if not notes_only:
-                # Sync canonical SVGs from resources/paganini_1509/ -> docsrc chapter dir
-                for svg_name in svg_files_in_dir:
-                    src_svg = pag_dir / svg_name
-                    if src_svg.is_file():
-                        _sync_copied_file(src_svg, ch_dir / svg_name, check=check, diffs=diffs, rel_root=root)
-                        synced_svgs += 1
+        # 4. Sync Winterberg 1889 commentary units (intro, plates/anmerkungen)
+        for rel_unit in COMMENTARY_UNITS:
+            unit_dir = book_dir / rel_unit
+            for src_root, dst_name in (
+                (en_dir, "index.rst"),
+                (de_dir, "de.rst"),
+                (summaries_dir, "summary.rst"),
+            ):
+                src_path = src_root / f"{rel_unit}.rst"
+                if not src_path.is_file():
+                    raise FileNotFoundError(f"Missing commentary source: {src_path}")
+                compiled = _normalize_optional_inline_folios(src_path.read_text(encoding="utf-8"))
+                _sync_file_text(unit_dir / dst_name, compiled, check=check, diffs=diffs, rel_root=root)
+            units_summary.append({"unit": rel_unit, "folios": [], "svgs": 0})
 
-                # Prune superseded diagram PNGs (*.g*.png) and unreferenced initial PNGs (*.c*.png)
+        # 5. Remove orphaned stale root PNG duplicates under docsrc/de_divina_proportione/plates/*.png
+        plates_root = book_dir / "plates"
+        if plates_root.is_dir():
+            for orphan_png in sorted(plates_root.glob("*.png")):
+                pruned_pngs += 1
+                if check:
+                    diffs.append(f"orphan_png:{orphan_png.relative_to(root).as_posix()}")
+                else:
+                    orphan_png.unlink()
+
+    # 6. Compile all 92 Compendio (71) and Architectura (21) chapter units strictly from resources/
+    for rel_unit, ch_folios in discover_chapter_units(smap):
+        ch_dir = book_dir / rel_unit
+        records = [_get_record(fid) for fid in ch_folios if (folios_dir / f"{fid}.rst").is_file()]
+
+        # Read chapter editorial tracks from resources/ and discover local calibrated SVGs from prose
+        track_sources: list[tuple[str, str]] = []
+        referenced_svgs: set[str] = set()
+        if not notes_only:
+            for src_root, dst_name in (
+                (en_dir, "index.rst"),
+                (it_dir, "it.rst"),
+                (de_dir, "de.rst"),
+                (summaries_dir, "summary.rst"),
+            ):
+                src_path = src_root / f"{rel_unit}.rst"
+                if not src_path.is_file():
+                    raise FileNotFoundError(f"Missing chapter track source: {src_path}")
+                raw = src_path.read_text(encoding="utf-8")
+                track_sources.append((dst_name, raw))
+                if dst_name in ("index.rst", "it.rst", "de.rst"):
+                    referenced_svgs.update(_LOCAL_SVG_DIRECTIVE_RE.findall(raw))
+
+            svg_names = sorted(referenced_svgs)
+            svg_stems = {Path(name).stem for name in svg_names}
+
+            # Sync calibrated SVGs from resources/de_divina_proportione/folios/ -> docsrc chapter dir
+            for svg_name in svg_names:
+                src_svg = folios_dir / svg_name
+                if not src_svg.is_file():
+                    raise FileNotFoundError(f"Missing calibrated SVG in folios/: {src_svg}")
+                _sync_copied_file(src_svg, ch_dir / svg_name, check=check, diffs=diffs, rel_root=root)
+                synced_svgs += 1
+
+            # Prune superseded diagram PNGs (*.g*.png) and unreferenced initial PNGs (*.c*.png)
+            if ch_dir.is_dir():
                 for png_path in sorted(ch_dir.glob("*.png")):
                     pruned_pngs += 1
                     if check:
@@ -295,94 +439,89 @@ def assemble_edition(
                     else:
                         png_path.unlink()
 
-                # Migrate inline .. folio:: -> :folios: frontmatter & strip superseded PNG figure blocks
-                for track_name in ("index.rst", "it.rst", "de.rst", "summary.rst"):
-                    track_path = ch_dir / track_name
-                    if not track_path.is_file():
-                        continue
-                    raw = track_path.read_text(encoding="utf-8")
-                    cleaned = _strip_superseded_figure_blocks(raw, svg_stems)
-                    migrated = migrate_inline_folios_to_frontmatter(
-                        cleaned,
-                        explicit_folios=ch_folios,
-                    )
-                    _sync_file_text(track_path, migrated, check=check, diffs=diffs, rel_root=root)
-
-            # Update notes.rst with :folios: frontmatter + GitHub PR provenance table
-            notes_path = ch_dir / "notes.rst"
-            if notes_path.is_file() and records:
-                raw_notes = notes_path.read_text(encoding="utf-8")
-                migrated_notes = migrate_inline_folios_to_frontmatter(
-                    raw_notes,
+            for dst_name, raw in track_sources:
+                cleaned = _strip_superseded_figure_blocks(raw, svg_stems)
+                migrated = migrate_inline_folios_to_frontmatter(
+                    cleaned,
                     explicit_folios=ch_folios,
                 )
-                prov_table = render_provenance_table(
-                    records,
-                    repo_root=root,
-                    gh_org=GH_ORG,
-                    gh_repo=GH_REPO,
-                    gh_branch=GH_BRANCH,
-                    unit_rel_docsrc=f"{EDITION_SLUG}/{part_key}/{slug}",
-                )
-                updated_notes = _update_notes_provenance(migrated_notes, prov_table)
-                _sync_file_text(notes_path, updated_notes, check=check, diffs=diffs, rel_root=root)
+                _sync_file_text(ch_dir / dst_name, migrated, check=check, diffs=diffs, rel_root=root)
+        else:
+            svg_names = []
 
-            units_summary.append(
-                {
-                    "unit": f"{part_key}/{slug}",
-                    "folios": ch_folios,
-                    "svgs": len(svg_files_in_dir),
-                }
+        # Compile notes.rst strictly from clean notes/<rel_unit>.rst + live GitHub PR provenance table
+        notes_src = notes_dir / f"{rel_unit}.rst"
+        if not notes_src.is_file():
+            raise FileNotFoundError(f"Missing notes prose source: {notes_src}")
+        raw_notes = notes_src.read_text(encoding="utf-8")
+        migrated_notes = migrate_inline_folios_to_frontmatter(
+            raw_notes,
+            explicit_folios=ch_folios,
+        )
+        if records:
+            prov_table = render_provenance_table(
+                records,
+                repo_root=root,
+                gh_org=GH_ORG,
+                gh_repo=GH_REPO,
+                gh_branch=GH_BRANCH,
+                unit_rel_docsrc=f"{EDITION_SLUG}/{rel_unit}",
             )
+            compiled_notes = _update_notes_provenance(migrated_notes, prov_table)
+        else:
+            compiled_notes = migrated_notes
+        _sync_file_text(ch_dir / "notes.rst", compiled_notes, check=check, diffs=diffs, rel_root=root)
 
-    # 3. Process all 88 curated fine-art plates (Alphabet 23, Architectural 5, Polyhedra 60)
+        units_summary.append(
+            {
+                "unit": rel_unit,
+                "folios": ch_folios,
+                "svgs": len(svg_names),
+            }
+        )
+
+    # 7. Compile all 88 curated fine-art plates (Alphabet 23, Architectural 5, Polyhedra 60)
     if not notes_only:
+        track_roots = {"en": en_dir, "it": it_dir, "de": de_dir, "la": la_dir}
         with tempfile.TemporaryDirectory(prefix="pacioli_plates_") as tmp_str:
             tmp_dir = Path(tmp_str)
-            for sub in ("alphabet", "architectural", "polyhedra"):
-                sub_dir = plates_root / sub
-                if not sub_dir.is_dir():
-                    continue
-                for unit_dir in sorted(p for p in sub_dir.iterdir() if p.is_dir()):
-                    en_path = unit_dir / "en.rst"
-                    if not en_path.is_file():
-                        continue
-                    en_txt = en_path.read_text(encoding="utf-8")
-                    m_fid = re.search(r"^:folio:\s*(\d{4})", en_txt, re.MULTILINE)
-                    if not m_fid:
-                        continue
-                    fid = m_fid.group(1)
-                    src_plate = pag_dir / f"{fid}.g1.png"
-                    dst_plate = unit_dir / f"{fid}.g1.png"
-                    if src_plate.is_file():
-                        _sync_inverted_plate(
-                            src_plate,
-                            dst_plate,
-                            check=check,
-                            diffs=diffs,
-                            rel_root=root,
-                            tmp_dir=tmp_dir,
-                        )
-                        inverted_plates += 1
+            for rel_unit, category, fid in discover_plate_units(smap):
+                unit_dir = book_dir / rel_unit
+                src_plate = folios_dir / f"{fid}.g1.png"
+                if not src_plate.is_file():
+                    raise FileNotFoundError(f"Missing archival plate crop in folios/: {src_plate}")
+                dst_plate = unit_dir / f"{fid}.g1.png"
+                _sync_inverted_plate(
+                    src_plate,
+                    dst_plate,
+                    check=check,
+                    diffs=diffs,
+                    rel_root=root,
+                    tmp_dir=tmp_dir,
+                )
+                inverted_plates += 1
 
-                    for track_path in sorted(unit_dir.glob("*.rst")):
-                        raw = track_path.read_text(encoding="utf-8")
-                        migrated = migrate_inline_folios_to_frontmatter(
-                            raw,
-                            explicit_folios=[fid],
-                        )
-                        styled = _ensure_archival_plate_class(migrated)
-                        _sync_file_text(track_path, styled, check=check, diffs=diffs, rel_root=root)
-
-                    units_summary.append(
-                        {
-                            "unit": f"plates/{sub}/{unit_dir.name}",
-                            "folios": [fid],
-                            "plate_png": f"{fid}.g1.png",
-                        }
+                for track_key, dst_name in PLATE_TRACK_SPECS[category]:
+                    src_track = track_roots[track_key] / f"{rel_unit}.rst"
+                    if not src_track.is_file():
+                        raise FileNotFoundError(f"Missing plate track source: {src_track}")
+                    raw = src_track.read_text(encoding="utf-8")
+                    migrated = migrate_inline_folios_to_frontmatter(
+                        raw,
+                        explicit_folios=[fid],
                     )
+                    styled = _ensure_archival_plate_class(migrated)
+                    _sync_file_text(unit_dir / dst_name, styled, check=check, diffs=diffs, rel_root=root)
 
-        # 4. Migrate inline .. folio:: directives in summa_1494/ -> footer-only :folios:
+                units_summary.append(
+                    {
+                        "unit": rel_unit,
+                        "folios": [fid],
+                        "plate_png": f"{fid}.g1.png",
+                    }
+                )
+
+        # 8. Keep docsrc/summa_1494/ footer-only :folios: consistent when present
         summa_dir = docsrc / "summa_1494"
         if summa_dir.is_dir():
             for unit_dir in sorted(p for p in summa_dir.iterdir() if p.is_dir()):
@@ -411,6 +550,10 @@ def assemble_edition(
         "ok": bool(audit.get("ok")) and not diffs,
         "mode": "check" if check else "assembled",
         "audit": audit,
+        "collections": collections,
+        "collections_count": len(collections),
+        "frontmatter": frontmatter_files,
+        "container_summaries": container_summaries,
         "units": units_summary,
         "synced_svgs": synced_svgs,
         "inverted_plates": inverted_plates,

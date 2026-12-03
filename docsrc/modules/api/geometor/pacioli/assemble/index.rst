@@ -5,23 +5,26 @@ geometor.pacioli.assemble
 
 .. autoapi-nested-parse::
 
-   Deterministic folio-to-codex assembler for Fra Luca Pacioli's *De Divina Proportione* (1509).
+   Source-first deterministic folio-to-codex assembler for Fra Luca Pacioli.
 
-   Verifies and compiles the folio layer under ``resources/de_divina_proportione/`` into the
-   multi-track Book Codex under ``docsrc/de_divina_proportione/`` (and footer-only folio
-   provenance across ``docsrc/summa_1494/``):
+   Deterministically compiles 100% of ``docsrc/de_divina_proportione/`` strictly from
+   the canonical source-first tree under ``resources/de_divina_proportione/`` (and
+   maintains footer-only folio provenance across ``docsrc/summa_1494/``):
 
-   - Audits ``resources/de_divina_proportione/structure_map.json`` against all 318 Paganini 1509 scans.
-   - Syncs all 42 calibrated ``.euclid-graphic`` vector SVGs from ``paganini_1509/`` into chapter
-     directories, pruning superseded routine diagram PNGs and unreferenced initial drop-cap PNGs
-     from ``docsrc/`` while preserving 100% of archival crops untouched in ``resources/``.
-   - Inverts all 88 curated full-page Renaissance woodcut art plates (23 Roman geometric alphabet
-     plates, 5 architectural plates, and Leonardo da Vinci's 60 polyhedra plates) white-on-black
-     into ``docsrc/`` with ``:class: archival-plate`` and removes orphaned root duplicates.
-   - Migrates all inline ``.. folio::`` directives into ``:folios:`` frontmatter for the bottom
-     navigation bar (``nav.book-footer-folios``), keeping prose seamless and unbroken.
-   - Injects auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
-     chapter's ``notes.rst``.
+   - ``structure_map.json`` — classifies all 318 Paganini 1509 scans (168 content,
+     150 non-content) and declares all 7 ``.. collection::`` container pages.
+   - ``folios/`` — 318 300-DPI scans, ``<NNNN>.rst``, ``<NNNN>.notes.rst``,
+     ``<NNNN>.json``, 42 calibrated ``.euclid-graphic`` vector SVGs, and 88
+     full-page Renaissance woodcut art plates (23 Roman geometric alphabet plates,
+     5 architectural plates, and Leonardo da Vinci's 60 polyhedra plates).
+   - ``en/``, ``it/``, ``de/``, ``la/`` — synchronized editorial reading tracks for
+     all 92 treatise chapters, 2 Winterberg commentary units, and 88 art plates.
+   - ``summaries/`` — 101 summaries (7 container summaries + 94 unit summaries).
+   - ``notes/`` — 92 clean critical commentary prose sources augmented at assembly
+     time with auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance``
+     tables pointing to ``resources/de_divina_proportione/folios/<NNNN>.*``.
+   - ``frontmatter/`` — standalone edition root pages (``title-it.rst``,
+     ``glossary.rst``).
 
 
 
@@ -31,9 +34,9 @@ Attributes
 .. autoapisummary::
 
    geometor.pacioli.assemble.EDITION_SLUG
-   geometor.pacioli.assemble.GH_ORG
-   geometor.pacioli.assemble.GH_REPO
-   geometor.pacioli.assemble.GH_BRANCH
+   geometor.pacioli.assemble.COMMENTARY_UNITS
+   geometor.pacioli.assemble.PLATE_TRACK_SPECS
+   geometor.pacioli.assemble.PROVENANCE_HEADING
 
 
 Functions
@@ -41,6 +44,8 @@ Functions
 
 .. autoapisummary::
 
+   geometor.pacioli.assemble.discover_chapter_units
+   geometor.pacioli.assemble.discover_plate_units
    geometor.pacioli.assemble.assemble_edition
    geometor.pacioli.assemble.main
 
@@ -52,21 +57,31 @@ Module Contents
    :value: 'de_divina_proportione'
 
 
-.. py:data:: GH_ORG
-   :value: 'geometor'
+.. py:data:: COMMENTARY_UNITS
+   :type:  tuple[str, ...]
+   :value: ('intro', 'plates/anmerkungen')
 
 
-.. py:data:: GH_REPO
-   :value: 'pacioli'
+.. py:data:: PLATE_TRACK_SPECS
+   :type:  dict[str, tuple[tuple[str, str], ...]]
+
+.. py:data:: PROVENANCE_HEADING
+   :value: 'Folio Audit Trail & Scholarly Provenance'
 
 
-.. py:data:: GH_BRANCH
-   :value: 'main'
+.. py:function:: discover_chapter_units(smap: dict[str, Any]) -> list[tuple[str, list[str]]]
+
+   Return ordered ``(rel_unit, folio_ids)`` pairs for all treatise chapters from ``structure_map.json``.
+
+
+.. py:function:: discover_plate_units(smap: dict[str, Any]) -> list[tuple[str, str, str]]
+
+   Return ordered ``(rel_unit, category, folio_id)`` tuples for all curated art plates.
 
 
 .. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False) -> dict[str, Any]
 
-   Assemble and verify the Pacioli Book Codices deterministically.
+   Assemble and verify the Pacioli Book Codices deterministically from source.
 
    :param repo_root: Repository root directory (defaults to package ancestor).
    :param check: If ``True``, report drift without writing any files.

@@ -13,7 +13,7 @@ from typing import Any, Dict, List, Optional
 
 
 DEFAULT_PDF_PATH = Path("divinaproportion00paci.pdf")
-DEFAULT_OUTPUT_DIR = Path("resources/de_divina_proportione/paganini_1509")
+DEFAULT_OUTPUT_DIR = Path("resources/de_divina_proportione/folios")
 
 # Structural section mapping for the 1509 Paganini edition (318 pages)
 EDITION_SECTIONS = [

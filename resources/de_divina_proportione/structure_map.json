@@ -1,7 +1,7 @@
 {
   "edition": "de_divina_proportione",
   "witness": "Paganino de' Paganini (Venice, June 1, 1509)",
-  "scan_dir": "paganini_1509",
+  "scan_dir": "folios",
   "total_folios": 318,
   "folios": {
     "0001": {
