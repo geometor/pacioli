@@ -1,0 +1,16 @@
+:type: summary
+:tracks: English: index | Italian: title-it | Summary: summary
+:layout: book
+
+.. _de-divina-proportione-summary:
+
+On the Divine Proportion — Summary
+==================================
+
+.. rubric:: Scholarly Overview of *De Divina Proportione* (Milan, 1498 / Venice, 1509) and Constantin Winterberg's Critical Edition (Vienna, 1889)
+
+Composed in manuscript at the Sforza court in Milan in 1498 for Duke Ludovico Maria Sforza and first printed at Venice by Paganino de' Paganini on June 1, 1509, Fra Luca Pacioli's *De Divina Proportione* stands as the foundational mathematical treatise of the Italian High Renaissance. Part I (*Compendio de Divina Proportione*, Chapters I–LXXI) opens with a defense of mathematical certainty before exploring the golden section—Euclid's division in extreme and mean ratio (:math:`\varphi = \frac{1+\sqrt{5}}{2}`)—through five theological attributes and thirteen "marvelous effects" drawn from *Elements* :ref:`Books II <euclid:book-ii>`, :ref:`VI <euclid:book-vi>`, and :ref:`XIII <euclid:book-xiii>`. Pacioli then constructs the five Platonic solids in the sphere, analyzes twelve mutual inscriptions from *Elements* Book XV and Campanus, classifies truncated (*abscisi*) and elevated (*elevati*) Archimedean and stellated bodies alongside the 26-base and 72-base solids, and concludes with stereometric volume laws for spheres, prisms, cones, and pyramids.
+
+Part II (*Tractato de l'Architectura*, Prohemio and Chapters I–XX), dedicated on May 1, 1509 to the stonemasons of Borgo Sansepolcro, bridges pure solid geometry and architectural craftsmanship. Grounding design in the Vitruvian human figure inscribed in the circle and square and the equilateral-triangle canon of the head, Pacioli codifies the modular proportions of the Doric, Ionic, and Corinthian orders, column entasis and Attic bases, stylobates with their :math:`1:1` square projection rule, intercolumniations, entablatures, and superimposed multi-story colonnades. Alongside architectural canons, the treatise preserves indispensable eyewitness documentation of Renaissance artistic culture—including Pacioli's residency with Leon Battista Alberti, his praise of Piero della Francesca, his collaboration and shared Florentine household with Leonardo da Vinci, and the three sets of sixty physical polyhedra models he built for Sforza, Galeazzo Sanseverino, and Piero Soderini.
+
+The 1509 Venice imprint crowns its text with three iconic woodcut plate series: twenty-three full-page constructions of the classical Roman geometric alphabet built solely with compass and straightedge within a subdivided square; five full-page architectural plates uniting the human profile, the *Porta Speciosa*, column and entablature canons, and the Boethian *Arbor Proportionis*; and sixty celebrated perspective woodcuts drawn by Leonardo da Vinci rendering regular and dependent polyhedra in solid (*planum/solidum*) and open skeletal (*vacuum*) frames. The present digital edition incorporates Constantin Winterberg's landmark 1889 Vienna critical edition (*Quellenschriften für Kunstgeschichte*, N.F. Vol. II), whose critical introduction, bilingual German translation, and seventeen algebraic and projective *Sachliche Anmerkungen* unlocked Pacioli's archaic 1509 typography for modern mathematics and art history.

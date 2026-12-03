@@ -1,3 +1,12 @@
+0.5.3 (2026-12-03)
+------------------
+
+- **Canonical Flat ``folios/`` & Source-First Assembly Architecture**:
+  - Normalized ``resources/de_divina_proportione/paganini_1509/`` into the canonical flat ``resources/de_divina_proportione/folios/`` directory (removing the legacy ``volume_I`` symlink) so ``publish folio`` discovers all 318 Paganini 1509 scans, transcriptions, notes, graphics manifests, calibrated SVGs, and art plates cleanly.
+  - Populated ``resources/de_divina_proportione/folio_map.json`` with all 318 canonical ``folios/<NNNN>.png`` raw GitHub URLs (preserving the 4 Winterberg 1889 commentary loci) and updated ``structure_map.json`` (``scan_dir: "folios"``) and ``resources/folio_reviews.json``.
+  - Migrated all 679 non-folio editorial tracks from ``docsrc/de_divina_proportione/`` into canonical source-first trees under ``resources/de_divina_proportione/{en,it,de,la,summaries,notes,frontmatter}/`` (with clean ``notes/`` prose stripped of generated provenance tables).
+  - Upgraded ``src/geometor/pacioli/assemble.py`` to deterministically compile 100% of the 816 files in ``docsrc/de_divina_proportione/`` strictly from ``resources/de_divina_proportione/`` (all 7 ``.. collection::`` containers, 42 calibrated SVGs, 88 white-on-black inverted Renaissance woodcut plates, and 92 chapter GitHub PR provenance tables pointing to ``resources/de_divina_proportione/folios/<NNNN>.*``) and added full cold-rebuild byte-for-byte parity tests in ``tests/test_assemble.py``.
+
 0.5.2 (2026-12-01)
 ------------------
 

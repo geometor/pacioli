@@ -1,0 +1,19 @@
+:layout: book
+:canonical_id: Tabula XXXIII
+:folio: 0255
+:folios: 0255
+:excerpt: Tabula XXXIII (1509): Dodecahedron abscisum elevatum solidum a Leonardo Vincio delineatum.
+:media_style: dark-plate
+
+.. _plates-polyhedra-plate_33-la:
+
+Tabula XXXIII (Folio 0255) — Dodecahedron Abscisum Elevatum Solidum
+===================================================================
+
+.. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
+
+.. figure:: 0255.g1.png
+   :align: center
+   :class: archival-plate
+
+   :term:`*Dodecahedron Abscisum Elevatum Solidum* <dodecahedron-abscisum-elevatum>` (:term:`Δωδεκάεδρον ἀποτετμημένον ἐπηρμένον <dodecahedron-abscisum-elevatum>` :term:`στερεόν <solidum>`)

@@ -1,0 +1,19 @@
+:layout: book
+:canonical_id: Tabula VIII
+:folio: 0201
+:folios: 0201
+:excerpt: Tabula VIII (1509): Exahedron planum vacuum a Leonardo Vincio delineatum.
+:media_style: dark-plate
+
+.. _plates-polyhedra-plate_08-la:
+
+Tabula VIII (Folio 0201) — Exahedron Planum Vacuum
+==================================================
+
+.. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
+
+.. figure:: 0201.g1.png
+   :align: center
+   :class: archival-plate
+
+   :term:`*Exahedron Planum Vacuum* <exahedron>` (:term:`Ἑξάεδρον <exahedron>` :term:`ἐπίπεδον <planum>` :term:`κενόν <vacuum>`)
