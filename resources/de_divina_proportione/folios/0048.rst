@@ -5,16 +5,16 @@
 :volume: I
 :book: Part I: Compendio de Divina Proportione
 :section: 01_compendio
-:title: Cap. LIV, Cap. LV (f. 16v) — Dal corpo de 72 basi piano solido euacuo.
+:title: Cap. LIV, Cap. LV (f. 16v) — Del corpo de 72 basi piano solido e vacuo.
 
-Folio 0048 (f. 16v) — Cap. LIV, Cap. LV (f. 16v) — Dal corpo de 72 basi piano solido euacuo.
-============================================================================================
+Folio 0048 (f. 16v) — Cap. LIV, Cap. LV (f. 16v) — Del corpo de 72 basi piano solido e vacuo.
+=============================================================================================
 
 .. picture:: 0048.c1.png
    :alt: Folio 0048 Capolettera c1
 
-Cap. LIV: Dal corpo de 72 basi piano solido euacuo. (continuatio)
------------------------------------------------------------------
+Cap. LIV: Del corpo de 72 basi piano solido e vacuo. (continuatio)
+------------------------------------------------------------------
 
 In le quali asai hedifitii si sacri commo profani o piccoh o grandi che sienno al spechio de questo sonno facti. Ancora qui nel suo Milano nel degno sacello de san scetro lornata capella fia vna parte de questo spaccata e con reseruatione de alquanto conuexo al muro aplicata e in ciascuna sua basa giontoui vn rosone che adorna larende. E in lo deuoto e sacratissimo vostro tempio de le gratie la sua tribuna al primo altare e laterali già non se non vna parte asimil de questo pur in suoi basi apiu vaghezza giontoui quelli.
 

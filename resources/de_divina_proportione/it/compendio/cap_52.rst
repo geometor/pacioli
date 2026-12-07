@@ -4,13 +4,13 @@
 :canonical_id: Cap. LII
 :folio: 0045
 :folios: 0045, 0046
+:title: Capitolo LII. Del duodecedron piano solido o ver vacuo e delo absciso solido o ver vacuo e delo eleuato solido o ver vacuo e delo absciso eleuato solido o ver vacuo e sua origine o ver dependentia
+:breadcrumb_title: Capitolo LII
 
 .. _compendio-cap_52-it:
 
-CAPITOLO LII
-============
-
-.. rubric:: Del duodecedron piano solido o ver vacuo edelo absciso solido o ver vacuo edelo eleuato solido ouer vacuo edelo absciso ele- uato solido o ver vacuo e sua origine o ver dependentia.
+Capitolo LII. Del duodecedron piano solido o ver vacuo e delo absciso solido o ver vacuo e delo eleuato solido o ver vacuo e delo absciso eleuato solido o ver vacuo e sua origine o ver dependentia
+====================================================================================================================================================================================================
 
 XXVII. XXVIII. El :term:`duodecedron <dodecahedron>` piano solido o ver vacuo ha 30 linee equali ouer lati quali in lui causano 60 anguli superficiali e ha 20 anguli solidi e ha 12 basi o ver superficie che lo contengano e queste sonno tutte pentagone delati e anguli fraloro tutti equali commo apare.
 

@@ -4,6 +4,8 @@
 :canonical_id: Cap. VIII
 :folio: 0025
 :folios: 0025
+:title: Chapter VIII — Summary
+:breadcrumb_title: Chapter VIII
 
 .. _compendio-cap_08-summary:
 

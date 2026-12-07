@@ -2,11 +2,13 @@
 :canonical_id: Letter D
 :folio: 0145
 :folios: 0145
+:title: Lettera D
+:breadcrumb_title: Lettera D
 
 .. _plates-alphabet-d-it:
 
-Lettera D (Folio 0145)
-======================
+Lettera D
+=========
 
 .. rubric:: Proporzioni costruttive della lettera d
 

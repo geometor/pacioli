@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXIV
 :folio: 0031
 :folios: 0031
+:title: Capitolo XXIV. Commo li dicti effecti concorrino ala compositione de tutti li corpi regulari e lor dependenti
+:breadcrumb_title: Capitolo XXIV
 
 .. _compendio-cap_24-it:
 
-CAPITOLO XXIV
-=============
-
-.. rubric:: Commo li dicti effecti concorrino ala compositione de tutti li corpi regulari e loro dependenti.
+Capitolo XXIV. Commo li dicti effecti concorrino ala compositione de tutti li corpi regulari e lor dependenti
+=============================================================================================================
 
 Hora excelso Duca la virtù e :term:`potentia <potentia>` de lantedicta nostra proportione con suoi singulari effecti maxime commo desopra dicemmo se manifesta in la formatione e compositione de li corpi si regulari commo dependenti. De li quali acio meglio saprenda qui sequente ordinatamente ne diremo. E prima de li 5 essentiali quali per altro nome sono chiamati regulari. E poi successiuamente de alquanti abastanza loro egregii dependenti. Ma prima e da chiarire per che sieno dicti :term:`corpi regulari <corpi-regulari>`. Secondariamente e da prouare commo in natura non sia possibile formarne vn 6.
 

@@ -2,11 +2,13 @@
 :canonical_id: Letter A
 :folio: 0139
 :folios: 0139
+:title: Lettera A
+:breadcrumb_title: Lettera A
 
 .. _plates-alphabet-a-it:
 
-Lettera A (Folio 0139)
-======================
+Lettera A
+=========
 
 .. rubric:: Proporzioni costruttive della lettera a
 

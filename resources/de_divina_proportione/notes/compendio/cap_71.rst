@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXXI
 :folio: 0059
 :folios: 0059, 0060, 0061
+:title: Chapter LXXI — Critical Notes
+:breadcrumb_title: Chapter LXXI
 
 .. _compendio-cap_71-notes:
 
-CHAPTER LXXI — Critical Commentary & Notes
-==========================================
+Chapter LXXI — Critical Notes
+=============================
 
-.. rubric:: What Is Understood by the Mathematical Terms Used in This Compendium—Namely Hypothesis, Hypotenuse, Corausto, Pyramidal Cone, Pentagonal Chord, Perpendicular, Cathetus, Diameter, Parallelogram, Diagonal, Center, and Sagitta—and Conclusion of Part I (December 14, 1498).
+.. rubric:: What Is Understood by These Terms Used Among Mathematicians
 
 Historical & Mathematical Commentary
 ------------------------------------

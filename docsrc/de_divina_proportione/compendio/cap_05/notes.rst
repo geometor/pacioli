@@ -4,11 +4,13 @@
 :canonical_id: Cap. V
 :folio: 0022
 :folios: 0022, 0023
+:title: Chapter V — Critical Notes
+:breadcrumb_title: Chapter V
 
 .. _compendio-cap_05-notes:
 
-CHAPTER V — Critical Commentary & Notes
-=======================================
+Chapter V — Critical Notes
+==========================
 
 .. rubric:: On the Fitting Title of the Present Treatise
 
@@ -37,26 +39,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/005_cap_V.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0022``
-     - f. 3v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0022.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0022.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0022.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0022.json>`_
-   * - ``0023``
-     - f. 4r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0023.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0023.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0023.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0023.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_05 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_05>`_.
+   **Archival Provenance:** Folios ``0022``–``0023`` (pp. f. 3v–f. 4r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_05>`_.

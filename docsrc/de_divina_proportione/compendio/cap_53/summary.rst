@@ -4,6 +4,8 @@
 :canonical_id: Cap. LIII
 :folio: 0046
 :folios: 0046, 0047
+:title: Chapter LIII — Summary
+:breadcrumb_title: Chapter LIII
 
 .. _compendio-cap_53-summary:
 

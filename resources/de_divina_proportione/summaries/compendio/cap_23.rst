@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXIII
 :folio: 0030
 :folios: 0030, 0031
+:title: Chapter XXIII — Summary
+:breadcrumb_title: Chapter XXIII
 
 .. _compendio-cap_23-summary:
 

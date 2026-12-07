@@ -3,12 +3,14 @@
 :folio: 0169
 :folios: 0169
 :media_style: dark-plate
+:title: Letter P
+:breadcrumb_title: Letter P
 
 .. _plates-alphabet-p:
 .. _plates-alphabet-p-en:
 
-Letter P (Folio 0169)
-=====================
+Letter P
+========
 
 .. rubric:: Constructive Proportions of Capital Letter P
 

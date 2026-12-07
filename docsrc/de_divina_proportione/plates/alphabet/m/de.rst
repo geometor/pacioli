@@ -2,11 +2,13 @@
 :canonical_id: Letter M
 :folio: 0161
 :folios: 0161
+:title: Buchstabe M
+:breadcrumb_title: Buchstabe M
 
 .. _plates-alphabet-m-de:
 
-Buchstabe M (Folio 0161)
-========================
+Buchstabe M
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens M
 

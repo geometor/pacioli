@@ -4,13 +4,15 @@
 :canonical_id: Cap. II
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
+:title: Chapter II — Critical Notes
+:breadcrumb_title: Chapter II
 
 .. _compendio-cap_02-notes:
 
-CHAPTER II — Critical Commentary & Notes
-========================================
+Chapter II — Critical Notes
+===========================
 
-.. rubric:: Preface of the Reverend Father Magister Luca Pacioli of Borgo Sansepolcro, of the Order of Minorites and Professor of Sacred Theology, to the Compendium on the Divine Proportion drawn from the Mathematical Disciplines
+.. rubric:: Preface to the Compendium on the Divine Proportion Drawn from the Mathematical Disciplines
 
 Historical and Philological Commentary
 --------------------------------------
@@ -47,34 +49,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/002_cap_II.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0018``
-     - f. 1v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0018.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0018.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0018.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0018.json>`_
-   * - ``0019``
-     - f. 2r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0019.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0019.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0019.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0019.json>`_
-   * - ``0020``
-     - f. 2v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0020.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0020.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0020.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0020.json>`_
-   * - ``0021``
-     - f. 3r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0021.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0021.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0021.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0021.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_02 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_02>`_.
+   **Archival Provenance:** Folios ``0018``–``0021`` (pp. f. 1v–f. 3r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_02>`_.

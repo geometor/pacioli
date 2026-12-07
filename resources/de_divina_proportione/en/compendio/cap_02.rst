@@ -6,14 +6,16 @@
 :excerpt: Author's preface rooting philosophy in wonder and sight, defending mathematical certainty across theology, law, and the arts, and recounting Pacioli's public mathematical lectures in Milan.
 :card_image: de_divina_proportione/plates/polyhedra/plate_36/0261.g1.png
 :media_style: dark-plate
+:title: Chapter II: Preface to the Compendium on the Divine Proportion
+:breadcrumb_title: Chapter II
 
 .. _compendio-cap_02:
 .. _compendio-cap_02-en:
 
-Chapter II: Author's Preface to the Compendium on the Divine Proportion
-=======================================================================
+Chapter II: Preface to the Compendium on the Divine Proportion
+==============================================================
 
-.. rubric:: Preface of the Reverend Father Magister Luca Pacioli of Borgo Sansepolcro, of the Order of Minorites and Professor of Sacred Theology, to the Compendium on the Divine Proportion drawn from the Mathematical Disciplines
+.. rubric:: Preface of the Reverend Father Magister Luca Pacioli of Borgo Sansepolcro, of the Order of Minorites and Professor of Sacred Theology, to the Compendium on the Divine Proportion Drawn from the Mathematical Disciplines.
 
 *Propter admirari coeperunt philosophari* ("On account of wonder men began to philosophize," :person:`Aristotle <aristotle>`, :cite:`*Metaphysics* <aristotle:met:II>` I.2, 982b12). The authority of the "Master of those who know" [:person:`Aristotle <aristotle>`; cf. Dante, *Inferno* IV.131] holds, Most Exalted Duke, that knowledge took its beginning from sight; just as he affirms in another place, saying: *Quod nihil est in intellectu quin prius sit in sensu*—that is, nothing is in the intellect that has not first offered itself in some way to the senses. And among our senses, the wise conclude that sight is the noblest; whence even among the common people it is not undeservedly said that the eye is the first portal through which the intellect understands and tastes.
 

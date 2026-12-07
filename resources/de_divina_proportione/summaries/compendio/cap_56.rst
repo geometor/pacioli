@@ -4,6 +4,8 @@
 :canonical_id: Cap. LVI
 :folio: 0049
 :folios: 0049, 0050
+:title: Chapter LVI — Summary
+:breadcrumb_title: Chapter LVI
 
 .. _compendio-cap_56-summary:
 

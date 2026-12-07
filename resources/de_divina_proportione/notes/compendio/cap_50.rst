@@ -4,13 +4,15 @@
 :canonical_id: Cap. L
 :folio: 0044
 :folios: 0044, 0045
+:title: Chapter L — Critical Notes
+:breadcrumb_title: Chapter L
 
 .. _compendio-cap_50-notes:
 
-CHAPTER L — Critical Commentary & Notes
-=======================================
+Chapter L — Critical Notes
+==========================
 
-.. rubric:: On the Disposition of the Octocedron: Regular (Plates XIII–XIV), Truncated (Plates XV–XVI), and Elevated (Plates XVII–XVIII).
+.. rubric:: On the Plane, Truncated, and Elevated Octahedron, Solid or Hollow
 
 Historical & Mathematical Commentary
 ------------------------------------

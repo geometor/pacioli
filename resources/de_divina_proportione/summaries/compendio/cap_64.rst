@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXIV
 :folio: 0055
 :folios: 0055
+:title: Chapter LXIV — Summary
+:breadcrumb_title: Chapter LXIV
 
 .. _compendio-cap_64-summary:
 

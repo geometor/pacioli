@@ -4,6 +4,8 @@
 :canonical_id: Cap. IX
 :folio: 0026
 :folios: 0026
+:title: Chapter IX — Summary
+:breadcrumb_title: Chapter IX
 
 .. _compendio-cap_09-summary:
 

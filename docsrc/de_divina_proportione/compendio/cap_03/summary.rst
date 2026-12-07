@@ -4,6 +4,8 @@
 :canonical_id: Cap. III
 :folio: 0021
 :folios: 0021, 0022
+:title: Chapter III — Summary
+:breadcrumb_title: Chapter III
 
 .. _compendio-cap_03-summary:
 

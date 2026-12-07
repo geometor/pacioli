@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLVI
 :folio: 0043
 :folios: 0043
+:title: Chapter XLVI — Critical Notes
+:breadcrumb_title: Chapter XLVI
 
 .. _compendio-cap_46-notes:
 
-CHAPTER XLVI — Critical Commentary & Notes
-==========================================
+Chapter XLVI — Critical Notes
+=============================
 
-.. rubric:: Why the Said Inscriptions Cannot Be More.
+.. rubric:: Why the Said Inscriptions Cannot Be More
 
 Historical & Mathematical Commentary
 ------------------------------------

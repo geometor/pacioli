@@ -5,9 +5,9 @@
 :volume: I
 :book: Part I: Compendio de Divina Proportione
 :section: 01_compendio
-:title: Cap. XIX, Cap. XX, Cap. XXI (f. 7r) — Del IO. suo supremo effecto.
+:title: Cap. XIX, Cap. XX, Cap. XXI (f. 7r) — Del 10. suo supremo effecto.
 
-Folio 0029 (f. 7r) — Cap. XIX, Cap. XX, Cap. XXI (f. 7r) — Del IO. suo supremo effecto.
+Folio 0029 (f. 7r) — Cap. XIX, Cap. XX, Cap. XXI (f. 7r) — Del 10. suo supremo effecto.
 =======================================================================================
 
 .. picture:: 0029.g1.png
@@ -25,7 +25,7 @@ Folio 0029 (f. 7r) — Cap. XIX, Cap. XX, Cap. XXI (f. 7r) — Del IO. suo supre
 .. picture:: 0029.c3.png
    :alt: Folio 0029 Capolettera c3
 
-Cap. XIX: Del IO. suo supremo effecto.
+Cap. XIX: Del 10. suo supremo effecto.
 --------------------------------------
 
 Se vna quantità sia diuisa secondo la predicta proportione tutti li effecti che di lei e le sue parti possino peruenire quelli medessimi in habitudine numero spetie e genere prouengano de qualunche altra quantità cosi diuisa. Verbi gratia. Sienno doi linee cosi diuise cioè luna ab. diuisa in e. e la sua magior parte sia ac. e laltra de. e la sua magior parte sia df. E commo diciamo de queste doi cosi intendiamo de infinite altre le quali facilmente se possano per via de :term:`arithmetica <arithmetica>` asegnarle ponendo ab. IO. ac. seria R. i25. m. 5. e laltra i 5 m. R. i25.
@@ -36,7 +36,7 @@ Onde la proportione che e da IO. ala sua magior parte R. i25 m. 5. fia quella me
 
 Commo desocto aparera nelli :term:`corpi regulari <corpi-regulari>` edependenti, e tutto questo conclude in substantia la 2. del 14. geometrice.
 
-Cap. XX: Del suo II. excellentissimo effecto.
+Cap. XX: Del suo 11. excellentissimo effecto.
 ---------------------------------------------
 
 Sei diuidera el lato de vno :term:`exagono <exagono>` :term:`equilatero <equilatero>` secondo la nostra diuina proportione sempre la sua magior parte de necessita sira el lato del :term:`decagono <decagono>` circumscricto dal medesimo cerchio che lo :term:`exagono <exagono>`. Verbi grafia. Sei lato delo :term:`exagono <exagono>` fose io deuiso a modo dicto la sua magior parte sira R. i25 m. 5. qual dico aponto esser el lato del :term:`decagono <decagono>` dal cerchio medessimo circumscripto. Del quale el diametro verria esser 20. e questo fia concluso per la 3. del 14.

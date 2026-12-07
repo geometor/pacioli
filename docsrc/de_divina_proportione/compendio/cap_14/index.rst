@@ -4,14 +4,15 @@
 :folio: 0027
 :folios: 0027
 :card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
+:title: Chapter XIV: On Its Fifth Marvelous Effect
+:breadcrumb_title: Chapter XIV
+:excerpt: Triple-square identity (Euclid XIII.4): the sum of the squares on the whole line and on the lesser segment equals three times the square on the greater segment.
 
 .. _compendio-cap_14:
 .. _compendio-cap_14-en:
 
 Chapter XIV: On Its Fifth Marvelous Effect
 ==========================================
-
-.. rubric:: On Its Fifth Marvelous Effect
 
 .. enunciation::
 

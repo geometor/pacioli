@@ -4,13 +4,13 @@
 :canonical_id: Cap. LII
 :folio: 0045
 :folios: 0045, 0046
+:title: Capitel LII. Vom ebenen vollen oder hohlen, und vom abgeschnittenen vollen oder hohlen, und vom erhöhten vollen oder hohlen und abgeschnittenen erhöhten vollen oder hohlen Dodekaeder, und seiner Erzeugung oder Abhängigkeit
+:breadcrumb_title: Capitel LII
 
 .. _compendio-cap_52-de:
 
-CAPITEL LII
-===========
-
-.. rubric:: Vom ebenen vollen oder hohlen, und vom abgeschnittenen vollen oder hohlen, und vom erhöhten vollen oder hohlen und abgeschnittenen erhöhten vollen oder hohlen Dodekaeder, und seiner Erzeugung oder Abhängigkeit.
+Capitel LII. Vom ebenen vollen oder hohlen, und vom abgeschnittenen vollen oder hohlen, und vom erhöhten vollen oder hohlen und abgeschnittenen erhöhten vollen oder hohlen Dodekaeder, und seiner Erzeugung oder Abhängigkeit
+==============================================================================================================================================================================================================================
 
 XXVII. XXVIII. Das ebene volle oder hohle :term:`Dodekaeder <dodecahedron>` hat 30 gleiche Linien oder Seiten, die darin 60 ebene Winkel erzeugen, und hat 20 Ecken und zwölf Grund- oder Oberflächen, die es enthalten, und diese sind sammtlich Pentagone von unter sich durchweg gleichen Seiten und Winkeln, wie erhellt.
 

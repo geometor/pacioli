@@ -4,13 +4,13 @@
 :canonical_id: Cap. V
 :folio: 0022
 :folios: 0022, 0023
+:title: Capitel V. Vom passenden Titel des vorliegenden Tractats
+:breadcrumb_title: Capitel V
 
 .. _compendio-cap_05-de:
 
-CAPITEL V
-=========
-
-.. rubric:: Vom passenden Titel des vorliegenden Tractats.
+Capitel V. Vom passenden Titel des vorliegenden Tractats
+========================================================
 
 Es scheint mir hinsichtlich unseres Tractats, erhabener Herzog, der ihm entsprechende Titel müsse lauten: „Ueber die :term:`göttliche Proportion <divina-proportione>`". Und das aus vielen ähnlichen Eigenschaften, welche ich in unserer Proportion finde, auf welche wir in diesem höchstnützlichen Discurse hinzielen, die Gott selbst zukommen, von denen wir unter andern vier hervorheben werden, um unserm Ausspruch zu genügen: Die erste ist, dass sie nur allein da sei und nicht mehr; und es ist nicht möglich, andere Species noch Abweichungen von ihr anzugeben, welche Einheit der theologischen wie auch der philosophischen Lehre gemäss das höchste Beiwort Gottes selber ist.
 

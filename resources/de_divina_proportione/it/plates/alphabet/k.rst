@@ -2,11 +2,13 @@
 :canonical_id: Letter K
 :folio: 0157
 :folios: 0157
+:title: Lettera K
+:breadcrumb_title: Lettera K
 
 .. _plates-alphabet-k-it:
 
-Lettera K (Folio 0157)
-======================
+Lettera K
+=========
 
 .. rubric:: Proporzioni costruttive della lettera k
 

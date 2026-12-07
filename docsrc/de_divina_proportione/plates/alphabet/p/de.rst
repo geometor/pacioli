@@ -2,11 +2,13 @@
 :canonical_id: Letter P
 :folio: 0169
 :folios: 0169
+:title: Buchstabe P
+:breadcrumb_title: Buchstabe P
 
 .. _plates-alphabet-p-de:
 
-Buchstabe P (Folio 0169)
-========================
+Buchstabe P
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens P
 

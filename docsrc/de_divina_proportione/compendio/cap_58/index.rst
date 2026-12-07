@@ -3,14 +3,15 @@
 :canonical_id: Cap. LVIII
 :folio: 0051
 :folios: 0051, 0052
+:title: Chapter LVIII: On Oblong Bodies, That Is, Longer or Higher Than They Are Wide
+:breadcrumb_title: Chapter LVIII
+:excerpt: Classification of oblong solids into columns and pyramids, with Euclid's kinematic definition of the round column (cylinder) by revolving a rectangle and its circumscribing sphere.
 
 .. _compendio-cap_58:
 .. _compendio-cap_58-en:
 
-Chapter LVIII: On Oblong Bodies, and First on the Round Column (Cylinder)
-=========================================================================
-
-.. rubric:: On Oblong Bodies, That Is, Bodies Longer or Higher Than They Are Wide: And First on the Round Column (Cylinder, Plates XLIII–XLIV).
+Chapter LVIII: On Oblong Bodies, That Is, Longer or Higher Than They Are Wide
+=============================================================================
 
 It now follows in order, most lofty Duke, for the complete understanding of this treatise, to say something concerning **oblong bodies** (*corpi oblonghi*)—that is, bodies that are longer or higher than they are wide, such as **columns** (*colonne*, cylinders and prisms) and their **pyramids** (*pyramidi*, cones and pyramids), of which many species are found. First we shall treat of columns and their origin, and then of their pyramids.
 

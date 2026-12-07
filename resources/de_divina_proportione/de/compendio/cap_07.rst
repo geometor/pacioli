@@ -4,13 +4,13 @@
 :canonical_id: Cap. VII
 :folio: 0023
 :folios: 0023, 0024, 0025
+:title: Capitel VII. Von der ersten Wirkung einer nach unserer Proportion getheilten Linie
+:breadcrumb_title: Capitel VII
 
 .. _compendio-cap_07-de:
 
-CAPITEL VII
-===========
-
-.. rubric:: Von der ersten Wirkung einer nach unserer Proportion getheilten Linie.
+Capitel VII. Von der ersten Wirkung einer nach unserer Proportion getheilten Linie
+==================================================================================
 
 Wenn eine Linie nach der Proportion getheilt ist, die einen mittleren und zwei äussere Abschnitte hat (denn so ist mit anderer Bezeichnung unsere vorerwähnte Proportion von den Gelehrten genannt worden), und man ihrem grösseren Abschnitt die Hälfte der ganzen Linie hinzufügt, welche so proportional getheilt wurde, so wird mit Nothwendigkeit folgen, dass das Quadrat ihrer Summe stets das fünffache, d. h. fünfmal so viel als das Quadrat der genannten vollen Hälfte beträgt.
 

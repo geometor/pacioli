@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. I
 :folio: 0065
 :folios: 0065, 0066, 0067
+:title: Chapter I — Critical Notes
+:breadcrumb_title: Chapter I
 
 .. _architectura-cap_01-notes:
 
-CHAPTER I — Critical Commentary & Notes
-=======================================
+Chapter I — Critical Notes
+==========================
 
-.. rubric:: On the Measure and Proportions of the Human Body, of the Head, and of Its Other Members as the Model and Simulacrum of Architecture.
+.. rubric:: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXX
 :folio: 0036
 :folios: 0036, 0037, 0038
+:title: Chapter XXX — Critical Notes
+:breadcrumb_title: Chapter XXX
 
 .. _compendio-cap_30-notes:
 
-CHAPTER XXX — Critical Commentary & Notes
-=========================================
+Chapter XXX — Critical Notes
+============================
 
-.. rubric:: How the Fifth and Most Noble Regular Body, Called the Duodecedron of Twelve Pentagonal Bases, Is Formed in the Sphere.
+.. rubric:: How to Make the Body of Twelve Pentagonal Bases Exactly Circumscribed by a Given Sphere
 
 Historical & Mathematical Commentary
 ------------------------------------

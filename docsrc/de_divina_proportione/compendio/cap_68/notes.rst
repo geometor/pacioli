@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXVIII
 :folio: 0057
 :folios: 0057, 0058
+:title: Chapter LXVIII — Critical Notes
+:breadcrumb_title: Chapter LXVIII
 
 .. _compendio-cap_68-notes:
 
-CHAPTER LXVIII — Critical Commentary & Notes
-============================================
+Chapter LXVIII — Critical Notes
+===============================
 
-.. rubric:: How Short or Truncated Pyramids (*Pyramidi Corte ouer Scapezze*) Are Measured.
+.. rubric:: How Short Pyramids Are Measured
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -25,26 +27,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/068_cap_LXVIII.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0057``
-     - f. 21r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0057.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0057.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0057.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0057.json>`_
-   * - ``0058``
-     - f. 21v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0058.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0058.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0058.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0058.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_68 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_68>`_.
+   **Archival Provenance:** Folios ``0057``–``0058`` (pp. f. 21r–f. 21v) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_68>`_.

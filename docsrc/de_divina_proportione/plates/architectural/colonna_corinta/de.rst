@@ -2,11 +2,13 @@
 :canonical_id: Arch. Folio 0213
 :folio: 0213
 :folios: 0213
+:title: Korinthische, ionische und pulvinierte Säule mit Stylobat und Stereobat
+:breadcrumb_title: Korinthische Säule
 
 .. _plates-architectural-colonna_corinta-de:
 
-Folio 0213: Korinthische, ionische und pulvinierte Säule mit Stylobat und Stereobat
-===================================================================================
+Korinthische, ionische und pulvinierte Säule mit Stylobat und Stereobat
+=======================================================================
 
 .. figure:: 0213.g1.png
    :align: center

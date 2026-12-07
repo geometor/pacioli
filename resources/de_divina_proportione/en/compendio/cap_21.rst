@@ -3,14 +3,15 @@
 :canonical_id: Cap. XXI
 :folio: 0029
 :folios: 0029, 0030
+:title: Chapter XXI: On Its Twelfth Almost Incomprehensible Effect
+:breadcrumb_title: Chapter XXI
+:excerpt: Ratio of nested universal roots linking a golden-divided line directly to the edges of the cube and regular icosahedron inscribed in the same sphere (Campanus XIV.9).
 
 .. _compendio-cap_21:
 .. _compendio-cap_21-en:
 
 Chapter XXI: On Its Twelfth Almost Incomprehensible Effect
 ==========================================================
-
-.. rubric:: On Its Twelfth Almost Incomprehensible Effect
 
 .. enunciation::
 

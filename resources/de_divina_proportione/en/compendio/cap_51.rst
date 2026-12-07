@@ -6,14 +6,14 @@
 :excerpt: Catalog of the twenty-faced regular icosahedron together with its truncated (soccer-ball) and pyramidally elevated forms in solid and skeletal perspectives (Plates XIX–XXIV).
 :card_image: de_divina_proportione/plates/polyhedra/plate_24/0237.g1.png
 :media_style: dark-plate
+:title: Chapter LI: On the Plane, Truncated, and Elevated Icosahedron, Solid or Hollow
+:breadcrumb_title: Chapter LI
 
 .. _compendio-cap_51:
 .. _compendio-cap_51-en:
 
-Chapter LI: Disposition of the Ycocedron: Regular, Truncated, and Elevated
-==========================================================================
-
-.. rubric:: On the Disposition of the Ycocedron: Regular (Plates XIX–XX), Truncated (Plates XXI–XXII), and Elevated (Plates XXIII–XXIV).
+Chapter LI: On the Plane, Truncated, and Elevated Icosahedron, Solid or Hollow
+==============================================================================
 
 We come now to the fourth regular body, the :term:`**ycocedron** <icosahedron>` of twenty equilateral triangular bases, and its truncated (*absciso*) and elevated (*elevato*) dependent bodies in solid and hollow perspective (:ref:`Plates XIX–XXIV <plates-polyhedra-en>`).
 

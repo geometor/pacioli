@@ -4,13 +4,13 @@
 :canonical_id: Cap. III
 :folio: 0021
 :folios: 0021, 0022
+:title: Capitolo III. Finito el prohemio sequita chiarire quello che per questo nome Mathematico sabia intendere
+:breadcrumb_title: Capitolo III
 
 .. _compendio-cap_03-it:
 
-CAPITOLO III
-============
-
-.. rubric:: Finito el proheraio seguita chiarire quello che per questo nome Mathematico sabia intendere.
+Capitolo III. Finito el prohemio sequita chiarire quello che per questo nome Mathematico sabia intendere
+========================================================================================================
 
 Questo vocabulo Mathematico excelso Duca fia greco deriuato da μανθάνω che in nostra lengua sona quanto a dire disciplinabile, e al proposito nostro per scientie e discipline mathematìci se intendano. :term:`Arithmetica <arithmetica>`. :term:`Geometria <geometria>`. Astrologia. Musica. Prospectiua. ArchitectUra. e :cite:`Cosmographia <ptolemy:cosmographia>`. e qualunc altra daqueste dependente. Non dimeno communamente per li saui. le quatro prime se prendano, cioè :term:`Arithmetica <arithmetica>`. :term:`Geometria <geometria>`. :term:`Astronomia <astronomia>`. e Musica. e laltre sienno dette subalternate cioè da queste quatro dependenti. Cosi voi :person:`Platone <plato>` e :person:`Aristotele <aristotle>` e ysidoro in le sue ethimologie. El seuerin :person:`Boethio <boethius>` in tua :term:`Arithmetica <arithmetica>`.
 

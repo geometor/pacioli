@@ -4,11 +4,13 @@
 :folios: 0217
 :excerpt: Tabula XIIII (1509): Exahedron abscisum elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XIIII — Exahedron Abscisum Elevatum Vacuum
+:breadcrumb_title: Tabula XIIII
 
 .. _plates-polyhedra-plate_14-la:
 
-Tabula XIIII (Folio 0217) — Exahedron Abscisum Elevatum Vacuum
-==============================================================
+Tabula XIIII — Exahedron Abscisum Elevatum Vacuum
+=================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

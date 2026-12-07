@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. VI
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73r 83r, Part I fols. 73v–74r, Part I Dist. VI & Part II Dist. VIII
+:title: Sixth Distinction — Critical Notes
+:breadcrumb_title: Distinction VI
 
 .. _summa-unit-03-notes:
 
-HISTORICAL, PHILOLOGICAL & DEDUCTIVE NOTES
-==========================================
+Sixth Distinction — Critical Notes
+==================================
 
-.. rubric:: Commentary on *Proportione* vs. *Proportionalità*, Piero della Francesca & the 1509 *Compendio*
+.. rubric:: Terminology of Proportione and Proportionalità, Piero della Francesca, and the Bridge to 1509
 
 1. Renaissance Terminological Precision: *Proportione* vs. *Proportionalità*
 ----------------------------------------------------------------------------

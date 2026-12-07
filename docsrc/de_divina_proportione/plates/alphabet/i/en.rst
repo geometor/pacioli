@@ -3,12 +3,14 @@
 :folio: 0155
 :folios: 0155
 :media_style: dark-plate
+:title: Letter I / J
+:breadcrumb_title: Letter I / J
 
 .. _plates-alphabet-i:
 .. _plates-alphabet-i-en:
 
-Letter I / J (Folio 0155)
-=========================
+Letter I / J
+============
 
 .. rubric:: Constructive Proportions of Capital Letter I / J
 

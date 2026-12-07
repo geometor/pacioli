@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XI
 :folio: 0076
 :folios: 0076
+:title: Capitel XI. Vom Ursprung der Buchstaben bei allen Nationen
+:breadcrumb_title: Capitel XI
 
 .. _architectura-cap_11-de:
 
-CAPITEL XI
-==========
-
-.. rubric:: Vom Ursprung der Buchstaben bei allen Nationen.
+Capitel XI. Vom Ursprung der Buchstaben bei allen Nationen
+==========================================================
 
 Wie ich oben euch gesagt zu haben mich entsinne, schien es mir angemessen, in diesem Tractate zu Anfang das antike Alphabet zu stellen, hlos um Jedem zu zeigen, dass ohne andere Instrumente, mit der graden und krummen Linie nicht blos dieses, sondern jedes bei jedweder Nation, möge sie hebräisch, griechisch, chaldäisch oder lateinisch sein (zusammengesetzt sei), wie ich mich mehrfach in der Lage befunden habe zu sagen und eflfectiv zu erproben, obgleich mir ihre Sprachen nicht bekannt sind.
 

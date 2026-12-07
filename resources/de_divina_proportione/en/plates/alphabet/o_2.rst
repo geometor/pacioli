@@ -3,12 +3,14 @@
 :folio: 0167
 :folios: 0167
 :media_style: dark-plate
+:title: Letter O (Second Method)
+:breadcrumb_title: Letter O (Second Method)
 
 .. _plates-alphabet-o_2:
 .. _plates-alphabet-o_2-en:
 
-Letter O (Secondo Modo) (Folio 0167)
-====================================
+Letter O (Second Method)
+========================
 
 .. rubric:: Constructive Proportions of Capital Letter O (Secondo Modo)
 

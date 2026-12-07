@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XIV
 :folio: 0078
 :folios: 0078
+:title: Capitolo XIV. Delo epistilio ouero architraue secondo li moderni e suo zophoro, e corona ouero cornicione per li moderni
+:breadcrumb_title: Capitolo XIV
 
 .. _architectura-cap_14-it:
 
-CAPITOLO XIV
-============
-
-.. rubric:: Delo epistilio onero architraue secondo li moderni e suo zophoro. E corona ouero cornicione per li moderni.
+Capitolo XIV. Delo epistilio ouero architraue secondo li moderni e suo zophoro, e corona ouero cornicione per li moderni
+========================================================================================================================
 
 Leuate che siranno le colonne aliuello in su li loro stilobati o vero pilastri dopo li nostri con loro basi e capitelli ben piombati comme se rechiede con loro ferri ben saldi. Sopra li lor capitelli se pone lo epistiho dopo el nostro :person:`Victruuio <vitruvius>` e dali moderni detto Architraue per fermeza e incathenatura de tutte le colonne. E questo :term:`epistilio <epistilio>` deuesser disposto in questo modo cioè: Prima se fa longo quanto thenga lafila dele colonne situate a vn ponto in recta linea in suli suoi pilastri. E steriobati che per niente non eschino de linea recta.
 

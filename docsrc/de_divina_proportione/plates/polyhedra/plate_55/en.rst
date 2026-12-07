@@ -4,12 +4,14 @@
 :folios: 0299
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the hexagonal prismatic column, highlighting its six vertical faces and hexagonal symmetry.
 :media_style: dark-plate
+:title: Plate LIIII — Hollow Hexagonal Prism
+:breadcrumb_title: Plate LIIII
 
 .. _plates-polyhedra-plate_55:
 .. _plates-polyhedra-plate_55-en:
 
-Plate LIIII (Folio 0299) — Hollow Hexagonal Prism
-=================================================
+Plate LIIII — Hollow Hexagonal Prism
+====================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

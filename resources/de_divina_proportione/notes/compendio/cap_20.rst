@@ -4,11 +4,13 @@
 :canonical_id: Cap. XX
 :folio: 0029
 :folios: 0029
+:title: Chapter XX — Critical Notes
+:breadcrumb_title: Chapter XX
 
 .. _compendio-cap_20-notes:
 
-CHAPTER XX — Critical Commentary & Notes
-========================================
+Chapter XX — Critical Notes
+===========================
 
 .. rubric:: On Its Eleventh Most Excellent Effect
 

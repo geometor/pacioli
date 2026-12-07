@@ -4,13 +4,15 @@
 :canonical_id: Cap. LIV
 :folio: 0047
 :folios: 0047, 0048
+:title: Chapter LIV — Critical Notes
+:breadcrumb_title: Chapter LIV
 
 .. _compendio-cap_54-notes:
 
-CHAPTER LIV — Critical Commentary & Notes
-=========================================
+Chapter LIV — Critical Notes
+============================
 
-.. rubric:: On the Body of Seventy-Two Bases (*Septuaginta Duarum Basium*), Its Origin, and Its Architectural Use in Cupolas and Vaults (Plates XXXIX–XL).
+.. rubric:: On the Plane Body of Seventy-Two Bases, Solid and Hollow
 
 Historical & Mathematical Commentary
 ------------------------------------

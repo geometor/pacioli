@@ -6,14 +6,14 @@
 :excerpt: Measurement of regular and dependent polyhedra by decomposition into central pyramids, closing with a panegyric to Duke Ludovico Maria Sforza and the 1498 Franciscan General Chapter in Milan.
 :card_image: de_divina_proportione/plates/polyhedra/plate_35/0259.g1.png
 :media_style: dark-plate
+:title: Chapter LXIX: On the Measure of All the Other Regular and Dependent Bodies
+:breadcrumb_title: Chapter LXIX
 
 .. _compendio-cap_69:
 .. _compendio-cap_69-en:
 
-Chapter LXIX: On the Measure of Regular Bodies and Panegyric to Duke Ludovico Maria Sforza
-==========================================================================================
-
-.. rubric:: On the Measure of All the Regular and Dependent Bodies, and the Panegyric to Duke Ludovico Maria Sforza and the 1498 Franciscan General Chapter in Milan.
+Chapter LXIX: On the Measure of All the Other Regular and Dependent Bodies
+==========================================================================
 
 It now follows to speak of the mensuration (*dimensione*) of the **five regular bodies** and of **all their dependent bodies** (:term:`*abscisi* <abscisum>` and *elevati*).
 

@@ -3,13 +3,15 @@
 :canonical_id: Summa II, Dist. I–VIII
 :folio: Part II fols. 1r–9v
 :folios: Part II fols. 1r–9v, Part II fol. 31r & fols. 34r–43v, Part II fols. 68v–70r & 76r
+:title: Treatise on Geometry — Critical Notes
+:breadcrumb_title: Treatise on Geometry
 
 .. _summa-unit-05-notes:
 
-HISTORICAL, PHILOLOGICAL & DEDUCTIVE NOTES
-==========================================
+Treatise on Geometry — Critical Notes
+=====================================
 
-.. rubric:: Commentary on `(13, 14, 15)`, Pre-Malfatti Circle Packing, Truncated Polyhedra & the Two Colophons
+.. rubric:: Heron's Archetype, Pre-Malfatti Circle Packing, Truncated Polyhedra, and the Two 1494 Colophons
 
 1. Why Every Renaissance Surveyor Learned `(13, 14, 15)`
 --------------------------------------------------------

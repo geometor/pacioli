@@ -2,11 +2,13 @@
 :canonical_id: Letter X
 :folio: 0181
 :folios: 0181
+:title: Buchstabe X
+:breadcrumb_title: Buchstabe X
 
 .. _plates-alphabet-x-de:
 
-Buchstabe X (Folio 0181)
-========================
+Buchstabe X
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens X
 

@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. IX
 :folio: 0075
 :folios: 0075, 0076
+:title: Capitel IX. Von den kantigen Säulen
+:breadcrumb_title: Capitel IX
 
 .. _architectura-cap_09-de:
 
-CAPITEL IX
-==========
-
-.. rubric:: Von den kantigen Säulen.
+Capitel IX. Von den kantigen Säulen
+===================================
 
 Nachdem ich mit kurzer Besprechung zu eurer Genüge von den runden Säulen gesprochen, schien es mir angemessen, auch von den kantigen Etwas zu sagen, damit ihre Anfertigung neben den andern nicht unnütz zu sein scheine, sofern sie ausser der Stütze des Gewichts bei den Gebäuden sehr grosse Schönheit für den Anblick gewähren, bezüglich derer ich in Wahrheit nichts Anderes sagen werde, als das, was wir von den runden bis jetzt gesagt haben, indem ich mich auf euer bewandertes Genie verlasse; und zugleich auf jenen insbesondere für jeden Arbeiter besonders nothwendigen Theil, den ihr bei mir mit Aufmerksamkeit vernommen habt, nämlich von den Zahlen und Massen mit der Anwendung ihrer Proportionen, hinsichtlich deren ich mich sicher verlasse, dass ihr sie stets mit euren dazu hergerichteten Instrumenten Cirkel und Libelle, d. h. vermittelst der graden und krummen Linie werdet proportioniren können; mittelst deren, wie oben {gesagt worden, jede Operation zum würdigen Abschluss gebracht wird, wie man bei den antiken Buchstaben die in diesem Uaserm Buche vorangestellt sind, offenkundig sieht, die stets mit Kreisen und Vierecken gemacht sind, selbst wenn weder Feder noch Pinsel vorhanden.
 

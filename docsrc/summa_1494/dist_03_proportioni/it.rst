@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. VI
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73v, Part I fol. 74r
+:title: Distinctione Sesta. Tractato de Proportioni et Proportionalita
+:breadcrumb_title: Distinctione VI
 
 .. _summa-unit-03-it:
 
-TRACTATUS DE PROPORTIONIBUS ET PROPORTIONALITATIBUS (1494)
-==========================================================
+Distinctione Sesta. Tractato de Proportioni et Proportionalita
+==============================================================
 
-.. rubric:: Trascrizione diplomatica da *Summa* Parte I, *Distinctio Sexta* (cc. 68v–83r, Venezia 1494)
+.. rubric:: Parte Prima, Distinctio Sexta — Tractatus de Proportionibus et Proportionalitatibus (cc. 68r–98r)
 
 .. rubric:: Distinctio Sexta, Tractatus Primus, Articulus Secundus — Laude Universale della Proportione
 

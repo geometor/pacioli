@@ -6,14 +6,14 @@
 :excerpt: Construction of the column stylobate and stereobate, the 1:1 square rule linking pedestal to plinth, the Roman capital alphabet, and Pacioli's three sets of sixty polyhedra models made alongside Leonardo da Vinci.
 :card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
 :media_style: dark-plate
+:title: Chapter VI: On the Order of the Stylobate, Pillar, or Pedestal of the Column and How It Is Made
+:breadcrumb_title: Chapter VI
 
 .. _architectura-cap_06:
 .. _architectura-cap_06-en:
 
-Chapter VI: The Stylobate, Roman Alphabet, and the Three Sets of Polyhedra Models
-=================================================================================
-
-.. rubric:: On the Order and Construction of the Stylobate (Pedestal or Base-Pillar) of the Column, the Stereobate Foundation, the Ancient Roman Alphabet, and the Three Sets of Sixty Polyhedra Models Made by Our Hand alongside Leonardo da Vinci.
+Chapter VI: On the Order of the Stylobate, Pillar, or Pedestal of the Column and How It Is Made
+===============================================================================================
 
 The :term:`**stylobate** <stilobata>` (:term:`*stilobata* <stilobata>`, which we call the :term:`*pilastrello* <stilobata>` or :term:`*basamento* <stilobata>` of the column, marked :math:`cdef` in :ref:`Plate 0213 <plates-architectural-en>`) is the rectangular pedestal that supports the column and its base.
 

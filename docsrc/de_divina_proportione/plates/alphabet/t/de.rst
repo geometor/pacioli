@@ -2,11 +2,13 @@
 :canonical_id: Letter T
 :folio: 0177
 :folios: 0177
+:title: Buchstabe T
+:breadcrumb_title: Buchstabe T
 
 .. _plates-alphabet-t-de:
 
-Buchstabe T (Folio 0177)
-========================
+Buchstabe T
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens T
 

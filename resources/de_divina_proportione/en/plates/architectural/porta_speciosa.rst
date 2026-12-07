@@ -4,12 +4,16 @@
 :folios: 0185
 :media_style: dark-plate
 :excerpt: Full-page 1509 woodcut of the Porta Speciosa temple portal uniting columns, stylobates, triglyphs, epistyle, frieze, and crowning cornice into one proportional ensemble (Architectura Chapter XVII).
+:title: The Gate of the Lord's Temple Called Speciosa
+:breadcrumb_title: Porta Speciosa
 
 .. _plates-architectural-porta_speciosa:
 .. _plates-architectural-porta_speciosa-en:
 
-Folio 0185: Porta Templi Domini Dicta Speciosa
-==============================================
+The Gate of the Lord's Temple Called Speciosa
+=============================================
+
+.. rubric:: *Porta Templi Domini Dicta Speciosa*
 
 .. figure:: 0185.g1.png
    :align: center

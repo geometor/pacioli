@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XII
 :folio: 0077
 :folios: 0077
+:title: Capitel XII. Von der Anordnung der runden Säulen, wie sie bei den Gebäuden mit ihrer Basis festgestellt werden müssen
+:breadcrumb_title: Capitel XII
 
 .. _architectura-cap_12-de:
 
-CAPITEL XII
-===========
-
-.. rubric:: Von der Anordnung der runden Säulen, wie sie bei den Ge- bäuden mit ihrer Basis festgestellt werden müssen.
+Capitel XII. Von der Anordnung der runden Säulen, wie sie bei den Gebäuden mit ihrer Basis festgestellt werden müssen
+=====================================================================================================================
 
 Nachdem zu eurer Genüge gesehen und besprochen, wie in der Sculptur die runden Säulen unter euern Händen mit euern Instrumenten anzuordnen seien, so werden wir jetzt für diejenigen, welche sie ins Werk zu setzen haben werden, hier im Verfolg den antiken und neuerdings gebräuchlichen Modus angeben. Die Alten pflegten, sie nach dem Richtloth zu richten, die eine von der andern nur um eine Dicke entfernt und solcher sind in Athen und Alexandria in Aegypten durch die, welche dort gewesen, gefunden worden. Sie pflegten sie auch noch in gleichen Abständen von anderthalb ihrer Dicken aufzustellen, wovon sich sehr viel in Rom findet. Andere sind um zwei ihrer Dicken auseinandergestellt; andere um zwei und eine halbe.
 

@@ -4,13 +4,15 @@
 :canonical_id: Cap. LVIII
 :folio: 0051
 :folios: 0051, 0052
+:title: Chapter LVIII — Critical Notes
+:breadcrumb_title: Chapter LVIII
 
 .. _compendio-cap_58-notes:
 
-CHAPTER LVIII — Critical Commentary & Notes
-===========================================
+Chapter LVIII — Critical Notes
+==============================
 
-.. rubric:: On Oblong Bodies, That Is, Bodies Longer or Higher Than They Are Wide: And First on the Round Column (Cylinder, Plates XLIII–XLIV).
+.. rubric:: On Oblong Bodies, That Is, Longer or Higher Than They Are Wide
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -4,13 +4,13 @@
 :canonical_id: Cap. LIII
 :folio: 0046
 :folios: 0046, 0047
+:title: Capitel LIII. Vom ebenen vollen oder hohlen und dem erhabenen vollen oder hohlen 26flächigen Körper und seinem Ursprung
+:breadcrumb_title: Capitel LIII
 
 .. _compendio-cap_53-de:
 
-CAPITEL LIII
-============
-
-.. rubric:: Vom ebenen vollen oder hohlen und dem erhabenen vollen oder hohlen 26flächigen Körper und seinem Ursprung).
+Capitel LIII. Vom ebenen vollen oder hohlen und dem erhabenen vollen oder hohlen 26flächigen Körper und seinem Ursprung
+=======================================================================================================================
 
 XXXV. XXXVI. Ein anderer den vorerwähnten, diesen sehr unähnlicher Körper, erhabener Herzog, findet sich unter dem Namen Körper von 26 Flächen, die von höchst einfachem Princip und Ursprung abstammen. Von ihnen sind 18 gleichseitige und rechtwinkelige Quadrate und acht sind Dreiecke, ebenfalls gleichseitig und gleichwinklig. Und dieser Körper hat 48 Seiten oder Linien und 96 ebene Winkel, wovon 72, und zwar die seiner 18 quadratischen Flächen, sämmtlich rechte, und 24, nämlich die seiner acht gleichseitigen Dreiecke spitze sind.
 

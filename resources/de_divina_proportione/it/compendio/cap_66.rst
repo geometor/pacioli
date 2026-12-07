@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXVI
 :folio: 0056
 :folios: 0056
+:title: Capitolo LXVI. Del modo e via a saper mesurare ogni pyramide
+:breadcrumb_title: Capitolo LXVI
 
 .. _compendio-cap_66-it:
 
-CAPITOLO LXVI
-=============
-
-.. rubric:: Del modo e via a saper mesurare ogni pyramide.
+Capitolo LXVI. Del modo e via a saper mesurare ogni pyramide
+============================================================
 
 La quantità e mesura giusta e precisa. Excclso Duca, de cadauna pyramide integra o sia tonda o latcrota se hauera dcla I) VgI. S. III. quantità dele loro colonne in questo modo. Prima trouaremo larea ouer spacio dela basa dela pyramide quale intendemo mesurare per via dele regole date disopra nel trouare la massa corporale de tutte le colonne e tonde e laterate. E quella trouata multiplicaremo nel axe cioè altezza de dicta pyramide. E quello che farà sira la capacita de tutta la sua colonna.
 

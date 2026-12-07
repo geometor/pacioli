@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XIX
 :folio: 0080
 :folios: 0080, 0081
+:title: Capitolo XIX. Comme nelli loghi angusti lo architetto se habia a regere in sua dispositione
+:breadcrumb_title: Capitolo XIX
 
 .. _architectura-cap_19-it:
 
-CAPITOLO XIX
-============
-
-.. rubric:: Comme nelli luoghi angusti lo architetto se habia aregere in sua dispositione.
+Capitolo XIX. Comme nelli loghi angusti lo architetto se habia a regere in sua dispositione
+===========================================================================================
 
 Bisogna multo alarchitecto essere a corto in consegliare altri in hedifitii e in la puntatione de lor modelli acio non in dachino adispendio inviile el patrone. Peroche el nostro :person:`Victruuio <vitruvius>` quando ben ha insegnato li debiti modi deli hedifitii con loro Symmetrie de loro proportioni dice. Interuira aleuolte langustie stretezza del luogo non permettara fabricare con tutte quelle solennità che alauera. Architectura se aspectano per lo impedimento del luogo che non lo permettara.
 

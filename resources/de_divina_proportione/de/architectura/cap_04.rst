@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. IV
 :folio: 0069
 :folios: 0069, 0070
+:title: Capitel IV. Es folgt von den runden Säulen mit ihren Basen und Capitellen und Pilastern oder Stilobaten
+:breadcrumb_title: Capitel IV
 
 .. _architectura-cap_04-de:
 
-CAPITEL IV
-==========
-
-.. rubric:: Es folgt von den runden Säulen mit ihren Basen und Capi- tellen und Pilastern oder Stilobaten.
+Capitel IV. Es folgt von den runden Säulen mit ihren Basen und Capitellen und Pilastern oder Stilobaten
+=======================================================================================================
 
 Da ich euch in Kurzem das Nöthige über die runden Säulen angeben will, so werde ich diesen Abschnitt in zwei Haupttheile zerlegen, im ersten werde ich von der Säule und ihrer Grundfläche und Capitell, im zweiten von ihren Stilobaten oder auch Pilaster oder Basament, nach Einigen, reden. Ich sage wie oben, es müsse sich jedes Glied jedes Gebäudes zu dem ganzen besagten Gebäude proportioniren, wie jedes Glied des Menschen zum ganzen Menschen gebildet worden, \as un die Natur durch Beispiel vor Augen gestellt hat.
 

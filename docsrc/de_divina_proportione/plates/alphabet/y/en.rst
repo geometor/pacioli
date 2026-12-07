@@ -3,12 +3,14 @@
 :folio: 0183
 :folios: 0183
 :media_style: dark-plate
+:title: Letter Y
+:breadcrumb_title: Letter Y
 
 .. _plates-alphabet-y:
 .. _plates-alphabet-y-en:
 
-Letter Y (Folio 0183)
-=====================
+Letter Y
+========
 
 .. rubric:: Constructive Proportions of Capital Letter Y
 

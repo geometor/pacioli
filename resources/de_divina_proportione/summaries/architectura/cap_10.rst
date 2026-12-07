@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. X
 :folio: 0076
 :folios: 0076
+:title: Chapter X — Summary
+:breadcrumb_title: Chapter X
 
 .. _architectura-cap_10-summary:
 
-Chapter X: Round and Lateral Pyramids and Praise of Leonardo da Vinci's Drawings
-================================================================================
+Chapter X — Summary
+===================
 
-.. rubric:: Summary of the Euclidean One-Third Volume Law for Cones and Pyramids and Tribute to Leonardo's Perspective Plates
+.. rubric:: Euclidean One-Third Volume Law for Cones and Pyramids and Tribute to Leonardo's Perspective Plates
 
 Pacioli extends the architectural stereometry of columns directly to both round pyramids (cones) and lateral polygonal pyramids, spires, and obelisks. Citing Euclid's demonstrations (:just:`XII.7` and :just:`XII.10`) alongside his own exposition in Part I (*Compendio*, Chapters LXIV–LXVIII), he states the universal proportional law governing both solid volume and material weight: every cone or pyramid equals exactly one-third (:math:`\frac{1}{3}`) of the cylinder or prism sharing its same base and altitude.
 

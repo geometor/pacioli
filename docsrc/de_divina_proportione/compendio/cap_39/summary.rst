@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXIX
 :folio: 0042
 :folios: 0042
+:title: Chapter XXXIX — Summary
+:breadcrumb_title: Chapter XXXIX
 
 .. _compendio-cap_39-summary:
 

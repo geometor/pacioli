@@ -2,11 +2,13 @@
 :canonical_id: Letter A
 :folio: 0139
 :folios: 0139
+:title: Buchstabe A
+:breadcrumb_title: Buchstabe A
 
 .. _plates-alphabet-a-de:
 
-Buchstabe A (Folio 0139)
-========================
+Buchstabe A
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens A
 

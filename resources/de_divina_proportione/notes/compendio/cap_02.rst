@@ -4,13 +4,15 @@
 :canonical_id: Cap. II
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
+:title: Chapter II — Critical Notes
+:breadcrumb_title: Chapter II
 
 .. _compendio-cap_02-notes:
 
-CHAPTER II — Critical Commentary & Notes
-========================================
+Chapter II — Critical Notes
+===========================
 
-.. rubric:: Preface of the Reverend Father Magister Luca Pacioli of Borgo Sansepolcro, of the Order of Minorites and Professor of Sacred Theology, to the Compendium on the Divine Proportion drawn from the Mathematical Disciplines
+.. rubric:: Preface to the Compendium on the Divine Proportion Drawn from the Mathematical Disciplines
 
 Historical and Philological Commentary
 --------------------------------------

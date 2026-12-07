@@ -4,6 +4,8 @@
 :canonical_id: Cap. XL
 :folio: 0042
 :folios: 0042
+:title: Chapter XL — Summary
+:breadcrumb_title: Chapter XL
 
 .. _compendio-cap_40-summary:
 

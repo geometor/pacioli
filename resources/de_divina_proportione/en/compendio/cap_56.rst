@@ -3,14 +3,15 @@
 :canonical_id: Cap. LVI
 :folio: 0049
 :folios: 0049, 0050
+:title: Chapter LVI: On the Spherical Body and Its Formation
+:breadcrumb_title: Chapter LVI
+:excerpt: Euclidean kinematic definition of the sphere by revolving a semicircle about its fixed diameter (Euclid XI.Def.14), contrasting geometric arcs with solid matter.
 
 .. _compendio-cap_56:
 .. _compendio-cap_56-en:
 
-Chapter LVI: On the Spherical Body and How It Is Formed
-=======================================================
-
-.. rubric:: On the Spherical Body and How It Is Formed (Plates XLI–XLII).
+Chapter LVI: On the Spherical Body and Its Formation
+====================================================
 
 .. enunciation:: Definition and Generation of the Sphere (:just:`XI.Def.14`)
 

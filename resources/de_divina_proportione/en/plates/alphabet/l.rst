@@ -3,12 +3,14 @@
 :folio: 0159
 :folios: 0159
 :media_style: dark-plate
+:title: Letter L
+:breadcrumb_title: Letter L
 
 .. _plates-alphabet-l:
 .. _plates-alphabet-l-en:
 
-Letter L (Folio 0159)
-=====================
+Letter L
+========
 
 .. rubric:: Constructive Proportions of Capital Letter L
 

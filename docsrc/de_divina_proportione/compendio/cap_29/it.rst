@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXIX
 :folio: 0034
 :folios: 0034, 0035, 0036
+:title: Capitolo XXIX. De la fabrica e formatione del corpo detto ycocedron
+:breadcrumb_title: Capitolo XXIX
 
 .. _compendio-cap_29-it:
 
-CAPITOLO XXIX
-=============
-
-.. rubric:: De la fabrica e formatione del corpo detto ycocedron.
+Capitolo XXIX. De la fabrica e formatione del corpo detto ycocedron
+===================================================================
 
 Saper fare el corpo de 20 basi triangulari equilateri che aponto da vna data :term:`spera <spera>` che habia el diametro rationale sia circundato. E sira euidentemente ellato del dicto corpo vna linea :term:`irrationale <irrationale>` cioè quella che fia dieta linea menore. Verbi gratia Sia ancora qui el diametro dela data :term:`spera <spera>` ala qual se ponga esser rationale o in longhezza o solo in la potenza. E diuidase nel ponto e. In modo che ae. sia quadrupla del cb. e faciase. sopra lei el semieirculo adb. etirise ed. :term:`perpendiculare <catheto>` al ab. e tirise la linea db.
 

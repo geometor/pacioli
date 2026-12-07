@@ -5,10 +5,10 @@
 :volume: I
 :book: Part II: Tractato de l'Architectura
 :section: 02_architectura
-:title: Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dieta colonna.
+:title: Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezza e grossezza de dicta colonna.
 
-Folio 0071 (f. 28r) — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dieta colonna.
-========================================================================================================
+Folio 0071 (f. 28r) — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezza e grossezza de dicta colonna.
+=========================================================================================================
 
 .. picture:: 0071.c1.png
    :alt: Folio 0071 Capolettera c1
@@ -16,8 +16,8 @@ Folio 0071 (f. 28r) — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä
 .. picture:: 0071.c2.png
    :alt: Folio 0071 Capolettera c2
 
-Cap. V: Sequita dir dela longhezzä e grosseza de dieta colonna.
----------------------------------------------------------------
+Cap. V: Sequita dir dela longhezza e grossezza de dicta colonna.
+----------------------------------------------------------------
 
 Fanse dicte colonne rutonde alte alibito lacui altezza se diuidi in 6 equali parti e aleuolte in 8 e 7. corame de sotto intenderete eluna fia diametro dela sua contractura inferiore cioè ef. la qual contractura inferiore deuesser tanto più dela superiore quanto el sporto del :term:`trochilo <scothia>` in la superiore. Ciò che la contractura de sotto senza suo :term:`trochilo <scothia>` deuesser quanto la disopra cum dicto :term:`trochilo <scothia>` acio venga aresistere al peso. Dala qual contractura fin al terzo de sua alteza sena crescendo asimilitudine del corpo humano. E per vnaltro Y3 simantene dieta grossezza.
 
@@ -29,8 +29,8 @@ E tutti dieti gradi in siemi sonnodicti basa dela colonna dela quale exeeptuato 
 
 Di questa basa o vero spira leuatone el plinto overo latastro tutto el superiore se diuide in 4. parti equali de luna se fa el toro superiore e le altre tre se diuidano in doi parti equali che luna fia el toro inferiore ed. laltra la scotica, f. Con le sue quadre da greci dieta :term:`trochilo <scothia>`. Auenga che :term:`trochilo <scothia>` ancora aleuolte sia chiamato quellultima dele doi contracture inferiore e superiore dela colonna cioè kp. E qui poniamo fine auostra bastanza de dieta colonna rotonda e sequendo diremo del suo :term:`pilastro <pilastro>` onero :term:`Stilobata <stilobata>` corame se debia fare.
 
-Cap. VI: Sequita lordine del stilobata ouer pilastro ouero basamento dela colonna corame si facia.
---------------------------------------------------------------------------------------------------
+Cap. VI: Sequita lordine del stilobata ouer pilastro ouero basamento dela colonna comme si facia.
+-------------------------------------------------------------------------------------------------
 
 Lo :term:`stilobata <stilobata>` fia sustentamento dela colonna qual noichiamamo :term:`pilastrello <stilobata>` ouer :term:`basamento <stilobata>` dela colonna comme vedete in la figura edef. quadrilatera quale ha similmente sua basa abed. e suo :term:`capitello <capitello>` ouer cimasa efran. facte e adornate de lor gradi plinto tori scotiche quadre alibito. Ma epso elimitato in larghezza precise quanto la longhezza del plinto dela basa dela colonna alui sopra posta corarae vedete el plinto dela troncata hg. equale epero ala larghezza del :term:`stilobata <stilobata>` ef. e ed, aliuello che altramente non sustirebe el peso sopra postoli stando obhquo. E uedete corame tutta la basa dela colonna hgkl. sopra epso se posa. E quanto ben responde sua vnghezza alochio.
 

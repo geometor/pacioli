@@ -2,11 +2,13 @@
 :canonical_id: Letter L
 :folio: 0159
 :folios: 0159
+:title: Lettera L
+:breadcrumb_title: Lettera L
 
 .. _plates-alphabet-l-it:
 
-Lettera L (Folio 0159)
-======================
+Lettera L
+=========
 
 .. rubric:: Proporzioni costruttive della lettera l
 

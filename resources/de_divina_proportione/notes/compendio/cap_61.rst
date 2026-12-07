@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXI
 :folio: 0053
 :folios: 0053
+:title: Chapter LXI — Critical Notes
+:breadcrumb_title: Chapter LXI
 
 .. _compendio-cap_61-notes:
 
-CHAPTER LXI — Critical Commentary & Notes
-=========================================
+Chapter LXI — Critical Notes
+============================
 
-.. rubric:: On Five-Sided (Pentagonal) Lateral Columns and How the Species of Lateral Columns Proceed to Infinity (Plates XLIX–L).
+.. rubric:: On Five-Sided Lateral Columns
 
 Historical & Mathematical Commentary
 ------------------------------------

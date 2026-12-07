@@ -4,11 +4,13 @@
 :folios: 0239
 :excerpt: Tabula XXV (1509): Icosahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXV — Icosahedron Elevatum Solidum
+:breadcrumb_title: Tabula XXV
 
 .. _plates-polyhedra-plate_25-la:
 
-Tabula XXV (Folio 0239) — Icosahedron Elevatum Solidum
-======================================================
+Tabula XXV — Icosahedron Elevatum Solidum
+=========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

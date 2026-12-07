@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXVII
 :folio: 0056
 :folios: 0056, 0057
+:title: Capitolo LXVII. Commo dele laterate aperto se mostra ciascuna essere subtripla ala sua colonna
+:breadcrumb_title: Capitolo LXVII
 
 .. _compendio-cap_67-it:
 
-CAPITOLO LXVII
-==============
-
-.. rubric:: Commo dele laterate aperto se mostra ciascuna essere subtripla ala sua colonna.
+Capitolo LXVII. Commo dele laterate aperto se mostra ciascuna essere subtripla ala sua colonna
+==============================================================================================
 
 Nella 6. del 12. excelso Duca el nostro philosopho conclude el :term:`corpo seratile <corpo-seratile>` el quale e la prima specie dele :term:`colonne laterate <colonna-laterata>`. commo desopra fo detto quello essere diuisibile in tre pyramidi equali dele quali le basi cadauna fia triangola. E per consequente el dicto corpo fia triplo a cadauna de quelle. E con questa euidentia se mostra ogni pyramide esser subtripla al suo chelindro ouer colonna.
 

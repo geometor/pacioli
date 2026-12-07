@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XII
 :folio: 0077
 :folios: 0077
+:title: Capitolo XII. De lordine dele colonne rotonde comme le se debino nelli hedifitii fermare con lor basi
+:breadcrumb_title: Capitolo XII
 
 .. _architectura-cap_12-it:
 
-CAPITOLO XII
-============
-
-.. rubric:: De lordini dele colonne rotonde comme se debino nelli hedi- fitii fermare con lor basi.
+Capitolo XII. De lordine dele colonne rotonde comme le se debino nelli hedifitii fermare con lor basi
+=====================================================================================================
 
 Veduto ediscorso asufficienza vostra comme se habino per scultura disponere le colonne tonde ale vostre mani conuostri instrumenti. Ora per quelli che le haranno amettere in opera qui sequente diremo lantico e moderno modo vsitato. hano li antichi costumato derizarle aliuello distanti vna da lalfra per vna sola sua grossezza ede queste in athene e alexandria de 'egipto per quelli che visonno stati se sonno trouate. Ancora vsitauano ponerle equidistanti per vna loro grossezza emeza che asai sene troua in roma. Altre sonno state leuate per doi sue grossezze. Altre per doi e mezza. Or tutte queste dal nostro :person:`Victruuio <vitruvius>` sonno state alor forteza commendate.
 

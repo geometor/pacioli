@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXV
 :folio: 0031
 :folios: 0031, 0032
+:title: Chapter XXV — Critical Notes
+:breadcrumb_title: Chapter XXV
 
 .. _compendio-cap_25-notes:
 
-CHAPTER XXV — Critical Commentary & Notes
-=========================================
+Chapter XXV — Critical Notes
+============================
 
-.. rubric:: How It Is Not Possible for There to Be More Than Five Regular Bodies in Nature, and Why.
+.. rubric:: How There Cannot Be More Than Five Regular Bodies
 
 Historical & Mathematical Commentary
 ------------------------------------

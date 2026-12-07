@@ -4,13 +4,13 @@
 :canonical_id: Cap. IX
 :folio: 0026
 :folios: 0026
+:title: Capitolo IX. Che cosa sia radici de numero e de altra quantita
+:breadcrumb_title: Capitolo IX
 
 .. _compendio-cap_09-it:
 
-CAPITOLO IX
-===========
-
-.. rubric:: Che cosa sia radici de numero e de altra quantità.
+Capitolo IX. Che cosa sia radici de numero e de altra quantita
+==============================================================
 
 E perche nel nostro processo spesso acadera nominare Radici pero sucinte qui me par chiarire quello importi, auenga che diffusamente nellopera nostra ne sia dicto in tutti modi. Non dimeno dico la radice de vna quantità essere medesimamente vna quantità laquale multiplicata in se fa quella quantità delaquale ella fia detta esser Radice e quella tal multiplicatione facta in se se chiama quadrato de dieta radice. Commo diciamo la R. d. 9. esser 3. e de 16. esser 4. e de 25. esser 5 cosi neglialtri e 9. e 16. e 25 sonno detti quadrati.
 

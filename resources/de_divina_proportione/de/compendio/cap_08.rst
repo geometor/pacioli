@@ -4,13 +4,13 @@
 :canonical_id: Cap. VIII
 :folio: 0025
 :folios: 0025
+:title: Capitel VIII. Wie die nach der Proportion von einem mittleren und zwei äusseren Abschnitten getheilte Grösse verstanden wird
+:breadcrumb_title: Capitel VIII
 
 .. _compendio-cap_08-de:
 
-CAPITEL VIII
-============
-
-.. rubric:: Wie die nach der Proportion von einem mittleren und zwei äusseren Abschnitten getheilte Grösse verstanden wird.
+Capitel VIII. Wie die nach der Proportion von einem mittleren und zwei äusseren Abschnitten getheilte Grösse verstanden wird
+============================================================================================================================
 
 Wir müssen wissen, dass diese wohlgemerkten Dinge, eine Grösse nach der Proportion zu theilen, die einen mittleren und zwei äussere Abschnitte hat, sagen will, aus ihr zwei ungleiche Theile derart machen, dass das Product des kleinern in die ganze besagte ungetheilte Grösse ebensogross als das Quadrat des grösseren Abschnittes sei, wie es nach der dritten Definition des sechsten unser Philosoph erklärt.
 

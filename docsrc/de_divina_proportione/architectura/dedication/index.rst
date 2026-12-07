@@ -6,14 +6,16 @@
 :excerpt: Venetian epistle of May 1, 1509 dedicating the Treatise on Architecture to Pacioli's stonemason pupils of Borgo Sansepolcro, framing architecture under Vitruvius's triad of defense, religion, and civil habitation.
 :card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
 :media_style: dark-plate
+:title: Prohemio: To His Dearest Disciples and Pupils of Borgo Sansepolcro
+:breadcrumb_title: Prohemio
 
 .. _architectura-dedication:
 .. _architectura-dedication-en:
 
-Prohemio: Dedicatory Epistle to the Stonemasons of Borgo Sansepolcro
-====================================================================
+Prohemio: To His Dearest Disciples and Pupils of Borgo Sansepolcro
+==================================================================
 
-.. rubric:: Epistle Dedicatory to His Dearest Disciples and Pupils—Cesare dal Sasso, Cera del Cera, Rainer Francesco di Pippo, Bernardino and Marsilio da Monte, Girolamo del Fecciarino, and Companions of Borgo Sansepolcro, Worthy Stonemasons and Zealous Followers of the Sculptural and Architectural Art—by Fra Luca Pacioli, Their Fellow Countryman of the Order of Friars Minor and Professor of Sacred Theology.
+.. rubric:: To His Dearest Disciples and Pupils—Cesare dal Sasso, Cera del Cera, Rainer Francesco di Pippo, Bernardino and Marsilio da Monte, Girolamo del Fecciarino, and Companions of Borgo Sansepolcro, Worthy Stonemasons and Zealous Followers of the Sculptural and Architectural Art—Fra Luca Pacioli, Their Fellow Countryman of the Order of Friars Minor and Professor of Sacred Theology, Sends Warmest Greeting.
 
 Having been entreated by you many times that, beyond the practical rules of Arithmetic and Geometry which I have already given you, I should also bestow upon you some rule and norm whereby you might attain your desired goal in **Architecture**, I cannot refuse—even though I am presently overburdened for the common utility of present and future generations in seeing our mathematical works through the printing press (*in procincto de loro impressione*)—to satisfy your humane request, if not in full, at least in that part which I know to be most necessary for your craft.
 

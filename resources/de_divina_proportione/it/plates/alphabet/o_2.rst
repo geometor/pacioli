@@ -2,11 +2,13 @@
 :canonical_id: Letter O (Secondo Modo)
 :folio: 0167
 :folios: 0167
+:title: Lettera O (Secondo Modo)
+:breadcrumb_title: Lettera O (Secondo Modo)
 
 .. _plates-alphabet-o_2-it:
 
-Lettera O (secondo modo) (Folio 0167)
-=====================================
+Lettera O (Secondo Modo)
+========================
 
 .. rubric:: Proporzioni costruttive della lettera o (secondo modo)
 

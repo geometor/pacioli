@@ -4,13 +4,15 @@
 :canonical_id: Cap. VIII
 :folio: 0025
 :folios: 0025
+:title: Chapter VIII — Critical Notes
+:breadcrumb_title: Chapter VIII
 
 .. _compendio-cap_08-notes:
 
-CHAPTER VIII — Critical Commentary & Notes
-==========================================
+Chapter VIII — Critical Notes
+=============================
 
-.. rubric:: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is to Be Understood
+.. rubric:: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is Understood
 
 Historical and Philological Commentary
 --------------------------------------

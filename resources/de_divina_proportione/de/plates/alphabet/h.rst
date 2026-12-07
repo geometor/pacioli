@@ -2,11 +2,13 @@
 :canonical_id: Letter H
 :folio: 0153
 :folios: 0153
+:title: Buchstabe H
+:breadcrumb_title: Buchstabe H
 
 .. _plates-alphabet-h-de:
 
-Buchstabe H (Folio 0153)
-========================
+Buchstabe H
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens H
 

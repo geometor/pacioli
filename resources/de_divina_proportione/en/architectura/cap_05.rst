@@ -6,14 +6,14 @@
 :excerpt: Proportional rules for column height-to-diameter ratios (6:1, 7:1, 8:1), shaft diminution and entasis, and the step-by-step arithmetic of the Vitruvian Attic base (spira).
 :card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
 :media_style: dark-plate
+:title: Chapter V: On the Length and Thickness of the Said Column
+:breadcrumb_title: Chapter V
 
 .. _architectura-cap_05:
 .. _architectura-cap_05-en:
 
-Chapter V: Length, Thickness, Entasis, and Attic Base of the Round Column
-=========================================================================
-
-.. rubric:: On the Length (Height), Thickness, Entasis, and Base (*Spira*) of the Round Column.
+Chapter V: On the Length and Thickness of the Said Column
+=========================================================
 
 Continuing with the round column (:ref:`Plate 0213 <plates-architectural-en>`), we now set forth the proportions of its **shaft** (*fuso / tronco*) and of its **base** (*basa*, called *spira* by :person:`Vitruvius <vitruvius>`).
 

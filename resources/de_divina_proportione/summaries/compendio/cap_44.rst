@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLIV
 :folio: 0042
 :folios: 0042
+:title: Chapter XLIV — Summary
+:breadcrumb_title: Chapter XLIV
 
 .. _compendio-cap_44-summary:
 

@@ -3,14 +3,15 @@
 :canonical_id: Cap. LXIII
 :folio: 0054
 :folios: 0054
+:title: Chapter LXIII: On the Way to Know How to Measure All Lateral Columns
+:breadcrumb_title: Chapter LXIII
+:excerpt: General volume rule for every polygonal prism: compute the exact area of its base polygon and multiply by the column altitude.
 
 .. _compendio-cap_63:
 .. _compendio-cap_63-en:
 
-Chapter LXIII: On the Way to Know How to Measure All Lateral (Prismatic) Columns
-================================================================================
-
-.. rubric:: On the Way to Know How to Measure All Lateral (Prismatic) Columns.
+Chapter LXIII: On the Way to Know How to Measure All Lateral Columns
+====================================================================
 
 Having shown the rule for measuring round columns, we now give the general—and **exact**—rule for measuring all **lateral columns** (:term:`*colonne laterate* <colonna-laterata>`, prisms).
 

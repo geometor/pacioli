@@ -4,13 +4,15 @@
 :canonical_id: Cap. I
 :folio: 0017
 :folios: 0017, 0018
+:title: Chapter I — Critical Notes
+:breadcrumb_title: Chapter I
 
 .. _compendio-cap_01-notes:
 
-CHAPTER I — Critical Commentary & Notes
-=======================================
+Chapter I — Critical Notes
+==========================
 
-.. rubric:: Epistle on the Divine Proportion to the Most Excellent Prince Ludovico Maria Sforza Anglo, Duke of Milan, Ornament of Peace and War, by Brother Luca Pacioli of Borgo Sansepolcro of the Order of Minorites, Professor of Sacred Theology
+.. rubric:: Epistle on the Divine Proportion to the Most Excellent Prince Ludovico Maria Sforza, Duke of Milan
 
 Historical and Philological Commentary
 --------------------------------------
@@ -46,26 +48,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/001_dedication.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0017``
-     - f. 1r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0017.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0017.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0017.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0017.json>`_
-   * - ``0018``
-     - f. 1v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0018.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0018.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0018.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0018.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_01 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_01>`_.
+   **Archival Provenance:** Folios ``0017``–``0018`` (pp. f. 1r–f. 1v) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_01>`_.

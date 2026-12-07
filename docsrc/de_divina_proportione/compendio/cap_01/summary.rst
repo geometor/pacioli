@@ -4,6 +4,8 @@
 :canonical_id: Cap. I
 :folio: 0017
 :folios: 0017, 0018
+:title: Chapter I — Summary
+:breadcrumb_title: Chapter I
 
 .. _compendio-cap_01-summary:
 

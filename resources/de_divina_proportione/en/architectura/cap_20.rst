@@ -6,14 +6,14 @@
 :excerpt: Vitruvian diminution rules for superimposed multi-story colonnades, recollections of the 1498 Milan disputation with Count Onofrio Paganini, and the June 1, 1509 Venice colophon.
 :card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
 :media_style: dark-plate
+:title: Chapter XX: On Columns Placed Above Other Columns in Buildings
+:breadcrumb_title: Chapter XX
 
 .. _architectura-cap_20:
 .. _architectura-cap_20-en:
 
-Chapter XX: Superimposed Columns, the 1498 Sforza Disputation, and Venetian Colophon
-====================================================================================
-
-.. rubric:: On Columns Placed Above Other Columns in Multi-Story Buildings (Vitruvius Book V), the 1498 Disputation in the Castello Sforzesco with Count Onofrio Paganini of Brescia, and Colophon of the 1509 Venice Edition.
+Chapter XX: On Columns Placed Above Other Columns in Buildings
+==============================================================
 
 Because up to this point we have spoken only of columns standing on the ground floor, it remains to explain how **columns placed in a second story above other columns** (*colonne situate sopra altre colonne*, as in two-story cloisters, loggias, and basilicas—such as the noble cloister of our convent of **Santa Croce in Florence** and many other buildings in Italy) must be proportioned both for structural stability and for visual grace.
 

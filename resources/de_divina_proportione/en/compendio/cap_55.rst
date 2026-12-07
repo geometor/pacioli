@@ -4,14 +4,14 @@
 :folio: 0048
 :folios: 0048, 0049
 :excerpt: Demonstration that truncated and elevated polyhedral forms proceed to infinity, paired with Plato's Timaeus correspondence assigning the five regular solids to Earth, Fire, Air, Water, and the Heavens.
+:title: Chapter LV: On the Way to Form Still More Bodies Beyond Those Mentioned, and How Their Forms Proceed to Infinity
+:breadcrumb_title: Chapter LV
 
 .. _compendio-cap_55:
 .. _compendio-cap_55-en:
 
-Chapter LV: How Forms of Bodies Proceed to Infinity, and Why Plato Assigned the Solids to the Elements
-======================================================================================================
-
-.. rubric:: On the Way to Know How to Form Still More Bodies Beyond Those Mentioned, How Their Forms Proceed to Infinity, and Why Plato Assigned the Five Regular Bodies to the Five Simple Bodies of the Universe.
+Chapter LV: On the Way to Form Still More Bodies Beyond Those Mentioned, and How Their Forms Proceed to Infinity
+================================================================================================================
 
 From what has been shown in the preceding chapters, most lofty Duke, any speculative intellect can readily understand how **infinitely many more dependent bodies** (*in infinito*) can be formed beyond those already described, and why the divine philosopher :person:`**Plato** <plato>` in his :cite:`*Timaeus* <plato:timaeus:53c-56c>` assigned the five regular bodies alone to the five simple bodies of the universe.
 

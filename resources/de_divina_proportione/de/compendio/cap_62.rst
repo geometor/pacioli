@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXII
 :folio: 0053
 :folios: 0053, 0054
+:title: Capitel LXII. Von der Art, alle Sorten Säulen auszumessen, und zwar zuerst von den runden
+:breadcrumb_title: Capitel LXII
 
 .. _compendio-cap_62-de:
 
-CAPITEL LXII
-============
-
-.. rubric:: Von der Art, alle Sorten Säulen auszumessen, und zwar zuerst von den runden.
+Capitel LXII. Von der Art, alle Sorten Säulen auszumessen, und zwar zuerst von den runden
+=========================================================================================
 
 Es scheint mir nunmehr angemessen, das Verfahren, alle Arten von Säulen ausmessen zu können, darzustellen. Ungeachtet wir darüber vollständig in unserm grossen Werke gehandelt haben, werde ich dies doch kurz als einen Abriss Euer Hoheit vorführen, und zuerst bezüglich aller runden, hinsichtlich deren Dieses allgemein als Regel gilt.
 

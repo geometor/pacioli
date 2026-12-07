@@ -4,11 +4,13 @@
 :folios: 0253
 :excerpt: Tabula XXXII (1509): Dodecahedron elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXXII — Dodecahedron Elevatum Vacuum
+:breadcrumb_title: Tabula XXXII
 
 .. _plates-polyhedra-plate_32-la:
 
-Tabula XXXII (Folio 0253) — Dodecahedron Elevatum Vacuum
-========================================================
+Tabula XXXII — Dodecahedron Elevatum Vacuum
+===========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

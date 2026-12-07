@@ -3,12 +3,14 @@
 :folio: 0151
 :folios: 0151
 :media_style: dark-plate
+:title: Letter G
+:breadcrumb_title: Letter G
 
 .. _plates-alphabet-g:
 .. _plates-alphabet-g-en:
 
-Letter G (Folio 0151)
-=====================
+Letter G
+========
 
 .. rubric:: Constructive Proportions of Capital Letter G
 

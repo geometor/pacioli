@@ -4,6 +4,8 @@
 :canonical_id: Cap. LV
 :folio: 0048
 :folios: 0048, 0049
+:title: Chapter LV — Summary
+:breadcrumb_title: Chapter LV
 
 .. _compendio-cap_55-summary:
 

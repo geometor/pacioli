@@ -4,14 +4,14 @@
 :folio: 0065
 :folios: 0065, 0066, 0067
 :excerpt: Human proportions as the archetype of architecture, grounding design in the Vitruvian man within circle and square and the equilateral-triangle proportional canon of the human head.
+:title: Chapter I: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
+:breadcrumb_title: Chapter I
 
 .. _architectura-cap_01:
 .. _architectura-cap_01-en:
 
-Chapter I: Proportions of the Human Body and Head as the Model of Architecture
-==============================================================================
-
-.. rubric:: On the Measure and Proportions of the Human Body, of the Head, and of Its Other Members as the Model and Simulacrum of Architecture.
+Chapter I: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
+=========================================================================================================================
 
 We must first consider, as :person:`**Plato** <plato>` says in his :cite:`*Timaeus* <plato:timaeus:53c-56c>` when treating of the nature of the universe, that when God fashioned man, He placed the **head** at the highest summit of the body in the likeness of the **citadels and fortresses** (*rocche e fortezze*) in cities, so that it might stand as the watchtower and guardian of the entire bodily edifice and all its lower members.
 

@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXV
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXV — Critical Notes
+:breadcrumb_title: Chapter XXXV
 
 .. _compendio-cap_35-notes:
 
-CHAPTER XXXV — Critical Commentary & Notes
-==========================================
+Chapter XXXV — Critical Notes
+=============================
 
-.. rubric:: How the Said Tetracedron Is Formed and Placed in the Cube.
+.. rubric:: How the Said Tetrahedron Is Formed and Placed in the Cube
 
 Historical & Mathematical Commentary
 ------------------------------------

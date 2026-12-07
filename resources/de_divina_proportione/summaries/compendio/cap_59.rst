@@ -4,6 +4,8 @@
 :canonical_id: Cap. LIX
 :folio: 0052
 :folios: 0052
+:title: Chapter LIX — Summary
+:breadcrumb_title: Chapter LIX
 
 .. _compendio-cap_59-summary:
 

@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. VI
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73r 83r, Part I fols. 73v–74r, Part I Dist. VI & Part II Dist. VIII
+:title: Sixth Distinction — Summary
+:breadcrumb_title: Distinction VI
 
 .. _summa-unit-03-summary:
 
-MATHEMATICAL & PROPORTIONAL SUMMARY
-===================================
+Sixth Distinction — Summary
+===========================
 
-.. rubric:: Exact Symbolic Classification, Means & Golden Section Identities
+.. rubric:: Boethian Ratio Classification, Classical Means, and Golden Section Identities
 
 1. Boethian Fivefold Classification (`classify_boethian_ratio`)
 ---------------------------------------------------------------

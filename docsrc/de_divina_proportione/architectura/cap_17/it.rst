@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XVII
 :folio: 0079
 :folios: 0079
+:title: Capitolo XVII. Del sito deli tigraphi
+:breadcrumb_title: Capitolo XVII
 
 .. _architectura-cap_17-it:
 
-CAPITOLO XVII
-=============
-
-.. rubric:: Del sito deli tigraphi.
+Capitolo XVII. Del sito deli tigraphi
+=====================================
 
 Poi sopra tutta questa compositione depistilio ecornice in lultimo apresso el tutto se pongano li tigraphi cioè certi pilastrelli con tre coste facti e doi canellati comme certe colonnette quadre distanti vno dalaltro doi loro larghezze aleuolte 3 etc. Aponto comme le colonne sopra le quali siranno situati aponto ma senza interuallo vacuo ma masiccio comme parapetti facti de boni lastroni e in quelli se costuma far ornamenti comme teste de capi de buoi de caualli grilande Bacili rosoni derelieuo etc. Seria asai da dire circa questo ma el tempo non me per ora concesso.
 

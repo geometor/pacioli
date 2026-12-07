@@ -4,13 +4,13 @@
 :canonical_id: Cap. LV
 :folio: 0048
 :folios: 0048, 0049
+:title: Capitolo LV. Del modo a saperne oltra li dicti più formare e commo loro forme in infinito procedano
+:breadcrumb_title: Capitolo LV
 
 .. _compendio-cap_55-it:
 
-CAPITOLO LV
-===========
-
-.. rubric:: Del modo asaperne oltra li dicti più formare e commo lor forme in infinito procedano.
+Capitolo LV. Del modo a saperne oltra li dicti più formare e commo loro forme in infinito procedano
+===================================================================================================
 
 Non me pare excelso Duca in dicti corpi più extendermi conciosia chel lor processo tenda in infinito per la continua e successiua abscisione de mano in mano de li suoi anguli solidi e secondo quella lor varie forme se vengano multiplicare. E queste dase siandoli lauia per li già dicti aperta porrà sequili perche sempre fia dicto quod facile est inventis addere. Non e difficile larogere ale cose trouate epero più o manco leuando egiognendo alepredette sira facile a ogni proposito. E questo solo habiamo finor sequito per monstrare commo da quelli 5 regulari lauirtu sempre neglialtri dependenti se distilla asimilitudine deli 5 semplici che ala formatione de ogni creato composto concorrano.
 

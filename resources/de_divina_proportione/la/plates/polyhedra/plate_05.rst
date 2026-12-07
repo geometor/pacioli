@@ -4,11 +4,13 @@
 :folios: 0195
 :excerpt: Tabula V (1509): Tetrahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula V — Tetrahedron Elevatum Solidum
+:breadcrumb_title: Tabula V
 
 .. _plates-polyhedra-plate_05-la:
 
-Tabula V (Folio 0195) — Tetrahedron Elevatum Solidum
-====================================================
+Tabula V — Tetrahedron Elevatum Solidum
+=======================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

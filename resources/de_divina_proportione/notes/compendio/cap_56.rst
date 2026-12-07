@@ -4,13 +4,15 @@
 :canonical_id: Cap. LVI
 :folio: 0049
 :folios: 0049, 0050
+:title: Chapter LVI — Critical Notes
+:breadcrumb_title: Chapter LVI
 
 .. _compendio-cap_56-notes:
 
-CHAPTER LVI — Critical Commentary & Notes
-=========================================
+Chapter LVI — Critical Notes
+============================
 
-.. rubric:: On the Spherical Body and How It Is Formed (Plates XLI–XLII).
+.. rubric:: On the Spherical Body and Its Formation
 
 Historical & Mathematical Commentary
 ------------------------------------

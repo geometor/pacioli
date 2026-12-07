@@ -3,14 +3,15 @@
 :canonical_id: Cap. LXII
 :folio: 0053
 :folios: 0053, 0054
+:title: Chapter LXII: On the Way to Measure All Kinds of Columns, and First the Round Ones
+:breadcrumb_title: Chapter LXII
+:excerpt: Mensuration of round columns (cylinders) using Archimedes's 11:14 circle-to-square ratio, worked out on a cylinder of diameter 7 and height 10.
 
 .. _compendio-cap_62:
 .. _compendio-cap_62-en:
 
-Chapter LXII: On the Way to Measure All Kinds of Columns, and First the Round Columns
-=====================================================================================
-
-.. rubric:: On the Way to Measure All Kinds of Columns, and First the Round Columns (Cylinders).
+Chapter LXII: On the Way to Measure All Kinds of Columns, and First the Round Ones
+==================================================================================
 
 Having described the forms of all columns, it is now fitting to give Your Ducal Highness the general rule for **measuring their solid capacity or volume** (*massa corporea / capacita*)—which, although treated at full length in our great work (:cite:`*Summa de Arithmetica* <pacioli:summa>`), we summarize here briefly, beginning with **round columns** (cylinders).
 

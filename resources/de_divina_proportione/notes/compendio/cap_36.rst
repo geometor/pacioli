@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXVI
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXVI — Critical Notes
+:breadcrumb_title: Chapter XXXVI
 
 .. _compendio-cap_36-notes:
 
-CHAPTER XXXVI — Critical Commentary & Notes
-===========================================
+Chapter XXXVI — Critical Notes
+==============================
 
-.. rubric:: On the Inclusion of the Octocedron in the Cube.
+.. rubric:: On the Inclusion of the Octahedron in the Cube
 
 Historical & Mathematical Commentary
 ------------------------------------

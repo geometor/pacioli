@@ -4,11 +4,13 @@
 :folios: 0209
 :excerpt: Tabula XII (1509): Exahedron elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XII — Exahedron Elevatum Vacuum
+:breadcrumb_title: Tabula XII
 
 .. _plates-polyhedra-plate_12-la:
 
-Tabula XII (Folio 0209) — Exahedron Elevatum Vacuum
-===================================================
+Tabula XII — Exahedron Elevatum Vacuum
+======================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

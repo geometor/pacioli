@@ -4,6 +4,8 @@
 :canonical_id: Cap. VI
 :folio: 0023
 :folios: 0023
+:title: Chapter VI — Summary
+:breadcrumb_title: Chapter VI
 
 .. _compendio-cap_06-summary:
 

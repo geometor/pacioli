@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXIII
 :folio: 0054
 :folios: 0054
+:title: Chapter LXIII — Summary
+:breadcrumb_title: Chapter LXIII
 
 .. _compendio-cap_63-summary:
 

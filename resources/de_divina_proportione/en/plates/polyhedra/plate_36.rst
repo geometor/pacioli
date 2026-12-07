@@ -4,12 +4,14 @@
 :folios: 0261
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the twenty-six-base rhombicuboctahedron, famous for its suspended perspective clarity.
 :media_style: dark-plate
+:title: Plate XXXVI — Hollow Twenty-Six-Base Body
+:breadcrumb_title: Plate XXXVI
 
 .. _plates-polyhedra-plate_36:
 .. _plates-polyhedra-plate_36-en:
 
-Plate XXXVI (Folio 0261) — Hollow 26-Base Body (Rhombicuboctahedron)
-====================================================================
+Plate XXXVI — Hollow Twenty-Six-Base Body
+=========================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

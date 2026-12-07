@@ -14,6 +14,7 @@ from PIL import Image
 from geometor.pacioli.assemble import (
     COMMENTARY_UNITS,
     EDITION_SLUG,
+    PROVENANCE_COLOPHON_MARKER,
     PROVENANCE_HEADING,
     assemble_edition,
     discover_chapter_units,
@@ -104,7 +105,11 @@ def test_source_first_resources_completeness() -> None:
     for rel in chapters:
         notes_src = (RES_DIR / "notes" / f"{rel}.rst").read_text(encoding="utf-8")
         assert PROVENANCE_HEADING not in notes_src, f"Generated provenance leaked into {rel}"
+        assert PROVENANCE_COLOPHON_MARKER not in notes_src, f"Generated provenance colophon leaked into {rel}"
         assert "paganini_1509" not in notes_src, f"Legacy path leaked into {rel}"
+        compiled_notes = (BOOK_DIR / rel / "notes.rst").read_text(encoding="utf-8")
+        assert PROVENANCE_COLOPHON_MARKER in compiled_notes, f"Missing provenance colophon in {rel}/notes.rst"
+        assert PROVENANCE_HEADING not in compiled_notes, f"Legacy provenance table in {rel}/notes.rst"
 
     # Summaries: 7 containers + 92 chapters + 2 Winterberg commentary units = 101
     expected_summaries: set[str] = {f"{rel}.rst" for rel in (*chapters, *COMMENTARY_UNITS)}

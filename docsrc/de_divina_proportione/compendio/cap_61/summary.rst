@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXI
 :folio: 0053
 :folios: 0053
+:title: Chapter LXI — Summary
+:breadcrumb_title: Chapter LXI
 
 .. _compendio-cap_61-summary:
 

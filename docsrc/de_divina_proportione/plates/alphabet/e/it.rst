@@ -2,11 +2,13 @@
 :canonical_id: Letter E
 :folio: 0147
 :folios: 0147
+:title: Lettera E
+:breadcrumb_title: Lettera E
 
 .. _plates-alphabet-e-it:
 
-Lettera E (Folio 0147)
-======================
+Lettera E
+=========
 
 .. rubric:: Proporzioni costruttive della lettera e
 

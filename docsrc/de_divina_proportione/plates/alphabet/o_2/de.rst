@@ -2,11 +2,13 @@
 :canonical_id: Letter O (Secondo Modo)
 :folio: 0167
 :folios: 0167
+:title: Buchstabe O (Zweite Weise)
+:breadcrumb_title: Buchstabe O (Zweite Weise)
 
 .. _plates-alphabet-o_2-de:
 
-Buchstabe O (zweite Weise) (Folio 0167)
-=======================================
+Buchstabe O (Zweite Weise)
+==========================
 
 .. rubric:: Konstruktive Proportionen des Buchstabens Modo)
 

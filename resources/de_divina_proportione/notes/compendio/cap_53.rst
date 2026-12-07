@@ -4,13 +4,15 @@
 :canonical_id: Cap. LIII
 :folio: 0046
 :folios: 0046, 0047
+:title: Chapter LIII — Critical Notes
+:breadcrumb_title: Chapter LIII
 
 .. _compendio-cap_53-notes:
 
-CHAPTER LIII — Critical Commentary & Notes
-==========================================
+Chapter LIII — Critical Notes
+=============================
 
-.. rubric:: On the Formation and Origin of the Body of Twenty-Six Bases: Eighteen Squares and Eight Equilateral Triangles (Plates XXXV–XXXVIII).
+.. rubric:: On the Body of Twenty-Six Bases and Its Origin, Plane and Elevated, Solid or Hollow
 
 Historical & Mathematical Commentary
 ------------------------------------

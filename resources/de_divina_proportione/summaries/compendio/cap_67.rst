@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXVII
 :folio: 0056
 :folios: 0056, 0057
+:title: Chapter LXVII — Summary
+:breadcrumb_title: Chapter LXVII
 
 .. _compendio-cap_67-summary:
 

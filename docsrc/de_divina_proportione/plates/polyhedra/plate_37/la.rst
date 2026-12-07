@@ -4,11 +4,13 @@
 :folios: 0263
 :excerpt: Tabula XXXVII (1509): Vigintisex basium abscisum elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXXVII — Vigintisex Basium Abscisum Elevatum Solidum
+:breadcrumb_title: Tabula XXXVII
 
 .. _plates-polyhedra-plate_37-la:
 
-Tabula XXXVII (Folio 0263) — Vigintisex Basium Abscisum Elevatum Solidum
-========================================================================
+Tabula XXXVII — Vigintisex Basium Abscisum Elevatum Solidum
+===========================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

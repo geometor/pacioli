@@ -4,13 +4,15 @@
 :canonical_id: Cap. LIX
 :folio: 0052
 :folios: 0052
+:title: Chapter LIX — Critical Notes
+:breadcrumb_title: Chapter LIX
 
 .. _compendio-cap_59-notes:
 
-CHAPTER LIX — Critical Commentary & Notes
-=========================================
+Chapter LIX — Critical Notes
+============================
 
-.. rubric:: On Lateral (Faceted) Columns, and First on the Three-Sided (Triangular) Column, Called the Serratile Body (Plates XLV–XLVI).
+.. rubric:: On Lateral Columns, and First on the Three-Sided Columns
 
 Historical & Mathematical Commentary
 ------------------------------------

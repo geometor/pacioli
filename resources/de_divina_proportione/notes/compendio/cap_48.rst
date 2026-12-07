@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLVIII
 :folio: 0043
 :folios: 0043, 0044
+:title: Chapter XLVIII — Critical Notes
+:breadcrumb_title: Chapter XLVIII
 
 .. _compendio-cap_48-notes:
 
-CHAPTER XLVIII — Critical Commentary & Notes
-============================================
+Chapter XLVIII — Critical Notes
+===============================
 
-.. rubric:: On the Form and Disposition of the Plane (Solid) and Hollow (Skeletal) Tetracedron, Regular and Truncated (Plates I–IV), and Elevated (Plates V–VI).
+.. rubric:: On the Form and Disposition of the Plane, Truncated, and Elevated Tetrahedron, Solid or Hollow
 
 Historical & Mathematical Commentary
 ------------------------------------

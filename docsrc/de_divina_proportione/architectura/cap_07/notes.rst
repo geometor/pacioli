@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. VII
 :folio: 0073
 :folios: 0073, 0074
+:title: Chapter VII — Critical Notes
+:breadcrumb_title: Chapter VII
 
 .. _architectura-cap_07-notes:
 
-CHAPTER VII — Critical Commentary & Notes
-=========================================
+Chapter VII — Critical Notes
+============================
 
-.. rubric:: Wherein the Three Species of Columns—Ionic, Doric, and Corinthian—Differ from One Another, and Vitruvius's Account of Their Origin and of Callimachus's Invention of the Corinthian Capital.
+.. rubric:: Wherein the Three Species of the Said Columns Differ from One Another
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -32,26 +34,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/04_architectura_german/007_cap_VII.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0073``
-     - f. 29r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0073.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0073.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0073.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0073.json>`_
-   * - ``0074``
-     - f. 29v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0074.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0074.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0074.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0074.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/architectura/cap_07 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/architectura/cap_07>`_.
+   **Archival Provenance:** Folios ``0073``–``0074`` (pp. f. 29r–f. 29v) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/architectura/cap_07>`_.

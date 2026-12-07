@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLV
 :folio: 0043
 :folios: 0043
+:title: Chapter XLV — Critical Notes
+:breadcrumb_title: Chapter XLV
 
 .. _compendio-cap_45-notes:
 
-CHAPTER XLV — Critical Commentary & Notes
-=========================================
+Chapter XLV — Critical Notes
+============================
 
-.. rubric:: On the Manner of Forming the Tetracedron in the Ycocedron.
+.. rubric:: On the Manner of Forming the Tetrahedron in the Icosahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

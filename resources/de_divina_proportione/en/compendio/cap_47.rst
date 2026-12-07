@@ -5,14 +5,15 @@
 :folios: 0043
 :card_image: de_divina_proportione/plates/polyhedra/plate_19/0227.g1.png
 :media_style: dark-plate
+:title: Chapter XLVII: How the Sphere Is Formed in Each of the Said Regular Bodies
+:breadcrumb_title: Chapter XLVII
+:excerpt: Construction of the tangent inscribed sphere inside each of the five Platonic solids by dropping equal perpendiculars from the common center to every face (Campanus XV.13).
 
 .. _compendio-cap_47:
 .. _compendio-cap_47-en:
 
-Chapter XLVII: How the Sphere Is Placed and Inscribed in Each of the Five Regular Bodies
-========================================================================================
-
-.. rubric:: How the Sphere Is Placed and Inscribed in Each of the Said Five Regular Bodies.
+Chapter XLVII: How the Sphere Is Formed in Each of the Said Regular Bodies
+==========================================================================
 
 To conclude the fifteenth book (:cite:`Campanus XV.13 <campanus:euclid:XV.13>`), having shown how all five regular bodies are inscribed in the sphere and how they are inscribed in one another, we now demonstrate the converse: how a **sphere** is inscribed inside each of the five regular bodies so that it touches the center of every one of its faces.
 

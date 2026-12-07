@@ -4,11 +4,13 @@
 :canonical_id: Cap. XVI
 :folio: 0028
 :folios: 0028
+:title: Chapter XVI — Critical Notes
+:breadcrumb_title: Chapter XVI
 
 .. _compendio-cap_16-notes:
 
-CHAPTER XVI — Critical Commentary & Notes
-=========================================
+Chapter XVI — Critical Notes
+============================
 
 .. rubric:: On Its Seventh Inestimable Effect
 

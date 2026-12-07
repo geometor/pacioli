@@ -4,11 +4,13 @@
 :folios: 0291
 :excerpt: Tabula L (1509): Columna laterata penthagona vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula L — Columna Laterata Penthagona Vacua
+:breadcrumb_title: Tabula L
 
 .. _plates-polyhedra-plate_51-la:
 
-Tabula L (Folio 0291) — Columna Laterata Penthagona Vacua
-=========================================================
+Tabula L — Columna Laterata Penthagona Vacua
+============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

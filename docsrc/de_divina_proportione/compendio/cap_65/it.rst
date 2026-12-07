@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXV
 :folio: 0055
 :folios: 0055, 0056
+:title: Capitolo LXV. Dele piramidi laterate e sue diuersità
+:breadcrumb_title: Capitolo LXV
 
 .. _compendio-cap_65-it:
 
-CAPITOLO LXV
-============
-
-.. rubric:: Dele piramidi laterate e sue diuersita.
+Capitolo LXV. Dele piramidi laterate e sue diuersità
+====================================================
 
 XLIII. XLIV. Le piramidi laterate excelso Duca sonno de infinite sorti si commo le varietà dele lor colonne donde hano origine commo apresso concluderemo. Ma prima del nostro philosopho poniamo sua dechiaratione nel suo 1 1. posta.
 

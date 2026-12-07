@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXII
 :folio: 0053
 :folios: 0053, 0054
+:title: Chapter LXII — Critical Notes
+:breadcrumb_title: Chapter LXII
 
 .. _compendio-cap_62-notes:
 
-CHAPTER LXII — Critical Commentary & Notes
-==========================================
+Chapter LXII — Critical Notes
+=============================
 
-.. rubric:: On the Way to Measure All Kinds of Columns, and First the Round Columns (Cylinders).
+.. rubric:: On the Way to Measure All Kinds of Columns, and First the Round Ones
 
 Historical & Mathematical Commentary
 ------------------------------------

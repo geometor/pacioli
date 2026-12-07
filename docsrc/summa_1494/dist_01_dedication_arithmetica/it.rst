@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. I
 :folio: [prelim. fol. 1r]
 :folios: [prelim. fol. 1r], [prelim. fol. 1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
+:title: Distinctione Prima. Epistole, Continentia de tutta l'Opera et Arithmetica Speculativa
+:breadcrumb_title: Distinctione I
 
 .. _summa-unit-01-it:
 
-DEDICATORIE, CONTINENTIA E ARITHMETICA SPECULATIVA (1494)
-=========================================================
+Distinctione Prima. Epistole, Continentia de tutta l'Opera et Arithmetica Speculativa
+=====================================================================================
 
-.. rubric:: Trascrizione diplomatica verificata sull'edizione veneziana di Paganino de' Paganini (10–20 novembre 1494)
+.. rubric:: Preliminari e Parte Prima, Distinctio Prima, Tractatus Primus (cc. 1r–18v)
 
 .. rubric:: Titolo e *Continentia de tutta lopera*
 

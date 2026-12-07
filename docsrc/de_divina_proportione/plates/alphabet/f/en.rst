@@ -3,12 +3,14 @@
 :folio: 0149
 :folios: 0149
 :media_style: dark-plate
+:title: Letter F
+:breadcrumb_title: Letter F
 
 .. _plates-alphabet-f:
 .. _plates-alphabet-f-en:
 
-Letter F (Folio 0149)
-=====================
+Letter F
+========
 
 .. rubric:: Constructive Proportions of Capital Letter F
 

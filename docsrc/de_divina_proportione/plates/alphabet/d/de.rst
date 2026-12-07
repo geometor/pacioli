@@ -2,11 +2,13 @@
 :canonical_id: Letter D
 :folio: 0145
 :folios: 0145
+:title: Buchstabe D
+:breadcrumb_title: Buchstabe D
 
 .. _plates-alphabet-d-de:
 
-Buchstabe D (Folio 0145)
-========================
+Buchstabe D
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens D
 

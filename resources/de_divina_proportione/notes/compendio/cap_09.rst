@@ -4,11 +4,13 @@
 :canonical_id: Cap. IX
 :folio: 0026
 :folios: 0026
+:title: Chapter IX — Critical Notes
+:breadcrumb_title: Chapter IX
 
 .. _compendio-cap_09-notes:
 
-CHAPTER IX — Critical Commentary & Notes
-========================================
+Chapter IX — Critical Notes
+===========================
 
 .. rubric:: What the Root of a Number and of Any Other Quantity Is
 

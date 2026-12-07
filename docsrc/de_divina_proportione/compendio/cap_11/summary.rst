@@ -4,6 +4,8 @@
 :canonical_id: Cap. XI
 :folio: 0026
 :folios: 0026
+:title: Chapter XI — Summary
+:breadcrumb_title: Chapter XI
 
 .. _compendio-cap_11-summary:
 

@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXV
 :folio: 0055
 :folios: 0055, 0056
+:title: Capitel LXV. Von den kantigen Pyramiden und ihren Verschiedenheiten
+:breadcrumb_title: Capitel LXV
 
 .. _compendio-cap_65-de:
 
-CAPITEL LXV
-===========
-
-.. rubric:: Von den kantigen Pyramiden und ihren Verschiedenheiten.
+Capitel LXV. Von den kantigen Pyramiden und ihren Verschiedenheiten
+===================================================================
 
 XLIII. XLIV. Die kantigen Pyramiden, erhabener Herzog, sind unendlich vielerlei Art, wie auch die Verschiedenheiten ihrer Säulen, denen sie entstammen, wie wir nachher schliessen werden. Aber wir stellen von unserm Philosophen seine in seinem elften aufgestellte Erklärung voran, wo er sagt, die kantige Pyramide sei eine körperliche Figur, die von den Oberflächen enthalten, welche sich mit Ausnahme einer zu einem dieser gegenüberliegenden Punkte erheben. Darum ist zu bemerken, dass in jeder kantigen Pyramide alle Oberflächen, welche sie umgeben, mit Ausnahme ihrer Grundfläche sich zu einem Punkte hin erheben, welcher Spitze der Pyramide genannt wird.
 

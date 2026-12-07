@@ -4,11 +4,13 @@
 :folios: 0191
 :excerpt: Tabula III (1509): Tetrahedron abscisum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula III — Tetrahedron Abscisum Solidum
+:breadcrumb_title: Tabula III
 
 .. _plates-polyhedra-plate_03-la:
 
-Tabula III (Folio 0191) — Tetrahedron Abscisum Solidum
-======================================================
+Tabula III — Tetrahedron Abscisum Solidum
+=========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

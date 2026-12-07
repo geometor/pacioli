@@ -4,13 +4,15 @@
 :canonical_id: Arch. Prohemio
 :folio: 0061
 :folios: 0061, 0062, 0063, 0064, 0065
+:title: Prohemio — Summary
+:breadcrumb_title: Prohemio
 
 .. _architectura-dedication-summary:
 
-Prohemio: Dedicatory Epistle to the Stonemasons of Borgo Sansepolcro
-====================================================================
+Prohemio — Summary
+==================
 
-.. rubric:: Summary of the Venice Kalends of May 1509 Dedication, Threefold Division of Architecture, and Treatise Plan
+.. rubric:: Venice Kalends of May 1509 Dedication, Threefold Division of Architecture, and Treatise Plan
 
 Dated from Venice on May 1, 1509, Fra Luca Pacioli addresses his *Tractato de l'Architectura* to his stonemason disciples from Borgo Sansepolcro, offering a practical geometric manual as an earnest of a fuller future treatise on architecture and perspective grounded in the work of Piero della Francesca and the Canozi masters of intarsia. Following Vitruvius, Pacioli divides architecture into three primary domains—sacred temples, public military fortifications transformed by Renaissance gunpowder artillery (illustrated by an extended civic roll of honor of Sansepolcro condottieri and his own discussions with Gian Giacomo Trivulzio, Camillo Vitelli, and Ludovico Sforza), and civil habitations, baths, theaters, and aqueducts.
 

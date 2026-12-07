@@ -4,13 +4,13 @@
 :canonical_id: Cap. LVIII
 :folio: 0051
 :folios: 0051, 0052
+:title: Capitolo LVIII. De li corpi oblonghi cioè più longhi ouer alti che larghi
+:breadcrumb_title: Capitolo LVIII
 
 .. _compendio-cap_58-it:
 
-CAPITOLO LVIII
-==============
-
-.. rubric:: De li corpi oblunghi cioè più longhi ouer alti che larghi.
+Capitolo LVIII. De li corpi oblonghi cioè più longhi ouer alti che larghi
+=========================================================================
 
 Sequita excelso Duca apiena notitia di questo nostro tractato douerse alcuna cosa dire alor notitia deli corpi oblonghi cioè de quelli che sonno più longhi ouero alti che larghi. Si commo sonno colonne e lor pyramidi. Dele quali più sorte delune elaltre se trouano. E pero prima diremo dele colonne e suoi origine, poscia dele loro pyramidi. Le colonne sonno de doi facte cioè rotonde e laterate. si commo le figure piane altre sonno curuilinee. e sonno quelle che da linee curue ouer torte sonno contenute. E altre sonno dette rectilinee. e sonno quelle che da linee recte sonno contente.
 

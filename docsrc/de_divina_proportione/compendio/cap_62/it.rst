@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXII
 :folio: 0053
 :folios: 0053, 0054
+:title: Capitolo LXII. Del modo a mesurare tutte sorte colonne e prima dele rotonde
+:breadcrumb_title: Capitolo LXII
 
 .. _compendio-cap_62-it:
 
-CAPITOLO LXII
-=============
-
-.. rubric:: Del modo a mesurare tutte sorte colonne e prima dele rotonde.
+Capitolo LXII. Del modo a mesurare tutte sorte colonne e prima dele rotonde
+===========================================================================
 
 Conuenientemente ormai el modo asapere mesurare tutte sorte colonne me par se ponga, auenga che apieno de ciò nelopera nostra grande nabiam tractato. pur succincte qui per vn cenno a vostra celsitudine lo induro e prima de tutte le tonde per le quali questa sie regola generale. Prima se mesuri vna dele suoi basi recandola a quadrata secondo el modo proximano dal nobile Geometra :person:`Archimede <archimedes>` trouato posto nel suo volume sub rubrica de quadratura circuii, ein lopera nostra grande aducto con sua demostratione cioè cosi.
 

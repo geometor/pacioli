@@ -5,14 +5,15 @@
 :folios: 0036, 0037, 0038
 :card_image: de_divina_proportione/plates/polyhedra/plate_27/0243.g1.png
 :media_style: dark-plate
+:title: Chapter XXX: How to Make the Body of Twelve Equilateral and Equiangular Pentagonal Bases Exactly Circumscribed by a Given Sphere
+:breadcrumb_title: Chapter XXX
+:excerpt: Construction of the regular dodecahedron by raising pentagonal roofs on the faces of an inscribed cube via extreme and mean division (Euclid XIII.17), identifying its edge as an apotome.
 
 .. _compendio-cap_30:
 .. _compendio-cap_30-en:
 
-Chapter XXX: How the Fifth Regular Body, Called the Duodecedron, Is Formed in the Sphere
-========================================================================================
-
-.. rubric:: How the Fifth and Most Noble Regular Body, Called the Duodecedron of Twelve Pentagonal Bases, Is Formed in the Sphere.
+Chapter XXX: How to Make the Body of Twelve Equilateral and Equiangular Pentagonal Bases Exactly Circumscribed by a Given Sphere
+================================================================================================================================
 
 Now we come to the fifth and last regular body, the :term:`**duodecedron** <dodecahedron>`, bounded by twelve equilateral and equiangular pentagons meeting three by three at twenty :term:`solid angles <angulo-solido>` along thirty equal edges. Just as :person:`Plato <plato>` in the :cite:`*Timaeus* <plato:timaeus:53c-56c>` assigned this body to the :term:`fifth essence <quinta-essentia>`—the universal heaven (*il cielo*) that encompasses all the elements—so its geometric creation crowns :ref:`Book XIII <euclid:book-xiii>` (:just:`XIII.17 <euclid:xiii.17>`) and arises directly from the **Cube** by dividing its edges according to our :term:`**Divine Proportion** <divina-proportione>`.
 

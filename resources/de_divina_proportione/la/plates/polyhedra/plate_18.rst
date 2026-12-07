@@ -4,11 +4,13 @@
 :folios: 0225
 :excerpt: Tabula XVIII (1509): Octahedron abscisum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XVIII — Octahedron Abscisum Vacuum
+:breadcrumb_title: Tabula XVIII
 
 .. _plates-polyhedra-plate_18-la:
 
-Tabula XVIII (Folio 0225) — Octahedron Abscisum Vacuum
-======================================================
+Tabula XVIII — Octahedron Abscisum Vacuum
+=========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

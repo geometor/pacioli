@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XV
 :folio: 0079
 :folios: 0079
+:title: Chapter XV — Critical Notes
+:breadcrumb_title: Chapter XV
 
 .. _architectura-cap_15-notes:
 
-CHAPTER XV — Critical Commentary & Notes
-========================================
+Chapter XV — Critical Notes
+===========================
 
-.. rubric:: On the Zophorus (Frieze) Above the Epistyle.
+.. rubric:: On the Zophorus Above the Epistyle
 
 Historical & Mathematical Commentary
 ------------------------------------

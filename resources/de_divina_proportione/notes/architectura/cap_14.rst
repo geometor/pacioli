@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XIV
 :folio: 0078
 :folios: 0078
+:title: Chapter XIV — Critical Notes
+:breadcrumb_title: Chapter XIV
 
 .. _architectura-cap_14-notes:
 
-CHAPTER XIV — Critical Commentary & Notes
-=========================================
+Chapter XIV — Critical Notes
+============================
 
-.. rubric:: On the Epistyle—Called the Architrave by the Moderns—and Why Excessive Intercolumniations Crack Stone Architraves (Vitruvius Book III).
+.. rubric:: On the Epistyle or Architrave, Its Zophorus, and the Corona or Cornice
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. IV
 :folio: 0069
 :folios: 0069, 0070
+:title: Chapter IV — Critical Notes
+:breadcrumb_title: Chapter IV
 
 .. _architectura-cap_04-notes:
 
-CHAPTER IV — Critical Commentary & Notes
-========================================
+Chapter IV — Critical Notes
+===========================
 
-.. rubric:: On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates, and How the Corinthian Capital and Its Four Tetrants Are Constructed.
+.. rubric:: On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXIII
 :folio: 0054
 :folios: 0054
+:title: Capitolo LXIII. Del modo a saper mesurare tutte le colonne laterate
+:breadcrumb_title: Capitolo LXIII
 
 .. _compendio-cap_63-it:
 
-CAPITOLO LXIII
-==============
-
-.. rubric:: Del modo a saper mesurare tutte le co- lonne laterate.
+Capitolo LXIII. Del modo a saper mesurare tutte le colonne laterate
+===================================================================
 
 XLV. XL VI. Mostrato el modo ala dimensione dele rotonde seque quello dele laterate. Per lequali smiilmente questa sia regola generale e con precisione, cioè che sempre se quadri vna dele suoi basi qual se voglia e quel che fa poi se multiplichi nellaltezza ouer longhezza de dieta colonna. E questo vltimo producto aponto fia sua corporal massa ouer capacita. E sienno de quante se voghno facce e mai falla. Commo verbi gratia. sia la colonna laterato tetragona ab. laqual sia alta IO. eie suoi basi cadauna fìa ó per ogni verso.
 

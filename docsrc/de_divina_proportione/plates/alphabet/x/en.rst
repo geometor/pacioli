@@ -3,12 +3,14 @@
 :folio: 0181
 :folios: 0181
 :media_style: dark-plate
+:title: Letter X
+:breadcrumb_title: Letter X
 
 .. _plates-alphabet-x:
 .. _plates-alphabet-x-en:
 
-Letter X (Folio 0181)
-=====================
+Letter X
+========
 
 .. rubric:: Constructive Proportions of Capital Letter X
 

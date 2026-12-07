@@ -4,11 +4,13 @@
 :canonical_id: Cap. XXIII
 :folio: 0030
 :folios: 0030, 0031
+:title: Chapter XXIII — Critical Notes
+:breadcrumb_title: Chapter XXIII
 
 .. _compendio-cap_23-notes:
 
-CHAPTER XXIII — Critical Commentary & Notes
-===========================================
+Chapter XXIII — Critical Notes
+==============================
 
 .. rubric:: How, Out of Reverence for Our Salvation, the Said Effects Conclude
 

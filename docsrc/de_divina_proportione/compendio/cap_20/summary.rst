@@ -4,6 +4,8 @@
 :canonical_id: Cap. XX
 :folio: 0029
 :folios: 0029
+:title: Chapter XX — Summary
+:breadcrumb_title: Chapter XX
 
 .. _compendio-cap_20-summary:
 

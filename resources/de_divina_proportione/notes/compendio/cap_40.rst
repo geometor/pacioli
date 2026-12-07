@@ -4,13 +4,15 @@
 :canonical_id: Cap. XL
 :folio: 0042
 :folios: 0042
+:title: Chapter XL — Critical Notes
+:breadcrumb_title: Chapter XL
 
 .. _compendio-cap_40-notes:
 
-CHAPTER XL — Critical Commentary & Notes
-========================================
+Chapter XL — Critical Notes
+===========================
 
-.. rubric:: On the Placement of the Ycocedron in the Duodecedron.
+.. rubric:: On the Placement of the Icosahedron in the Dodecahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

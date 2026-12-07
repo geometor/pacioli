@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXI
 :folio: 0053
 :folios: 0053
+:title: Capitolo LXI. Dele colonne laterate pentagone
+:breadcrumb_title: Capitolo LXI
 
 .. _compendio-cap_61-it:
 
-CAPITOLO LXI
-============
-
-.. rubric:: Dele colonne laterale pentagona.
+Capitolo LXI. Dele colonne laterate pentagone
+=============================================
 
 XLIX. L. Nel terzo luogo sonno le colonne laterale pentagone cioè quelle de 5 facce commo qui la figura A. B. che ciascuna fia tetragona ouer quadrilatera. E le basi di queste simili colonne sempre sonno doi pentagoni cioè doi figure rectilinee de 5 lati ouer anguli. Peroche in tutte le figure rectilinee el numero deli angoli se aguaglia al numero deli suoi lati, e altramente non possano stare. E queste ancora hano a essere equilatere e inequilatere secondo chele lor basi permetteranno: si commo poco inanze dele laterale quadrilatere se diclo.
 

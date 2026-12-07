@@ -4,6 +4,8 @@
 :canonical_id: Cap. XV
 :folio: 0027
 :folios: 0027
+:title: Chapter XV — Summary
+:breadcrumb_title: Chapter XV
 
 .. _compendio-cap_15-summary:
 

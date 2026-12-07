@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLI
 :folio: 0042
 :folios: 0042
+:title: Chapter XLI — Critical Notes
+:breadcrumb_title: Chapter XLI
 
 .. _compendio-cap_41-notes:
 
-CHAPTER XLI — Critical Commentary & Notes
-=========================================
+Chapter XLI — Critical Notes
+============================
 
-.. rubric:: On the Placement of the Cube in the Duodecedron.
+.. rubric:: On the Placement of the Cube in the Dodecahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

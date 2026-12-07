@@ -4,13 +4,13 @@
 :canonical_id: Cap. LVII
 :folio: 0050
 :folios: 0050, 0051
+:title: Capitolo LVII. Commo in la spera se collochino tutti li 5 corpi regulari
+:breadcrumb_title: Capitolo LVII
 
 .. _compendio-cap_57-it:
 
-CAPITOLO LVII
-=============
-
-.. rubric:: Commo in la spera se collochino tutti li 5 corpi regulari.
+Capitolo LVII. Commo in la spera se collochino tutti li 5 corpi regulari
+========================================================================
 
 E in questa :term:`spera <spera>` excelso Duca se ymaginano tutti li 5 :term:`corpi regulari <corpi-regulari>` in questo modo, prima del :term:`tetracedron <tetrahedron>` se sopra la sua superficie cioè la sua spoglia euer veste se segnino ouer ymaginano 4 ponti equidistanti per ogni verso luno da laltro. e quelli per 6 linee recte se congionghino le quali de necessita passeranno dentro dala :term:`spera <spera>` sira formato aponto el corpo predetto in epsa. E chi tirasse el taglio per ymaginatione con vna superficie piana per ogni verso secondo diete linee recte protraete remarebe nudo aponto dicto :term:`tetracedron <tetrahedron>`.
 

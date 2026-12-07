@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXIV
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXIV — Summary
+:breadcrumb_title: Chapter XXXIV
 
 .. _compendio-cap_34-summary:
 

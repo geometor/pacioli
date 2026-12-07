@@ -2,11 +2,13 @@
 :canonical_id: Letter S
 :folio: 0175
 :folios: 0175
+:title: Buchstabe S
+:breadcrumb_title: Buchstabe S
 
 .. _plates-alphabet-s-de:
 
-Buchstabe S (Folio 0175)
-========================
+Buchstabe S
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens S
 

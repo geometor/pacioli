@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXIV
 :folio: 0055
 :folios: 0055
+:title: Chapter LXIV — Critical Notes
+:breadcrumb_title: Chapter LXIV
 
 .. _compendio-cap_64-notes:
 
-CHAPTER LXIV — Critical Commentary & Notes
-==========================================
+Chapter LXIV — Critical Notes
+=============================
 
-.. rubric:: On Pyramids and All Their Differences, and First on the Round Pyramid (Cone, Plates XLIII–XLIV).
+.. rubric:: On Pyramids and All Their Differences
 
 Historical & Mathematical Commentary
 ------------------------------------

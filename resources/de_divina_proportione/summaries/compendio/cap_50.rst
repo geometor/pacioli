@@ -4,6 +4,8 @@
 :canonical_id: Cap. L
 :folio: 0044
 :folios: 0044, 0045
+:title: Chapter L — Summary
+:breadcrumb_title: Chapter L
 
 .. _compendio-cap_50-summary:
 

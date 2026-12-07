@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXIX
 :folio: 0058
 :folios: 0058, 0059
+:title: Capitolo LXIX. Dela mesura de tutti li altri corpi regulari e dependenti
+:breadcrumb_title: Capitolo LXIX
 
 .. _compendio-cap_69-it:
 
-CAPITOLO LXIX
-=============
-
-.. rubric:: Dela mesura de tutti li altri corpi regulari e dependenti.
+Capitolo LXIX. Dela mesura de tutti li altri corpi regulari e dependenti
+========================================================================
 
 Seque a douerse dire dela dimensione deli :term:`corpi regulari <corpi-regulari>` e de loro dependenti. Onde de dicti regulari non mi curo altramente qui extenderme per hauerne già composto particular tractato alo illustrissimo affine de vostra Ducale celsitudine Guido vbaldo Duca de Vrbino nella nostra opera a Sua Signoria dicata. e al lectore facile a quella fia el recorso per essere ala comune vtilita peruenuta commo dinanze fo detto. Ein questa vostra indita cita asai sene trouano. La cui mesura tanto e più speculatiua quanto più deglialtri corpi sonno quelli più excelienti e perfecti. Materia certamente da coturno e non da sciocco. E in quel luogo a sufficientia ne fo detto.
 

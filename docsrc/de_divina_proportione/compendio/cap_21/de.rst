@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXI
 :folio: 0029
 :folios: 0029, 0030
+:title: Capitel XXI. Von ihrer zwölften fast unbegreiflichen Wirkung
+:breadcrumb_title: Capitel XXI
 
 .. _compendio-cap_21-de:
 
-CAPITEL XXI
-===========
-
-.. rubric:: Von ihrer zwölften fast unbegreiflichen Wirkung.
+Capitel XXI. Von ihrer zwölften fast unbegreiflichen Wirkung
+============================================================
 
 Wenn eine Grösse nach unserer genannten Proportion getheilt wird, so verhält sich die Wurzel aus der Summe aus dem Quadrat der ganzen Grosse und dem Quadrat ihres grössern Abschnitts zur Wurzel der Summe aus dem Quadrat genannter Grösse und dem Quadrate ihres kleinern Abschnitts, wie die Seite des Kubus zur Seite des Dreiecks des zwanzigflächigen Körpers. Es sei beispielsweise 10 die nach der Proportion, welche einen mittleren und zwei äussere Abschnitte hat, getheilte Grösse, so dass der eine Theil, nämlich der grössere, wie mehrfach gesagt worden, \|Xi25 — 5 und der kleinere i5 — y 12b ist.
 

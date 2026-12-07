@@ -2,11 +2,13 @@
 :canonical_id: Letter C
 :folio: 0143
 :folios: 0143
+:title: Lettera C
+:breadcrumb_title: Lettera C
 
 .. _plates-alphabet-c-it:
 
-Lettera C (Folio 0143)
-======================
+Lettera C
+=========
 
 .. rubric:: Proporzioni costruttive della lettera c
 

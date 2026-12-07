@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLIX
 :folio: 0044
 :folios: 0044
+:title: Chapter XLIX — Critical Notes
+:breadcrumb_title: Chapter XLIX
 
 .. _compendio-cap_49-notes:
 
-CHAPTER XLIX — Critical Commentary & Notes
-==========================================
+Chapter XLIX — Critical Notes
+=============================
 
-.. rubric:: On the Disposition of the Exacedron or Cube: Regular (Plates VII–VIII), Truncated (Plates IX–X), and Elevated (Plates XI–XII).
+.. rubric:: On the Plane, Truncated, Elevated, and Elevated Truncated Hexahedron, Solid or Hollow
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -4,11 +4,13 @@
 :folios: 0221
 :excerpt: Tabula XVI (1509): Octahedron planum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XVI — Octahedron Planum Vacuum
+:breadcrumb_title: Tabula XVI
 
 .. _plates-polyhedra-plate_16-la:
 
-Tabula XVI (Folio 0221) — Octahedron Planum Vacuum
-==================================================
+Tabula XVI — Octahedron Planum Vacuum
+=====================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

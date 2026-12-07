@@ -2,11 +2,13 @@
 :canonical_id: Letter Y
 :folio: 0183
 :folios: 0183
+:title: Lettera Y
+:breadcrumb_title: Lettera Y
 
 .. _plates-alphabet-y-it:
 
-Lettera Y (Folio 0183)
-======================
+Lettera Y
+=========
 
 .. rubric:: Proporzioni costruttive della lettera y
 

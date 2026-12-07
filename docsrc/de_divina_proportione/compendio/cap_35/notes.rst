@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXV
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXV — Critical Notes
+:breadcrumb_title: Chapter XXXV
 
 .. _compendio-cap_35-notes:
 
-CHAPTER XXXV — Critical Commentary & Notes
-==========================================
+Chapter XXXV — Critical Notes
+=============================
 
-.. rubric:: How the Said Tetracedron Is Formed and Placed in the Cube.
+.. rubric:: How the Said Tetrahedron Is Formed and Placed in the Cube
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -256,22 +258,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/035_cap_XXXV.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0041``
-     - f. 13r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0041.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0041.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0041.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0041.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_35 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_35>`_.
+   **Archival Provenance:** Folio ``0041`` (p. f. 13r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_35>`_.

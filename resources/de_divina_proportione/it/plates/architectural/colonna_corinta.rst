@@ -2,11 +2,13 @@
 :canonical_id: Arch. Folio 0213
 :folio: 0213
 :folios: 0213
+:title: Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata
+:breadcrumb_title: Colonna Corinta
 
 .. _plates-architectural-colonna_corinta-it:
 
-Folio 0213: Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata
-==========================================================================
+Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata
+==============================================================
 
 .. figure:: 0213.g1.png
    :align: center

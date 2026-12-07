@@ -4,13 +4,13 @@
 :canonical_id: Cap. LVI
 :folio: 0049
 :folios: 0049, 0050
+:title: Capitel LVI. Vom sphärischen Körper und seiner Bildung
+:breadcrumb_title: Capitel LVI
 
 .. _compendio-cap_56-de:
 
-CAPITEL LVI
-===========
-
-.. rubric:: Vom sphärischen Körper und seiner Bildung.
+Capitel LVI. Vom sphärischen Körper und seiner Bildung
+======================================================
 
 XL.
 

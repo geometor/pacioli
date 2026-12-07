@@ -31,8 +31,8 @@ E deli triangoli equilateri li 6 angofi sonno equali a 4 recti per dieta 32. del
 
 E se 5 triangoli equilateri contengano vnangol solido alor se forma el corpo detto :term:`ycocedron <icosahedron>` de 20 basi triangulari e de lati equali. Onde perche sienno tanti e tali li :term:`corpi regulari <corpi-regulari>` e perche ancora non sienno più per quel che dicto habiamo a pieno fia manifesto etc.
 
-Cap. XXVI: De fabrica seu formatione eorum 5 regularium et deproportione cujusque ad diametruni spere et primo de tetracedron).
--------------------------------------------------------------------------------------------------------------------------------
+Cap. XXVI: De fabrica seu formatione eorum 5 regularium et de proportione cuiusque ad diametrum spere et primo de tetracedron.
+------------------------------------------------------------------------------------------------------------------------------
 
 Veduto e inteso che sienno li :term:`corpi regulari <corpi-regulari>` e quanti aponto seque ora adire commo se formino acio sienno aponto circondati da vna :term:`spera <spera>` e ancora che proportione e denotatione de loro overo suoi lati al :term:`dyametro <dyametro>` dela :term:`spera <spera>` che aponto li circundasse. mediante laquale se vene in notitia de lor tutti. E pero prima diremo del :term:`tetracedron <tetrahedron>` cioè del 4 basi trianguläre :term:`equilatero <equilatero>` e poi de cadauno deli altri successiuamente per ordine sequendo se dira.
 

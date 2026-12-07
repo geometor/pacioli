@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXIX
 :folio: 0034
 :folios: 0034, 0035, 0036
+:title: Capitel XXIX. Von der Anfertigung und Bildung des Ikosaeder genannten Körpers
+:breadcrumb_title: Capitel XXIX
 
 .. _compendio-cap_29-de:
 
-CAPITEL XXIX
-============
-
-.. rubric:: Von der Anfertigung und Bildung des Ikosaeder genannten Körpers.
+Capitel XXIX. Von der Anfertigung und Bildung des Ikosaeder genannten Körpers
+=============================================================================
 
 Den Körper aus 20 gleichseitigen Dreiecksflächen herzustellen, der genau von einer gegebenen Kugel, die einen rationalen Durchmesser habe, umgeben sei. Augenscheinlich wird die Seite des genannten Körpers eine :term:`irrationale <irrationale>` Linie, d. h. Jene sein, welche kleinere Linie genannt wird, z. B. es sei auch hier der Durchmesser der gegebenen Kugel a&, wovon man annimmt, dass er entweder in der blossen Länge oder nur in deren Potenz rational sei. Und er werde im Punkte c getheilt, so dass ac das Vierfache von bc sei. Und man schlage über ihr, scil. ab einen Halbkreis abd und ziehe cd senkrecht zu ab, und ziehe ferner die Linie db.
 

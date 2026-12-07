@@ -4,11 +4,13 @@
 :folios: 0211
 :excerpt: Tabula XIII (1509): Exahedron abscisum elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XIII — Exahedron Abscisum Elevatum Solidum
+:breadcrumb_title: Tabula XIII
 
 .. _plates-polyhedra-plate_13-la:
 
-Tabula XIII (Folio 0211) — Exahedron Abscisum Elevatum Solidum
-==============================================================
+Tabula XIII — Exahedron Abscisum Elevatum Solidum
+=================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

@@ -4,11 +4,13 @@
 :folios: 0273
 :excerpt: Tabula XLII (1509): Columna laterata triangula vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula XLII — Columna Laterata Triangula Vacua
+:breadcrumb_title: Tabula XLII
 
 .. _plates-polyhedra-plate_42-la:
 
-Tabula XLII (Folio 0273) — Columna Laterata Triangula Vacua
-===========================================================
+Tabula XLII — Columna Laterata Triangula Vacua
+==============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

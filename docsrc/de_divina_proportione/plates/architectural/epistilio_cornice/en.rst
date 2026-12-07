@@ -4,12 +4,14 @@
 :folios: 0215
 :media_style: dark-plate
 :excerpt: Full-page 1509 architectural woodcut detailing the modular assembly of the classical entablature—epistyle (architrave), zophorus (frieze), and cornice mouldings (Architectura Chapters XIV–XVI).
+:title: Epistyle, Zophorus, and Cornice
+:breadcrumb_title: Epistyle & Cornice
 
 .. _plates-architectural-epistilio_cornice:
 .. _plates-architectural-epistilio_cornice-en:
 
-Folio 0215: Epistilio (Architrave), Zophoro (Fregio) e Cornicione
-=================================================================
+Epistyle, Zophorus, and Cornice
+===============================
 
 .. figure:: 0215.g1.png
    :align: center

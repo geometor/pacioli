@@ -4,13 +4,13 @@
 :canonical_id: Cap. LX
 :folio: 0052
 :folios: 0052, 0053
+:title: Capitolo LX. Dele colonne laterate quadrilatere
+:breadcrumb_title: Capitolo LX
 
 .. _compendio-cap_60-it:
 
-CAPITOLO LX
-===========
-
-.. rubric:: Dele colonne laterate quadrilatere.
+Capitolo LX. Dele colonne laterate quadrilatere
+===============================================
 
 XLllI. XLVI. Dele laterate la seconda sorte sonno quadrilatere e sonno quelle che hano le doi basi aniodo dicto quadrangule e quatro altre superficie che la circundano sonno pur quadrilatere equidistanti fra loro secondo loro oppositione. e queste similmente sonno ale volte equilatere aleuolte inequilatere secondo la dispositione dele lor basi, peroche dele figure piane quadrilatere rectilinee sasegnano 4 sorti: luna detta quadrato, e fia quella che li lati tutti ha equali, e li angoli recti commo qui dacanto la figura.
 

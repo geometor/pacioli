@@ -4,13 +4,13 @@
 :canonical_id: Cap. XLVI
 :folio: 0043
 :folios: 0043
+:title: Capitel XLVI. Warum der in Rede stehenden Einbeschreibungen nicht mehr sein können
+:breadcrumb_title: Capitel XLVI
 
 .. _compendio-cap_46-de:
 
-CAPITEL XLVI
-============
-
-.. rubric:: Warum der in Rede stehenden Einbeschreibungen nicht mehr sein können.
+Capitel XLVI. Warum der in Rede stehenden Einbeschreibungen nicht mehr sein können
+==================================================================================
 
 Aus dem vorher Besprochenen, erhabener Herzog, zeigt sich daher, da der regelmässigen Körper fünf sind, dass, wenn jeder in jedem gebührendermassen, wie vorausgesetzt, gebildet werden könnte, daraus folgen würde, dass jeder deren vier aufnehme, und folglich würden unter allen Körpern zwanzig, d. h. viermal fünf Einschreibungen stattfinden. Aber weil nicht jeder jeden aufnimmt, wie angeführt, so gibt es nur zwölf Einschreibungen; nämlich nur eine des :term:`Oktaeders <octahedron>` ins :term:`Tetraeder <tetrahedron>`, und zwei in den Kubus, nämlich des :term:`Tetraeders <tetrahedron>` und des :term:`Oktaeders <octahedron>`, und ferner zwei ins :term:`Oktaeder <octahedron>`, nämlich eine des Kubus und eine des :term:`Tetraeders <tetrahedron>`.
 

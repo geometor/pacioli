@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXX
 :folio: 0059
 :folios: 0059
+:title: Chapter LXX — Summary
+:breadcrumb_title: Chapter LXX
 
 .. _compendio-cap_70-summary:
 

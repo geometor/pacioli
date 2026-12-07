@@ -6,14 +6,14 @@
 :excerpt: Classical column spacing (intercolumniations and tetrants) and Vitruvius Book V's principle for tempering ideal symmetry to practical site conditions and structural loads.
 :card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
 :media_style: dark-plate
+:title: Chapter XII: On the Order of Round Columns and How They Should Be Set with Their Bases in Buildings
+:breadcrumb_title: Chapter XII
 
 .. _architectura-cap_12:
 .. _architectura-cap_12-en:
 
-Chapter XII: Intercolumniations of Round Columns According to Vitruvius Book V
-==============================================================================
-
-.. rubric:: On the Orders and Spacing (Intercolumniations / Tetrants) of Round Columns in Buildings, and How the Architect Must Adapt Symmetry to the Site and Load (Vitruvius Book V).
+Chapter XII: On the Order of Round Columns and How They Should Be Set with Their Bases in Buildings
+===================================================================================================
 
 Having shown how round columns are carved and proportioned in themselves, we now explain for those who must erect them in buildings the ancient and modern rules for their **spacing or intercolumniation** (*intercolumnium*, which we also call *tetrante*).
 

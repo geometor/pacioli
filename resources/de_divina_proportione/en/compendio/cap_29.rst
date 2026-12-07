@@ -3,14 +3,15 @@
 :canonical_id: Cap. XXIX
 :folio: 0034
 :folios: 0034, 0035, 0036
+:title: Chapter XXIX: On the Construction and Formation of the Body Called the Icosahedron
+:breadcrumb_title: Chapter XXIX
+:excerpt: Spherical construction of the twenty-faced regular icosahedron over opposite inscribed pentagons (Euclid XIII.16), identifying its edge as the Euclidean minor irrational line.
 
 .. _compendio-cap_29:
 .. _compendio-cap_29-en:
 
-Chapter XXIX: How the Fourth Regular Body, Called the Ycocedron, Is Formed in the Sphere
-========================================================================================
-
-.. rubric:: How the Fourth Regular Body, Called the Ycocedron of Twenty Triangular Bases, Is Formed in the Sphere.
+Chapter XXIX: On the Construction and Formation of the Body Called the Icosahedron
+==================================================================================
 
 Having constructed the first three regular bodies—whose edges are either commensurable in square with the sphere's diameter—we now come to the fourth regular body, called the :term:`**ycocedron** <icosahedron>`, bounded by twenty equilateral triangles meeting five by five at twelve :term:`solid angles <angulo-solido>` along thirty equal edges. As promised, its construction requires our :term:`**Divine Proportion** <divina-proportione>` (:just:`XIII.16`).
 

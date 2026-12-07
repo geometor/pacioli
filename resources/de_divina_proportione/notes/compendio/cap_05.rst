@@ -4,11 +4,13 @@
 :canonical_id: Cap. V
 :folio: 0022
 :folios: 0022, 0023
+:title: Chapter V — Critical Notes
+:breadcrumb_title: Chapter V
 
 .. _compendio-cap_05-notes:
 
-CHAPTER V — Critical Commentary & Notes
-=======================================
+Chapter V — Critical Notes
+==========================
 
 .. rubric:: On the Fitting Title of the Present Treatise
 

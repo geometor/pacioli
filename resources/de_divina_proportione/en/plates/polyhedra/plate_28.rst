@@ -4,12 +4,14 @@
 :folios: 0245
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the regular dodecahedron, showcasing its thirty golden-proportioned edges in crisp open perspective.
 :media_style: dark-plate
+:title: Plate XXVIII — Hollow Regular Dodecahedron
+:breadcrumb_title: Plate XXVIII
 
 .. _plates-polyhedra-plate_28:
 .. _plates-polyhedra-plate_28-en:
 
-Plate XXVIII (Folio 0245) — Hollow Regular Dodecahedron
-=======================================================
+Plate XXVIII — Hollow Regular Dodecahedron
+==========================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

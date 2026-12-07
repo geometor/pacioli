@@ -6,14 +6,14 @@
 :excerpt: Classification of the four classical mathematical disciplines—arithmetic, geometry, astronomy, and music—together with Pacioli's argument for elevating perspective alongside music as a sister science of visual harmony.
 :card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
 :media_style: dark-plate
+:title: Chapter III: What Is to Be Understood by the Name "Mathematical"
+:breadcrumb_title: Chapter III
 
 .. _compendio-cap_03:
 .. _compendio-cap_03-en:
 
-Chapter III: What Is Meant by the Name 'Mathematical' (The Quadrivium)
-======================================================================
-
-.. rubric:: The Preface Being Ended, There Follows an Explanation of What Is Meant by This Name 'Mathematical'
+Chapter III: What Is to Be Understood by the Name "Mathematical"
+================================================================
 
 This word *Mathematical*, Most Exalted Duke, is Greek, derived from :math:`\mu\alpha\theta\eta\mu\alpha\tau\iota\kappa\acute{o}\varsigma` (*mathematikos* / :math:`\mu\alpha\theta\eta\tau\acute{o}\varsigma`), which in our tongue signifies *disciplinable* ("capable of being taught and learned"). And for our purpose, by the mathematical sciences and disciplines are understood **Arithmetic**, **Geometry**, **Astrology** [Astronomy], **Music**, **Perspective**, **Architecture**, and **Cosmography**, together with every other science dependent upon these.
 

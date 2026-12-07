@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. VIII
 :folio: 0074
 :folios: 0074, 0075
+:title: Capitolo VIII. Doue ora se trouino colonne più debitamente facte per Italia dali antichi e ancor moderni
+:breadcrumb_title: Capitolo VIII
 
 .. _architectura-cap_08-it:
 
-CAPITOLO VIII
-=============
-
-.. rubric:: Doue ora se trouino colonne più debitamente facte per Italia dali antichi e ancor moderni.
+Capitolo VIII. Doue ora se trouino colonne più debitamente facte per Italia dali antichi e ancor moderni
+========================================================================================================
 
 Non so pensare carissimi miei che el nostro compatriota Leonbatista deli alberti Fiorentino, con lo quale più e più mesi nel alma Roma altempo del pontifici Paulo Barbo da vinegia in proprio domicilio con lui a sue spesi sempre ben tractato. homo certamente de grandissima perspicacita e doctrina in humanita e rhetorica. comme apare pel suo alto dire nela sua opera de architectura. In la quale tanto ampiamente parlando non habia obseruato in epsa el morale documento: qual rende licito a cadauno douere per la patria combattere. E lui non che de facti sua de qualche parolla in dicta opera commendarla.
 

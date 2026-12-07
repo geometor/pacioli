@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXIV
 :folio: 0031
 :folios: 0031
+:title: Chapter XXIV — Critical Notes
+:breadcrumb_title: Chapter XXIV
 
 .. _compendio-cap_24-notes:
 
-CHAPTER XXIV — Critical Commentary & Notes
-==========================================
+Chapter XXIV — Critical Notes
+=============================
 
-.. rubric:: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents.
+.. rubric:: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -33,22 +35,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/024_cap_XXIV.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0031``
-     - f. 8r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0031.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0031.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0031.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0031.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_24 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_24>`_.
+   **Archival Provenance:** Folio ``0031`` (p. f. 8r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_24>`_.

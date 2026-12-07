@@ -4,11 +4,13 @@
 :folios: 0251
 :excerpt: Tabula XXXI (1509): Dodecahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXXI — Dodecahedron Elevatum Solidum
+:breadcrumb_title: Tabula XXXI
 
 .. _plates-polyhedra-plate_31-la:
 
-Tabula XXXI (Folio 0251) — Dodecahedron Elevatum Solidum
-========================================================
+Tabula XXXI — Dodecahedron Elevatum Solidum
+===========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

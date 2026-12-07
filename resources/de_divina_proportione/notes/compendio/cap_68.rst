@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXVIII
 :folio: 0057
 :folios: 0057, 0058
+:title: Chapter LXVIII — Critical Notes
+:breadcrumb_title: Chapter LXVIII
 
 .. _compendio-cap_68-notes:
 
-CHAPTER LXVIII — Critical Commentary & Notes
-============================================
+Chapter LXVIII — Critical Notes
+===============================
 
-.. rubric:: How Short or Truncated Pyramids (*Pyramidi Corte ouer Scapezze*) Are Measured.
+.. rubric:: How Short Pyramids Are Measured
 
 Historical & Mathematical Commentary
 ------------------------------------

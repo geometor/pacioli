@@ -2,11 +2,15 @@
 :canonical_id: Arch. Folio 0185
 :folio: 0185
 :folios: 0185
+:title: Pforte des Tempels des Herrn, genannt Speciosa
+:breadcrumb_title: Porta Speciosa
 
 .. _plates-architectural-porta_speciosa-de:
 
-Folio 0185: Porta Templi Domini Dicta Speciosa
+Pforte des Tempels des Herrn, genannt Speciosa
 ==============================================
+
+.. rubric:: *Porta Templi Domini Dicta Speciosa*
 
 .. figure:: 0185.g1.png
    :align: center

@@ -4,11 +4,13 @@
 :folios: 0301
 :excerpt: Tabula LV (1509): Pyramis laterata triangula inaequilatera solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LV — Pyramis Laterata Triangula Inaequilatera Solida
+:breadcrumb_title: Tabula LV
 
 .. _plates-polyhedra-plate_56-la:
 
-Tabula LV (Folio 0301) — Pyramis Laterata Triangula Inaequilatera Solida
-========================================================================
+Tabula LV — Pyramis Laterata Triangula Inaequilatera Solida
+===========================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

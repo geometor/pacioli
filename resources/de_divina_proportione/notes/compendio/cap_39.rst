@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXIX
 :folio: 0042
 :folios: 0042
+:title: Chapter XXXIX — Critical Notes
+:breadcrumb_title: Chapter XXXIX
 
 .. _compendio-cap_39-notes:
 
-CHAPTER XXXIX — Critical Commentary & Notes
-===========================================
+Chapter XXXIX — Critical Notes
+==============================
 
-.. rubric:: On the Formation of the Duodecedron in the Ycocedron.
+.. rubric:: On the Formation of the Dodecahedron in the Icosahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

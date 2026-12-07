@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XI
 :folio: 0076
 :folios: 0076
+:title: Chapter XI — Critical Notes
+:breadcrumb_title: Chapter XI
 
 .. _architectura-cap_11-notes:
 
-CHAPTER XI — Critical Commentary & Notes
-========================================
+Chapter XI — Critical Notes
+===========================
 
-.. rubric:: On the Origin of the Letters of Every Nation, Egyptian Hieroglyphs on Roman Obelisks, the Anecdote on the Piazza San Marco in Venice, and Tribute to the Late Cardinal Galeotto Franciotti della Rovere.
+.. rubric:: On the Origin of the Letters of Every Nation
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLIII
 :folio: 0042
 :folios: 0042
+:title: Chapter XLIII — Summary
+:breadcrumb_title: Chapter XLIII
 
 .. _compendio-cap_43-summary:
 

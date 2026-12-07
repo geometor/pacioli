@@ -3,14 +3,15 @@
 :canonical_id: Cap. XXVIII
 :folio: 0033
 :folios: 0033, 0034
+:title: Chapter XXVIII: How the Octahedron Exactly Inscribable in the Sphere Is Formed, and Its Proportion to the Sphere
+:breadcrumb_title: Chapter XXVIII
+:excerpt: Construction of the regular octahedron from two square pyramids joined at their base (Euclid XIII.14), proving the sphere diameter squared is double the octahedron edge squared.
 
 .. _compendio-cap_28:
 .. _compendio-cap_28-en:
 
-Chapter XXVIII: How the Third Regular Body, Called the Octocedron, Is Formed in the Sphere
-==========================================================================================
-
-.. rubric:: How the Third Regular Body, Called the Octocedron of Eight Triangular Bases, Is Formed in the Sphere.
+Chapter XXVIII: How the Octahedron Exactly Inscribable in the Sphere Is Formed, and Its Proportion to the Sphere
+================================================================================================================
 
 Next we show how to form the third regular body, called the :term:`**octocedron** <octahedron>`, which is bounded by eight equilateral triangles meeting four by four at six :term:`solid angles <angulo-solido>` along twelve equal edges (:just:`XIII.14` [:cite:`Campanus XIII.15 <campanus:euclid:XIII.15>`]).
 

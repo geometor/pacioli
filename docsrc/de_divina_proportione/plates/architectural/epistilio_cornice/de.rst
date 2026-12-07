@@ -2,11 +2,13 @@
 :canonical_id: Arch. Folio 0215
 :folio: 0215
 :folios: 0215
+:title: Epistyl, Zophoros und Gesims
+:breadcrumb_title: Epistyl und Gesims
 
 .. _plates-architectural-epistilio_cornice-de:
 
-Folio 0215: Epistyl (Architrav), Zophoros (Fries) und Gesims (Cornicione)
-=========================================================================
+Epistyl, Zophoros und Gesims
+============================
 
 .. figure:: 0215.g1.png
    :align: center

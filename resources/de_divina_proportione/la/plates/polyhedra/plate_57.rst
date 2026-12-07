@@ -4,11 +4,13 @@
 :folios: 0303
 :excerpt: Tabula LVI (1509): Pyramis laterata triangula inaequilatera vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LVI — Pyramis Laterata Triangula Inaequilatera Vacua
+:breadcrumb_title: Tabula LVI
 
 .. _plates-polyhedra-plate_57-la:
 
-Tabula LVI (Folio 0303) — Pyramis Laterata Triangula Inaequilatera Vacua
-========================================================================
+Tabula LVI — Pyramis Laterata Triangula Inaequilatera Vacua
+===========================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

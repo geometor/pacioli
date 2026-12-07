@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. I
 :folio: 0065
 :folios: 0065, 0066, 0067
+:title: Capitel I. Von dem Maass und Verhältnissen des menschlichen Körpers, vom Kopf und seinen übrigen Gliedern, als Sinnbild der Architektur
+:breadcrumb_title: Capitel I
 
 .. _architectura-cap_01-de:
 
-CAPITEL I
-=========
-
-.. rubric:: Von dem Maass und Verhältnissen des menschlichen Körpers, vom Kopf und seinen übrigen Gliedern, <ils Sinnbild der Architektur.
+Capitel I. Von dem Maass und Verhältnissen des menschlichen Körpers, vom Kopf und seinen übrigen Gliedern, als Sinnbild der Architektur
+=======================================================================================================================================
 
 Wir müssen.betrachten, wie :person:`Plato <plato>` in seinem :cite:`Timäus <plato:timaeus:53c-56c>` sagt, wo er von der Natur des Universums handelt: Gott, als er den Menschen bildete, setzte das Haupt ihm auf die Spitze, gleich den Citadellen und Festungen in den Städten, damit es Wächter des ganzen körperlichen Gebäudes, d. h. aller andern unteren Glieder wäre. Und jenes bewaffnete und versah er mit allen nothwendigen Bequemlichkeiten, wie erhellt, mit sieben Schiessscharten, d. h. sieben Höhlungen, durch welche der Verstand die äussern Gegenstände aufzunehmen hätte, und dies sind die zwei Ohren, die zwei Augen, die zwei Nasenlöcher, die siebente der Mund.
 

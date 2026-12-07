@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXXI
 :folio: 0059
 :folios: 0059, 0060, 0061
+:title: Chapter LXXI — Summary
+:breadcrumb_title: Chapter LXXI
 
 .. _compendio-cap_71-summary:
 

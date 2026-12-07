@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXVI
 :folio: 0032
 :folios: 0032
+:title: Capitolo XXVI. Dela fabrica deli 5 corpi regulari e dela proportione de ciascuno al dyametro dela spera e prima del tetracedron
+:breadcrumb_title: Capitolo XXVI
 
 .. _compendio-cap_26-it:
 
-CAPITOLO XXVI
-=============
+Capitolo XXVI. Dela fabrica deli 5 corpi regulari e dela proportione de ciascuno al dyametro dela spera e prima del tetracedron
+===============================================================================================================================
 
-.. rubric:: De fabrica seu formatione eorum 5 regularium et deproportione cujusque ad diametruni spere et primo de tetracedron).
+.. rubric:: De fabrica seu formatione eorum 5 regularium et de proportione cuiusque ad diametrum spere et primo de tetracedron.
 
 Veduto e inteso che sienno li :term:`corpi regulari <corpi-regulari>` e quanti aponto seque ora adire commo se formino acio sienno aponto circondati da vna :term:`spera <spera>` e ancora che proportione e denotatione de loro overo suoi lati al :term:`dyametro <dyametro>` dela :term:`spera <spera>` che aponto li circundasse. mediante laquale se vene in notitia de lor tutti. E pero prima diremo del :term:`tetracedron <tetrahedron>` cioè del 4 basi trianguläre :term:`equilatero <equilatero>` e poi de cadauno deli altri successiuamente per ordine sequendo se dira.
 

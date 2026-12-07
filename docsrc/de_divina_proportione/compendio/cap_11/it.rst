@@ -4,13 +4,13 @@
 :canonical_id: Cap. XI
 :folio: 0026
 :folios: 0026
+:title: Capitolo XI. Del suo secondo essentiale effecto
+:breadcrumb_title: Capitolo XI
 
 .. _compendio-cap_11-it:
 
-CAPITOLO XI
-===========
-
-.. rubric:: Del suo secondo essentiale effecto.
+Capitolo XI. Del suo secondo essentiale effecto
+===============================================
 
 Se el sirà vna quantità in doi parti diuisa. e sopra luna posto vna quantità chel quadrato de questo congionto sia quincuplo alquadrato de la quantità agionta sequita de necessita la dicta quantità agionta esser la mita dela prima quantità in dicte doi parti diuisa. E quella a cui se agionse essere la sua magior parte e lei tutta in quelle esser diuisa secondo la nostra proportione. Verbi gratia.
 

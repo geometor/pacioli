@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXV
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXV — Summary
+:breadcrumb_title: Chapter XXXV
 
 .. _compendio-cap_35-summary:
 

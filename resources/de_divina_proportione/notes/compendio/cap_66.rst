@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXVI
 :folio: 0056
 :folios: 0056
+:title: Chapter LXVI — Critical Notes
+:breadcrumb_title: Chapter LXVI
 
 .. _compendio-cap_66-notes:
 
-CHAPTER LXVI — Critical Commentary & Notes
-==========================================
+Chapter LXVI — Critical Notes
+=============================
 
-.. rubric:: On the Way and Rule to Know How to Measure Every Complete Pyramid, Round or Lateral.
+.. rubric:: On the Way and Method to Measure Every Pyramid
 
 Historical & Mathematical Commentary
 ------------------------------------

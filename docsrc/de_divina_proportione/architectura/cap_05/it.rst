@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. V
 :folio: 0071
 :folios: 0071
+:title: Capitolo V. Sequita dir dela longhezza e grossezza de dicta colonna
+:breadcrumb_title: Capitolo V
 
 .. _architectura-cap_05-it:
 
-CAPITOLO V
-==========
-
-.. rubric:: Sequita dir dela longhezzä e grosseza de dieta colonna.
+Capitolo V. Sequita dir dela longhezza e grossezza de dicta colonna
+===================================================================
 
 Fanse dicte colonne rutonde alte alibito lacui altezza se diuidi in 6 equali parti e aleuolte in 8 e 7. corame de sotto intenderete eluna fia diametro dela sua contractura inferiore cioè ef. la qual contractura inferiore deuesser tanto più dela superiore quanto el sporto del :term:`trochilo <scothia>` in la superiore. Ciò che la contractura de sotto senza suo :term:`trochilo <scothia>` deuesser quanto la disopra cum dicto :term:`trochilo <scothia>` acio venga aresistere al peso. Dala qual contractura fin al terzo de sua alteza sena crescendo asimilitudine del corpo humano. E per vnaltro Y3 simantene dieta grossezza.
 

@@ -4,13 +4,15 @@
 :canonical_id: Cap. LII
 :folio: 0045
 :folios: 0045, 0046
+:title: Chapter LII — Critical Notes
+:breadcrumb_title: Chapter LII
 
 .. _compendio-cap_52-notes:
 
-CHAPTER LII — Critical Commentary & Notes
-=========================================
+Chapter LII — Critical Notes
+============================
 
-.. rubric:: On the Disposition of the Duodecedron: Regular (Plates XXV–XXVI), Truncated (Plates XXVII–XXVIII), Elevated (Plates XXIX–XXX), and the Elevated Truncated Bodies (Plates XXXI–XXXIV).
+.. rubric:: On the Plane, Truncated, Elevated, and Elevated Truncated Dodecahedron, Solid or Hollow, and Its Origin
 
 Historical & Mathematical Commentary
 ------------------------------------
