@@ -4,14 +4,15 @@
 :folio: 0027
 :folios: 0027
 :card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
+:title: Chapter XIII: On Its Fourth Ineffable Effect
+:breadcrumb_title: Chapter XIII
+:excerpt: Upward self-replication of the Divine Proportion (Euclid XIII.5): adjoining the greater part to the whole produces a new magnitude divided in the same ratio.
 
 .. _compendio-cap_13:
 .. _compendio-cap_13-en:
 
 Chapter XIII: On Its Fourth Ineffable Effect
 ============================================
-
-.. rubric:: On Its Fourth Ineffable Effect
 
 .. enunciation::
 

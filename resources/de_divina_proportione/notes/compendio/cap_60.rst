@@ -4,13 +4,15 @@
 :canonical_id: Cap. LX
 :folio: 0052
 :folios: 0052, 0053
+:title: Chapter LX — Critical Notes
+:breadcrumb_title: Chapter LX
 
 .. _compendio-cap_60-notes:
 
-CHAPTER LX — Critical Commentary & Notes
-========================================
+Chapter LX — Critical Notes
+===========================
 
-.. rubric:: On Four-Sided (Quadrilateral) Lateral Columns and the Five Species of Quadrilaterals (Plates XLVII–XLVIII).
+.. rubric:: On Four-Sided Lateral Columns
 
 Historical & Mathematical Commentary
 ------------------------------------

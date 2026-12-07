@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXVIII
 :folio: 0042
 :folios: 0042
+:title: Chapter XXXVIII — Critical Notes
+:breadcrumb_title: Chapter XXXVIII
 
 .. _compendio-cap_38-notes:
 
-CHAPTER XXXVIII — Critical Commentary & Notes
-=============================================
+Chapter XXXVIII — Critical Notes
+================================
 
-.. rubric:: On the Inscription of the Tetracedron in the Octocedron.
+.. rubric:: On the Inscription of the Tetrahedron in the Octahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

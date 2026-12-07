@@ -4,11 +4,13 @@
 :canonical_id: Cap. X
 :folio: 0026
 :folios: 0026
+:title: Chapter X — Critical Notes
+:breadcrumb_title: Chapter X
 
 .. _compendio-cap_10-notes:
 
-CHAPTER X — Critical Commentary & Notes
-=======================================
+Chapter X — Critical Notes
+==========================
 
 .. rubric:: Sequel to the First Proposed Effect
 

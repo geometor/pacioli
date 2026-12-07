@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XVII
 :folio: 0079
 :folios: 0079
+:title: Chapter XVII — Critical Notes
+:breadcrumb_title: Chapter XVII
 
 .. _architectura-cap_17-notes:
 
-CHAPTER XVII — Critical Commentary & Notes
-==========================================
+Chapter XVII — Critical Notes
+=============================
 
-.. rubric:: On the Site of the Triglyphs and the Union of All the Preceding Parts in the Temple Portal Called *Porta Speciosa* (Plate 0185).
+.. rubric:: On the Placement of the Triglyphs
 
 Historical & Mathematical Commentary
 ------------------------------------

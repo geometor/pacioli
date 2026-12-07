@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. I
 :folio: 0065
 :folios: 0065, 0066, 0067
+:title: Chapter I — Critical Notes
+:breadcrumb_title: Chapter I
 
 .. _architectura-cap_01-notes:
 
-CHAPTER I — Critical Commentary & Notes
-=======================================
+Chapter I — Critical Notes
+==========================
 
-.. rubric:: On the Measure and Proportions of the Human Body, of the Head, and of Its Other Members as the Model and Simulacrum of Architecture.
+.. rubric:: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -30,30 +32,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/04_architectura_german/001_cap_I.txt``
 - **Marginal Woodcut Diagrams**: 1 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0065``
-     - f. 25r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0065.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0065.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0065.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0065.json>`_
-   * - ``0066``
-     - f. 25v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0066.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0066.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0066.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0066.json>`_
-   * - ``0067``
-     - f. 26r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0067.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0067.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0067.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0067.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/architectura/cap_01 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/architectura/cap_01>`_.
+   **Archival Provenance:** Folios ``0065``–``0067`` (pp. f. 25r–f. 26r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/architectura/cap_01>`_.

@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXVIII
 :folio: 0033
 :folios: 0033, 0034
+:title: Capitel XXVIII. Wie das Oktaeder gebildet wird, welches genau in die Kugel sich beschreiben lässt, und sein Verhältniss zur Kugel
+:breadcrumb_title: Capitel XXVIII
 
 .. _compendio-cap_28-de:
 
-CAPITEL XXVIII
-==============
-
-.. rubric:: Wie das Oktaeder gebildet wird, welches genau in die Kugel sich beschreiben lässt, und sein Verhältniss zur Kugel.
+Capitel XXVIII. Wie das Oktaeder gebildet wird, welches genau in die Kugel sich beschreiben lässt, und sein Verhältniss zur Kugel
+=================================================================================================================================
 
 Es ist drittens der aus acht Dreieckflächen bestehende Körper zu construiren, das sogenannte :term:`Oktaeder <octahedron>`, der ebenfalls von einer angenommenen Kugel genau umschlossen sein soll, von welcher Kugel allein der Durchmesser uns bekannt sei. Und das geschieht auf folgende Art: Man nehme den Durchmesser der Kugel, welches die Linie ab sei, die man im Punkte c halbire, und über der ganzen Linie schlage man den Halbkreis abd und ziehe cd senkrecht zur Linie ab; und sodann verbinde man den Punkt d mit dem Endpunkte des genannten Durchmessers, nämlich mit a und mit b. Sodann bilde man ein Quadrat, dessen sämmtliche Seiten gleich der Linie bd sind, und dies Quadrat sei efgh.
 

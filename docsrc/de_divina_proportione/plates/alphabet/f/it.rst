@@ -2,11 +2,13 @@
 :canonical_id: Letter F
 :folio: 0149
 :folios: 0149
+:title: Lettera F
+:breadcrumb_title: Lettera F
 
 .. _plates-alphabet-f-it:
 
-Lettera F (Folio 0149)
-======================
+Lettera F
+=========
 
 .. rubric:: Proporzioni costruttive della lettera f
 

@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXV
 :folio: 0031
 :folios: 0031, 0032
+:title: Capitolo XXV. Commo non possino essere più 5 corpi regulari
+:breadcrumb_title: Capitolo XXV
 
 .. _compendio-cap_25-it:
 
-CAPITOLO XXV
-============
-
-.. rubric:: Commo non possino essere più. 5. corpi regulari.
+Capitolo XXV. Commo non possino essere più 5 corpi regulari
+===========================================================
 
 Conuiense ora mostrare commo non possino essere pin de 5 tali corpi in natura cioè tutte lor basi sieno équalli fra loro ede angoli solidi e piani equali e similmente de lati equali la qual cosa cosi apare peroche ala constitutione de vno :term:`angulo solido <angulo-solido>` almanco e necessario el concorso de 3 anguli superficiali perche solo de doi anguli superficiali non se pò finire vn angol solido. Onde per che li 3 anguli de caduno :term:`exagono <exagono>` :term:`equilatero <equilatero>` sonno equali a anguli recti.
 

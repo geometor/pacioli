@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLII
 :folio: 0042
 :folios: 0042
+:title: Chapter XLII — Critical Notes
+:breadcrumb_title: Chapter XLII
 
 .. _compendio-cap_42-notes:
 
-CHAPTER XLII — Critical Commentary & Notes
-==========================================
+Chapter XLII — Critical Notes
+=============================
 
-.. rubric:: How the Octocedron Is Formed in the Duodecedron.
+.. rubric:: How the Octahedron Is Formed in the Dodecahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

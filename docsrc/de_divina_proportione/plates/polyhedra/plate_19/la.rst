@@ -4,11 +4,13 @@
 :folios: 0227
 :excerpt: Tabula XIX (1509): Octahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XIX — Octahedron Elevatum Solidum
+:breadcrumb_title: Tabula XIX
 
 .. _plates-polyhedra-plate_19-la:
 
-Tabula XIX (Folio 0227) — Octahedron Elevatum Solidum
-=====================================================
+Tabula XIX — Octahedron Elevatum Solidum
+========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

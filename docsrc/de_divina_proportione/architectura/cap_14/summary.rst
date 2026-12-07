@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XIV
 :folio: 0078
 :folios: 0078
+:title: Chapter XIV — Summary
+:breadcrumb_title: Chapter XIV
 
 .. _architectura-cap_14-summary:
 
-Chapter XIV: The Epistyle (Architrave) and Why Excessive Spans Crack Architraves
-================================================================================
+Chapter XIV — Summary
+=====================
 
-.. rubric:: Summary of the 3:4:5 Fascia Canon of the Epistyle (Plate 0215) and Vitruvian Structural Limits on Stone Lintels
+.. rubric:: 3:4:5 Fascia Canon of the Epistyle (Plate 0215) and Vitruvian Structural Limits on Stone Lintels
 
 Once columns stand plumb on their stylobates and are secured with leaded iron dowels, they are chained together structurally by the epistyle or architrave (depicted on Plate 0215). Pacioli details its classical modular subdivision: total epistyle height is divided into :math:`7` equal parts, reserving the top :math:`\frac{1}{7}` for the crowning taenia (*cimatio*) supporting the frieze, while the remaining :math:`\frac{6}{7}` are divided into :math:`12` sub-parts allocated across the three ascending fasciae in the arithmetic ratio :math:`3:4:5` (lowest fascia :math:`3`, middle :math:`4`, upper :math:`5`), articulated by bead-and-reel astragals (*fusaroli*), a fillet (*intaulato*), an ovolo (*echino*), and a cavetto (*gola*).
 

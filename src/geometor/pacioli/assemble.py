@@ -14,8 +14,8 @@ maintains footer-only folio provenance across ``docsrc/summa_1494/``):
   all 92 treatise chapters, 2 Winterberg commentary units, and 88 art plates.
 - ``summaries/`` — 101 summaries (7 container summaries + 94 unit summaries).
 - ``notes/`` — 92 clean critical commentary prose sources augmented at assembly
-  time with auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance``
-  tables pointing to ``resources/de_divina_proportione/folios/<NNNN>.*``.
+  time with compact ``.. container:: provenance-colophon`` links pointing to
+  ``resources/de_divina_proportione/folios/<NNNN>.*``.
 - ``frontmatter/`` — standalone edition root pages (``title-it.rst``,
   ``glossary.rst``).
 """
@@ -41,7 +41,7 @@ try:
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout in monorepo
     _publish_src = Path(__file__).resolve().parents[5] / "photon-platform" / "publish" / "src"
@@ -55,7 +55,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
     )
 
 __all__ = [
@@ -88,6 +88,7 @@ _PLATE_CATEGORY_ORDER: dict[str, int] = {
 }
 
 PROVENANCE_HEADING = "Folio Audit Trail & Scholarly Provenance"
+PROVENANCE_COLOPHON_MARKER = ".. container:: provenance-colophon"
 
 _FIGURE_PNG_BLOCK_RE = re.compile(
     r"(?:^|\n)\.\.\s+figure::\s+(?P<file>\d{4}\.g\d+\.png)\n(?P<body>(?:[ \t]+.*\n|\n)*)",
@@ -190,13 +191,14 @@ def _update_notes_provenance(
     notes_text: str,
     provenance_block: str,
 ) -> str:
-    """Replace or append the auditable GitHub PR provenance table in a chapter's ``notes.rst``."""
-    marker = f"\n{PROVENANCE_HEADING}\n"
-    if marker in notes_text:
-        head = notes_text.split(marker, 1)[0].rstrip()
-        return f"{head}\n\n{provenance_block.strip()}\n"
-    if notes_text.startswith(f"{PROVENANCE_HEADING}\n"):
-        return f"{provenance_block.strip()}\n"
+    """Replace or append the archival provenance colophon in a chapter's ``notes.rst``."""
+    for marker_line in (PROVENANCE_COLOPHON_MARKER, PROVENANCE_HEADING):
+        marker = f"\n{marker_line}\n"
+        if marker in notes_text:
+            head = notes_text.split(marker, 1)[0].rstrip()
+            return f"{head}\n\n{provenance_block.strip()}\n"
+        if notes_text.startswith(f"{marker_line}\n"):
+            return f"{provenance_block.strip()}\n"
     return f"{notes_text.rstrip()}\n\n{provenance_block.strip()}\n"
 
 
@@ -449,7 +451,7 @@ def assemble_edition(
         else:
             svg_names = []
 
-        # Compile notes.rst strictly from clean notes/<rel_unit>.rst + live GitHub PR provenance table
+        # Compile notes.rst strictly from clean notes/<rel_unit>.rst + archival provenance colophon
         notes_src = notes_dir / f"{rel_unit}.rst"
         if not notes_src.is_file():
             raise FileNotFoundError(f"Missing notes prose source: {notes_src}")
@@ -459,7 +461,7 @@ def assemble_edition(
             explicit_folios=ch_folios,
         )
         if records:
-            prov_table = render_provenance_table(
+            prov_colophon = render_provenance_colophon(
                 records,
                 repo_root=root,
                 gh_org=GH_ORG,
@@ -467,7 +469,7 @@ def assemble_edition(
                 gh_branch=GH_BRANCH,
                 unit_rel_docsrc=f"{EDITION_SLUG}/{rel_unit}",
             )
-            compiled_notes = _update_notes_provenance(migrated_notes, prov_table)
+            compiled_notes = _update_notes_provenance(migrated_notes, prov_colophon)
         else:
             compiled_notes = migrated_notes
         _sync_file_text(ch_dir / "notes.rst", compiled_notes, check=check, diffs=diffs, rel_root=root)

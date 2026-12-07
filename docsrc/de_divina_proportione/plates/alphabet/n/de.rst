@@ -2,11 +2,13 @@
 :canonical_id: Letter N
 :folio: 0163
 :folios: 0163
+:title: Buchstabe N
+:breadcrumb_title: Buchstabe N
 
 .. _plates-alphabet-n-de:
 
-Buchstabe N (Folio 0163)
-========================
+Buchstabe N
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens N
 

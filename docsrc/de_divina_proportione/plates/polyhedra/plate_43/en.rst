@@ -4,12 +4,14 @@
 :folios: 0275
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the elongated triangular pyramid, equal to one-third the volume of its triangular prism.
 :media_style: dark-plate
+:title: Plate XLIII — Solid Triangular Pyramid
+:breadcrumb_title: Plate XLIII
 
 .. _plates-polyhedra-plate_43:
 .. _plates-polyhedra-plate_43-en:
 
-Plate XLIII (Folio 0275) — Solid Triangular Pyramid
-===================================================
+Plate XLIII — Solid Triangular Pyramid
+======================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

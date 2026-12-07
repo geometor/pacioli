@@ -2,11 +2,13 @@
 :canonical_id: Letter O (Primo Modo)
 :folio: 0165
 :folios: 0165
+:title: Lettera O (Primo Modo)
+:breadcrumb_title: Lettera O (Primo Modo)
 
 .. _plates-alphabet-o_1-it:
 
-Lettera O (primo modo) (Folio 0165)
-===================================
+Lettera O (Primo Modo)
+======================
 
 .. rubric:: Proporzioni costruttive della lettera o (primo modo)
 

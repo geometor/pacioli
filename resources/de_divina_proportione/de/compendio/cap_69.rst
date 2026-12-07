@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXIX
 :folio: 0058
 :folios: 0058, 0059
+:title: Capitel LXIX. Von der Messung aller andern regelmässigen und davon abhängigen Körper
+:breadcrumb_title: Capitel LXIX
 
 .. _compendio-cap_69-de:
 
-CAPITEL LXIX
-============
-
-.. rubric:: Von der Messung aller andern regelmässigen und davon ab- hängigen Körper.
+Capitel LXIX. Von der Messung aller andern regelmässigen und davon abhängigen Körper
+====================================================================================
 
 Es muss ferner von der Ausmessung der regelmässigen Körper und der von ihnen abhängigen gesprochen werden. Ueber die genannten regelmässigen Körper kümmere ich mich darum nicht, mich hier sonst noch zu verbreiten, indem ich schon einen besonderen Tractat für den erlauchtigsten Verwandten von Euer Hoheit Guido Utelio, Herzog von Urbino, in unserm Seiner Herrlichkeit gewidmeten Werke zusammengestellt habe und der Leser leicht auf diesem recurriren kann, sofern er zum Öffentlichen Gebrauch gelangt ist, wie vorher erwähnt und in dieser Eurer berühmten Stadt sich viele davon vorfinden.
 

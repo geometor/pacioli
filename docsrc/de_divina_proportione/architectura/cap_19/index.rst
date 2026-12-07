@@ -6,14 +6,14 @@
 :excerpt: Design rules for cramped urban sites using the square, circle, and continuous geometric proportion (Euclid Books V and X), concluding with a warm tribute to Piero della Francesca.
 :card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
 :media_style: dark-plate
+:title: Chapter XIX: How the Architect Must Govern Himself in Narrow Sites
+:breadcrumb_title: Chapter XIX
 
 .. _architectura-cap_19:
 .. _architectura-cap_19-en:
 
-Chapter XIX: Cramped Sites, Continuous Proportion, and Piero della Francesca
-============================================================================
-
-.. rubric:: How the Architect Must Govern Himself in Cramped and Irregular Sites, Why Continuous Geometric Proportion Is Wider Than Discrete Numerical Proportion, and Praise of Master Piero della Francesca.
+Chapter XIX: How the Architect Must Govern Himself in Narrow Sites
+==================================================================
 
 An architect must be exceedingly prudent in advising patrons on buildings and in laying out their models (*in la puntatione de' lor modelli*), lest he lead his patron into useless and ruinous expense.
 

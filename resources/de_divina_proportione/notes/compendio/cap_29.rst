@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXIX
 :folio: 0034
 :folios: 0034, 0035, 0036
+:title: Chapter XXIX — Critical Notes
+:breadcrumb_title: Chapter XXIX
 
 .. _compendio-cap_29-notes:
 
-CHAPTER XXIX — Critical Commentary & Notes
-==========================================
+Chapter XXIX — Critical Notes
+=============================
 
-.. rubric:: How the Fourth Regular Body, Called the Ycocedron of Twenty Triangular Bases, Is Formed in the Sphere.
+.. rubric:: On the Construction and Formation of the Body Called the Icosahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

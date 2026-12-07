@@ -4,11 +4,13 @@
 :folios: 0267
 :excerpt: Tabula XXXIX (1509): Septuaginta duarum basium solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXXIX — Septuaginta Duarum Basium Solidum
+:breadcrumb_title: Tabula XXXIX
 
 .. _plates-polyhedra-plate_39-la:
 
-Tabula XXXIX (Folio 0267) — Septuaginta Duarum Basium Solidum
-=============================================================
+Tabula XXXIX — Septuaginta Duarum Basium Solidum
+================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

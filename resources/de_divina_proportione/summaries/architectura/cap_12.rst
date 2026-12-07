@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XII
 :folio: 0077
 :folios: 0077
+:title: Chapter XII — Summary
+:breadcrumb_title: Chapter XII
 
 .. _architectura-cap_12-summary:
 
-Chapter XII: Intercolumniations of Round Columns According to Vitruvius Book V
-==============================================================================
+Chapter XII — Summary
+=====================
 
-.. rubric:: Summary of Classical Intercolumniation Ratios (*Tetranti*) and Vitruvian Optical and Practical Temperament
+.. rubric:: Classical Intercolumniation Ratios (*Tetranti*) and Vitruvian Optical and Practical Temperament
 
 Transitioning from individual shafts to colonnade assembly, Pacioli sets out the classical rules for column spacing (*intercolumnium*, which he generalizes under the geometric term *tetrante* for any quasi-square interval bounded by parallel lines, spanning abacus faces, column bays, and metopes alike). Measured in multiples of lower column diameter (:math:`D`), ancient temples employed tight spacings of :math:`1\,D` or :math:`1\frac{1}{2}\,D` (pycnostyle) for immense loads, :math:`2\,D` (systyle) for balanced dignity, and :math:`2\frac{1}{4}\,D` to :math:`2\frac{1}{2}\,D` (eustyle)—the proportion Vitruvius commends above all others for visual grace (*venustà*) and unobstructed passage whenever overhead entablature loads permit.
 

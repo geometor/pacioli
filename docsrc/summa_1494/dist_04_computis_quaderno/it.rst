@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. IX, Tract. X–XI
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fol. 198v, Part I fols. 201r–201v, Part I fol. 202r
+:title: Distinctione Nona. Tractato de Computis et Scripturis e del Giuoco dela Balla
+:breadcrumb_title: Distinctione IX
 
 .. _summa-unit-04-it:
 
-PARTICULARIS DE COMPUTIS ET SCRIPTURIS E GIUOCO DELLA BALLA (1494)
-==================================================================
+Distinctione Nona. Tractato de Computis et Scripturis e del Giuoco dela Balla
+=============================================================================
 
-.. rubric:: Trascrizione diplomatica da *Summa* Parte I, *Distinctio Nona, Tractatus X–XI* (cc. 197r–202r, Venezia 1494)
+.. rubric:: Parte Prima, Distinctio Nona, Tractatus X–XI — Particularis de Computis et Scripturis (cc. 197r–210v)
 
 .. rubric:: Giuoco della Balla e Problema 51 (*A Balestrare*)
 

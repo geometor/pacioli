@@ -4,11 +4,13 @@
 :canonical_id: Cap. XIX
 :folio: 0029
 :folios: 0029
+:title: Chapter XIX — Critical Notes
+:breadcrumb_title: Chapter XIX
 
 .. _compendio-cap_19-notes:
 
-CHAPTER XIX — Critical Commentary & Notes
-=========================================
+Chapter XIX — Critical Notes
+============================
 
 .. rubric:: On Its Tenth Supreme Effect
 

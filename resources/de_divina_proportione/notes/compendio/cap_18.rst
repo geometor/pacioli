@@ -4,11 +4,13 @@
 :canonical_id: Cap. XVIII
 :folio: 0028
 :folios: 0028
+:title: Chapter XVIII — Critical Notes
+:breadcrumb_title: Chapter XVIII
 
 .. _compendio-cap_18-notes:
 
-CHAPTER XVIII — Critical Commentary & Notes
-===========================================
+Chapter XVIII — Critical Notes
+==============================
 
 .. rubric:: On Its Ninth Effect, Surpassing All the Others
 

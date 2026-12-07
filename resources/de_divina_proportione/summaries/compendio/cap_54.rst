@@ -4,6 +4,8 @@
 :canonical_id: Cap. LIV
 :folio: 0047
 :folios: 0047, 0048
+:title: Chapter LIV — Summary
+:breadcrumb_title: Chapter LIV
 
 .. _compendio-cap_54-summary:
 

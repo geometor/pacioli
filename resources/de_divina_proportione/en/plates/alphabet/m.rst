@@ -3,12 +3,14 @@
 :folio: 0161
 :folios: 0161
 :media_style: dark-plate
+:title: Letter M
+:breadcrumb_title: Letter M
 
 .. _plates-alphabet-m:
 .. _plates-alphabet-m-en:
 
-Letter M (Folio 0161)
-=====================
+Letter M
+========
 
 .. rubric:: Constructive Proportions of Capital Letter M
 

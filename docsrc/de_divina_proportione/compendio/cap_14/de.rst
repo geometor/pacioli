@@ -4,13 +4,13 @@
 :canonical_id: Cap. XIV
 :folio: 0027
 :folios: 0027
+:title: Capitel XIV. Von ihrer fünften wunderbaren Wirkung
+:breadcrumb_title: Capitel XIV
 
 .. _compendio-cap_14-de:
 
-CAPITEL XIV
-===========
-
-.. rubric:: Von ihrer fünften wunderbaren Wirkung.
+Capitel XIV. Von ihrer fünften wunderbaren Wirkung
+==================================================
 
 Wenn eine Grösse nach unserer genannten Proportion getheilt ist, so ist stets die Summe des Quadrats des kleineren Abschnittes und des Quadrats der ganzen Grösse das dreifache des Quadrats des grösseren Abschnittes. Es sei z. B. zehn die getheilte Grösse wie wir gesagt haben, so dass der eine Abschnitt i5 — ]/i25, d. h. der kleinere, und der andere √125 − 5 sei, d. h. der grössere.
 

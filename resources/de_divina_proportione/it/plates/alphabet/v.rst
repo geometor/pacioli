@@ -2,11 +2,13 @@
 :canonical_id: Letter V
 :folio: 0179
 :folios: 0179
+:title: Lettera V
+:breadcrumb_title: Lettera V
 
 .. _plates-alphabet-v-it:
 
-Lettera V (Folio 0179)
-======================
+Lettera V
+=========
 
 .. rubric:: Proporzioni costruttive della lettera v
 

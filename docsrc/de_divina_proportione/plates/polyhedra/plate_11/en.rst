@@ -4,12 +4,14 @@
 :folios: 0207
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated hexahedron formed by erecting square-based pyramids upon all six faces of the cube.
 :media_style: dark-plate
+:title: Plate XI — Solid Elevated Hexahedron
+:breadcrumb_title: Plate XI
 
 .. _plates-polyhedra-plate_11:
 .. _plates-polyhedra-plate_11-en:
 
-Plate XI (Folio 0207) — Solid Elevated Hexahedron
-=================================================
+Plate XI — Solid Elevated Hexahedron
+====================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

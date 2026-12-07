@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLIII
 :folio: 0042
 :folios: 0042
+:title: Chapter XLIII — Critical Notes
+:breadcrumb_title: Chapter XLIII
 
 .. _compendio-cap_43-notes:
 
-CHAPTER XLIII — Critical Commentary & Notes
-===========================================
+Chapter XLIII — Critical Notes
+==============================
 
-.. rubric:: On the Inclusion of the Tetracedron in the Said Duodecedron.
+.. rubric:: On the Inclusion of the Tetrahedron in the Said Dodecahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

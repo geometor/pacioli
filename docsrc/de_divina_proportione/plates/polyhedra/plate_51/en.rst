@@ -4,12 +4,14 @@
 :folios: 0291
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the pentagonal prismatic column, revealing its parallel regular pentagonal end frames.
 :media_style: dark-plate
+:title: Plate L — Hollow Pentagonal Prism
+:breadcrumb_title: Plate L
 
 .. _plates-polyhedra-plate_51:
 .. _plates-polyhedra-plate_51-en:
 
-Plate L (Folio 0291) — Hollow Pentagonal Prism
-==============================================
+Plate L — Hollow Pentagonal Prism
+=================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

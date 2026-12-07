@@ -4,12 +4,14 @@
 :folios: 0239
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated icosahedron, formed by erecting equilateral triangular pyramids upon all twenty faces.
 :media_style: dark-plate
+:title: Plate XXV — Solid Elevated Icosahedron
+:breadcrumb_title: Plate XXV
 
 .. _plates-polyhedra-plate_25:
 .. _plates-polyhedra-plate_25-en:
 
-Plate XXV (Folio 0239) — Solid Elevated Icosahedron
-===================================================
+Plate XXV — Solid Elevated Icosahedron
+======================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

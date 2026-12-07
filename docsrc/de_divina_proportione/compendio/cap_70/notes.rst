@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXX
 :folio: 0059
 :folios: 0059
+:title: Chapter LXX — Critical Notes
+:breadcrumb_title: Chapter LXX
 
 .. _compendio-cap_70-notes:
 
-CHAPTER LXX — Critical Commentary & Notes
-=========================================
+Chapter LXX — Critical Notes
+============================
 
-.. rubric:: How to Locate in Order All the Bodies Drawn in Perspective in This Book, as Well as Their Physical Models According to Their Public Table.
+.. rubric:: How to Find All the Said Bodies in Order in Perspective and Material Form
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -28,22 +30,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/070_cap_LXX.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0059``
-     - f. 22r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0059.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0059.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0059.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0059.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_70 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_70>`_.
+   **Archival Provenance:** Folio ``0059`` (p. f. 22r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_70>`_.

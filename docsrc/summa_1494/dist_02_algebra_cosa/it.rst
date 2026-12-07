@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. II–V & VIII
 :folio: Part I fol. 112r & fol. 144v
 :folios: Part I fol. 112r & fol. 144v, Part I fol. 145r, Part I fol. 146r, Part I fol. 150r
+:title: Distinctione Ottava. De l'Arte Maggiore, ditta la Regola dela Cosa ouer Alghebra e Almucabala
+:breadcrumb_title: Distinctione VIII
 
 .. _summa-unit-02-it:
 
-ALGORISMO, BINOMII E REGOLA DELA COSA (1494)
-============================================
+Distinctione Ottava. De l'Arte Maggiore, ditta la Regola dela Cosa ouer Alghebra e Almucabala
+=============================================================================================
 
-.. rubric:: Trascrizione diplomatica da *Summa* Parte I, *Distinctio VIII* (cc. 112r–150r, Venezia 1494)
+.. rubric:: Parte Prima, Distinctiones II–V (Algorismo) e Distinctio Octava (cc. 19r–67v, 112r–150r)
 
 .. rubric:: Caratteri e Segni dell'Arte Maggiore (*Algebra e Almucabala*)
 

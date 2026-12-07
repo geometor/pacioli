@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXIII
 :folio: 0054
 :folios: 0054
+:title: Chapter LXIII — Critical Notes
+:breadcrumb_title: Chapter LXIII
 
 .. _compendio-cap_63-notes:
 
-CHAPTER LXIII — Critical Commentary & Notes
-===========================================
+Chapter LXIII — Critical Notes
+==============================
 
-.. rubric:: On the Way to Know How to Measure All Lateral (Prismatic) Columns.
+.. rubric:: On the Way to Know How to Measure All Lateral Columns
 
 Historical & Mathematical Commentary
 ------------------------------------

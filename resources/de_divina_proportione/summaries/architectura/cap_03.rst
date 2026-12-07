@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. III
 :folio: 0068
 :folios: 0068, 0069
+:title: Chapter III — Summary
+:breadcrumb_title: Chapter III
 
 .. _architectura-cap_03-summary:
 
-Chapter III: Whole Human Body Proportions and the Perfect Numbers 6, 10, and 16
-===============================================================================
+Chapter III — Summary
+=====================
 
-.. rubric:: Summary of the Vitruvian Skeletal Canon, Euclidean Perfect Numbers, and the Graduated Scaling Line
+.. rubric:: Vitruvian Skeletal Canon, Euclidean Perfect Numbers, and the Graduated Scaling Line
 
 Pacioli sets forth the whole-body proportions of a well-formed man—measured on the invariant skeletal bone rather than variable flesh—quoting Vitruvius (Book III.1.2) verbatim to anchor architectural commensuration in aliquot fractions of total stature. In this modular system, the facial profile and the hand each equal :math:`\frac{1}{10}` of total height, the full head from chin to crown equals :math:`\frac{1}{8}`, the foot and the chest-to-hairline span each equal :math:`\frac{1}{6}`, and the cubit, breast, and chest-to-crown height each equal :math:`\frac{1}{4}`.
 

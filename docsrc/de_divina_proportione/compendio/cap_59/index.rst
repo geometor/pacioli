@@ -6,14 +6,14 @@
 :excerpt: Introduction to faceted prismatic columns, beginning with the triangular prism or serratile body formed by sawing a parallelepiped diagonally in half (Plates XLI–XLII).
 :card_image: de_divina_proportione/plates/polyhedra/plate_42/0273.g1.png
 :media_style: dark-plate
+:title: Chapter LIX: On Lateral Columns, and First on the Three-Sided Columns
+:breadcrumb_title: Chapter LIX
 
 .. _compendio-cap_59:
 .. _compendio-cap_59-en:
 
-Chapter LIX: On Lateral Columns, and First on the Three-Sided Column (Serratile Body)
-=====================================================================================
-
-.. rubric:: On Lateral (Faceted) Columns, and First on the Three-Sided (Triangular) Column, Called the Serratile Body (Plates XLV–XLVI).
+Chapter LIX: On Lateral Columns, and First on the Three-Sided Columns
+=====================================================================
 
 Another species of columns is called **lateral** or **faceted** (:term:`*colonne laterate* <colonna-laterata>`, prisms), of which the first is the **three-sided** or **triangular column** (*colonna laterata trilatera*, :ref:`Plates XLV–XLVI <plates-polyhedra-en>`):
 

@@ -4,13 +4,15 @@
 :canonical_id: Cap. LI
 :folio: 0045
 :folios: 0045
+:title: Chapter LI — Critical Notes
+:breadcrumb_title: Chapter LI
 
 .. _compendio-cap_51-notes:
 
-CHAPTER LI — Critical Commentary & Notes
-========================================
+Chapter LI — Critical Notes
+===========================
 
-.. rubric:: On the Disposition of the Ycocedron: Regular (Plates XIX–XX), Truncated (Plates XXI–XXII), and Elevated (Plates XXIII–XXIV).
+.. rubric:: On the Plane, Truncated, and Elevated Icosahedron, Solid or Hollow
 
 Historical & Mathematical Commentary
 ------------------------------------

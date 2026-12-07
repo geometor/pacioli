@@ -6,14 +6,14 @@
 :excerpt: Classification of quadrilateral prisms alongside the five Euclidean species of quadrilaterals in Campanus's Arabic-Latin terminology: square, oblong, rhombus (elmuaym), rhomboid, and trapezium (elmuariffe).
 :card_image: de_divina_proportione/plates/polyhedra/plate_46/0281.g1.png
 :media_style: dark-plate
+:title: Chapter LX: On Four-Sided Lateral Columns
+:breadcrumb_title: Chapter LX
 
 .. _compendio-cap_60:
 .. _compendio-cap_60-en:
 
-Chapter LX: On Four-Sided Lateral Columns and the Five Species of Quadrilaterals
-================================================================================
-
-.. rubric:: On Four-Sided (Quadrilateral) Lateral Columns and the Five Species of Quadrilaterals (Plates XLVII–XLVIII).
+Chapter LX: On Four-Sided Lateral Columns
+=========================================
 
 The second species of lateral columns comprises the **four-sided** or **quadrilateral columns** (*colonne laterate quadrilatere*, :ref:`Plates XLVII–XLVIII <plates-polyhedra-en>`), which have two parallel quadrangular bases (upper and lower) surrounded by four rectangular or parallelogrammic lateral faces.
 

@@ -4,11 +4,13 @@
 :folios: 0205
 :excerpt: Tabula X (1509): Exahedron abscisum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula X — Exahedron Abscisum Vacuum
+:breadcrumb_title: Tabula X
 
 .. _plates-polyhedra-plate_10-la:
 
-Tabula X (Folio 0205) — Exahedron Abscisum Vacuum
-=================================================
+Tabula X — Exahedron Abscisum Vacuum
+====================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

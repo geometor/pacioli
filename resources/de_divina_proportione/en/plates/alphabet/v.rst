@@ -3,12 +3,14 @@
 :folio: 0179
 :folios: 0179
 :media_style: dark-plate
+:title: Letter V
+:breadcrumb_title: Letter V
 
 .. _plates-alphabet-v:
 .. _plates-alphabet-v-en:
 
-Letter V (Folio 0179)
-=====================
+Letter V
+========
 
 .. rubric:: Constructive Proportions of Capital Letter V
 

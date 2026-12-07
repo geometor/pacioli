@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XVI
 :folio: 0079
 :folios: 0079
+:title: Chapter XVI — Critical Notes
+:breadcrumb_title: Chapter XVI
 
 .. _architectura-cap_16-notes:
 
-CHAPTER XVI — Critical Commentary & Notes
-=========================================
+Chapter XVI — Critical Notes
+============================
 
-.. rubric:: On the Composition and Mouldings of the Cornice (*Cornicione*).
+.. rubric:: On the Composition of the Cornice
 
 Historical & Mathematical Commentary
 ------------------------------------

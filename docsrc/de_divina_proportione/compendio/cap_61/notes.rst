@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXI
 :folio: 0053
 :folios: 0053
+:title: Chapter LXI — Critical Notes
+:breadcrumb_title: Chapter LXI
 
 .. _compendio-cap_61-notes:
 
-CHAPTER LXI — Critical Commentary & Notes
-=========================================
+Chapter LXI — Critical Notes
+============================
 
-.. rubric:: On Five-Sided (Pentagonal) Lateral Columns and How the Species of Lateral Columns Proceed to Infinity (Plates XLIX–L).
+.. rubric:: On Five-Sided Lateral Columns
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -35,22 +37,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/061_cap_LXI.txt``
 - **Marginal Woodcut Diagrams**: 1 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0053``
-     - f. 19r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0053.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0053.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0053.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0053.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_61 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_61>`_.
+   **Archival Provenance:** Folio ``0053`` (p. f. 19r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_61>`_.

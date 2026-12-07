@@ -4,13 +4,15 @@
 :canonical_id: Cap. I
 :folio: 0017
 :folios: 0017, 0018
+:title: Capitolo I. Epistola a lo excellentissimo principe Ludouico Maria Sforza Anglo Duca de Milano
+:breadcrumb_title: Capitolo I
 
 .. _compendio-cap_01-it:
 
-CAPITOLO I
-==========
+Capitolo I. Epistola a lo excellentissimo principe Ludouico Maria Sforza Anglo Duca de Milano
+=============================================================================================
 
-.. rubric:: Excellentissimo principi Ludouico mariae Sforza Angla Mediolanensium duci: pacis et belli ornamento fratris Lucae pacioli ex Burgo sancti Sepulchri ordinis Minorum: Sacrae theologiae professoris. De diuina proportione epistola.
+.. rubric:: Excellentissimo principi Ludouico mariæ Sforza Anglo Mediolanensium duci: pacis et belli ornamento fratris Lucæ pacioli ex Burgo sancti Sepulchri ordinis Minorum: Sacræ theologiæ professoris. De diuina proportione epistola.
 
 Correndo glianni de nostra salute excelso Duca 1498 a di 9 de Febrario. Essendo nellinspugnabil arce delinclita vostra cita de milano dignissimo luogo de sua solita residentia ala presentia di quella constituto in lo laudabile e scientifico duella da molti de ogni grado celeberrimi sapientissimi accompagnata si religiosi commo seculari: deli quali assidue la sua magnifica corte habunda. Del cui numero oltra le reuerendissime signorie de Vescoui Protonotarii e abbati fuoron del nostro sacro seraphica ordine el reuerendo padre e sublime theologo :person:`Maestro Gometio <gometius>` dignissimo della sacra scriptura precone frate :person:`Domenico per cognomento ponzone <domenico-ponzone>`: el reuerendissimo Padre Maestro :person:`Francesco busti <francesco-busti>`. Al presente nel degno conuento nostro de Milano regente deputato.
 

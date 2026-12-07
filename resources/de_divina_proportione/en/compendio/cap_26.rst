@@ -3,14 +3,15 @@
 :canonical_id: Cap. XXVI
 :folio: 0032
 :folios: 0032
+:title: Chapter XXVI: On the Formation of the Five Regular Bodies and the Proportion of Each to the Diameter of the Sphere, and First of the Tetrahedron
+:breadcrumb_title: Chapter XXVI
+:excerpt: Spherical construction of the regular tetrahedron (Euclid XIII.13) from a given sphere diameter and proof that the sphere diameter squared is sesquialter (3:2) to the edge squared.
 
 .. _compendio-cap_26:
 .. _compendio-cap_26-en:
 
-Chapter XXVI: How the First Regular Body, Called the Tetracedron or Pyramid, Is Formed in the Sphere
-====================================================================================================
-
-.. rubric:: How the First Regular Body, Called the Tetracedron or Pyramid of Four Triangular Bases, Is Formed and Placed in the Sphere.
+Chapter XXVI: On the Formation of the Five Regular Bodies and the Proportion of Each to the Diameter of the Sphere, and First of the Tetrahedron
+================================================================================================================================================
 
 Now that we have shown why there cannot be more than five regular bodies, we shall explain in order how each of them is formed from the given diameter of the sphere in which it is to be inscribed, beginning with the first, called the :term:`**tetracedron** <tetrahedron>` (:just:`XIII.13`).
 

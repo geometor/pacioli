@@ -4,14 +4,15 @@
 :folio: 0026
 :folios: 0026
 :card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
+:title: Chapter IX: What the Root of a Number and of Any Other Quantity Is
+:breadcrumb_title: Chapter IX
+:excerpt: Distinction between discrete rational square roots and deaf (surd) irrational roots as the numerical vocabulary required for the thirteen effects.
 
 .. _compendio-cap_09:
 .. _compendio-cap_09-en:
 
 Chapter IX: What the Root of a Number and of Any Other Quantity Is
 ==================================================================
-
-.. rubric:: What the Root of a Number and of Any Other Quantity Is
 
 Because in the course of our treatise we shall frequently have occasion to speak of **Roots** (*Radici*), it seems fitting to explain briefly here what that term signifies, even though we have treated of it at length in every way in our great work [*Summa*].
 

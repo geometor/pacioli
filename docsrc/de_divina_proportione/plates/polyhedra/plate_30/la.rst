@@ -4,11 +4,13 @@
 :folios: 0249
 :excerpt: Tabula XXX (1509): Dodecahedron abscisum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXX — Dodecahedron Abscisum Vacuum
+:breadcrumb_title: Tabula XXX
 
 .. _plates-polyhedra-plate_30-la:
 
-Tabula XXX (Folio 0249) — Dodecahedron Abscisum Vacuum
-======================================================
+Tabula XXX — Dodecahedron Abscisum Vacuum
+=========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

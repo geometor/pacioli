@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXIV
 :folio: 0031
 :folios: 0031
+:title: Capitel XXIV. Wie die genannten Wirkungen zur Zusammensetzung aller regelmässigen Körper und der von ihnen abhängigen beitragen
+:breadcrumb_title: Capitel XXIV
 
 .. _compendio-cap_24-de:
 
-CAPITEL XXIV
-============
-
-.. rubric:: Wie die genannten Wirkungen zur Zusammensetzung aller regelmässigen Körper und der von ihnen abhängigen beitragen.
+Capitel XXIV. Wie die genannten Wirkungen zur Zusammensetzung aller regelmässigen Körper und der von ihnen abhängigen beitragen
+===============================================================================================================================
 
 Nunmehr, erhabener Herzog, offenbart sich die Tugend und Kraft unserer vorerwähnten Proportion mit ihren eigenthümlichen Wirkungen am meisten, wie wir oben gesagt haben in der Bildung und Zusammensetzung sowohl der regelmässigen Körper, wie der von ihnen abhängigen. Zum bessern Verständniss werden wir hier im Folgenden, von ihnen der Ordnung nach sprechen; und zwar zuerst von den fünf wesentlichen, die mit anderm Namen reguläre genannt werden, sodann nach und nach von einigen hinreichend hervorragenden von ihnen abhängigen. Zuerst aber ist zu erklären, warum die genannten Körper reguläre seien. Zweitens ist nachzuweisen, wie in der Natur die Bildung eines sechsten nicht möglich sei.
 

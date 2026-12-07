@@ -2,11 +2,13 @@
 :canonical_id: Letter I / J
 :folio: 0155
 :folios: 0155
+:title: Lettera I / J
+:breadcrumb_title: Lettera I / J
 
 .. _plates-alphabet-i-it:
 
-Lettera I / J (Folio 0155)
-==========================
+Lettera I / J
+=============
 
 .. rubric:: Proporzioni costruttive della lettera i / j
 

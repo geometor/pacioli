@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXIV
 :folio: 0031
 :folios: 0031
+:title: Chapter XXIV — Critical Notes
+:breadcrumb_title: Chapter XXIV
 
 .. _compendio-cap_24-notes:
 
-CHAPTER XXIV — Critical Commentary & Notes
-==========================================
+Chapter XXIV — Critical Notes
+=============================
 
-.. rubric:: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents.
+.. rubric:: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents
 
 Historical & Mathematical Commentary
 ------------------------------------

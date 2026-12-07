@@ -4,11 +4,13 @@
 :folios: 0297
 :excerpt: Tabula LIII (1509): Columna laterata exagona solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LIII — Columna Laterata Exagona Solida
+:breadcrumb_title: Tabula LIII
 
 .. _plates-polyhedra-plate_54-la:
 
-Tabula LIII (Folio 0297) — Columna Laterata Exagona Solida
-==========================================================
+Tabula LIII — Columna Laterata Exagona Solida
+=============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

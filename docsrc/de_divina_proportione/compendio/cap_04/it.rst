@@ -4,13 +4,13 @@
 :canonical_id: Cap. IV
 :folio: 0022
 :folios: 0022
+:title: Capitolo IV. De quelle cose chel lectore ala intelligentia de questo debia obseruare
+:breadcrumb_title: Capitolo IV
 
 .. _compendio-cap_04-it:
 
-CAPITOLO IV
-===========
-
-.. rubric:: De quelle cose chel lectore ala intelligentia de questo debia obseruare.
+Capitolo IV. De quelle cose chel lectore ala intelligentia de questo debia obseruare
+====================================================================================
 
 Apresso per men briga nel sequente e da notare quando se allegara aleuolte :cite:`la prima del primo <euclid:elements:I.1>` :cite:`la quarta del secondo <euclid:elements:II.4>` :cite:`la decima del quinto <euclid:elements:V.10>` la 20. del 6. e cosi scorrendo fin al quintodecimo sempre se debìa intendere per la prima cotatione el numero dele conclusioni. E per la secondo cotatione el numero deli libri del nostro philosopho :person:`Euclide <euclid>` quale al tutto immitamo commo archimandritta de queste faculta. Cioè dicendo :cite:`per la quinta del primo <euclid:elements:I.5>` voi dire :cite:`per la quinta conclusione del suo primo <euclid:elements:I.5>` libro: e cosi deglialtri libri partiali del suo libro totale deli elementi e primi principii de :term:`Arithmetica <arithmetica>` e :term:`Geometria <geometria>`.
 

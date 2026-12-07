@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXVII
 :folio: 0032
 :folios: 0032, 0033
+:title: Chapter XXVII — Critical Notes
+:breadcrumb_title: Chapter XXVII
 
 .. _compendio-cap_27-notes:
 
-CHAPTER XXVII — Critical Commentary & Notes
-===========================================
+Chapter XXVII — Critical Notes
+==============================
 
-.. rubric:: How the Second Regular Body, Called the Exacedron or Cube, Is Formed and Placed in the Sphere.
+.. rubric:: On the Formation of the Cube and Its Proportion to the Sphere
 
 Historical & Mathematical Commentary
 ------------------------------------

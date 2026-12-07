@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXV
 :folio: 0055
 :folios: 0055, 0056
+:title: Chapter LXV — Critical Notes
+:breadcrumb_title: Chapter LXV
 
 .. _compendio-cap_65-notes:
 
-CHAPTER LXV — Critical Commentary & Notes
-=========================================
+Chapter LXV — Critical Notes
+============================
 
-.. rubric:: On Lateral (Polygonal) Pyramids and Their Varieties: Right, Oblique, and Truncated (Plates LI–LIX).
+.. rubric:: On Lateral Pyramids and Their Varieties
 
 Historical & Mathematical Commentary
 ------------------------------------

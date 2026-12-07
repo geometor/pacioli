@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXXIX
 :folio: 0042
 :folios: 0042
+:title: Capitel XXXIX. Von der Bildung des Dodekaeders im Ikosaeder
+:breadcrumb_title: Capitel XXXIX
 
 .. _compendio-cap_39-de:
 
-CAPITEL XXXIX
-=============
-
-.. rubric:: Von der Bildung des Dodekaeders im Ikosaeder.
+Capitel XXXIX. Von der Bildung des Dodekaeders im Ikosaeder
+===========================================================
 
 Das :term:`Ikosaeder <icosahedron>` hat, wie gesagt, zwölf körperliche Ecken, jede in fünf ebenen Winkeln ihrer fünf Dreiecke enthalten. Wenn man daher das :term:`Dodekaeder <dodecahedron>` in dasselbe beschreiben will, so muss man zuerst nach dem, was wir in diesem Tractat vorher gelehrt haben, das in Rede stehende :term:`Ikosaeder <icosahedron>` bilden, und nachdem es demgemäss ordnungsmässig hergestellt, so finde man nach der fünften des vierten von jeder seiner Dreiecksflächen den Mittelpunkt, und diese verbinden wir sodann alle unter einander durch dreissig gerade Linien derart, dass sich nothwendigerweise zwölf Fünfecke bilden, deren jedes einer körperlichen Ecke des besagten :term:`Ikosaeders <icosahedron>` gegenüberliegt.
 

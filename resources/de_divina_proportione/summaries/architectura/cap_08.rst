@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. VIII
 :folio: 0074
 :folios: 0074, 0075
+:title: Chapter VIII — Summary
+:breadcrumb_title: Chapter VIII
 
 .. _architectura-cap_08-summary:
 
-Chapter VIII: Ancient and Modern Columns in Italy and Critique of Leon Battista Alberti
-=======================================================================================
+Chapter VIII — Summary
+======================
 
-.. rubric:: Summary of Pacioli's Critique of Alberti's *Italico More* and Field Survey of Classical and Renaissance Columns
+.. rubric:: Pacioli's Critique of Alberti's *Italico More* and Field Survey of Classical and Renaissance Columns
 
 Recalling the many months he lived in Rome as the guest of Leon Battista Alberti during the pontificate of Pope Paul II, Pacioli warmly praises Alberti's humanist learning in *De re aedificatoria* yet reproaches him for regional ingratitude. Whereas Vitruvius repeatedly honors Tuscany by designating the Tuscan order *Tuscanico more*, Alberti substitutes the broader term *Italico more*, eclipsing the architectural renown of their native homeland.
 

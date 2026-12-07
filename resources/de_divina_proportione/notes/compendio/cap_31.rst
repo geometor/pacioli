@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXI
 :folio: 0038
 :folios: 0038, 0039, 0040
+:title: Chapter XXXI — Critical Notes
+:breadcrumb_title: Chapter XXXI
 
 .. _compendio-cap_31-notes:
 
-CHAPTER XXXI — Critical Commentary & Notes
-==========================================
+Chapter XXXI — Critical Notes
+=============================
 
-.. rubric:: On the Rule and Way to Find the Sides of All Five Regular Bodies Placed in One and the Same Sphere, and Their Comparison with One Another.
+.. rubric:: To Find the Sides of All Five Regular Bodies
 
 Historical & Mathematical Commentary
 ------------------------------------

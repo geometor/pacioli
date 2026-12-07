@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLVII
 :folio: 0043
 :folios: 0043
+:title: Chapter XLVII — Summary
+:breadcrumb_title: Chapter XLVII
 
 .. _compendio-cap_47-summary:
 

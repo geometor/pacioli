@@ -4,11 +4,13 @@
 :folios: 0275
 :excerpt: Tabula XLIII (1509): Pyramis laterata triangula solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula XLIII — Pyramis Laterata Triangula Solida
+:breadcrumb_title: Tabula XLIII
 
 .. _plates-polyhedra-plate_43-la:
 
-Tabula XLIII (Folio 0275) — Pyramis Laterata Triangula Solida
-=============================================================
+Tabula XLIII — Pyramis Laterata Triangula Solida
+================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

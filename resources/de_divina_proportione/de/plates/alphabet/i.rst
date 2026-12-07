@@ -2,11 +2,13 @@
 :canonical_id: Letter I / J
 :folio: 0155
 :folios: 0155
+:title: Buchstabe I / J
+:breadcrumb_title: Buchstabe I / J
 
 .. _plates-alphabet-i-de:
 
-Buchstabe I / J (Folio 0155)
-============================
+Buchstabe I / J
+===============
 
 .. rubric:: Konstruktive Proportionen des Buchstabens J
 

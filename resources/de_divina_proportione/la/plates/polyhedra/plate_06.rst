@@ -4,11 +4,13 @@
 :folios: 0197
 :excerpt: Tabula VI (1509): Tetrahedron elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula VI — Tetrahedron Elevatum Vacuum
+:breadcrumb_title: Tabula VI
 
 .. _plates-polyhedra-plate_06-la:
 
-Tabula VI (Folio 0197) — Tetrahedron Elevatum Vacuum
-====================================================
+Tabula VI — Tetrahedron Elevatum Vacuum
+=======================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

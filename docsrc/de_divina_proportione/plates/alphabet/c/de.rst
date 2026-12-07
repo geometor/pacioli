@@ -2,11 +2,13 @@
 :canonical_id: Letter C
 :folio: 0143
 :folios: 0143
+:title: Buchstabe C
+:breadcrumb_title: Buchstabe C
 
 .. _plates-alphabet-c-de:
 
-Buchstabe C (Folio 0143)
-========================
+Buchstabe C
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens C
 

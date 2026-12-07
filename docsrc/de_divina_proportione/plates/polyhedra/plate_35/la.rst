@@ -4,11 +4,13 @@
 :folios: 0259
 :excerpt: Tabula XXXV (1509): Vigintisex basium planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXXV — Vigintisex Basium Planum Solidum
+:breadcrumb_title: Tabula XXXV
 
 .. _plates-polyhedra-plate_35-la:
 
-Tabula XXXV (Folio 0259) — Vigintisex Basium Planum Solidum
-===========================================================
+Tabula XXXV — Vigintisex Basium Planum Solidum
+==============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

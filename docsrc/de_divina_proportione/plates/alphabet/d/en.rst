@@ -3,12 +3,14 @@
 :folio: 0145
 :folios: 0145
 :media_style: dark-plate
+:title: Letter D
+:breadcrumb_title: Letter D
 
 .. _plates-alphabet-d:
 .. _plates-alphabet-d-en:
 
-Letter D (Folio 0145)
-=====================
+Letter D
+========
 
 .. rubric:: Constructive Proportions of Capital Letter D
 

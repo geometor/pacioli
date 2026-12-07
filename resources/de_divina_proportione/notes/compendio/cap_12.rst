@@ -4,11 +4,13 @@
 :canonical_id: Cap. XII
 :folio: 0027
 :folios: 0027
+:title: Chapter XII — Critical Notes
+:breadcrumb_title: Chapter XII
 
 .. _compendio-cap_12-notes:
 
-CHAPTER XII — Critical Commentary & Notes
-=========================================
+Chapter XII — Critical Notes
+============================
 
 .. rubric:: On Its Third Singular Effect
 

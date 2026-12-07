@@ -3,12 +3,14 @@
 :folio: 0173
 :folios: 0173
 :media_style: dark-plate
+:title: Letter R
+:breadcrumb_title: Letter R
 
 .. _plates-alphabet-r:
 .. _plates-alphabet-r-en:
 
-Letter R (Folio 0173)
-=====================
+Letter R
+========
 
 .. rubric:: Constructive Proportions of Capital Letter R
 

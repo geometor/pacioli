@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXXII
 :folio: 0040
 :folios: 0040
+:title: Capitel XXXII. Von dem Verhältnisse genannter Körper unter einander und zu den von ihnen abhängigen
+:breadcrumb_title: Capitel XXXII
 
 .. _compendio-cap_32-de:
 
-CAPITEL XXXII
-=============
-
-.. rubric:: Von dem Verhältnisse genannter Körper unter einander und zu den von ihnen abhängigen.
+Capitel XXXII. Von dem Verhältnisse genannter Körper unter einander und zu den von ihnen abhängigen
+===================================================================================================
 
 Nachdem verstanden, dass die fünf genannten regelmässigen Körper hinreichen, und die Unmöglichkeit nachgewiesen, dass es deren mehr als fünf gebe, zugleich mit der Art und Weise, wie die von ihnen abhängigen ins Unendliche fortschreiten, so folgt die Art ihrer Verhältnisse unter einander geben zu müssen, sowohl sofern sie sich auf Ausdehnung und Inhalt, wie auf ihre Oberfläche beziehen; sodann vom Einschluss des einen im andern und umgekehrt, und zuerst von ihrem körperlichen Inhalte.
 

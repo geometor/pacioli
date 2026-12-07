@@ -10,20 +10,12 @@
 Summary of Arithmetic, Geometry, Proportions and Proportionality — Sources & Build
 ==================================================================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Summary of Arithmetic, Geometry, Proportions and Proportionality </summa_1494/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Summary of Arithmetic, Geometry, Proportions and Proportionality </summa_1494/index>`
 
 The Journey
 -----------
 
-*Summary of Arithmetic, Geometry, Proportions and Proportionality* is transcribed directly from Public Domain archival scans indexed in ``resources/summa_1494/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/summa_1494/`` compile into synchronized reading tracks (EN · IT · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Calibrated Vector Diagrams** — Geometric figures are rendered as interactive ``.euclid-graphic`` SVGs linked directly to the text through inline ``:g:``/``:eq:`` semantic bindings.
-
-.. include:: _stats.rst.inc
+*Summary of Arithmetic, Geometry, Proportions and Proportionality* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

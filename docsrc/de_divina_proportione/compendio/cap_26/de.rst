@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXVI
 :folio: 0032
 :folios: 0032
+:title: Capitel XXVI. Von der Anfertigung oder Bildung jener fünf regelmässigen Körper und dem Verhältnisse eines jeden zum Durchmesser der Kugel, und zwar zuerst vom Tetraeder
+:breadcrumb_title: Capitel XXVI
 
 .. _compendio-cap_26-de:
 
-CAPITEL XXVI
-============
-
-.. rubric:: Von der Anfertigung oder Bildung jener fünf regelmässigen Körper und dem Verhältnisse eines jeden zum Durchmesser der Kugel," und zwar zuerst vom Tetraeder.
+Capitel XXVI. Von der Anfertigung oder Bildung jener fünf regelmässigen Körper und dem Verhältnisse eines jeden zum Durchmesser der Kugel, und zwar zuerst vom Tetraeder
+========================================================================================================================================================================
 
 Nachdem gesehen und verstanden, was reguläre Körper und wie viele genau vorhanden seien, so folgt jetzt zu sagen, wie sie gebildet werden, damit sie genau von einer Kugel umgeben seien und ferner, welches Verhältniss und Bestimmung von ihnen oder ihren Seiten zum Durchmesser der Kugel stattfinden müsse, damit sie Jene genau umschliesse. Mittelst derselben gelangt man zur Kenntniss von ihnen allen. Demgemäss werden wir zuerst vom :term:`Tetraeder <tetrahedron>`, d. h. vom Körper aus vier gleichseitigen Dreiecksflächen sprechen und sodann nach und nach von jedem andern der Reihenfolge nach.
 

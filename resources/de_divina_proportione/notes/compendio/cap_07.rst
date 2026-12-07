@@ -4,11 +4,13 @@
 :canonical_id: Cap. VII
 :folio: 0023
 :folios: 0023, 0024, 0025
+:title: Chapter VII — Critical Notes
+:breadcrumb_title: Chapter VII
 
 .. _compendio-cap_07-notes:
 
-CHAPTER VII — Critical Commentary & Notes
-=========================================
+Chapter VII — Critical Notes
+============================
 
 .. rubric:: On the First Effect of a Line Divided According to Our Proportion
 

@@ -2,11 +2,13 @@
 :canonical_id: Letter X
 :folio: 0181
 :folios: 0181
+:title: Lettera X
+:breadcrumb_title: Lettera X
 
 .. _plates-alphabet-x-it:
 
-Lettera X (Folio 0181)
-======================
+Lettera X
+=========
 
 .. rubric:: Proporzioni costruttive della lettera x
 

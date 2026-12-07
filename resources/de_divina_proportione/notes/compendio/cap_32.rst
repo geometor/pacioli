@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXII
 :folio: 0040
 :folios: 0040
+:title: Chapter XXXII — Critical Notes
+:breadcrumb_title: Chapter XXXII
 
 .. _compendio-cap_32-notes:
 
-CHAPTER XXXII — Critical Commentary & Notes
-===========================================
+Chapter XXXII — Critical Notes
+==============================
 
-.. rubric:: On the Proportion of the Said Regular Bodies to One Another, Especially that of the Ycocedron to the Duodecedron.
+.. rubric:: On the Proportion of the Said Regular Bodies to One Another and to Their Dependents
 
 Historical & Mathematical Commentary
 ------------------------------------

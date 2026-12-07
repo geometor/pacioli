@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXII
 :folio: 0053
 :folios: 0053, 0054
+:title: Chapter LXII — Summary
+:breadcrumb_title: Chapter LXII
 
 .. _compendio-cap_62-summary:
 

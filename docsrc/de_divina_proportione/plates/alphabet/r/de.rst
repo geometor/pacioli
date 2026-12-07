@@ -2,11 +2,13 @@
 :canonical_id: Letter R
 :folio: 0173
 :folios: 0173
+:title: Buchstabe R
+:breadcrumb_title: Buchstabe R
 
 .. _plates-alphabet-r-de:
 
-Buchstabe R (Folio 0173)
-========================
+Buchstabe R
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens R
 

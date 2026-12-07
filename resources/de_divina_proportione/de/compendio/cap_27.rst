@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXVII
 :folio: 0032
 :folios: 0032, 0033
+:title: Capitel XXVII. Von der Anfertigung des Würfels und seinem Verhältniss zur Kugel
+:breadcrumb_title: Capitel XXVII
 
 .. _compendio-cap_27-de:
 
-CAPITEL XXVII
-=============
-
-.. rubric:: Von der Anfertigung des Würfels und seinem Verhältniss zur Kugel.
+Capitel XXVII. Von der Anfertigung des Würfels und seinem Verhältniss zur Kugel
+===============================================================================
 
 Es folgt zu zeigen, wie der Kubus gebildet wird, und welches das Verhältniss zwischen seiner Seite und dem Durchmesser der Kugel sein muss, damit sie ihn genau umschliesse. Deswegen sage ich, genannter Körper müsse auf folgende Art gebildet werden, nämlich: zuerst nehme man den Durchmesser der Kugel an, in welche wir ihn genau einzufügen beabsichtigen. Und dieser sei die Linie ab, über der ich den Halbkreis db beschreiben werde. Und dann werde ich den Durchmesser im Punkte c theilen, so wie ich es bei der Bildung der vorhergehenden Pyramide gemacht, nämlich dass der Theil c doppelt so gross als bc sei, und die Linie cd ziehe man senkrecht zu ab, und man ziehe ferner noch die Linien db und da.
 

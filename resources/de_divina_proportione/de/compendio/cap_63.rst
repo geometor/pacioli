@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXIII
 :folio: 0054
 :folios: 0054
+:title: Capitel LXIII. Von dem Verfahren, alle kantigen Säulen ausmessen zu können
+:breadcrumb_title: Capitel LXIII
 
 .. _compendio-cap_63-de:
 
-CAPITEL LXIII
-=============
-
-.. rubric:: Von dem Verfahren, alle kantigen Säulen ausmessen zu können.
+Capitel LXIII. Von dem Verfahren, alle kantigen Säulen ausmessen zu können
+==========================================================================
 
 XLV. XLVl. Nachdem die Methode zur Ausmessung der runden gezeigt, so folgt die der eckigen. Bezüglich dieser gilt gleicherweise diese als Regel und mit Genauigkeit, nämlich, dass man stets den Flächeninhalt einer ihrer Grundflächen bestimme, welche man will, und was es macht, multiplicire man sodann mit der Höhe oder Länge besagter Säule. Und dies letztere Product ist genau ihre körperliche Masse oder Ausdehnung. Und mögen sie von so viel Seitenflächen sein, wie man will, es trügt niemals. Angenommen z. B. die kantige tetragonische Säule ab, welche 10 hoch sei und jede ihrer Grundlinien sei 6 nach jeder Richtung. Ich sage, dass man zuerst den Flächeninhalt einer der besagten Grundflächen bestimme.
 

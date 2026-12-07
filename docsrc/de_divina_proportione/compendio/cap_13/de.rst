@@ -4,13 +4,13 @@
 :canonical_id: Cap. XIII
 :folio: 0027
 :folios: 0027
+:title: Capitel XIII. Von ihrer vierten unsagbaren Wirkung
+:breadcrumb_title: Capitel XIII
 
 .. _compendio-cap_13-de:
 
-CAPITEL XIII
-============
-
-.. rubric:: Von ihrer vierten unsagbaren Wirkung.
+Capitel XIII. Von ihrer vierten unsagbaren Wirkung
+==================================================
 
 Wenn eine Grösse nach unserer :term:`göttlichen Proportion <divina-proportione>` getheilt wird und man zu der ganzen Grösse ihren grösseren Abschnitt hinzufügt, so werden genannte Summe und genannter grösserer Abschnitt Theile einer anderen ebenso getheilten Grosse sein.- Und der grössere Abschnitt dieser zweiten so getheilten Grösse wird immer die ganze zuerst genannte Grösse sein. Es sei z. B, die nach unserer einzigen Proportion getheilte Grösse IO so dass ihr grösserer Abschnitt \/~\2S — 5, der kleinere i5 — 1 sein wird.
 

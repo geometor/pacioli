@@ -3,14 +3,15 @@
 :canonical_id: Cap. LXVI
 :folio: 0056
 :folios: 0056
+:title: Chapter LXVI: On the Way and Method to Measure Every Pyramid
+:breadcrumb_title: Chapter LXVI
+:excerpt: Universal one-third volume rule for every complete round or lateral pyramid (Euclid XII.7 and XII.10), worked numerically on a cone of diameter 7 and altitude 10.
 
 .. _compendio-cap_66:
 .. _compendio-cap_66-en:
 
-Chapter LXVI: On the Way and Rule to Know How to Measure Every Complete Pyramid
-===============================================================================
-
-.. rubric:: On the Way and Rule to Know How to Measure Every Complete Pyramid, Round or Lateral.
+Chapter LXVI: On the Way and Method to Measure Every Pyramid
+============================================================
 
 The true and exact measure of every complete pyramid (*pyramide integra*), whether **round** (cone) or **lateral** (polygonal pyramid), is obtained from the volume of its corresponding column in the following universal manner (:just:`XII.7` Corollary, :just:`XII.10`):
 

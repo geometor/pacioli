@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXVIII
 :folio: 0033
 :folios: 0033, 0034
+:title: Chapter XXVIII — Critical Notes
+:breadcrumb_title: Chapter XXVIII
 
 .. _compendio-cap_28-notes:
 
-CHAPTER XXVIII — Critical Commentary & Notes
-============================================
+Chapter XXVIII — Critical Notes
+===============================
 
-.. rubric:: How the Third Regular Body, Called the Octocedron of Eight Triangular Bases, Is Formed in the Sphere.
+.. rubric:: How the Octahedron Exactly Inscribable in the Sphere Is Formed, and Its Proportion to the Sphere
 
 Historical & Mathematical Commentary
 ------------------------------------

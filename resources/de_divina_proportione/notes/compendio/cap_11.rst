@@ -4,11 +4,13 @@
 :canonical_id: Cap. XI
 :folio: 0026
 :folios: 0026
+:title: Chapter XI — Critical Notes
+:breadcrumb_title: Chapter XI
 
 .. _compendio-cap_11-notes:
 
-CHAPTER XI — Critical Commentary & Notes
-========================================
+Chapter XI — Critical Notes
+===========================
 
 .. rubric:: On Its Second Essential Effect
 

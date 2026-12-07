@@ -3,14 +3,15 @@
 :canonical_id: Cap. XXV
 :folio: 0031
 :folios: 0031, 0032
+:title: Chapter XXV: How There Cannot Be More Than Five Regular Bodies
+:breadcrumb_title: Chapter XXV
+:excerpt: Exhaustive solid-angle proof (Euclid XI.21 and XIII.18) establishing why exactly five regular polyhedra—three triangular, one square, and one pentagonal—can exist in nature.
 
 .. _compendio-cap_25:
 .. _compendio-cap_25-en:
 
-Chapter XXV: How It Is Not Possible for There to Be More Than Five Regular Bodies in Nature
-===========================================================================================
-
-.. rubric:: How It Is Not Possible for There to Be More Than Five Regular Bodies in Nature, and Why.
+Chapter XXV: How There Cannot Be More Than Five Regular Bodies
+==============================================================
 
 Having seen the sublime and marvelous effects of our :term:`Divine Proportion <divina-proportione>` in plane figures and lines, it now follows, most lofty Duke, to treat of the five regular solid bodies—which, as we said at the outset, are those that have equal sides, equal plane bases (faces), and equal :term:`solid angles <angulo-solido>`, and which, when placed in a sphere, touch its interior surface with all their vertices—and first to demonstrate why in the nature of things there cannot be more than five such bodies (:just:`XIII.18` Scholium; :just:`XI.21`).
 

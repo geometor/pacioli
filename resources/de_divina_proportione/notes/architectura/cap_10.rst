@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. X
 :folio: 0076
 :folios: 0076
+:title: Chapter X — Critical Notes
+:breadcrumb_title: Chapter X
 
 .. _architectura-cap_10-notes:
 
-CHAPTER X — Critical Commentary & Notes
-=======================================
+Chapter X — Critical Notes
+==========================
 
-.. rubric:: On Round and Lateral Pyramids in Architecture, and Praise of Leonardo da Vinci's Incomparable Drawings.
+.. rubric:: On Round and Lateral Pyramids
 
 Historical & Mathematical Commentary
 ------------------------------------

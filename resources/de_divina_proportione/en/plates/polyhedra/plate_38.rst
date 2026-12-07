@@ -4,12 +4,14 @@
 :folios: 0265
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated rhombicuboctahedron, displaying twenty-six radiating open pyramidal cages.
 :media_style: dark-plate
+:title: Plate XXXVIII — Hollow Elevated 26-Base Body
+:breadcrumb_title: Plate XXXVIII
 
 .. _plates-polyhedra-plate_38:
 .. _plates-polyhedra-plate_38-en:
 
-Plate XXXVIII (Folio 0265) — Hollow Elevated 26-Base Body
-=========================================================
+Plate XXXVIII — Hollow Elevated 26-Base Body
+============================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

@@ -3,12 +3,14 @@
 :folio: 0153
 :folios: 0153
 :media_style: dark-plate
+:title: Letter H
+:breadcrumb_title: Letter H
 
 .. _plates-alphabet-h:
 .. _plates-alphabet-h-en:
 
-Letter H (Folio 0153)
-=====================
+Letter H
+========
 
 .. rubric:: Constructive Proportions of Capital Letter H
 

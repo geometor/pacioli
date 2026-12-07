@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XIX
 :folio: 0080
 :folios: 0080, 0081
+:title: Chapter XIX — Critical Notes
+:breadcrumb_title: Chapter XIX
 
 .. _architectura-cap_19-notes:
 
-CHAPTER XIX — Critical Commentary & Notes
-=========================================
+Chapter XIX — Critical Notes
+============================
 
-.. rubric:: How the Architect Must Govern Himself in Cramped and Irregular Sites, Why Continuous Geometric Proportion Is Wider Than Discrete Numerical Proportion, and Praise of Master Piero della Francesca.
+.. rubric:: How the Architect Must Govern Himself in Narrow Sites
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. II
 :folio: 0067
 :folios: 0067, 0068
+:title: Chapter II — Critical Notes
+:breadcrumb_title: Chapter II
 
 .. _architectura-cap_02-notes:
 
-CHAPTER II — Critical Commentary & Notes
-========================================
+Chapter II — Critical Notes
+===========================
 
-.. rubric:: On the Distance from the Profile to the Nape (*Cotozzo*) of the Said Head, on the Proportions of the Eye and Ear, and on the Painter's Perspective Net (*Rete*).
+.. rubric:: On the Distance from the Profile to the Nape of the Said Head, and the Parts Between Them, Eye and Ear
 
 Historical & Mathematical Commentary
 ------------------------------------

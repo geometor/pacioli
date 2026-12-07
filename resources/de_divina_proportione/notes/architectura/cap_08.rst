@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. VIII
 :folio: 0074
 :folios: 0074, 0075
+:title: Chapter VIII — Critical Notes
+:breadcrumb_title: Chapter VIII
 
 .. _architectura-cap_08-notes:
 
-CHAPTER VIII — Critical Commentary & Notes
-==========================================
+Chapter VIII — Critical Notes
+=============================
 
-.. rubric:: Where Columns Most Duly Made by the Ancients and Moderns Are Found Today in Italy, Critique of Leon Battista Alberti, and the Most Perfect Column in Venice at the Ca' Grande (Frari).
+.. rubric:: Where Columns Most Duly Made by the Ancients and Moderns Are Now Found in Italy
 
 Historical & Mathematical Commentary
 ------------------------------------

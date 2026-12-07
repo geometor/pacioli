@@ -4,13 +4,13 @@
 :canonical_id: Cap. XVII
 :folio: 0028
 :folios: 0028
+:title: Capitel XVII. Von der umgekehrten Wirkung der vorhergehenden
+:breadcrumb_title: Capitel XVII
 
 .. _compendio-cap_17-de:
 
-CAPITEL XVII
-============
-
-.. rubric:: Von der umgekehrten Wirkung der vorhergehenden.
+Capitel XVII. Von der umgekehrten Wirkung der vorhergehenden
+============================================================
 
 Wenn eine Linie nach der Proportion getheilt ist, die einen mittleren und zwei äussere Abschnitte hat, so ist immer in dem Kreise wofüF der grössere Abschnitt die Seite des ihm einbeschriebenen Sechseckes ist, der kleinere die entsprechende Zehnecksseite. Wenn z. B. die getheilte Linie zehn wäre, so wird der grössere Abschnitt, welcher ]/"i25 — 5, immer die Seite des Sechseckes eines Kreises sein, dessen Durchmesser das Doppelte von √125 − 5, nämlich i/'doo — lo sein wird.
 

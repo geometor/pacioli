@@ -5,12 +5,14 @@
 :excerpt: Constantin Winterberg's 1889 Vienna introduction surveying Pacioli's collaboration with Piero della Francesca and Leonardo da Vinci, the visual rhythm of the golden section, and the architecture of the 1509 Venice edition.
 :card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
 :media_style: dark-plate
+:title: Winterberg's Critical Introduction
+:breadcrumb_title: Critical Introduction
 
 .. _winterberg-intro-en:
 .. _winterberg-intro:
 
-Winterberg's Critical Introduction (1889)
-=========================================
+Winterberg's Critical Introduction
+==================================
 
 .. rubric:: Preface and Historical-Mathematical Introduction by Constantin Winterberg (Vienna, 1889)
 

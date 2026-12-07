@@ -4,12 +4,14 @@
 :folios: 0269
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the seventy-two-base polyhedron, illuminating its latitude-and-meridian cupola ribbing.
 :media_style: dark-plate
+:title: Plate XL — Hollow 72-Base Body
+:breadcrumb_title: Plate XL
 
 .. _plates-polyhedra-plate_40:
 .. _plates-polyhedra-plate_40-en:
 
-Plate XL (Folio 0269) — Hollow 72-Base Body
-===========================================
+Plate XL — Hollow 72-Base Body
+==============================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

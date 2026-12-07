@@ -4,13 +4,13 @@
 :canonical_id: Cap. XVIII
 :folio: 0028
 :folios: 0028
+:title: Capitel XVIII. Von ihrer neunten über die anderen hinausgehenden Wirkung
+:breadcrumb_title: Capitel XVIII
 
 .. _compendio-cap_18-de:
 
-CAPITEL XVIII
-=============
-
-.. rubric:: Von ihrer neunten über die anderen hinausgehenden Wirkung.
+Capitel XVIII. Von ihrer neunten über die anderen hinausgehenden Wirkung
+========================================================================
 
 Wenn man im Kreise das gleichseitige Fünfeck bildet, und über seine zwei benachbarten Ecken, zwei gerade Linien von den Endpunkten seiner Seiten ausgehend spannt, so werden sich diese untereinander nothwendigerweise nach unserer Proportion theilen. Und jeder ihrer grössern Abschnitte wird stets die Seite des genannten Fünfeckes sein. Es sei z. B. das Pentagon abcde und von den Endpunkten c und a ziehe man die Sehne ac, die den Winkel b überspannt, und von den Endpunkten b und e ziehe man die andere Sehne be, die den Winkel a überspannt.
 

@@ -3,12 +3,14 @@
 :folio: 0141
 :folios: 0141
 :media_style: dark-plate
+:title: Letter B
+:breadcrumb_title: Letter B
 
 .. _plates-alphabet-b:
 .. _plates-alphabet-b-en:
 
-Letter B (Folio 0141)
-=====================
+Letter B
+========
 
 .. rubric:: Constructive Proportions of Capital Letter B
 

@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. VII
 :folio: 0073
 :folios: 0073, 0074
+:title: Chapter VII — Critical Notes
+:breadcrumb_title: Chapter VII
 
 .. _architectura-cap_07-notes:
 
-CHAPTER VII — Critical Commentary & Notes
-=========================================
+Chapter VII — Critical Notes
+============================
 
-.. rubric:: Wherein the Three Species of Columns—Ionic, Doric, and Corinthian—Differ from One Another, and Vitruvius's Account of Their Origin and of Callimachus's Invention of the Corinthian Capital.
+.. rubric:: Wherein the Three Species of the Said Columns Differ from One Another
 
 Historical & Mathematical Commentary
 ------------------------------------

@@ -3,12 +3,14 @@
 :folio: 0139
 :folios: 0139
 :media_style: dark-plate
+:title: Letter A
+:breadcrumb_title: Letter A
 
 .. _plates-alphabet-a:
 .. _plates-alphabet-a-en:
 
-Letter A (Folio 0139)
-=====================
+Letter A
+========
 
 .. rubric:: Constructive Proportions of Capital Letter A
 

@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. VII
 :folio: 0073
 :folios: 0073, 0074
+:title: Capitolo VII. In quello sienno differenti le tre spetie de dicte colonne fra loro
+:breadcrumb_title: Capitolo VII
 
 .. _architectura-cap_07-it:
 
-CAPITOLO VII
-============
-
-.. rubric:: In quello sienno differenti le tre spetie de dicte colonne fra loro.
+Capitolo VII. In quello sienno differenti le tre spetie de dicte colonne fra loro
+=================================================================================
 
 Ancora douete notare che dicte sorti de colonne cioè Jonica Dorica e corinta. tutte quanto olor basi, e :term:`stilobata <stilobata>` se fanno a vn medesimo modo. Ma li lor capitelli sonno diuersi.
 

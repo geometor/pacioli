@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLVI
 :folio: 0043
 :folios: 0043
+:title: Chapter XLVI — Summary
+:breadcrumb_title: Chapter XLVI
 
 .. _compendio-cap_46-summary:
 
 Chapter XLVI — Summary
 ======================
 
-.. rubric:: Summary of the Twelve Classical Inscriptions, the Conceit of the Holy Cross, and the Prerogative of the Dodecahedron
+.. rubric:: Twelve Classical Inscriptions, the Conceit of the Holy Cross, and the Prerogative of the Dodecahedron
 
 Summing up ``Cap. XXXIV``–``XLV`` for Duke :person:`Ludovico Sforza <ludovico-sforza>`, :person:`Pacioli <pacioli>` contrasts the :math:`5 \times 4 = 20` ordered pairs of distinct regular solids with the twelve constructions of :cite:`Campanus Book XV <campanus:euclid:XV.1–13>`: 1 in the :term:`tetrahedron <tetrahedron>`, 2 in the cube, 2 in the :term:`octahedron <octahedron>`, 3 in the :term:`icosahedron <icosahedron>`, and all 4 in the :term:`dodecahedron <dodecahedron>`.
 

@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. V
 :folio: 0071
 :folios: 0071
+:title: Chapter V — Critical Notes
+:breadcrumb_title: Chapter V
 
 .. _architectura-cap_05-notes:
 
-CHAPTER V — Critical Commentary & Notes
-=======================================
+Chapter V — Critical Notes
+==========================
 
-.. rubric:: On the Length (Height), Thickness, Entasis, and Base (*Spira*) of the Round Column.
+.. rubric:: On the Length and Thickness of the Said Column
 
 Historical & Mathematical Commentary
 ------------------------------------

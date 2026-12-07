@@ -3,11 +3,13 @@
 :layout: book
 :canonical_id: Winterberg (1889)
 :folio: pp. III–V, 1–15
+:title: Winterberg's Critical Introduction — Summary
+:breadcrumb_title: Critical Introduction
 
 .. _winterberg-intro-summary:
 
-Winterberg's Critical Introduction (1889) — Summary
-===================================================
+Winterberg's Critical Introduction — Summary
+============================================
 
 .. rubric:: Overview of Constantin Winterberg's Preface, Historical-Mathematical Introduction, and Editorial Principles (Vienna, 1889)
 

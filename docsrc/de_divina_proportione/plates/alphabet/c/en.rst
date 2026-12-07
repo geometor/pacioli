@@ -3,12 +3,14 @@
 :folio: 0143
 :folios: 0143
 :media_style: dark-plate
+:title: Letter C
+:breadcrumb_title: Letter C
 
 .. _plates-alphabet-c:
 .. _plates-alphabet-c-en:
 
-Letter C (Folio 0143)
-=====================
+Letter C
+========
 
 .. rubric:: Constructive Proportions of Capital Letter C
 

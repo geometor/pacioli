@@ -4,13 +4,13 @@
 :canonical_id: Cap. LI
 :folio: 0045
 :folios: 0045
+:title: Capitel LI. Vom ebenen vollen oder hohlen und vom abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Ikosaeder
+:breadcrumb_title: Capitel LI
 
 .. _compendio-cap_51-de:
 
-CAPITEL LI
-==========
-
-.. rubric:: Vom ebenen vollen oder hohlen und vom abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Ikosaeder.
+Capitel LI. Vom ebenen vollen oder hohlen und vom abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Ikosaeder
+================================================================================================================================
 
 XXI. XXII. Das ebene volle oder hohle :term:`Ikosaeder <icosahedron>` enthält 30 sämmtUch unter sich gleiche Linien oder Seiten; und diese erzeugen in ihm 60 ebene Winkel und zwölf Ecken. Und ferner bilden sie in demselben 20 Grenzflächen, die sämmtlich dreieckig, gleichseitig und gleichwinklig, und jede der genannten Ecken besteht oder ist enthalten in fünf ebenen Winkeln genannter dreiseitiger Grenzflächen, wie es seine materielle Figur ebenfalls zeigt.
 

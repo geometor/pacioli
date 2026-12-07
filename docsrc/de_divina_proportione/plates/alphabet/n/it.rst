@@ -2,11 +2,13 @@
 :canonical_id: Letter N
 :folio: 0163
 :folios: 0163
+:title: Lettera N
+:breadcrumb_title: Lettera N
 
 .. _plates-alphabet-n-it:
 
-Lettera N (Folio 0163)
-======================
+Lettera N
+=========
 
 .. rubric:: Proporzioni costruttive della lettera n
 

@@ -4,13 +4,15 @@
 :canonical_id: Cap. LVII
 :folio: 0050
 :folios: 0050, 0051
+:title: Chapter LVII — Critical Notes
+:breadcrumb_title: Chapter LVII
 
 .. _compendio-cap_57-notes:
 
-CHAPTER LVII — Critical Commentary & Notes
-==========================================
+Chapter LVII — Critical Notes
+=============================
 
-.. rubric:: How All Five Regular Bodies Are Placed in the Sphere, How Stonemasons May Carve Them from a Spherical Stone, and the Anecdote of Count Girolamo Riario and Melozzo da Forlì in Rome.
+.. rubric:: How All Five Regular Bodies Are Placed in the Sphere
 
 Historical & Mathematical Commentary
 ------------------------------------

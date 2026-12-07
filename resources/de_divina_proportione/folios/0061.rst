@@ -16,13 +16,13 @@ Folio 0061 (f. 23r) — Cap. LXXI, Prohemio (Architectura) (f. 23r) — De quell
 .. picture:: 0061.c2.png
    :alt: Folio 0061 Capolettera c2
 
-Cap. LXXI: De quello se intenda per questi vocabuli fra le mathematici vsitati cioè ypothesi ypothumissa corausto cono pyramidale corda pentagonica perpendiculare catheto dyametro paralelo- grammo dyagonale centro saetta. (continuatio)
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Cap. LXXI: De quello se intenda per questi vocabuli fra le mathematici vsitati cioè ypothesi ypothumissa corausto cono pyramidale corda pentagonica perpendiculare catheto dyametro paralelogrammo dyagonale centro saetta. (continuatio)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Sedente summo pontifice Alexandro VI. del suo pontificato anno VII. I) 1. da.
 
-Tractato de l'Architectura — Prohemio: Ali suoi carissimi discipuli e alieui Cesaro dal saxo. Cera del cera. Rainer Francesco de pippo. Bernardino e Marsilio da monte e Hieronymo del jecciarino e compagni de Borgo San Sepulchro degni lapicidi de scultura, e architectonica faculta solertissimi sectatori. Frate Luca paciuolo suo conteraneo ordinis Minorum et sacrae theologie professor. Si Placet Deo.
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Tractato de l'Architectura — Prohemio: Ali suoi carissimi discipuli e alieui Cesaro dal saxo. Cera del cera. Rainer Francesco de pippo. Bernardino e Marsilio da monte e Hieronymo del fecciarino e compagni de Borgo San Sepulchro degni lapicidi de scultura, e architectonica faculta solertissimi sectatori. Frate Luca paciuolo suo conteraneo ordinis Minorum et sacrae theologie professor. S. P. D.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Essendo da voi più volte pregato che oltra la prathica de :term:`Arithmetica <arithmetica>` e :term:`Geometria <geometria>` datoui insiemi ancora con quelle dar viuolesse alcuna norma e modo a poter consequire el vostro disiato effecto delarchitectura non posso (quantunque occupatissimo per la commune vtilita deli presenti e futuri in la expeditione dele nostre opere e discipline Mathematici quali so con ogni solicitudine in procincto de loro impressione) che se non in tutto ma in parte non satisfacio ala vostra humana preghiera: maxime quanto cognoscero al proposito vostro necessario.
 

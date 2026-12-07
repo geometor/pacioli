@@ -4,14 +4,15 @@
 :folio: 0023
 :folios: 0023, 0024, 0025
 :card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
+:title: Chapter VII: On the First Effect of a Line Divided According to Our Proportion
+:breadcrumb_title: Chapter VII
+:excerpt: Enunciation of the First Effect (Euclid XIII.1), formal definition of extreme and mean ratio across three terms, and proof of its invariable irrationality.
 
 .. _compendio-cap_07:
 .. _compendio-cap_07-en:
 
 Chapter VII: On the First Effect of a Line Divided According to Our Proportion
 ==============================================================================
-
-.. rubric:: On the First Effect of a Line Divided According to Our Proportion
 
 .. enunciation::
 

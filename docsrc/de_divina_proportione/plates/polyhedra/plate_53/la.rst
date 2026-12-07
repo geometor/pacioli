@@ -4,11 +4,13 @@
 :folios: 0295
 :excerpt: Tabula LII (1509): Pyramis laterata penthagona vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LII — Pyramis Laterata Penthagona Vacua
+:breadcrumb_title: Tabula LII
 
 .. _plates-polyhedra-plate_53-la:
 
-Tabula LII (Folio 0295) — Pyramis Laterata Penthagona Vacua
-===========================================================
+Tabula LII — Pyramis Laterata Penthagona Vacua
+==============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

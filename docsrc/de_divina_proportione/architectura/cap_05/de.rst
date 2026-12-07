@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. V
 :folio: 0071
 :folios: 0071
+:title: Capitel V. Es folgt, von der Länge und Dicke besagter Säulen zu sprechen
+:breadcrumb_title: Capitel V
 
 .. _architectura-cap_05-de:
 
-CAPITEL V
-=========
-
-.. rubric:: Es folgt, von der Länge und Dicke besagter Säulen zu sprechen.
+Capitel V. Es folgt, von der Länge und Dicke besagter Säulen zu sprechen
+========================================================================
 
 Besagte runde Säulen werden beliebig hoch gemacht: ihre Höhe theilt sich in sechs gleiche Theile, und bisweilen in acht und sieben, wie ihr weiter unten verstehen werdet, und der eine ist Durchmesser ihrer untern Verjüngung, nämlich ef, welche Verjüngung um so grösser sein muss als die obere, um wie viel der Vorsprung des Trochilus an der obern beträgt, d. h. dass die Verjüngung unterhalb ohne ihren Trochilus ebenso gross sein muss, wie die obere, mit besagtem Trochilus, um dem Gewicht zu widerstehen. Von jener Verjüngung bis zum dritten Theil ihrer Höhe wächst sie allmählich in ähnlicher Art wie der menschliche Körper, und für ein ferneres Drittel wird diese Dicke beibehalten.
 

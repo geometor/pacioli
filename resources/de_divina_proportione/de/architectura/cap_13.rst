@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XIII
 :folio: 0078
 :folios: 0078
+:title: Capitel XIII. Vom Intervall zwischen einem Tygraphen und dem andern
+:breadcrumb_title: Capitel XIII
 
 .. _architectura-cap_13-de:
 
-CAPITEL XIII
-============
-
-.. rubric:: Vom Intervall zwischen einem Tygraphen und dem andern.
+Capitel XIII. Vom Intervall zwischen einem Tygraphen und dem andern
+===================================================================
 
 Das was wir von der Stellung der Säulen gesagt haben, das Nämliche sage ich müsse man bei den Tygraphen beobachten.
 

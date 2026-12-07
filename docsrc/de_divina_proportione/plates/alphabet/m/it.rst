@@ -2,11 +2,13 @@
 :canonical_id: Letter M
 :folio: 0161
 :folios: 0161
+:title: Lettera M
+:breadcrumb_title: Lettera M
 
 .. _plates-alphabet-m-it:
 
-Lettera M (Folio 0161)
-======================
+Lettera M
+=========
 
 .. rubric:: Proporzioni costruttive della lettera m
 

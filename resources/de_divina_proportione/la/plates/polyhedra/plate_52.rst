@@ -4,11 +4,13 @@
 :folios: 0293
 :excerpt: Tabula LI (1509): Pyramis laterata penthagona solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LI — Pyramis Laterata Penthagona Solida
+:breadcrumb_title: Tabula LI
 
 .. _plates-polyhedra-plate_52-la:
 
-Tabula LI (Folio 0293) — Pyramis Laterata Penthagona Solida
-===========================================================
+Tabula LI — Pyramis Laterata Penthagona Solida
+==============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

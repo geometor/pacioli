@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXIII
 :folio: 0030
 :folios: 0030, 0031
+:title: Capitel XXIII. Wie aus Ehrfurcht vor unserem Heile die genannten Wirkungen endigen
+:breadcrumb_title: Capitel XXIII
 
 .. _compendio-cap_23-de:
 
-CAPITEL XXIII
-=============
-
-.. rubric:: Wie aus Ehrfurcht vor unserem Heile die genannten Wirkungen endigen.
+Capitel XXIII. Wie aus Ehrfurcht vor unserem Heile die genannten Wirkungen endigen
+==================================================================================
 
 Es scheint mir, erhabener Herzog, nicht angemessen, mich über noch mehr von ihren unendlichen Wirkungen für jetzt zu verbreiten, weil das Papier der Tinte nicht genügen würde, sie alle auszudrücken, sondern wir haben nur diese dreizehn unter den andern gewählt, aus Verehrung für die Schaar der Zwölf und ihres heiligsten Hauptes, unseres Erlösers Jesus Christus.
 

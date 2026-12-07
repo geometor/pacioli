@@ -2,11 +2,13 @@
 :canonical_id: Letter P
 :folio: 0169
 :folios: 0169
+:title: Lettera P
+:breadcrumb_title: Lettera P
 
 .. _plates-alphabet-p-it:
 
-Lettera P (Folio 0169)
-======================
+Lettera P
+=========
 
 .. rubric:: Proporzioni costruttive della lettera p
 

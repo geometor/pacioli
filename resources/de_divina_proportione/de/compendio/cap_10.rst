@@ -4,13 +4,13 @@
 :canonical_id: Cap. X
 :folio: 0026
 :folios: 0026
+:title: Capitel X. Folgerung aus der ersten vorgeführten Wirkung
+:breadcrumb_title: Capitel X
 
 .. _compendio-cap_10-de:
 
-CAPITEL X
-=========
-
-.. rubric:: Folgerung aus der ersten vorgeführten Wirkung.
+Capitel X. Folgerung aus der ersten vorgeführten Wirkung
+========================================================
 
 Kehren wir nun, nachdem diese Dinge wohl gemerkt, zu ihrer zuerst angegebenen Wirkung zurück, und machen wir uns dieselbe mit deutlichen Beispielen klar und es werde zu seiner Beleuchtung denselben Fall von zehn wieder aufgenommen, der an jener Stelle vorgeführt, ohne sich mit anderen mühsamen Grössen weiter abzumühen, da bei jeder stets dasselbe eintritt, was in dem Vorhegenden gesagt wird. Und zu vollständigerer Einsicht Euer Hoheit werden wir mittelst der Arithmetik alle übrigen verfolgen, indem wir jedoch voraussetzen dass die wissenschaftlichen Beweise alles dessen was unser Fortgang enthalten wird, an den Stellen, welche wir aus unserem Philosophen :person:`Euklid <euclid>` anführen werden, mit aller Sorgfalt geometrisch dem nothwendigen Erforderniss der Schlüsse gemäss beigebracht seien.
 

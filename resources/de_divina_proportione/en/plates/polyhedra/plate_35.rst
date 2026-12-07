@@ -4,12 +4,14 @@
 :folios: 0259
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the twenty-six-base body (rhombicuboctahedron), bounded by eighteen squares and eight equilateral triangles.
 :media_style: dark-plate
+:title: Plate XXXV — Solid Twenty-Six-Base Body
+:breadcrumb_title: Plate XXXV
 
 .. _plates-polyhedra-plate_35:
 .. _plates-polyhedra-plate_35-en:
 
-Plate XXXV (Folio 0259) — Solid 26-Base Body (Rhombicuboctahedron)
-==================================================================
+Plate XXXV — Solid Twenty-Six-Base Body
+=======================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

@@ -4,11 +4,13 @@
 :canonical_id: Cap. XV
 :folio: 0027
 :folios: 0027
+:title: Chapter XV — Critical Notes
+:breadcrumb_title: Chapter XV
 
 .. _compendio-cap_15-notes:
 
-CHAPTER XV — Critical Commentary & Notes
-========================================
+Chapter XV — Critical Notes
+===========================
 
 .. rubric:: On Its Sixth Inexpressible Effect
 

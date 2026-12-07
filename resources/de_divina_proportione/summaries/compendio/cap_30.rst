@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXX
 :folio: 0036
 :folios: 0036, 0037, 0038
+:title: Chapter XXX — Summary
+:breadcrumb_title: Chapter XXX
 
 .. _compendio-cap_30-summary:
 

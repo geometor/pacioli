@@ -4,13 +4,13 @@
 :canonical_id: Cap. XLVII
 :folio: 0043
 :folios: 0043
+:title: Capitel XLVII. Wie in jedem der genannten regulären Körper die Kugel gebildet werde
+:breadcrumb_title: Capitel XLVII
 
 .. _compendio-cap_47-de:
 
-CAPITEL XLVII
-=============
-
-.. rubric:: Wie in jedem der genannten regulären Körper die Kugel gebildet werde.
+Capitel XLVII. Wie in jedem der genannten regulären Körper die Kugel gebildet werde
+===================================================================================
 
 Vorher, erhabener Herzog, haben wir, wie gesehen, von jedem der genannten fünf regelmässigen Körper nachgewiesen, dass er in die vorgelegte Kugel einbeschreibbar und von dieser umschreibbar sei; es bleibt jetzt angemessenerweise zu zeigen, wie auch die besagte Kugel jeden derselben sich einbeschreiben lasse. Daher werden wir hier im Folgenden mit evidenter Klarheit vorführen, dass auch umgekehrt die Kugel in jeden von ihnen eingeschrieben werden könne. Dies erhellt so: es mögen also vom Centrum der Kugel, welche jeden solchen Körper umschreibt, nach allen Grenzflächen derselben Senkrechte ausgehen oder gefällt werden.
 

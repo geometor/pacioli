@@ -4,12 +4,14 @@
 :folios: 0273
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the triangular prism (corpus seratile), showing its parallel triangular ends and three vertical ribs.
 :media_style: dark-plate
+:title: Plate XLII — Hollow Triangular Prism
+:breadcrumb_title: Plate XLII
 
 .. _plates-polyhedra-plate_42:
 .. _plates-polyhedra-plate_42-en:
 
-Plate XLII (Folio 0273) — Hollow Triangular Prism
-=================================================
+Plate XLII — Hollow Triangular Prism
+====================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

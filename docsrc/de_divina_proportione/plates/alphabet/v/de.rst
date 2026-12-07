@@ -2,11 +2,13 @@
 :canonical_id: Letter V
 :folio: 0179
 :folios: 0179
+:title: Buchstabe V
+:breadcrumb_title: Buchstabe V
 
 .. _plates-alphabet-v-de:
 
-Buchstabe V (Folio 0179)
-========================
+Buchstabe V
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens V
 

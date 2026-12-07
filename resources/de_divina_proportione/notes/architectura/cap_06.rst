@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. VI
 :folio: 0071
 :folios: 0071, 0072
+:title: Chapter VI — Critical Notes
+:breadcrumb_title: Chapter VI
 
 .. _architectura-cap_06-notes:
 
-CHAPTER VI — Critical Commentary & Notes
-========================================
+Chapter VI — Critical Notes
+===========================
 
-.. rubric:: On the Order and Construction of the Stylobate (Pedestal or Base-Pillar) of the Column, the Stereobate Foundation, the Ancient Roman Alphabet, and the Three Sets of Sixty Polyhedra Models Made by Pacioli alongside Leonardo da Vinci.
+.. rubric:: On the Order of the Stylobate, Pillar, or Pedestal of the Column and How It Is Made
 
 Historical & Mathematical Commentary
 ------------------------------------

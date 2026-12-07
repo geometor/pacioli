@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXIV
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXIV — Critical Notes
+:breadcrumb_title: Chapter XXXIV
 
 .. _compendio-cap_34-notes:
 
-CHAPTER XXXIV — Critical Commentary & Notes
-===========================================
+Chapter XXXIV — Critical Notes
+==============================
 
-.. rubric:: On the Inscriptions of the Five Regular Bodies One in Another and Another in One, How Many There Are in All, and Why.
+.. rubric:: On the Inscriptions of the Five Regular Bodies One in Another, How Many There Are in All, and Why
 
 Historical & Mathematical Commentary
 ------------------------------------

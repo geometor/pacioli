@@ -4,11 +4,13 @@
 :canonical_id: Cap. XIV
 :folio: 0027
 :folios: 0027
+:title: Chapter XIV — Critical Notes
+:breadcrumb_title: Chapter XIV
 
 .. _compendio-cap_14-notes:
 
-CHAPTER XIV — Critical Commentary & Notes
-=========================================
+Chapter XIV — Critical Notes
+============================
 
 .. rubric:: On Its Fifth Marvelous Effect
 

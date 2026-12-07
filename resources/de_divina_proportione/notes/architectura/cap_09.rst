@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. IX
 :folio: 0075
 :folios: 0075, 0076
+:title: Chapter IX — Critical Notes
+:breadcrumb_title: Chapter IX
 
 .. _architectura-cap_09-notes:
 
-CHAPTER IX — Critical Commentary & Notes
-========================================
+Chapter IX — Critical Notes
+===========================
 
-.. rubric:: On Lateral (Prismatic) Columns in Architecture, and on the Quadrature of the Circle.
+.. rubric:: On Lateral Columns
 
 Historical & Mathematical Commentary
 ------------------------------------

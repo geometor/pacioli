@@ -4,6 +4,8 @@
 :canonical_id: Cap. LX
 :folio: 0052
 :folios: 0052, 0053
+:title: Chapter LX — Summary
+:breadcrumb_title: Chapter LX
 
 .. _compendio-cap_60-summary:
 

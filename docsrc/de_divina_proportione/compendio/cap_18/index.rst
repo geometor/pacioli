@@ -4,14 +4,15 @@
 :folio: 0028
 :folios: 0028
 :card_image: de_divina_proportione/compendio/cap_20/0029.g1.svg
+:title: Chapter XVIII: On Its Ninth Effect, Surpassing All the Others
+:breadcrumb_title: Chapter XVIII
+:excerpt: Mutual division of two intersecting diagonals of an inscribed regular pentagon in extreme and mean ratio, with each greater part equal to the pentagon side (Euclid XIII.8).
 
 .. _compendio-cap_18:
 .. _compendio-cap_18-en:
 
 Chapter XVIII: On Its Ninth Effect, Surpassing All the Others
 =============================================================
-
-.. rubric:: On Its Ninth Effect, Surpassing All the Others
 
 .. enunciation::
 

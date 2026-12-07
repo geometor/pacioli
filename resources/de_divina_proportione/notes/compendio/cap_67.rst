@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXVII
 :folio: 0056
 :folios: 0056, 0057
+:title: Chapter LXVII — Critical Notes
+:breadcrumb_title: Chapter LXVII
 
 .. _compendio-cap_67-notes:
 
-CHAPTER LXVII — Critical Commentary & Notes
-===========================================
+Chapter LXVII — Critical Notes
+==============================
 
-.. rubric:: How It Is Manifestly Demonstrated That Every Lateral Pyramid Is One-Third (*Subtripla*) of Its Column, and Why Every Polygon of N Sides Resolves into N − 2 Triangles.
+.. rubric:: How It Is Manifestly Shown of Lateral Pyramids That Each Is One-Third of Its Column
 
 Historical & Mathematical Commentary
 ------------------------------------

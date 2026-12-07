@@ -4,11 +4,13 @@
 :canonical_id: Cap. XVII
 :folio: 0028
 :folios: 0028
+:title: Chapter XVII — Critical Notes
+:breadcrumb_title: Chapter XVII
 
 .. _compendio-cap_17-notes:
 
-CHAPTER XVII — Critical Commentary & Notes
-==========================================
+Chapter XVII — Critical Notes
+=============================
 
 .. rubric:: On the Eighth Effect, the Converse of the Preceding
 

@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXVI
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXVI — Summary
+:breadcrumb_title: Chapter XXXVI
 
 .. _compendio-cap_36-summary:
 

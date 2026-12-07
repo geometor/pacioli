@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XIII
 :folio: 0078
 :folios: 0078
+:title: Chapter XIII — Critical Notes
+:breadcrumb_title: Chapter XIII
 
 .. _architectura-cap_13-notes:
 
-CHAPTER XIII — Critical Commentary & Notes
-==========================================
+Chapter XIII — Critical Notes
+=============================
 
-.. rubric:: On the Intervals Between One Triglyph and Another.
+.. rubric:: On the Intervals Between One Triglyph and Another
 
 Historical & Mathematical Commentary
 ------------------------------------

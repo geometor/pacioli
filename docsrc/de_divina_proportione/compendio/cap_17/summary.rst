@@ -4,6 +4,8 @@
 :canonical_id: Cap. XVII
 :folio: 0028
 :folios: 0028
+:title: Chapter XVII — Summary
+:breadcrumb_title: Chapter XVII
 
 .. _compendio-cap_17-summary:
 

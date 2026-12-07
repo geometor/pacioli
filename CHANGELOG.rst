@@ -1,3 +1,10 @@
+0.5.4 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Restored all 94 authentic 1509 Paganino de' Paganini Italian chapter rubrics across *De Divina Proportione* (*Compendio* Caps. I–LXXI, *Trattato dell'Architettura* Caps. I–XX, and *Plates*) on ``it.rst`` (eliminating bare stripped ``CAPITOLO I``–``LXXI`` headings), aligned Winterberg 1889 German rubrics on ``de.rst``, paired every chapter with faithful direct English translations on ``index.rst``, and remediated ALL-CAPS digest headings across *Summa de Arithmetica* (1494) into clean Venetian Italian and English Title Case while keeping rich topic descriptions in ``:excerpt:`` cards, ``summary.rst``, and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/pacioli/assemble.py`` to emit compact ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``tests/test_title_parity.py`` (4 regression tests).
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``, 182 units), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (1007/1007 badges resolved), ``pytest`` (26 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.5.3 (2026-12-03)
 ------------------
 

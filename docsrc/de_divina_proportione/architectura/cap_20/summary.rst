@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XX
 :folio: 0081
 :folios: 0081, 0082
+:title: Chapter XX — Summary
+:breadcrumb_title: Chapter XX
 
 .. _architectura-cap_20-summary:
 
-Chapter XX: Superimposed Columns, the 1498 Sforza Disputation, and Venetian Colophon
-====================================================================================
+Chapter XX — Summary
+====================
 
-.. rubric:: Summary of Multi-Story Column Diminution (3:4 Ratio), Axial Plumb Alignment, the 1498 Sala delle Asse Disputation, and 1509 Colophon
+.. rubric:: Multi-Story Column Diminution (3:4 Ratio), Axial Plumb Alignment, the 1498 Sala delle Asse Disputation, and 1509 Colophon
 
 Concluding his architectural treatise with multi-story colonnades, cloisters, and basilicas (citing Santa Croce in Florence), Pacioli quotes Vitruvius (Book V.1.3–5) to establish the exact diminution canon for superimposed orders: upper columns must be reduced by one-fourth in both height and diameter (:math:`\frac{3}{4}` of the lower tier), with the intervening gallery parapet (*pluteum*) likewise scaled down by one-fourth. This rational fraction translates into workable workshop rules the natural upward taper of fir, cypress, and pine trees—whose true organic ratio Plato's *Timaeus* (53d) reserves to God alone—while Pacioli insists that upper axes stand strictly plumb (*in perpendiculare*) over lower shafts, stylobates, and subterranean stereobates lest overhanging shear collapse the building.
 

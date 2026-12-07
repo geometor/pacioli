@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XIII
 :folio: 0078
 :folios: 0078
+:title: Chapter XIII — Summary
+:breadcrumb_title: Chapter XIII
 
 .. _architectura-cap_13-summary:
 
-Chapter XIII: Intervals Between Adjacent Triglyphs
-==================================================
+Chapter XIII — Summary
+======================
 
-.. rubric:: Summary of Axial Column-to-Triglyph Alignment and the Structural Limit Against Diastyle Spans
+.. rubric:: Axial Column-to-Triglyph Alignment and the Structural Limit Against Diastyle Spans
 
 Applying the intercolumniation doctrine of Chapter XII directly to the upper frieze zone above the epistyle, Pacioli specifies the structural and optical coordination of triglyphs (*tigrafi*). Every primary triglyph must stand directly centered over the vertical axis of a supporting column below, with subsidiary intervals paced rhythmically across the intervening bays so that the upper entablature answers visually and tectonically to the colonnade.
 

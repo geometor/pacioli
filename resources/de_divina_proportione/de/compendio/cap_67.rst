@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXVII
 :folio: 0056
 :folios: 0056, 0057
+:title: Capitel LXVII. Wie sich bei den kantigen offen zeigt, dass jede ein Drittel ihrer Säule sei
+:breadcrumb_title: Capitel LXVII
 
 .. _compendio-cap_67-de:
 
-CAPITEL LXVII
-=============
-
-.. rubric:: Wie sich bei den kantigen offen zeigt, dass jede ein Drittel ihrer Säule sei.
+Capitel LXVII. Wie sich bei den kantigen offen zeigt, dass jede ein Drittel ihrer Säule sei
+===========================================================================================
 
 In der sechsten des zwölften, erhabener Herzog, schliesst unser Philosoph, dass der riegelförmige Körper, der die erste Art der kantigen Säulen ist, wie oben gesagt worden, in drei gleiche Pyramiden zerlegbar sei, deren Grundflächen jede dreieckig ist, und folglich ist besagter Körper das Dreifache von jeder von ihnen. Und mit dieser Evidenz zeigt sich, dass Jede Pyramide ein Drittel ihres Gylinders oder ihrer Säule sei. Und daraus entsteht die eben gegebene Regel, dass man vom Volumen der ganzen Säule nimmt.
 

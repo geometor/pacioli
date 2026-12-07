@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXVII
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXVII — Critical Notes
+:breadcrumb_title: Chapter XXXVII
 
 .. _compendio-cap_37-notes:
 
-CHAPTER XXXVII — Critical Commentary & Notes
-============================================
+Chapter XXXVII — Critical Notes
+===============================
 
-.. rubric:: The Construction of the Exacedron in the Octocedron.
+.. rubric:: The Construction of the Hexahedron in the Octahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

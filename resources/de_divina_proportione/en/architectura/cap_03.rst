@@ -4,14 +4,14 @@
 :folio: 0068
 :folios: 0068, 0069
 :excerpt: Skeletal proportions of the well-formed human body quoted verbatim from Vitruvius Book III, connected to Euclid's perfect number 6, Plato's 10, and the Roman architectural module 16.
+:title: Chapter III: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth
+:breadcrumb_title: Chapter III
 
 .. _architectura-cap_03:
 .. _architectura-cap_03-en:
 
-Chapter III: Whole Human Body Proportions and the Perfect Numbers 6, 10, and 16
-===============================================================================
-
-.. rubric:: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth, and on the Perfect Numbers Six, Ten, and Sixteen.
+Chapter III: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth
+==================================================================================================================================
 
 Having treated sufficiently of the proportions of the head, we now set forth the proportions of the **entire human body** to its head and other exterior members—measured always on the **bare bone stripped of flesh** (*del puro osso netto dale carni*), since some men are corpulent and others lean, whereas the skeleton is firm and invariable—so that after this canon you may proportion your columns and buildings.
 

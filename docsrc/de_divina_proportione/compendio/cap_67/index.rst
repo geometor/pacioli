@@ -3,14 +3,15 @@
 :canonical_id: Cap. LXVII
 :folio: 0056
 :folios: 0056, 0057
+:title: Chapter LXVII: How It Is Manifestly Shown of Lateral Pyramids That Each Is One-Third of Its Column
+:breadcrumb_title: Chapter LXVII
+:excerpt: Proof of the one-third volume theorem for every lateral pyramid by triangulating any n-gon into n - 2 triangles (Euclid XII.7 and I.32), closing with praise of Euclid Book X.
 
 .. _compendio-cap_67:
 .. _compendio-cap_67-en:
 
-Chapter LXVII: Demonstration That Every Lateral Pyramid Is One-Third of Its Column
-==================================================================================
-
-.. rubric:: How It Is Manifestly Demonstrated That Every Lateral Pyramid Is One-Third (*Subtripla*) of Its Column, and Why Every Polygon of N Sides Resolves into N − 2 Triangles.
+Chapter LXVII: How It Is Manifestly Shown of Lateral Pyramids That Each Is One-Third of Its Column
+==================================================================================================
 
 To make clear to the eye why every lateral pyramid is **one-third** (*subtripla*) of its corresponding lateral column, we set forth the demonstration from the :just:`seventh of the twelfth book <XII.7>` (the sixth and eighth of the twelfth in :person:`Campanus <campanus>`) and the :just:`thirty-second of the first book <I.32>`:
 

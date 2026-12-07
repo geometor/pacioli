@@ -3,6 +3,8 @@
 :layout: book
 :canonical_id: Appendix IV
 :folio: Winterberg pp. 338–352
+:title: Appendix IV: Winterberg's Mathematical Commentary — Summary
+:breadcrumb_title: Appendix IV
 
 .. _plates-anmerkungen-summary:
 

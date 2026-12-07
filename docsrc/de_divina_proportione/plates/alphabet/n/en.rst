@@ -3,12 +3,14 @@
 :folio: 0163
 :folios: 0163
 :media_style: dark-plate
+:title: Letter N
+:breadcrumb_title: Letter N
 
 .. _plates-alphabet-n:
 .. _plates-alphabet-n-en:
 
-Letter N (Folio 0163)
-=====================
+Letter N
+========
 
 .. rubric:: Constructive Proportions of Capital Letter N
 

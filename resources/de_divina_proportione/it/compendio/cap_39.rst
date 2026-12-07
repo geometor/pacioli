@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXXIX
 :folio: 0042
 :folios: 0042
+:title: Capitolo XXXIX. Dela formatione del duodecedron nello ycocedron
+:breadcrumb_title: Capitolo XXXIX
 
 .. _compendio-cap_39-it:
 
-CAPITOLO XXXIX
-==============
-
-.. rubric:: Dela formatione del duodecedron nello ycocedron.
+Capitolo XXXIX. Dela formatione del duodecedron nello ycocedron
+===============================================================
 
 Lo :term:`ycocedron <icosahedron>` commo se detto ha 12 anguli solidi cadauno contenuto da 5 anguli superficiali de li 5 suoi trianguli. Epero auolere in epso far el :term:`duodecedron <dodecahedron>` conuiense prima secondo hauemo in questo insegnato fare dicto :term:`ycocedron <icosahedron>` e quando cosi debitamente sia disposto de cadauna sua basa triangulare se troui el centro per la 5. del 4. e quelli poi continuaremo per 30 linee recte tutti fraloro in modo che si formano de necessita 12 pentagonii ognuno opposito a vnangulo solido del dicto :term:`ycocedron <icosahedron>`.
 

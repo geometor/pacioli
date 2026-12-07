@@ -6,14 +6,14 @@
 :excerpt: Survey of exemplary ancient and Renaissance columns in Italy, Pacioli's reminiscence of lodging in Rome with Leon Battista Alberti, and praise of the Corinthian columns of the Frari in Venice.
 :card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
 :media_style: dark-plate
+:title: Chapter VIII: Where Columns Most Duly Made by the Ancients and Moderns Are Now Found in Italy
+:breadcrumb_title: Chapter VIII
 
 .. _architectura-cap_08:
 .. _architectura-cap_08-en:
 
-Chapter VIII: Ancient and Modern Columns in Italy and Critique of Leon Battista Alberti
-=======================================================================================
-
-.. rubric:: Where Columns Most Duly Made by the Ancients and Moderns Are Found Today in Italy, Critique of Leon Battista Alberti, and the Most Perfect Column in Venice at the Ca' Grande (Frari).
+Chapter VIII: Where Columns Most Duly Made by the Ancients and Moderns Are Now Found in Italy
+=============================================================================================
 
 I cannot fathom, my dearest disciples, why our fellow countryman **Leon Battista Alberti of Florence** (*Leonbatista de li Alberti Fiorentino*)—**with whom I lived for many, many months in nurturing Rome during the pontificate of Pope Paul II Barbo of Venice, in his own house and at his own table and expense, always treated most generously by him** (*con lo quale più e più mesi nell'alma Roma al tempo del pontifice Paulo Barbo da Vinegia in proprio domicilio con lui a sue spese sempre ben tractato*)—a man truly of the greatest perspicacity and learning in humanity and rhetoric, as appears from the lofty style of his work on Architecture (*De re aedificatoria*), failed in that work to observe the moral precept that bids every man contend for the honor of his homeland (*pro patria*)!
 

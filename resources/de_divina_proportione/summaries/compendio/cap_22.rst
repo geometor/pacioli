@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXII
 :folio: 0030
 :folios: 0030
+:title: Chapter XXII — Summary
+:breadcrumb_title: Chapter XXII
 
 .. _compendio-cap_22-summary:
 

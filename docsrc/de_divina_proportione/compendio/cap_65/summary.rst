@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXV
 :folio: 0055
 :folios: 0055, 0056
+:title: Chapter LXV — Summary
+:breadcrumb_title: Chapter LXV
 
 .. _compendio-cap_65-summary:
 

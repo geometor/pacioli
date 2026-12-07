@@ -2,11 +2,13 @@
 :canonical_id: Letter Q
 :folio: 0171
 :folios: 0171
+:title: Buchstabe Q
+:breadcrumb_title: Buchstabe Q
 
 .. _plates-alphabet-q-de:
 
-Buchstabe Q (Folio 0171)
-========================
+Buchstabe Q
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens Q
 

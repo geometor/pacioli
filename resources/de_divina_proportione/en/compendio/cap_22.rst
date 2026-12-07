@@ -4,14 +4,15 @@
 :folio: 0030
 :folios: 0030
 :card_image: de_divina_proportione/compendio/cap_21/0029.g2.svg
+:title: Chapter XXII: On Its Thirteenth Most Worthy Effect
+:breadcrumb_title: Chapter XXII
+:excerpt: Construction of the isosceles golden triangle, the regular pentagon, and the dodecahedron—the Platonic figure of the cosmos—via Euclid IV.10–12 and II.11.
 
 .. _compendio-cap_22:
 .. _compendio-cap_22-en:
 
 Chapter XXII: On Its Thirteenth Most Worthy Effect
 ==================================================
-
-.. rubric:: On Its Thirteenth Most Worthy Effect
 
 .. enunciation::
 

@@ -3,13 +3,15 @@
 :canonical_id: Summa II, Dist. I–VIII
 :folio: Part II fol. 9v
 :folios: Part II fol. 9v, Part II fol. 31r & fol. 57r, Part II fols. 69v–70r, Part II fol. 76r
+:title: Parte Seconda. Tractatus Geometriae — De Triangoli, Cerchi, Divisione de Superficie e Corpi Regolari
+:breadcrumb_title: Tractatus Geometriae
 
 .. _summa-unit-05-it:
 
-TRACTATUS GEOMETRIAE E COLOPHON VENEZIANO (10 NOVEMBRE 1494)
-============================================================
+Parte Seconda. Tractatus Geometriae — De Triangoli, Cerchi, Divisione de Superficie e Corpi Regolari
+====================================================================================================
 
-.. rubric:: Trascrizione diplomatica da *Summa* Parte II (*Tractatus Geometriae*, cc. 9v, 31r, 57r, 69v–70r, 76r)
+.. rubric:: Parte Seconda, Distinctiones I–VIII e Colophon Veneziano (cc. 1r–76r)
 
 .. rubric:: Distinctio Prima, Capitulum Octavum — Regola di :person:`Erone <heron>` sopra el Triangolo `(13, 14, 15)`
 

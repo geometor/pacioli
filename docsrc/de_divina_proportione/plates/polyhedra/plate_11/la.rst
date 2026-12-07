@@ -4,11 +4,13 @@
 :folios: 0207
 :excerpt: Tabula XI (1509): Exahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XI — Exahedron Elevatum Solidum
+:breadcrumb_title: Tabula XI
 
 .. _plates-polyhedra-plate_11-la:
 
-Tabula XI (Folio 0207) — Exahedron Elevatum Solidum
-===================================================
+Tabula XI — Exahedron Elevatum Solidum
+======================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

@@ -3,14 +3,15 @@
 :canonical_id: Cap. LXV
 :folio: 0055
 :folios: 0055, 0056
+:title: Chapter LXV: On Lateral Pyramids and Their Varieties
+:breadcrumb_title: Chapter LXV
+:excerpt: Classification of polygonal lateral pyramids—right, inclined (oblique), and truncated frusta (pyramidi corte)—corresponding to every lateral column base.
 
 .. _compendio-cap_65:
 .. _compendio-cap_65-en:
 
-Chapter LXV: On Lateral Pyramids and Their Varieties: Right, Oblique, and Truncated
-===================================================================================
-
-.. rubric:: On Lateral (Polygonal) Pyramids and Their Varieties: Right, Oblique, and Truncated (Plates LI–LIX).
+Chapter LXV: On Lateral Pyramids and Their Varieties
+====================================================
 
 Just as lateral columns have infinitely many species according to the polygons of their bases, so **lateral pyramids** (:term:`*pyramidi laterate* <pyramide-laterata>`, :ref:`Plates LI–LIX <plates-polyhedra-en>`) have infinitely many species derived from their corresponding lateral columns.
 

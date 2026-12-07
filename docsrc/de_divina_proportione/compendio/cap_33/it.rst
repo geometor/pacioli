@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXXIII
 :folio: 0040
 :folios: 0040, 0041
+:title: Capitolo XXXIII. Dela proportione de tutte loro superficie lune alaltre
+:breadcrumb_title: Capitolo XXXIII
 
 .. _compendio-cap_33-it:
 
-CAPITOLO XXXIII
-===============
-
-.. rubric:: Dela proportione de tutte loro superficie lune alaltre.
+Capitolo XXXIII. Dela proportione de tutte loro superficie lune alaltre
+=======================================================================
 
 Le lor superficie excelso Duca fralora simelmente possiamo dire al medesimo modo esser proportionali commo de lor massa corporea se dicto cioè :term:`irrationali <irrationale>` per la malitia dela figura pentagona che in lo :term:`duodecedron <dodecahedron>` se interpone. Ma delaltre possano aleuolte essere rationali commo quelle del :term:`tetracedron <tetrahedron>` cubo octacedron per essere triangule equadrate e note in proportione conio diametro de laloro :term:`spera <spera>` in la quale si formano commo seueduto disopra.
 

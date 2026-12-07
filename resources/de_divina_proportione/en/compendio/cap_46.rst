@@ -6,14 +6,14 @@
 :excerpt: Summary tally of the twelve classical mutual inscriptions and Pacioli's Platonic argument denying additional inscriptions—including the octahedron-in-icosahedron claim later refuted by Tartaglia and Winterberg.
 :card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
 :media_style: dark-plate
+:title: Chapter XLVI: Why the Said Inscriptions Cannot Be More
+:breadcrumb_title: Chapter XLVI
 
 .. _compendio-cap_46:
 .. _compendio-cap_46-en:
 
 Chapter XLVI: Why the Said Inscriptions Cannot Be More
 ======================================================
-
-.. rubric:: Why the Said Inscriptions Cannot Be More.
 
 Hence, Most Exalted Duke, from the matters discoursed upon it becomes manifest that since the :term:`regular bodies <corpi-regulari>` are five, if each could duly be formed in each as is supposed, it would follow that every one of them would receive four, and consequently among them all there would come to be twenty inscriptions—that is, four times five. Yet because not every one receives every other, as has been adduced, there are no more than twelve inscriptions: namely, one alone of the :term:`octocedron <octahedron>` in the :term:`tetracedron <tetrahedron>` (:ref:`Chapter XXXIV <compendio-cap_34-en>`); two in the cube, namely of the :term:`tetracedron <tetrahedron>` (:ref:`Chapter XXXV <compendio-cap_35-en>`) and of the :term:`octocedron <octahedron>` (:ref:`Chapter XXXVI <compendio-cap_36-en>`); and two again in the :term:`octocedron <octahedron>`, namely one of the cube (:ref:`Chapter XXXVII <compendio-cap_37-en>`) and one of the :term:`tetracedron <tetrahedron>` (:ref:`Chapter XXXVIII <compendio-cap_38-en>`).
 

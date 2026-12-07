@@ -4,12 +4,14 @@
 :folios: 0209
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated hexahedron, tracing the six pyramidal peaks rising from a cubic frame.
 :media_style: dark-plate
+:title: Plate XII — Hollow Elevated Hexahedron
+:breadcrumb_title: Plate XII
 
 .. _plates-polyhedra-plate_12:
 .. _plates-polyhedra-plate_12-en:
 
-Plate XII (Folio 0209) — Hollow Elevated Hexahedron
-===================================================
+Plate XII — Hollow Elevated Hexahedron
+======================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

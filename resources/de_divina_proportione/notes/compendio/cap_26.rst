@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXVI
 :folio: 0032
 :folios: 0032
+:title: Chapter XXVI — Critical Notes
+:breadcrumb_title: Chapter XXVI
 
 .. _compendio-cap_26-notes:
 
-CHAPTER XXVI — Critical Commentary & Notes
-==========================================
+Chapter XXVI — Critical Notes
+=============================
 
-.. rubric:: How the First Regular Body, Called the Tetracedron or Pyramid of Four Triangular Bases, Is Formed and Placed in the Sphere.
+.. rubric:: On the Formation of the Five Regular Bodies, and First of the Tetrahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

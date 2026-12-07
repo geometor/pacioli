@@ -4,13 +4,15 @@
 :canonical_id: Cap. II
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
+:title: Capitolo II. Prohemio del presente tractato ouer compendio dela diuina proportione
+:breadcrumb_title: Capitolo II
 
 .. _compendio-cap_02-it:
 
-CAPITOLO II
-===========
+Capitolo II. Prohemio del presente tractato ouer compendio dela diuina proportione
+==================================================================================
 
-.. rubric:: Reuerendi Patris Magistri Luce pacioli de Burgo San Sepulchro Ordinis Minorum. Et sacre theologie professoris in compendium de diuina proportione ex mathematicis disciplinis prefatio.
+.. rubric:: Reuerendi Patris Magistri Luce pacioli de Burgo Sancti Sepulchri Ordinis Minorum et sacre theologie professoris in compendium de diuina proportione ex mathematicis disciplinis prefatio.
 
 Propter admirari ceperunt philosophari. Vole Excelso Duca la propria auctorita del maistro de color ch' sano che dal vedere auesse initio el sapere. Se commo el medesimo in vn altro luogo aferma dicendo. Quod nihil est in intellectu quin prius sit in sensu. Cioè che niuna cosa fia nellintellecto che quella prima non se sia peralcun modo al senso offerta. Etc. li nostri sensi per li sauii el vedere più nobile se conclude. Onde non imeritamente ancor da vulgari fìa detto lochio esser la prima porta per la qual lo intellecto intende e gusta.
 

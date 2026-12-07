@@ -4,13 +4,15 @@
 :canonical_id: Cap. III
 :folio: 0021
 :folios: 0021, 0022
+:title: Chapter III — Critical Notes
+:breadcrumb_title: Chapter III
 
 .. _compendio-cap_03-notes:
 
-CHAPTER III — Critical Commentary & Notes
-=========================================
+Chapter III — Critical Notes
+============================
 
-.. rubric:: The Preface Being Ended, There Follows an Explanation of What Is Meant by This Name 'Mathematical'
+.. rubric:: What Is to Be Understood by the Name "Mathematical"
 
 Historical and Philological Commentary
 --------------------------------------

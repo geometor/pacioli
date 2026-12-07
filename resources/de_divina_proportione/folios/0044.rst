@@ -25,8 +25,8 @@ V. VI. El :term:`tetracedron <tetrahedron>` eleuato o vogliamo dir pontuato soli
 
 E le sue superfitie che lo vesteno quali non propriamente sonno dette basi in tutto sono 12 per numero tutte triangule. E de questo non sepo per alcun modo asegnare lo eleuato absciso pel defecto deli exagoni che non fanno anguli solidi.
 
-Cap. XLIX: Delo exacedron piano solido o ver vacuo absciso soHdo o ver vacuo eleuato piano e eleuato absciso.
--------------------------------------------------------------------------------------------------------------
+Cap. XLIX: Delo exacedron piano solido o ver vacuo absciso solido o ver vacuo eleuato piano et eleuato absciso.
+---------------------------------------------------------------------------------------------------------------
 
 VII. Vili. Lo :term:`exacedron <exahedron>` o voHamo dir cubo piano solido over vacuo ha 12 linee o ver lati o coste e 24 anguli superficiali e 8 solidi e 6 basi o ver superficie quah lo contengano tutte quadrate equilatere e anco equiangule simile ala forma del diabolico instrumento altramente detto dado o ver taxillo.
 

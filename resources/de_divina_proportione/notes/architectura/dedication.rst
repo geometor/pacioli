@@ -4,13 +4,15 @@
 :canonical_id: Arch. Prohemio
 :folio: 0061
 :folios: 0061, 0062, 0063, 0064, 0065
+:title: Prohemio — Critical Notes
+:breadcrumb_title: Prohemio
 
 .. _architectura-dedication-notes:
 
-DEDICATION — Critical Commentary & Notes
-========================================
+Prohemio — Critical Notes
+=========================
 
-.. rubric:: Epistle Dedicatory to His Dearest Disciples and Pupils—Cesare dal Sasso, Cera del Cera, Rainer Francesco di Pippo, Bernardino and Marsilio da Monte, Girolamo del Fecciarino, and Companions of Borgo Sansepolcro, Worthy Stonemasons and Zealous Followers of the Sculptural and Architectural Art—by Fra Luca Pacioli, Their Fellow Countryman of the Order of Friars Minor and Professor of Sacred Theology.
+.. rubric:: Dedicatory Epistle to His Dearest Disciples and Pupils of Borgo Sansepolcro
 
 Historical & Mathematical Commentary
 ------------------------------------

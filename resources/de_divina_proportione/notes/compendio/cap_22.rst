@@ -4,11 +4,13 @@
 :canonical_id: Cap. XXII
 :folio: 0030
 :folios: 0030
+:title: Chapter XXII — Critical Notes
+:breadcrumb_title: Chapter XXII
 
 .. _compendio-cap_22-notes:
 
-CHAPTER XXII — Critical Commentary & Notes
-==========================================
+Chapter XXII — Critical Notes
+=============================
 
 .. rubric:: On Its Thirteenth Most Worthy Effect
 

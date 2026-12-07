@@ -4,13 +4,15 @@
 :canonical_id: Cap. LV
 :folio: 0048
 :folios: 0048, 0049
+:title: Chapter LV — Critical Notes
+:breadcrumb_title: Chapter LV
 
 .. _compendio-cap_55-notes:
 
-CHAPTER LV — Critical Commentary & Notes
-========================================
+Chapter LV — Critical Notes
+===========================
 
-.. rubric:: On the Way to Know How to Form Still More Bodies Beyond Those Mentioned, How Their Forms Proceed to Infinity, and Why Plato Assigned the Five Regular Bodies to the Five Simple Bodies of the Universe.
+.. rubric:: On the Way to Form Still More Bodies Beyond Those Mentioned, and How Their Forms Proceed to Infinity
 
 Historical & Mathematical Commentary
 ------------------------------------

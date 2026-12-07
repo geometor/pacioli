@@ -2,11 +2,13 @@
 :canonical_id: Letter O (Primo Modo)
 :folio: 0165
 :folios: 0165
+:title: Buchstabe O (Erste Weise)
+:breadcrumb_title: Buchstabe O (Erste Weise)
 
 .. _plates-alphabet-o_1-de:
 
-Buchstabe O (erste Weise) (Folio 0165)
-======================================
+Buchstabe O (Erste Weise)
+=========================
 
 .. rubric:: Konstruktive Proportionen des Buchstabens Modo)
 

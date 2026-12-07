@@ -6,14 +6,14 @@
 :excerpt: Construction and structural description of the twenty-six-base rhombicuboctahedron (eighteen squares and eight equilateral triangles) and its pyramidally elevated star derivative (Plates XXXV–XXXVIII).
 :card_image: de_divina_proportione/plates/polyhedra/plate_36/0261.g1.png
 :media_style: dark-plate
+:title: Chapter LIII: On the Body of Twenty-Six Bases and Its Origin, Plane and Elevated, Solid or Hollow
+:breadcrumb_title: Chapter LIII
 
 .. _compendio-cap_53:
 .. _compendio-cap_53-en:
 
-Chapter LIII: Formation and Origin of the Body of Twenty-Six Bases
-==================================================================
-
-.. rubric:: On the Formation and Origin of the Body of Twenty-Six Bases: Eighteen Squares and Eight Equilateral Triangles (Plates XXXV–XXXVIII).
+Chapter LIII: On the Body of Twenty-Six Bases and Its Origin, Plane and Elevated, Solid or Hollow
+=================================================================================================
 
 Beyond the immediate truncations and elevations of the five regular bodies, another most noble and useful dependent body is generated from the **cube**, called the :term:`**Vigintisex Basium** <vigintisex-basium>` (the **Body of Twenty-Six Bases**, modern :term:`**rhombicuboctahedron** <vigintisex-basium>`), shown both plain and elevated in :ref:`Plates XXXV–XXXVIII <plates-polyhedra-en>`.
 

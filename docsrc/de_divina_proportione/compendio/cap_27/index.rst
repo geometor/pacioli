@@ -3,14 +3,15 @@
 :canonical_id: Cap. XXVII
 :folio: 0032
 :folios: 0032, 0033
+:title: Chapter XXVII: On the Formation of the Cube and Its Proportion to the Sphere
+:breadcrumb_title: Chapter XXVII
+:excerpt: Spherical construction of the regular hexahedron or cube (Euclid XIII.15) and proof that the square on the sphere diameter is triple the square on the cube edge.
 
 .. _compendio-cap_27:
 .. _compendio-cap_27-en:
 
-Chapter XXVII: How the Second Regular Body, Called the Exacedron or Cube, Is Formed in the Sphere
-=================================================================================================
-
-.. rubric:: How the Second Regular Body, Called the Exacedron or Cube, Is Formed and Placed in the Sphere.
+Chapter XXVII: On the Formation of the Cube and Its Proportion to the Sphere
+============================================================================
 
 Following the order of :person:`Campanus <campanus>` in the thirteenth book (where the cube is placed as the fourteenth proposition, :just:`XIII.15` in the Greek text), we now show how to form the second regular body, called the **cubo** or :term:`**exacedron** <exahedron>`, which has six square faces, eight :term:`solid angles <angulo-solido>`, and twelve equal edges (:just:`XIII.15`).
 

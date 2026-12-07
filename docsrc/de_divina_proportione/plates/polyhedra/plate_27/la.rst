@@ -4,11 +4,13 @@
 :folios: 0243
 :excerpt: Tabula XXVII (1509): Dodecahedron planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXVII — Dodecahedron Planum Solidum
+:breadcrumb_title: Tabula XXVII
 
 .. _plates-polyhedra-plate_27-la:
 
-Tabula XXVII (Folio 0243) — Dodecahedron Planum Solidum
-=======================================================
+Tabula XXVII — Dodecahedron Planum Solidum
+==========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

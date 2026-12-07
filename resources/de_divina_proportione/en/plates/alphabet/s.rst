@@ -3,12 +3,14 @@
 :folio: 0175
 :folios: 0175
 :media_style: dark-plate
+:title: Letter S
+:breadcrumb_title: Letter S
 
 .. _plates-alphabet-s:
 .. _plates-alphabet-s-en:
 
-Letter S (Folio 0175)
-=====================
+Letter S
+========
 
 .. rubric:: Constructive Proportions of Capital Letter S
 

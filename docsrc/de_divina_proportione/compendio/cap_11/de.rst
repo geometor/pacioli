@@ -4,13 +4,13 @@
 :canonical_id: Cap. XI
 :folio: 0026
 :folios: 0026
+:title: Capitel XI. Von ihrer zweiten wesentlichen Wirkung
+:breadcrumb_title: Capitel XI
 
 .. _compendio-cap_11-de:
 
-CAPITEL XI
-==========
-
-.. rubric:: Von ihrer zweiten wesentlichen Wirkung.
+Capitel XI. Von ihrer zweiten wesentlichen Wirkung
+==================================================
 
 Wenn eine Grösse in zwei Theile getheilt und zu der einen eine Grösse hinzugefügt wird, so dass das Quadrat dieser Summe das Fünffache des Quadrats der hinzugefügten Grösse ist, so folgt mit Nothwendigkeit, dass die genannte zugefügte Grösse die Hälfte der in die beiden Theile zerlegten ersten Grösse sei, und dass die, zu welcher sie hinzugefügt, ihr grösserer Abschnitt, und dass sie die ganze in ihnen nach unserer Proportion getheilt sei.
 

@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXX
 :folio: 0059
 :folios: 0059
+:title: Chapter LXX — Critical Notes
+:breadcrumb_title: Chapter LXX
 
 .. _compendio-cap_70-notes:
 
-CHAPTER LXX — Critical Commentary & Notes
-=========================================
+Chapter LXX — Critical Notes
+============================
 
-.. rubric:: How to Locate in Order All the Bodies Drawn in Perspective in This Book, as Well as Their Physical Models According to Their Public Table.
+.. rubric:: How to Find All the Said Bodies in Order in Perspective and Material Form
 
 Historical & Mathematical Commentary
 ------------------------------------

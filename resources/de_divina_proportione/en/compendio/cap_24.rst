@@ -5,14 +5,14 @@
 :folios: 0031
 :excerpt: Opening transition to three-dimensional geometry, showing how the thirteen properties of the Divine Proportion unite to govern the construction, proportions, and mutual inscriptions of the five regular bodies.
 :card_image: summa_1494/dist_05_tractatus_geometriae/fig_09_inscribed_polyhedra.svg
+:title: Chapter XXIV: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents
+:breadcrumb_title: Chapter XXIV
 
 .. _compendio-cap_24:
 .. _compendio-cap_24-en:
 
 Chapter XXIV: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents
 ===========================================================================================================
-
-.. rubric:: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents.
 
 Now, Most Exalted Duke, the virtue and :term:`power <potentia>` of our aforesaid :term:`proportion <divina-proportione>`, with its singular effects, is manifested most of all—as we said above—in the formation and composition of both the :term:`regular bodies <corpi-regulari>` and their :term:`dependents <corpi-dependenti>`. Of these, so that they may be better understood, we shall speak in order in what follows: first of the five essential ones, which by another name are called regular; and then in succession of a sufficient number of their distinguished dependents. Yet first it must be made clear why they are called :term:`regular bodies <corpi-regulari>`, and secondly it must be proved how in nature it is not possible to form a sixth.
 

@@ -6,14 +6,14 @@
 :excerpt: Geometric foundations of monumental lettering with straightedge and compass, Egyptian hieroglyphs on Roman obelisks, Pacioli's Piazza San Marco anecdote, and tribute to Cardinal Galeotto Franciotti della Rovere.
 :card_image: de_divina_proportione/plates/alphabet/a/0139.g1.png
 :media_style: dark-plate
+:title: Chapter XI: On the Origin of the Letters of Every Nation
+:breadcrumb_title: Chapter XI
 
 .. _architectura-cap_11:
 .. _architectura-cap_11-en:
 
-Chapter XI: Origin of Letters, Egyptian Hieroglyphs, and Tribute to Galeotto della Rovere
-=========================================================================================
-
-.. rubric:: On the Origin of the Letters of Every Nation, Egyptian Hieroglyphs on Roman Obelisks, the Anecdote on the Piazza San Marco in Venice, and Tribute to the Late Cardinal Galeotto Franciotti della Rovere.
+Chapter XI: On the Origin of the Letters of Every Nation
+========================================================
 
 As I recall telling you above (:ref:`Chapter VI <architectura-cap_06-en>`), I placed the **Ancient Roman Alphabet** in this volume (:ref:`Appendix I <plates-alphabet-en>`) to demonstrate to everyone that with no other instruments than the **straight line and the curved line** (*libella e circino*) one can construct to perfection not only the Latin alphabet, but the letters of **every nation**—whether **Hebrew, Greek, Chaldean, or Latin**—as I have many times asserted and proved in practice, even though I do not know all their languages!
 

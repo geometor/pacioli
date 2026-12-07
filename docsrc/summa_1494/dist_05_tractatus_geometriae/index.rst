@@ -4,14 +4,16 @@
 :folios: Part II fols. 1r–9v, Part II fol. 31r & fols. 34r–43v, Part II fols. 68v–70r & 76r
 :excerpt: Part II (Tractatus Geometriae, fols. 1r–76r): Heron's (13, 14, 15) triangle, Archimedes's 96-gon circle bounds, proportional surface division, circle packings, polyhedra in a sphere of diameter 6, and the 1494 colophon.
 :card_image: summa_1494/dist_05_tractatus_geometriae/fig_07_heron_13_14_15.svg
+:title: Part II: Treatise on Geometry — Triangles, Circles, Division of Surfaces, and Regular Solids
+:breadcrumb_title: Treatise on Geometry
 
 .. _summa-unit-05:
 .. _summa-unit-05-en:
 
-TRACTATUS GEOMETRIAE: HERON, SURFACE DIVISION & REGULAR SOLIDS
-==============================================================
+Part II: Treatise on Geometry — Triangles, Circles, Division of Surfaces, and Regular Solids
+============================================================================================
 
-.. rubric:: Part II, Distinctiones I–VIII: Plane Mensuration, Archimedes's Circle, *De Divisione Superficierum*, Inscribed Polyhedra & the 1494 Colophon (fols. 1r–76r)
+.. rubric:: Part II, Distinctions I–VIII: Plane Mensuration, Archimedes's Circle, Division of Surfaces, and Inscribed Polyhedra
 
 .. rubric:: Distinctio Prima, Capitulum Octavum — Rule of :person:`Heron <heron>` on the `(13, 14, 15)` Triangle (`Part II, fol. 9v`)
 

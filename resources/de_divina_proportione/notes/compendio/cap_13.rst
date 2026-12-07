@@ -4,11 +4,13 @@
 :canonical_id: Cap. XIII
 :folio: 0027
 :folios: 0027
+:title: Chapter XIII — Critical Notes
+:breadcrumb_title: Chapter XIII
 
 .. _compendio-cap_13-notes:
 
-CHAPTER XIII — Critical Commentary & Notes
-==========================================
+Chapter XIII — Critical Notes
+=============================
 
 .. rubric:: On Its Fourth Ineffable Effect
 

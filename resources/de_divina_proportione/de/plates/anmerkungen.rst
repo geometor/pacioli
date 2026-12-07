@@ -3,11 +3,13 @@
 :layout: book
 :canonical_id: Appendix IV
 :folio: Winterberg S. 338–352
+:title: Anhang IV: Sachliche Anmerkungen
+:breadcrumb_title: Anhang IV
 
 .. _plates-anmerkungen-de:
 
-Anhang IV: Sachliche Anmerkungen (Winterberg 1889)
-==================================================
+Anhang IV: Sachliche Anmerkungen
+================================
 
 .. rubric:: Mathematischer Kommentar (Anmerkungen 1–17) von Constantin Winterberg (Wien, 1889, S. 338–352)
 

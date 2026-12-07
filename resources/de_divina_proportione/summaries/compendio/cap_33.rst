@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXIII
 :folio: 0040
 :folios: 0040, 0041
+:title: Chapter XXXIII — Summary
+:breadcrumb_title: Chapter XXXIII
 
 .. _compendio-cap_33-summary:
 

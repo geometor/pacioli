@@ -4,13 +4,15 @@
 :canonical_id: Cap. I
 :folio: 0017
 :folios: 0017, 0018
+:title: Chapter I — Critical Notes
+:breadcrumb_title: Chapter I
 
 .. _compendio-cap_01-notes:
 
-CHAPTER I — Critical Commentary & Notes
-=======================================
+Chapter I — Critical Notes
+==========================
 
-.. rubric:: Epistle on the Divine Proportion to the Most Excellent Prince Ludovico Maria Sforza Anglo, Duke of Milan, Ornament of Peace and War, by Brother Luca Pacioli of Borgo Sansepolcro of the Order of Minorites, Professor of Sacred Theology
+.. rubric:: Epistle on the Divine Proportion to the Most Excellent Prince Ludovico Maria Sforza, Duke of Milan
 
 Historical and Philological Commentary
 --------------------------------------

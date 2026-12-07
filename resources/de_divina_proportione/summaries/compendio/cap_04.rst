@@ -4,6 +4,8 @@
 :canonical_id: Cap. IV
 :folio: 0022
 :folios: 0022
+:title: Chapter IV — Summary
+:breadcrumb_title: Chapter IV
 
 .. _compendio-cap_04-summary:
 

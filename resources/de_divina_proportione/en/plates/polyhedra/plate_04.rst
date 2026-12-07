@@ -4,12 +4,14 @@
 :folios: 0193
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the truncated tetrahedron, exposing its four hexagonal and four triangular openings.
 :media_style: dark-plate
+:title: Plate IIII — Hollow Truncated Tetrahedron
+:breadcrumb_title: Plate IIII
 
 .. _plates-polyhedra-plate_04:
 .. _plates-polyhedra-plate_04-en:
 
-Plate IIII (Folio 0193) — Hollow Truncated Tetrahedron
-======================================================
+Plate IIII — Hollow Truncated Tetrahedron
+=========================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

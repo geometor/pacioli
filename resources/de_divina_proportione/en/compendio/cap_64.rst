@@ -3,14 +3,15 @@
 :canonical_id: Cap. LXIV
 :folio: 0055
 :folios: 0055
+:title: Chapter LXIV: On Pyramids and All Their Differences
+:breadcrumb_title: Chapter LXIV
+:excerpt: Euclidean kinematic definition of the round pyramid (cone) by revolving a right triangle and classification into right-angled, acute-angled, and obtuse-angled cones.
 
 .. _compendio-cap_64:
 .. _compendio-cap_64-en:
 
-Chapter LXIV: On Pyramids and All Their Differences, and First on the Round Pyramid (Cone)
-==========================================================================================
-
-.. rubric:: On Pyramids and All Their Differences, and First on the Round Pyramid (Cone, Plates XLIII–XLIV).
+Chapter LXIV: On Pyramids and All Their Differences
+===================================================
 
 It now follows in order, most lofty Duke, to treat of **pyramids** and their varieties—first those called **round pyramids** (:term:`*pyramidi rotonde* <pyramide-rotonda>`, cones, :ref:`Plates XLIII–XLIV <plates-polyhedra-en>`), and then all the **lateral pyramids** (:term:`*pyramidi laterate* <pyramide-laterata>`).
 

@@ -4,11 +4,13 @@
 :folios: 0265
 :excerpt: Tabula XXXVIII (1509): Vigintisex basium abscisum elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXXVIII — Vigintisex Basium Abscisum Elevatum Vacuum
+:breadcrumb_title: Tabula XXXVIII
 
 .. _plates-polyhedra-plate_38-la:
 
-Tabula XXXVIII (Folio 0265) — Vigintisex Basium Abscisum Elevatum Vacuum
-========================================================================
+Tabula XXXVIII — Vigintisex Basium Abscisum Elevatum Vacuum
+===========================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

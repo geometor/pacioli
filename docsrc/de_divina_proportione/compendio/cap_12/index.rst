@@ -4,14 +4,15 @@
 :folio: 0027
 :folios: 0027
 :card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
+:title: Chapter XII: On Its Third Singular Effect
+:breadcrumb_title: Chapter XII
+:excerpt: Quintuple-square identity applied to the lesser golden segment plus half the greater segment (Euclid XIII.3), verified arithmetically on 10.
 
 .. _compendio-cap_12:
 .. _compendio-cap_12-en:
 
 Chapter XII: On Its Third Singular Effect
 =========================================
-
-.. rubric:: On Its Third Singular Effect
 
 .. enunciation::
 

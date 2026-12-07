@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XII
 :folio: 0077
 :folios: 0077
+:title: Chapter XII — Critical Notes
+:breadcrumb_title: Chapter XII
 
 .. _architectura-cap_12-notes:
 
-CHAPTER XII — Critical Commentary & Notes
-=========================================
+Chapter XII — Critical Notes
+============================
 
-.. rubric:: On the Orders and Spacing (Intercolumniations / Tetrants) of Round Columns in Buildings, and How the Architect Must Adapt Symmetry to the Site and Load (Vitruvius Book V).
+.. rubric:: On the Order of Round Columns and How They Should Be Set with Their Bases in Buildings
 
 Historical & Mathematical Commentary
 ------------------------------------

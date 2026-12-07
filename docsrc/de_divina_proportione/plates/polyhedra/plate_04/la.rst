@@ -4,11 +4,13 @@
 :folios: 0193
 :excerpt: Tabula IIII (1509): Tetrahedron abscisum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula IIII — Tetrahedron Abscisum Vacuum
+:breadcrumb_title: Tabula IIII
 
 .. _plates-polyhedra-plate_04-la:
 
-Tabula IIII (Folio 0193) — Tetrahedron Abscisum Vacuum
-======================================================
+Tabula IIII — Tetrahedron Abscisum Vacuum
+=========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

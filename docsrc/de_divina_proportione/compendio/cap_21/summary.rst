@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXI
 :folio: 0029
 :folios: 0029, 0030
+:title: Chapter XXI — Summary
+:breadcrumb_title: Chapter XXI
 
 .. _compendio-cap_21-summary:
 

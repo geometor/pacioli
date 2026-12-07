@@ -6,14 +6,16 @@
 :excerpt: Twelve-entry mathematical glossary defining key geometric terms—including hypothesis, hypotenuse, corausto, pentagonal chord, cathetus, parallelogram, diagonal, and sagitta—closing Part I on December 14, 1498.
 :card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
 :media_style: dark-plate
+:title: Chapter LXXI: What Is Understood by These Terms Used Among Mathematicians
+:breadcrumb_title: Chapter LXXI
 
 .. _compendio-cap_71:
 .. _compendio-cap_71-en:
 
-Chapter LXXI: Glossary of Mathematical Terms Used in the Compendium
-===================================================================
+Chapter LXXI: What Is Understood by These Terms Used Among Mathematicians
+=========================================================================
 
-.. rubric:: What Is Understood by the Mathematical Terms Used in This Compendium—Namely Hypothesis, Hypotenuse, Corausto, Pyramidal Cone, Pentagonal Chord, Perpendicular, Cathetus, Diameter, Parallelogram, Diagonal, Center, and Sagitta—and Conclusion of Part I (December 14, 1498).
+.. rubric:: What Is Understood by These Terms Used Among Mathematicians: Hypothesis, Hypotenuse, Corausto, Pyramidal Cone, Pentagonal Chord, Perpendicular, Cathetus, Diameter, Parallelogram, Diagonal, Center, and Sagitta.
 
 There are certain technical terms (*vocabuli*), most lofty Duke, introduced by the ancient sages among the mathematical disciplines for the precise understanding of their parts and to avoid all equivocation, which might trouble a reader not deeply versed in geometry, and which we have frequently used in this *Compendium* so as not to deviate from the Ancients. It therefore seems useful to define them briefly here in order:
 

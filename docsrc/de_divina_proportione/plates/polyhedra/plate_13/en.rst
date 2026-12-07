@@ -4,12 +4,14 @@
 :folios: 0211
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated truncated hexahedron, erecting pyramids on all fourteen faces of the cuboctahedron.
 :media_style: dark-plate
+:title: Plate XIII — Solid Elevated Truncated Hexahedron
+:breadcrumb_title: Plate XIII
 
 .. _plates-polyhedra-plate_13:
 .. _plates-polyhedra-plate_13-en:
 
-Plate XIII (Folio 0211) — Solid Elevated Truncated Hexahedron
-=============================================================
+Plate XIII — Solid Elevated Truncated Hexahedron
+================================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

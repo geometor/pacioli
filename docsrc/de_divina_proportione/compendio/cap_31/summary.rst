@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXI
 :folio: 0038
 :folios: 0038, 0039, 0040
+:title: Chapter XXXI — Summary
+:breadcrumb_title: Chapter XXXI
 
 .. _compendio-cap_31-summary:
 

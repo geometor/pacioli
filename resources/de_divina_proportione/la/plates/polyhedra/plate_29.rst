@@ -4,11 +4,13 @@
 :folios: 0247
 :excerpt: Tabula XXIX (1509): Dodecahedron abscisum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXIX — Dodecahedron Abscisum Solidum
+:breadcrumb_title: Tabula XXIX
 
 .. _plates-polyhedra-plate_29-la:
 
-Tabula XXIX (Folio 0247) — Dodecahedron Abscisum Solidum
-========================================================
+Tabula XXIX — Dodecahedron Abscisum Solidum
+===========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

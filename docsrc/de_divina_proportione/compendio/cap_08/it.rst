@@ -4,13 +4,13 @@
 :canonical_id: Cap. VIII
 :folio: 0025
 :folios: 0025
+:title: Capitolo VIII. Comme se intendi la quantita diuisa secondo la proportione hauente el mezzo e doi extremi
+:breadcrumb_title: Capitolo VIII
 
 .. _compendio-cap_08-it:
 
-CAPITOLO VIII
-=============
-
-.. rubric:: Commo se intendi la quantità diuisa secondo la propor- tione hauente el mezzo e doi extrerai.
+Capitolo VIII. Comme se intendi la quantita diuisa secondo la proportione hauente el mezzo e doi extremi
+========================================================================================================
 
 Dobiamo sapere che queste cose ben notate a diuidere vna quantità secondo la proportione hauente el mezzo edoi extremi. voi dir di quella far doi tal parti inequali chel producto dela menore intutta dieta quantità indiuisa sia quanto el quadrato dela magior parte, comme per la 3. diffinitione del 6. dechiara el nostro philosopho. E pero quando mai nel caso non se nominasse diuidere dieta quantità.
 

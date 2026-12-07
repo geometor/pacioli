@@ -5,14 +5,14 @@
 :folios: 0040, 0041
 :excerpt: Comparison of surface areas and solid volumes among the regular polyhedra inscribed in the same sphere, extending Hypsicles' Book XIV relations to the tetrahedron, cube, octahedron, icosahedron, and dodecahedron.
 :card_image: summa_1494/dist_05_tractatus_geometriae/fig_09_inscribed_polyhedra.svg
+:title: Chapter XXXIII: On the Proportion of All Their Surfaces to One Another
+:breadcrumb_title: Chapter XXXIII
 
 .. _compendio-cap_33:
 .. _compendio-cap_33-en:
 
-Chapter XXXIII: On the Proportion of the Surfaces and Solid Volumes of All the Regular Bodies
-=============================================================================================
-
-.. rubric:: On the Proportion of the Surfaces and Solid Volumes of All the Regular Bodies to One Another.
+Chapter XXXIII: On the Proportion of All Their Surfaces to One Another
+======================================================================
 
 Continuing with the fourteenth book of our author (with the additions and commentaries of :person:`Campanus <campanus>`), we summarize how the surfaces and volumes of the other regular bodies—the :term:`tetracedron <tetrahedron>`, the cube, and the :term:`octocedron <octahedron>`—are compared when inscribed in the same sphere (:just:`XIV.9`, :just:`XIV.10`).
 

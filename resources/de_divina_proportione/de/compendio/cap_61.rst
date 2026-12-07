@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXI
 :folio: 0053
 :folios: 0053
+:title: Capitel LXI. Von den kantigen fünfseitigen Säulen
+:breadcrumb_title: Capitel LXI
 
 .. _compendio-cap_61-de:
 
-CAPITEL LXI
-===========
-
-.. rubric:: Von den kantigen fünfseitigen Säulen.
+Capitel LXI. Von den kantigen fünfseitigen Säulen
+=================================================
 
 XLIX. L. Drittens hat man die fünfseitigen kantigen Säulen-, d. h. die von fünf Seitenflächen, wie hier die Figur A, B, deren jede tetragonisch oder vierseitig ist. Und die Grundflächen derartiger Säulen sind stets zwei Pentagone, d. h. zwei gradlinige Figuren von fünf Seiten oder Winkeln. Denn in allen gradlinigen Figuren kommt die Anzahl der Winkel der Zahl ihrer Seiten gleich, und ohnedies können sie nicht bestehen. Und diese haben ferner gleich- oder ungleichseitig zu sein, je nachdem es ihre Grundflächen zulassen, wie es kurz vorher von den vierseitigen kantigen gesagt, sofern einige -Pentagone gleichseitig und gleichwinklig, und andere ungleichseitig und in Folge dessen ungleichwinklig sind.
 

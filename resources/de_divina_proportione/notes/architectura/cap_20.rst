@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XX
 :folio: 0081
 :folios: 0081, 0082
+:title: Chapter XX — Critical Notes
+:breadcrumb_title: Chapter XX
 
 .. _architectura-cap_20-notes:
 
-CHAPTER XX — Critical Commentary & Notes
-========================================
+Chapter XX — Critical Notes
+===========================
 
-.. rubric:: On Columns Placed Above Other Columns in Multi-Story Buildings (Vitruvius Book V), the 1498 Disputation in the Castello Sforzesco with Count Onofrio Paganini of Brescia, and Colophon of the 1509 Venice Edition.
+.. rubric:: On Columns Placed Above Other Columns in Buildings
 
 Historical & Mathematical Commentary
 ------------------------------------

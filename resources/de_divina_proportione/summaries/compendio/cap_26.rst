@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXVI
 :folio: 0032
 :folios: 0032
+:title: Chapter XXVI — Summary
+:breadcrumb_title: Chapter XXVI
 
 .. _compendio-cap_26-summary:
 

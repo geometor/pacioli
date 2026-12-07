@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLVIII
 :folio: 0043
 :folios: 0043, 0044
+:title: Chapter XLVIII — Summary
+:breadcrumb_title: Chapter XLVIII
 
 .. _compendio-cap_48-summary:
 

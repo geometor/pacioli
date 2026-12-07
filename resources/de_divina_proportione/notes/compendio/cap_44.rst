@@ -4,13 +4,15 @@
 :canonical_id: Cap. XLIV
 :folio: 0042
 :folios: 0042
+:title: Chapter XLIV — Critical Notes
+:breadcrumb_title: Chapter XLIV
 
 .. _compendio-cap_44-notes:
 
-CHAPTER XLIV — Critical Commentary & Notes
-==========================================
+Chapter XLIV — Critical Notes
+=============================
 
-.. rubric:: On the Construction of the Cube in the Ycocedron.
+.. rubric:: On the Construction of the Cube in the Icosahedron
 
 Historical & Mathematical Commentary
 ------------------------------------

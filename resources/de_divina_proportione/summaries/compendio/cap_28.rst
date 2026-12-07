@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXVIII
 :folio: 0033
 :folios: 0033, 0034
+:title: Chapter XXVIII — Summary
+:breadcrumb_title: Chapter XXVIII
 
 .. _compendio-cap_28-summary:
 

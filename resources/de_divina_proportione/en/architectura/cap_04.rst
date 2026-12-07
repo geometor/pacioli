@@ -6,14 +6,14 @@
 :excerpt: Introduction to classical round columns, clarifying the Ionic, Doric, and Corinthian orders and detailing the geometric construction of the Corinthian capital and its four tetrants.
 :card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
 :media_style: dark-plate
+:title: Chapter IV: On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates
+:breadcrumb_title: Chapter IV
 
 .. _architectura-cap_04:
 .. _architectura-cap_04-en:
 
-Chapter IV: Round Columns, Bases, Capitals, Pedestals, and the Corinthian Capital
-=================================================================================
-
-.. rubric:: On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates, and How the Corinthian Capital and Its Four Tetrants Are Constructed.
+Chapter IV: On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates
+====================================================================================
 
 Wishing to give you concisely all that is needed for **round columns** (:term:`*colonne rotonde* <colonna-rotonda>`, depicted in full on :ref:`Plate 0213 <plates-architectural-en>`), I divide this treatment into two parts: first the **column with its base and capital**, and second its **pedestal or stylobate** (*stilobata ouer pilastrello*).
 

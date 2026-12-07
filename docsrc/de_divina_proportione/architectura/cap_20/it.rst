@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XX
 :folio: 0081
 :folios: 0081, 0082
+:title: Capitolo XX. Dele colonne situate sopra altre colonne nelli hedifitii
+:breadcrumb_title: Capitolo XX
 
 .. _architectura-cap_20-it:
 
-CAPITOLO XX
-===========
-
-.. rubric:: Dele colonne situate sopra altre coione nelli hedifitii.
+Capitolo XX. Dele colonne situate sopra altre colonne nelli hedifitii
+=====================================================================
 
 Perche fìnqua non fo dicto dele :term:`colonne rotonde <colonna-rotonda>` che aleuolte se costumano ponere sopra laltre nelli hedificii comme in lo nostro conuento de sacra croci in firenze nel suo degno chiostro e altri luochi per Italia comme debano esser disposte acio e alpeso e alauenusta debitamente sieno situate. El che el nostro :person:`Victruuio <vitruvius>` cirende chiaro per la sequente auctorita nel suo 5. libro doue dici in questa forma videlicet, Columne superiora quarta parte minores quam inferiores sunt constituende. propterea quod oneri ferendo quae sunt inferiora firmiora debent esse quam superiora: non minus quam et nascentium oportet imitari naturami vt in arboribus teretibus. abiecte: cupresso: pinu: e quibus nulla enim crassior est ab radicibus.
 

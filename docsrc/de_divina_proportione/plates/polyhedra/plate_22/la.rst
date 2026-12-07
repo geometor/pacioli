@@ -4,11 +4,13 @@
 :folios: 0233
 :excerpt: Tabula XXII (1509): Icosahedron planum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXII — Icosahedron Planum Vacuum
+:breadcrumb_title: Tabula XXII
 
 .. _plates-polyhedra-plate_22-la:
 
-Tabula XXII (Folio 0233) — Icosahedron Planum Vacuum
-====================================================
+Tabula XXII — Icosahedron Planum Vacuum
+=======================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

@@ -4,11 +4,13 @@
 :folios: 0237
 :excerpt: Tabula XXIIII (1509): Icosahedron abscisum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXIIII — Icosahedron Abscisum Vacuum
+:breadcrumb_title: Tabula XXIIII
 
 .. _plates-polyhedra-plate_24-la:
 
-Tabula XXIIII (Folio 0237) — Icosahedron Abscisum Vacuum
-========================================================
+Tabula XXIIII — Icosahedron Abscisum Vacuum
+===========================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

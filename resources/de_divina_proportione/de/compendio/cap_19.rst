@@ -4,13 +4,13 @@
 :canonical_id: Cap. XIX
 :folio: 0029
 :folios: 0029
+:title: Capitel XIX. Ueber ihre 10. höchste Wirkung
+:breadcrumb_title: Capitel XIX
 
 .. _compendio-cap_19-de:
 
-CAPITEL XIX
-===========
-
-.. rubric:: Ueber ihre 10. höchste Wirkung.
+Capitel XIX. Ueber ihre 10. höchste Wirkung
+===========================================
 
 Wenn eine Grösse nach der genannten Proportion getheilt ist- so gehen alle Wirkungen, welche aus ihr und ihren Abschnitten entspringen können, ihrer Beschaffenheit, Anzahl, Species und Gattung nach selbst aus irgend einer anderen ebenso getheilten Grösse hervor. Es seien z. B. zwei so getheilte Linien vorhanden, die eine a b namlich in c getheilt, und ihr grösserer Abschnitt sei a c und die andere d e, und ihr grösserer Abschnitt sei df. Und wie wir von diesen beiden sagen, so verstehen wir es von unendlich vielen andern, die sich leicht mittelst der Arithmetile bestimmen lassen.
 

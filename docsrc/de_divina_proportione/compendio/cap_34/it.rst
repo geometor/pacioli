@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXXIV
 :folio: 0041
 :folios: 0041
+:title: Capitolo XXXIV. Dele inclusioni deli 5 regulari vno in laltro e laltro in luno e quante sienno in tutto e perche
+:breadcrumb_title: Capitolo XXXIV
 
 .. _compendio-cap_34-it:
 
-CAPITOLO XXXIV
-==============
-
-.. rubric:: Dele inclusioni dele 5 regulari vno in laltro elaltro in luno equante sienno in tutto eperche.
+Capitolo XXXIV. Dele inclusioni deli 5 regulari vno in laltro e laltro in luno e quante sienno in tutto e perche
+================================================================================================================
 
 Sequita ora chiarire commo luno de questi 5 corpi essentiali cioè regulari luno fia contenuto dalaltro equali si e quali non eperche. Onde prima del tetracedron parlando se mostra lui non potere per alcun modo in se receuere altro che loctocedron cioè corpo de 8 basi triangule ede 6 anguli solidi. Peroche in lui non sonno ne lati ne basi ne anguli nelli quali se possino li lati del cubo ne de suoi anguli ne superficie apogiare in modo che tochino equalmente secondo che richiede la loro vera inscriptione commo la sua forma materiale alochio ci demostra e per scientia vera nella 1. del 15. fia manifesto. Ne anco de niuno de li altri doi cioè :term:`ycocedron <icosahedron>` o :term:`duodecedron <dodecahedron>`.
 

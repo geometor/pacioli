@@ -4,13 +4,15 @@
 :canonical_id: Cap. IV
 :folio: 0022
 :folios: 0022
+:title: Chapter IV — Critical Notes
+:breadcrumb_title: Chapter IV
 
 .. _compendio-cap_04-notes:
 
-CHAPTER IV — Critical Commentary & Notes
-========================================
+Chapter IV — Critical Notes
+===========================
 
-.. rubric:: On Those Things Which the Reader Must Observe for the Understanding of This Treatise
+.. rubric:: Things the Reader Must Observe for the Understanding of This Treatise
 
 Historical and Philological Commentary
 --------------------------------------

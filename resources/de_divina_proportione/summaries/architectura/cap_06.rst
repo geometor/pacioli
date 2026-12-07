@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. VI
 :folio: 0071
 :folios: 0071, 0072
+:title: Chapter VI — Summary
+:breadcrumb_title: Chapter VI
 
 .. _architectura-cap_06-summary:
 
-Chapter VI: The Stylobate, Roman Alphabet, and the Three Sets of Polyhedra Models
-=================================================================================
+Chapter VI — Summary
+====================
 
-.. rubric:: Summary of Stylobate 2:1 Proportions, the 1:1 Law of Square Projections, and Pacioli's Collaboration with Leonardo da Vinci
+.. rubric:: Stylobate 2:1 Proportions, the 1:1 Law of Square Projections, and Pacioli's Collaboration with Leonardo da Vinci
 
 Turning to the rectangular pedestal (*stilobata* or *pilastrello*) supporting the column and its base, Pacioli prescribes that the vertical die match the column plinth's width (:math:`1\frac{1}{2}` column diameters) strictly plumb, while rising to twice its own width (:math:`2:1` ratio) above a subterranean masonry foundation (*stereobate*) at least as broad as the pedestal base. Across the pedestal base, its seven-moulding cornice (*acrotherio*, *cimatio*, *fastigio*, *echino*, *baltheo*, and twin *teniae*), and every entablature profile, he formulates a universal constructive rule: every moulding must project horizontally outward by exactly its own vertical height (:math:`1:1` square projection).
 

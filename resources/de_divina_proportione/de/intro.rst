@@ -3,13 +3,15 @@
 :layout: book
 :canonical_id: Winterberg (1889)
 :folio: S. III–V, 1–15
+:title: Vorwort und Einleitung
+:breadcrumb_title: Vorwort und Einleitung
 
 .. _winterberg-intro-de:
 
-Winterbergs Vorwort und Einleitung (1889)
-=========================================
+Vorwort und Einleitung
+======================
 
-.. rubric:: Quellenschriften für Kunstgeschichte und Kunsttechnik, Neue Folge, II. Band (Wien, 1889)
+.. rubric:: Constantin Winterberg — Quellenschriften für Kunstgeschichte und Kunsttechnik, Neue Folge, II. Band (Wien, 1889)
 
 .. rubric:: Reihentitelblatt (*Quellenschriften für Kunstgeschichte*, Wien, 1889)
 

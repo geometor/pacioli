@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XX
 :folio: 0081
 :folios: 0081, 0082
+:title: Chapter XX — Critical Notes
+:breadcrumb_title: Chapter XX
 
 .. _architectura-cap_20-notes:
 
-CHAPTER XX — Critical Commentary & Notes
-========================================
+Chapter XX — Critical Notes
+===========================
 
-.. rubric:: On Columns Placed Above Other Columns in Multi-Story Buildings (Vitruvius Book V), the 1498 Disputation in the Castello Sforzesco with Count Onofrio Paganini of Brescia, and Colophon of the 1509 Venice Edition.
+.. rubric:: On Columns Placed Above Other Columns in Buildings
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -26,26 +28,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/04_architectura_german/020_cap_XX.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0081``
-     - f. 33r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0081.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0081.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0081.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0081.json>`_
-   * - ``0082``
-     - f. 33v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0082.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0082.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0082.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0082.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/architectura/cap_20 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/architectura/cap_20>`_.
+   **Archival Provenance:** Folios ``0081``–``0082`` (pp. f. 33r–f. 33v) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/architectura/cap_20>`_.

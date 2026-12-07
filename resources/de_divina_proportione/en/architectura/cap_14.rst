@@ -6,14 +6,14 @@
 :excerpt: Modular proportions and doweling of the epistyle (architrave), citing Vitruvius Book III to explain why excessive intercolumniations cause stone lintels to fracture under load.
 :card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
 :media_style: dark-plate
+:title: Chapter XIV: On the Epistyle or Architrave, Its Zophorus, and the Corona or Cornice
+:breadcrumb_title: Chapter XIV
 
 .. _architectura-cap_14:
 .. _architectura-cap_14-en:
 
-Chapter XIV: The Epistyle (Architrave) and Why Excessive Spans Crack Architraves
-================================================================================
-
-.. rubric:: On the Epistyle—Called the Architrave by the Moderns—and Why Excessive Intercolumniations Crack Stone Architraves (Vitruvius Book III).
+Chapter XIV: On the Epistyle or Architrave, Its Zophorus, and the Corona or Cornice
+===================================================================================
 
 Once the columns have been erected plumb (*a livello*) upon their stylobates, with their bases and capitals firmly bedded with iron dowels and molten lead (*con loro ferri ben saldi e ben piombati*), there is laid across their capitals the **epistyle** (:term:`*epistilio* <epistilio>` in :person:`Vitruvius <vitruvius>`, called the :term:`**architrave** <epistilio>` by our modern masons) to bind and chain all the columns together in a single straight line (*per fermezza e incatenatura de tutte le colonne*).
 

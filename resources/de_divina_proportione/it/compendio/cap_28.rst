@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXVIII
 :folio: 0033
 :folios: 0033, 0034
+:title: Capitolo XXVIII. Commo se formi lo octocedron in spera aponto collocabile e sua proportione ala spera
+:breadcrumb_title: Capitolo XXVIII
 
 .. _compendio-cap_28-it:
 
-CAPITOLO XXVIII
-===============
-
-.. rubric:: Commo se formi lo octocedron in spera aponto collocabile e sua proportione ala spera.
+Capitolo XXVIII. Commo se formi lo octocedron in spera aponto collocabile e sua proportione ala spera
+=====================================================================================================
 
 Nel terzo luogo sucede in fabrica el corpo de 8 basi triangulari detto :term:`octocedron <octahedron>` qual similmente da vna proposta sphera sia aponto circumdato dcia qual :term:`spera <spera>` solo et diametro anoi sia noto. E fasse in questo modo. Prendase el diametro dela sphera qual sia la linea ab. la quale se diuida per equali nel ponto e. E sopra tutta la linea se facia el :term:`semicirculo <semicirculo>` adb. e tirise ed. :term:`perpendiculare <catheto>` ala linea ab. edapoi se gionga el ponto d. con le extremita del ditto diametro cioè con a. e con b. Dapoi faciasse vn quadrato de qual tutti li lati sienno equali a la linea bd. E sia questo quadrato efgh.
 

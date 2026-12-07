@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XVIII
 :folio: 0080
 :folios: 0080
+:title: Capitolo XVIII. Comme lapicidi e altri scultori in dicti corpi sieno commendati
+:breadcrumb_title: Capitolo XVIII
 
 .. _architectura-cap_18-it:
 
-CAPITOLO XVIII
-==============
-
-.. rubric:: Comme lapicidi e altri scultori in dicti corpi sieno commendati.
+Capitolo XVIII. Comme lapicidi e altri scultori in dicti corpi sieno commendati
+===============================================================================
 
 Hauendo discorso abastanza el bisogno vostro oltra quello che in tutto dicto habiamo vericordo che non siranno da biasimare le vostre opere se aleuolte comrae meglio vi paresse vi poneste o per basa o capitelli qualcuno de quelli nostri corpi mathematici quali più volte materiali in propria forma ve ho mostrati auenga che di loro particularmente non ne facia raentione alcuna el nostro :person:`Victruuio <vitruvius>`. Anze siranno de dignissima commendatione del vostro opifitio perche non solo lo rendaranno adorno ma ancora ali docti e sapienti daranno da speculare conciosia che sempre sieno fabricati con quella scientia e diuina proportione hauente medium duoque extrema etc. Onde mericordo aroma in casa del mio miser Mario melini baron romano.
 

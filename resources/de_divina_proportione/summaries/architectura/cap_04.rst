@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. IV
 :folio: 0069
 :folios: 0069, 0070
+:title: Chapter IV — Summary
+:breadcrumb_title: Chapter IV
 
 .. _architectura-cap_04-summary:
 
-Chapter IV: Round Columns, Bases, Capitals, Pedestals, and the Corinthian Capital
-=================================================================================
+Chapter IV — Summary
+====================
 
-.. rubric:: Summary of the Three Classical Orders, Christian Iconographic Analogy, and Corinthian Capital Construction
+.. rubric:: Three Classical Orders, Christian Iconographic Analogy, and Corinthian Capital Construction
 
 Introducing the architectural doctrine of round columns (illustrated on Plate 0213), Pacioli clarifies Vitruvius's Greek terminology by tracing the Ionic, Doric, and Corinthian orders to their geographic origins and functional decorum. Just as Christian iconography assigns distinct emblems to saints—armor to St. George, the wheel to St. Catherine, the tower to St. Barbara—so the Ancients matched sturdy Doric columns to Mars and Hercules, dignified Ionic columns to Diana and Juno, and slender ornate Corinthian columns to Venus and Flora.
 

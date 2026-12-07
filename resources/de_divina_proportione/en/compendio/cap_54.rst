@@ -6,14 +6,14 @@
 :excerpt: Construction of the seventy-two-base polyhedron (twenty-four triangles and forty-eight quadrilaterals) from Euclid XII.17, highlighting its application to Renaissance domes, vaults, and cupolas (Plates XXXIX–XL).
 :card_image: de_divina_proportione/plates/polyhedra/plate_40/0269.g1.png
 :media_style: dark-plate
+:title: Chapter LIV: On the Plane Body of Seventy-Two Bases, Solid and Hollow
+:breadcrumb_title: Chapter LIV
 
 .. _compendio-cap_54:
 .. _compendio-cap_54-en:
 
-Chapter LIV: On the Body of Seventy-Two Bases (Septuaginta Duarum Basium) and Its Use in Vaults
-===============================================================================================
-
-.. rubric:: On the Body of Seventy-Two Bases (*Septuaginta Duarum Basium*), Its Origin, and Its Architectural Use in Cupolas and Vaults (Plates XXXIX–XL).
+Chapter LIV: On the Plane Body of Seventy-Two Bases, Solid and Hollow
+=====================================================================
 
 Continuing further along this path toward the sphere, we arrive at the celebrated **Body of Seventy-Two Bases** (:term:`*Septuaginta Duarum Basium* <septuaginta-duarum-basium>`), depicted in solid and hollow perspective in :ref:`Plates XXXIX and XL <plates-polyhedra-en>`, which is of supreme utility in **architecture** for the coffered vaults of round temples, tribunes, and cupolas.
 

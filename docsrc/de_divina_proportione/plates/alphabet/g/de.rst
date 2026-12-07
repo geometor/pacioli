@@ -2,11 +2,13 @@
 :canonical_id: Letter G
 :folio: 0151
 :folios: 0151
+:title: Buchstabe G
+:breadcrumb_title: Buchstabe G
 
 .. _plates-alphabet-g-de:
 
-Buchstabe G (Folio 0151)
-========================
+Buchstabe G
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens G
 

@@ -4,13 +4,15 @@
 :canonical_id: Cap. XXXIII
 :folio: 0040
 :folios: 0040, 0041
+:title: Chapter XXXIII — Critical Notes
+:breadcrumb_title: Chapter XXXIII
 
 .. _compendio-cap_33-notes:
 
-CHAPTER XXXIII — Critical Commentary & Notes
-============================================
+Chapter XXXIII — Critical Notes
+===============================
 
-.. rubric:: On the Proportion of the Surfaces and Solid Volumes of All the Regular Bodies to One Another.
+.. rubric:: On the Proportion of All Their Surfaces to One Another
 
 Historical & Mathematical Commentary
 ------------------------------------

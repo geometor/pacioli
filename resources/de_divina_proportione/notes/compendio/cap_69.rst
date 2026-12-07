@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXIX
 :folio: 0058
 :folios: 0058, 0059
+:title: Chapter LXIX — Critical Notes
+:breadcrumb_title: Chapter LXIX
 
 .. _compendio-cap_69-notes:
 
-CHAPTER LXIX — Critical Commentary & Notes
-==========================================
+Chapter LXIX — Critical Notes
+=============================
 
-.. rubric:: On the Measure of All the Regular and Dependent Bodies, and the Panegyric to Duke Ludovico Maria Sforza and the 1498 Franciscan General Chapter in Milan.
+.. rubric:: On the Measure of All the Other Regular and Dependent Bodies
 
 Historical & Mathematical Commentary
 ------------------------------------

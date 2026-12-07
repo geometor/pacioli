@@ -4,13 +4,15 @@
 :canonical_id: Cap. I
 :folio: 0017
 :folios: 0017, 0018
+:title: Capitel I. Epistel an den ausgezeichnetsten Fürsten Ludwig Maria Sforza Anglo, Herzog von Mailand
+:breadcrumb_title: Capitel I
 
 .. _compendio-cap_01-de:
 
-CAPITEL I
-=========
+Capitel I. Epistel an den ausgezeichnetsten Fürsten Ludwig Maria Sforza Anglo, Herzog von Mailand
+=================================================================================================
 
-.. rubric:: Ludwig Maria Sforza Anglo, Herzog von Mailand, Zierde des Friedens wie des Krieges, von Bruder Luca Pacioti aus Borgo San Sepolchro, vom Orden der Minoriten, Professor der heiligen Theologie.
+.. rubric:: Dem ausgezeichnetsten Fürsten Ludwig Maria Sforza Anglo, Herzog von Mailand, Zierde des Friedens wie des Krieges, von Bruder Luca Pacioli aus Borgo San Sepolchro, vom Orden der Minoriten, Professor der heiligen Theologie. Epistel über die göttliche Proportion.
 
 Im Jahre unseres Heils 1498, erhabener Herzog, am neunten Tage des Februar als ich in der uneinnehmbaren Burg Eurer berühmten Stadt Mailand, würdigstem Orte Ihrer gewohnten Residenz, in den lobenswerthen wissenschaftlichen Wettkampf eingeführt worden, im Beisein von Ihnen, begleitet von vielen sehr berühmten und weisen Männern, Geistlichen wie Weltlichen, woran Ihr glänzender Hof stets Ueberfluss hat. Unter deren Zahl befanden sich ausser den hochehrwürdigen Herrschaften von Bischöfen, Protonotarien und Aebten von unserem heiligen seraphischen Orden, der ehrwürdige Pater und berühmte Theolog :person:`Magister Gometius <gometius>`, der hochwürdige Prediger der heil. Schrift, Frater Domenico, mit dem Beinamen :person:`Ponzone <domenico-ponzone>`: der ehrwürdigste Frater, Magister :person:`Francesco Busti <francesco-busti>`, gegenwärtig abgeordneter Oberaufseher in unserem würdigen Kloster von Mailand.
 

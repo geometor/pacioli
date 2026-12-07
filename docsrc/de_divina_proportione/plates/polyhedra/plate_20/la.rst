@@ -4,11 +4,13 @@
 :folios: 0229
 :excerpt: Tabula XX (1509): Octahedron elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XX — Octahedron Elevatum Vacuum
+:breadcrumb_title: Tabula XX
 
 .. _plates-polyhedra-plate_20-la:
 
-Tabula XX (Folio 0229) — Octahedron Elevatum Vacuum
-===================================================
+Tabula XX — Octahedron Elevatum Vacuum
+======================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

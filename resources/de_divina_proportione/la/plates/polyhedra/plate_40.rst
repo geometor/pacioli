@@ -4,11 +4,13 @@
 :folios: 0269
 :excerpt: Tabula XL (1509): Septuaginta duarum basium vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XL — Septuaginta Duarum Basium Vacuum
+:breadcrumb_title: Tabula XL
 
 .. _plates-polyhedra-plate_40-la:
 
-Tabula XL (Folio 0269) — Septuaginta Duarum Basium Vacuum
-=========================================================
+Tabula XL — Septuaginta Duarum Basium Vacuum
+============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

@@ -4,12 +4,14 @@
 :folios: 0289
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the pentagonal prismatic column (two regular pentagonal bases and five rectangular sides).
 :media_style: dark-plate
+:title: Plate XLIX — Solid Pentagonal Prism
+:breadcrumb_title: Plate XLIX
 
 .. _plates-polyhedra-plate_50:
 .. _plates-polyhedra-plate_50-en:
 
-Plate XLIX (Folio 0289) — Solid Pentagonal Prism
-================================================
+Plate XLIX — Solid Pentagonal Prism
+===================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

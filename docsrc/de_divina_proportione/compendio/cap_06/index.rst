@@ -6,14 +6,14 @@
 :excerpt: Encomium on the preeminence of the Divine Proportion in philosophy and solid geometry, quoting Campanus of Novara on the irrational symphony reconciling the five regular solids inscribed in a sphere.
 :card_image: de_divina_proportione/plates/polyhedra/plate_22/0233.g1.png
 :media_style: dark-plate
+:title: Chapter VI: On Its Worthy Commendation
+:breadcrumb_title: Chapter VI
 
 .. _compendio-cap_06:
 .. _compendio-cap_06-en:
 
 Chapter VI: On Its Worthy Commendation
 ======================================
-
-.. rubric:: On Its Worthy Commendation
 
 This our proportion, Most Exalted Duke, is worthy of as great prerogative and excellence as could ever be uttered regarding its infinite power; inasmuch as without knowledge of it very many things most worthy of admiration could never come to light either in philosophy or in any other science.
 

@@ -4,13 +4,15 @@
 :folios: 0309
 :excerpt: Tabula LIX (1509): Sphera solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LIX — Sphera Solida
+:breadcrumb_title: Tabula LIX
 
 .. _plates-polyhedra-plate_60-la:
 
-Tabula LIX (printed LXI) (Folio 0309) — Sphera Solida
-=====================================================
+Tabula LIX — Sphera Solida
+==========================
 
-.. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
+.. rubric:: Figura Geometrica per Manum Leonardi Vincii (impressa LXI in editione Veneta, 1509)
 
 .. figure:: 0309.g1.png
    :align: center

@@ -2,11 +2,13 @@
 :canonical_id: Letter E
 :folio: 0147
 :folios: 0147
+:title: Buchstabe E
+:breadcrumb_title: Buchstabe E
 
 .. _plates-alphabet-e-de:
 
-Buchstabe E (Folio 0147)
-========================
+Buchstabe E
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens E
 

@@ -4,6 +4,8 @@
 :canonical_id: Cap. XIV
 :folio: 0027
 :folios: 0027
+:title: Chapter XIV — Summary
+:breadcrumb_title: Chapter XIV
 
 .. _compendio-cap_14-summary:
 

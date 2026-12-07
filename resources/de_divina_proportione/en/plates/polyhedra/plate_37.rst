@@ -4,12 +4,14 @@
 :folios: 0263
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated twenty-six-base body, formed by raising pyramids on all twenty-six faces of the rhombicuboctahedron.
 :media_style: dark-plate
+:title: Plate XXXVII — Solid Elevated 26-Base Body
+:breadcrumb_title: Plate XXXVII
 
 .. _plates-polyhedra-plate_37:
 .. _plates-polyhedra-plate_37-en:
 
-Plate XXXVII (Folio 0263) — Solid Elevated 26-Base Body
-=======================================================
+Plate XXXVII — Solid Elevated 26-Base Body
+==========================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

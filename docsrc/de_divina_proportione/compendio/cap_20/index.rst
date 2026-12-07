@@ -3,14 +3,15 @@
 :canonical_id: Cap. XX
 :folio: 0029
 :folios: 0029
+:title: Chapter XX: On Its Eleventh Most Excellent Effect
+:breadcrumb_title: Chapter XX
+:excerpt: Dividing the side of an equilateral hexagon in extreme and mean ratio directly yields the side of the regular decagon inscribed in the same circle (Campanus XIV.3).
 
 .. _compendio-cap_20:
 .. _compendio-cap_20-en:
 
 Chapter XX: On Its Eleventh Most Excellent Effect
 =================================================
-
-.. rubric:: On Its Eleventh Most Excellent Effect
 
 .. enunciation::
 

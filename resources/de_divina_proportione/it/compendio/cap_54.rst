@@ -4,13 +4,13 @@
 :canonical_id: Cap. LIV
 :folio: 0047
 :folios: 0047, 0048
+:title: Capitolo LIV. Del corpo de 72 basi piano solido e vacuo
+:breadcrumb_title: Capitolo LIV
 
 .. _compendio-cap_54-it:
 
-CAPITOLO LIV
-============
-
-.. rubric:: Dal corpo de 72 basi piano solido euacuo.
+Capitolo LIV. Del corpo de 72 basi piano solido e vacuo
+=======================================================
 
 XXXIX. XL. Tra questi condecentemente Excelso Duca fia da collocare el corpo detto dele 72 basi. Del quale el nostro megarense philosopho nella 14. del suo 12 apieno descriue. Questo benché habia sue basi piane laterate angulari e diformi non e da dire che dalcuno deli regulari habia dependentia ne deriuatione masolo siforma e crea secondo che in dicto luogo el nostro phylosopho demostra mediante la figura duodecagona cioè de 12 lati equali. E dele sue basi predicte 48 sonno quadrangule inequilatere e inequiangule. E solo hanno li duoi lati oppositi protracti verso luno e laltro polo o vogliam dir cono e quelli fraloro. i) E le altre suoi 24 basi sonno trianguläre in equilatere similmente.
 

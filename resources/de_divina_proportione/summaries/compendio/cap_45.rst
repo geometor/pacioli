@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLV
 :folio: 0043
 :folios: 0043
+:title: Chapter XLV — Summary
+:breadcrumb_title: Chapter XLV
 
 .. _compendio-cap_45-summary:
 

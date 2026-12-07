@@ -4,6 +4,8 @@
 :canonical_id: Cap. V
 :folio: 0022
 :folios: 0022, 0023
+:title: Chapter V — Summary
+:breadcrumb_title: Chapter V
 
 .. _compendio-cap_05-summary:
 

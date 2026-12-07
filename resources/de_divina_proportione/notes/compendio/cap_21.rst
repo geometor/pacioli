@@ -4,11 +4,13 @@
 :canonical_id: Cap. XXI
 :folio: 0029
 :folios: 0029, 0030
+:title: Chapter XXI — Critical Notes
+:breadcrumb_title: Chapter XXI
 
 .. _compendio-cap_21-notes:
 
-CHAPTER XXI — Critical Commentary & Notes
-=========================================
+Chapter XXI — Critical Notes
+============================
 
 .. rubric:: On Its Twelfth Almost Incomprehensible Effect
 

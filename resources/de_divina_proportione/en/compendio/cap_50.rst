@@ -6,14 +6,14 @@
 :excerpt: Catalog of the regular octahedron alongside its truncated Archimedean form and its stellated elevation, the stella octangula of twenty-four triangular faces (Plates XIII–XVIII).
 :card_image: de_divina_proportione/plates/polyhedra/plate_20/0229.g1.png
 :media_style: dark-plate
+:title: Chapter L: On the Plane, Truncated, and Elevated Octahedron, Solid or Hollow
+:breadcrumb_title: Chapter L
 
 .. _compendio-cap_50:
 .. _compendio-cap_50-en:
 
-Chapter L: Disposition of the Octocedron: Regular, Truncated, and Elevated
-==========================================================================
-
-.. rubric:: On the Disposition of the Octocedron: Regular (Plates XIII–XIV), Truncated (Plates XV–XVI), and Elevated (Plates XVII–XVIII).
+Chapter L: On the Plane, Truncated, and Elevated Octahedron, Solid or Hollow
+============================================================================
 
 Next we describe the third regular body, the :term:`**octocedron** <octahedron>` of eight equilateral triangular bases, together with its truncated (*absciso*) and elevated (*elevato*) dependent bodies in solid and hollow perspective (:ref:`Plates XIII–XVIII <plates-polyhedra-en>`).
 

@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XVIII
 :folio: 0080
 :folios: 0080
+:title: Chapter XVIII — Critical Notes
+:breadcrumb_title: Chapter XVIII
 
 .. _architectura-cap_18-notes:
 
-CHAPTER XVIII — Critical Commentary & Notes
-===========================================
+Chapter XVIII — Critical Notes
+==============================
 
-.. rubric:: How Stonemasons and Sculptors Are Highly Commended for Placing the Regular and Dependent Polyhedra in Their Works, and How Phidias Placed the Icosahedron in the Temple of Ceres in Rome.
+.. rubric:: How Stonemasons and Other Sculptors Are Commended for the Said Bodies
 
 Historical & Mathematical Commentary
 ------------------------------------
