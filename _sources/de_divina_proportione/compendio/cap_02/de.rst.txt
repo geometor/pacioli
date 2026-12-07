@@ -4,13 +4,15 @@
 :canonical_id: Cap. II
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
+:title: Capitel II. Vorrede zum Compendium über die göttliche Proportion
+:breadcrumb_title: Capitel II
 
 .. _compendio-cap_02-de:
 
-CAPITEL II
-==========
+Capitel II. Vorrede zum Compendium über die göttliche Proportion
+================================================================
 
-.. rubric:: Vorrede des Ehrwürdigen Pater Magister Luca Pacioli aus Borgo San Sepolchro vom Orden der Minoriten, und Professor der heiligen Theologie zum Compendium über die göttliche Proportion aus den mathematischen Wissenschaften.
+.. rubric:: Vorrede des Ehrwürdigen Pater Magister Luca Pacioli aus Borgo San Sepolchro vom Orden der Minoriten, und Professor der heiligen Theologie, zum Compendium über die göttliche Proportion aus den mathematischen Wissenschaften.
 
 „Aus Verwunderung fing man an zu philosophiren", das besagt, Erlauchter Herzog, das vorgelegte Citat des Meiters derer, welche wissen, dass aus dem Sehen das Wissen seinen Anfang nimmt, so wie er dasselbe an einem andern Orte versichert, indem es sagt: dass nichts im Geiste existirt, ehe es vorher in der Empfindung vorhanden. Das heisst, dass kein Ding zum Verständniss gelange, ehe es sich nicht vorher in irgend einer Weise den Sinnen offenbart habe. Und' von unsern Sinnen, so wird von den Weisen geschlossen, ist das Sehen das vornehmste.
 

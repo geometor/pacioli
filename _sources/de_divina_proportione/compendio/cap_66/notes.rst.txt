@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXVI
 :folio: 0056
 :folios: 0056
+:title: Chapter LXVI — Critical Notes
+:breadcrumb_title: Chapter LXVI
 
 .. _compendio-cap_66-notes:
 
-CHAPTER LXVI — Critical Commentary & Notes
-==========================================
+Chapter LXVI — Critical Notes
+=============================
 
-.. rubric:: On the Way and Rule to Know How to Measure Every Complete Pyramid, Round or Lateral.
+.. rubric:: On the Way and Method to Measure Every Pyramid
 
 Historical & Mathematical Commentary
 ------------------------------------
@@ -31,22 +33,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/066_cap_LXVI.txt``
 - **Marginal Woodcut Diagrams**: 4 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0056``
-     - f. 20v
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0056.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0056.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0056.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0056.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_66 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_66>`_.
+   **Archival Provenance:** Folio ``0056`` (p. f. 20v) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_66>`_.

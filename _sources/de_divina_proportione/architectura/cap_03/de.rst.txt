@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. III
 :folio: 0068
 :folios: 0068, 0069
+:title: Capitel III. Vom Verhältniss des ganzen menschlichen Körpers, der zu seinem Kopfe und andern Gliedern seiner Länge und Breite nach wohl geordnet sei
+:breadcrumb_title: Capitel III
 
 .. _architectura-cap_03-de:
 
-CAPITEL III
-===========
-
-.. rubric:: Vom Verhältniss des ganzen menschlichen Körpers, der zu seinem Kopfe und andern Gliedern seiner Länge und Breite nach wohl geordnet sei.
+Capitel III. Vom Verhältniss des ganzen menschlichen Körpers, der zu seinem Kopfe und andern Gliedern seiner Länge und Breite nach wohl geordnet sei
+====================================================================================================================================================
 
 Nachdem wir zur Genüge das Verhältniss des Kopfes zu seinen wesentlichen Theilen seiner Breite und Profil nach besprochen, so werden wir jetzt vom Verhältniss eben des Kopfes mit Bezug auf seinen ganzen Körper und die andern äussern Glieder sprechen, damit eure Arbeiten sich leichter proportioniren können, besonders bei. den Säulen, die an den Gebäuden zur Unterstützung ihres Gewichts und Schönheit ihrer Anlage angebracht, wie weiter unten von ihnen noch genug die Rede sein wird, mit Bezug auf eure Absicht.
 

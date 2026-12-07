@@ -4,12 +4,14 @@
 :folios: 0279
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the quadrangular (square) prismatic column used in architectural stereometry.
 :media_style: dark-plate
+:title: Plate XLV — Solid Quadrangular Prism
+:breadcrumb_title: Plate XLV
 
 .. _plates-polyhedra-plate_45:
 .. _plates-polyhedra-plate_45-en:
 
-Plate XLV (Folio 0279) — Solid Quadrangular Prism
-=================================================
+Plate XLV — Solid Quadrangular Prism
+====================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

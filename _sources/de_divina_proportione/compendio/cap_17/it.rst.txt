@@ -4,13 +4,13 @@
 :canonical_id: Cap. XVII
 :folio: 0028
 :folios: 0028
+:title: Capitolo XVII. Del 8. effecto conuerso del precedente
+:breadcrumb_title: Capitolo XVII
 
 .. _compendio-cap_17-it:
 
-CAPITOLO XVII
-=============
-
-.. rubric:: Del 8. effecto conuerso del precedente.
+Capitolo XVII. Del 8. effecto conuerso del precedente
+=====================================================
 
 Se vna linea sia diuisa secondo la proportione hauente el mezzo e doi extremi sempre de quel cerchio delquale la magior parte fia lato dello :term:`exagono <exagono>` del medesimo la menore ne fia lato del :term:`decagono <decagono>`. Verbi gratia. Se la linea diuisa fosse io, la sua magior parte che e R. i25 m. 5. sempre sira el lato delo :term:`exagono <exagono>` de vn cerchio, del quale el diametro sira el doppio de R. i25 m. 5. cioè R. 5oo m. io.
 

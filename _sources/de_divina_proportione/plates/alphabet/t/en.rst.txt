@@ -3,12 +3,14 @@
 :folio: 0177
 :folios: 0177
 :media_style: dark-plate
+:title: Letter T
+:breadcrumb_title: Letter T
 
 .. _plates-alphabet-t:
 .. _plates-alphabet-t-en:
 
-Letter T (Folio 0177)
-=====================
+Letter T
+========
 
 .. rubric:: Constructive Proportions of Capital Letter T
 

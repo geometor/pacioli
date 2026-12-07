@@ -2,11 +2,13 @@
 :canonical_id: Letter K
 :folio: 0157
 :folios: 0157
+:title: Buchstabe K
+:breadcrumb_title: Buchstabe K
 
 .. _plates-alphabet-k-de:
 
-Buchstabe K (Folio 0157)
-========================
+Buchstabe K
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens K
 

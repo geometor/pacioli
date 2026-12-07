@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLI
 :folio: 0042
 :folios: 0042
+:title: Chapter XLI — Summary
+:breadcrumb_title: Chapter XLI
 
 .. _compendio-cap_41-summary:
 

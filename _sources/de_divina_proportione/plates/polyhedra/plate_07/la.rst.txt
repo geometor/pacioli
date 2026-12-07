@@ -4,11 +4,13 @@
 :folios: 0199
 :excerpt: Tabula VII (1509): Exahedron sive cubus planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula VII — Exahedron sive Cubus Planum Solidum
+:breadcrumb_title: Tabula VII
 
 .. _plates-polyhedra-plate_07-la:
 
-Tabula VII (Folio 0199) — Exahedron sive Cubus Planum Solidum
-=============================================================
+Tabula VII — Exahedron sive Cubus Planum Solidum
+================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

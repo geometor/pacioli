@@ -4,13 +4,13 @@
 :canonical_id: Cap. IV
 :folio: 0022
 :folios: 0022
+:title: Capitel IV. Von den Dingen, welche der Leser zum Verständniss dieses Werkes zu beobachten habe
+:breadcrumb_title: Capitel IV
 
 .. _compendio-cap_04-de:
 
-CAPITEL IV
-==========
-
-.. rubric:: Von den Dingen, welche der Leser zum Verständniss dieses Werkes zu beobachten habe.
+Capitel IV. Von den Dingen, welche der Leser zum Verständniss dieses Werkes zu beobachten habe
+==============================================================================================
 
 Nachdem ist zu weniger Ungelegenheit im Folgenden zu bemerken,, dass, wenn mitunter citirt werden wird: die erste des ersten, die vierte des zweiten, die zehnte des fünften, die zwanzigste des sechsten und so fortlaufend bis zum fünfzehnten, man unter der ersten Zahl stets die Zahl der Schlussfolgerungen zu verstehen habe. Und unter der zweiten Zahlenangabe die Anzahl der Bücher unseres Philosophen :person:`Euklid <euclid>`, dem wir überhaupt als Archimandriten dieser Fächer nachahmen. Nämlich, wenn man sagt: nach der fünften des ersten, so will das sagen: „nach der fünften Schlussfolgerung seines ersten Buches" und ebenso bezüglich der anderen einzelnen Bücher seines gesammten Werkes über die Elemente und ersten Principien der Arithmetik und Geometrie.
 

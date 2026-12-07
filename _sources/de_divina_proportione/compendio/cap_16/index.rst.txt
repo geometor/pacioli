@@ -4,14 +4,15 @@
 :folio: 0028
 :folios: 0028
 :card_image: de_divina_proportione/compendio/cap_17/0028.g1.svg
+:title: Chapter XVI: On Its Seventh Inestimable Effect
+:breadcrumb_title: Chapter XVI
+:excerpt: Collinear sum of the inscribed regular hexagon and decagon sides in the same circle divides in extreme and mean ratio (Euclid XIII.9).
 
 .. _compendio-cap_16:
 .. _compendio-cap_16-en:
 
 Chapter XVI: On Its Seventh Inestimable Effect
 ==============================================
-
-.. rubric:: On Its Seventh Inestimable Effect
 
 .. enunciation::
 

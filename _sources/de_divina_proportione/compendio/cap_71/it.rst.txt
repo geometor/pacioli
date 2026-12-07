@@ -4,13 +4,15 @@
 :canonical_id: Cap. LXXI
 :folio: 0059
 :folios: 0059, 0060, 0061
+:title: Capitolo LXXI. De quello se intenda per questi vocabuli fra le mathematici vsitati
+:breadcrumb_title: Capitolo LXXI
 
 .. _compendio-cap_71-it:
 
-CAPITOLO LXXI
-=============
+Capitolo LXXI. De quello se intenda per questi vocabuli fra le mathematici vsitati
+==================================================================================
 
-.. rubric:: De quello se intenda per questi vocabuli fra le mathematici vsitati cioè ypothesi ypothumissa corausto cono pyramidale corda pentagonica perpendiculare catheto dyametro paralelo- grammo dyagonale centro saetta.
+.. rubric:: De quello se intenda per questi vocabuli fra le mathematici vsitati cioè ypothesi, ypothumissa, corausto, cono pyramidale, corda pentagonica, perpendiculare, catheto, dyametro, paralelogrammo, dyagonale, centro, saetta.
 
 Sonno alcuni vocabuli excelso Duca inducti dali sapienti fra le mathematici discipline per intelligentia de lor parti acio in ninna se habia 'equiuocare li quali achi in epso non fosse molto experto darebono noia, e sopra in questo nostro compendio spesso inserti commo hauerete legendo trouato. E per non deuiare dali antichi li auemo obseruati. Deli quali non senza vtilita mi par qui sucinte al lectore dar notitia. E prima dela :term:`ypothesi <ypothesi>`.
 

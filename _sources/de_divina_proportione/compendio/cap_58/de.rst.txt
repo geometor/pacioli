@@ -4,13 +4,13 @@
 :canonical_id: Cap. LVIII
 :folio: 0051
 :folios: 0051, 0052
+:title: Capitel LVIII. Von den oblongen Körpern, d. h. den mehr langen oder hohen als breiten
+:breadcrumb_title: Capitel LVIII
 
 .. _compendio-cap_58-de:
 
-CAPITEL LVIII
-=============
-
-.. rubric:: Von den oblongen Körpern, d. h. den mehr langen oder hohen als breiten.
+Capitel LVIII. Von den oblongen Körpern, d. h. den mehr langen oder hohen als breiten
+=====================================================================================
 
 Es folgt, erhabener Herzog, zur vollständigen Kenntniss dieses unseres Tractats, dass zu ihrer Kenntniss etwas von den oblongen Körpern, d. h. von denjenigen gesagt werden müsse, die mehr lang oder hoch, als breit sind, so wie es Säulen und ihre Pyramiden sind, unter denen sich mehrere Sorten der einen und der andern finden. Daher werden wir zuerst von den Säulen und ihren Entstehungsarten, sodann von ihren Pyramiden reden. Die Säulen sind zweierlei Art: nämlich runde und kantige, wie von den ebenen Figuren einige krummlinig sind, und zwar die, welche von krummen oder gewundenen Linien enthalten sind, und andere gradlinig genannt werden, und zwar die, welche von graden Linien enthalten sind.
 

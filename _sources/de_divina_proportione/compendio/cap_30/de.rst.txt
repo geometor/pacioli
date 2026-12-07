@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXX
 :folio: 0036
 :folios: 0036, 0037, 0038
+:title: Capitel XXX. Den Körper aus zwölf gleichseitigen und gleichwinkligen Fünfecken herstellen zu können, so dass die angenommene Kugel ihn genau einschliesse
+:breadcrumb_title: Capitel XXX
 
 .. _compendio-cap_30-de:
 
-CAPITEL XXX
-===========
-
-.. rubric:: Den Körper aus zwölf gleichseitigen und gleichwinkligen Fünf- ecken herstellen zu können, so dass die angenommene Kugel ihn genau einschliesse.
+Capitel XXX. Den Körper aus zwölf gleichseitigen und gleichwinkligen Fünfecken herstellen zu können, so dass die angenommene Kugel ihn genau einschliesse
+=========================================================================================================================================================
 
 Die Seite des genannten Körpers wird offenbar irrational sein, was Rest genannt wird. Man zeichne einen Kubus auf die von uns gelehrte Art, so dass ihn die angenommene Kugel genau umgebe. Und es seien von diesem Kubuo die beiden Oberflächen ab und ac, und stellen wir uns jetzt vor, dass ab die obere davon, und die Fläche ac eine der Seitenflächen sei. Und die Linie ad sei diesen beiden Flächen gemeinsam. Man halbire nun in der Fläche ab die zwei gegenüberliegenden Seiten, nämlich bd und die ihr gegenüberstehende Seite und verbinde die Theilpunkte mittelst der Linie ef.
 

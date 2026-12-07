@@ -2,11 +2,13 @@
 :canonical_id: Letter S
 :folio: 0175
 :folios: 0175
+:title: Lettera S
+:breadcrumb_title: Lettera S
 
 .. _plates-alphabet-s-it:
 
-Lettera S (Folio 0175)
-======================
+Lettera S
+=========
 
 .. rubric:: Proporzioni costruttive della lettera s
 

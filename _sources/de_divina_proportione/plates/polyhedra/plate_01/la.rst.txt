@@ -4,11 +4,13 @@
 :folios: 0187
 :excerpt: Tabula I (1509): Tetrahedron planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula I — Tetrahedron Planum Solidum
+:breadcrumb_title: Tabula I
 
 .. _plates-polyhedra-plate_01-la:
 
-Tabula I (Folio 0187) — Tetrahedron Planum Solidum
-==================================================
+Tabula I — Tetrahedron Planum Solidum
+=====================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

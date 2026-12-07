@@ -4,11 +4,13 @@
 :folios: 0277
 :excerpt: Tabula XLIIII (1509): Pyramis laterata triangula vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula XLIIII — Pyramis Laterata Triangula Vacua
+:breadcrumb_title: Tabula XLIIII
 
 .. _plates-polyhedra-plate_44-la:
 
-Tabula XLIIII (Folio 0277) — Pyramis Laterata Triangula Vacua
-=============================================================
+Tabula XLIIII — Pyramis Laterata Triangula Vacua
+================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

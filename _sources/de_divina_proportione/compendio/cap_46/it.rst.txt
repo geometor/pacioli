@@ -4,13 +4,13 @@
 :canonical_id: Cap. XLVI
 :folio: 0043
 :folios: 0043
+:title: Capitolo XLVI. Perche dicte inscriptioni non possano esser più
+:breadcrumb_title: Capitolo XLVI
 
 .. _compendio-cap_46-it:
 
-CAPITOLO XLVI
-=============
-
-.. rubric:: Perche dicte inscriptioni non possano esser più.
+Capitolo XLVI. Perche dicte inscriptioni non possano esser più
+==============================================================
 
 Onde excelso Duca per le cose discorse se manifesta che siando 5 li :term:`corpi regulari <corpi-regulari>` se cadauno in cadauno debitamente commo se presupone se potesse formare sequitaria che ognuno ne receuesse 4. E per consequente fra tutti veriano a esser 20 inscriptioni. cioè 4 volte 5. Ma per che ognuno non receue ognuno commo se aducto non sonno se non 12 inscriptioni. Cioè vna sola de loctocedron nel :term:`tetracedron <tetrahedron>`. E doi nel cubo cioè del :term:`tetracedron <tetrahedron>` e del :term:`octocedron <octahedron>`. E doi ancora neloctocedron cioè vna del cubo. E vna del :term:`tetracedron <tetrahedron>`.
 

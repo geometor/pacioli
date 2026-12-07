@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXVIII
 :folio: 0057
 :folios: 0057, 0058
+:title: Chapter LXVIII — Summary
+:breadcrumb_title: Chapter LXVIII
 
 .. _compendio-cap_68-summary:
 

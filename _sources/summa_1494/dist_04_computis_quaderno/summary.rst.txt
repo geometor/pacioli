@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. IX, Tract. X–XI
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fols. 198v–210v
+:title: Ninth Distinction — Summary
+:breadcrumb_title: Distinction IX
 
 .. _summa-unit-04-summary:
 
-CONSERVATION ALGEBRA & PROBABILITY SUMMARY
-==========================================
+Ninth Distinction — Summary
+===========================
 
-.. rubric:: Symbolic Matrix Formulation of the *Quaderno* & Exact *Problem of Points* Shares
+.. rubric:: Venetian Currency Radix, Conservation Algebra of the Quaderno, and Problem of Points Shares
 
 1. Venetian Four-Column Currency Radix (`fol. 201v`)
 ----------------------------------------------------

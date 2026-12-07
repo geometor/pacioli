@@ -4,11 +4,13 @@
 :folios: 0283
 :excerpt: Tabula XLVII (1509): Pyramis laterata quadrangula solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula XLVII — Pyramis Laterata Quadrangula Solida
+:breadcrumb_title: Tabula XLVII
 
 .. _plates-polyhedra-plate_47-la:
 
-Tabula XLVII (Folio 0283) — Pyramis Laterata Quadrangula Solida
-===============================================================
+Tabula XLVII — Pyramis Laterata Quadrangula Solida
+==================================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

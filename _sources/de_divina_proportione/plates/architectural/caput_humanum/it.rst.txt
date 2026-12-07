@@ -2,11 +2,13 @@
 :canonical_id: Arch. Folio 0137
 :folio: 0137
 :folios: 0137
+:title: Divina Proportio — Caput Humanum
+:breadcrumb_title: Caput Humanum
 
 .. _plates-architectural-caput_humanum-it:
 
-Folio 0137: Divina Proportio — Caput Humanum
-============================================
+Divina Proportio — Caput Humanum
+================================
 
 .. figure:: 0137.g1.png
    :align: center

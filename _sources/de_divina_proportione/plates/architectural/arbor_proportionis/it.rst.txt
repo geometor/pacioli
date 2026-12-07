@@ -2,11 +2,13 @@
 :canonical_id: Arch. Folio 0311
 :folio: 0311
 :folios: 0311
+:title: Arbor Proportio et Proportionalitas
+:breadcrumb_title: Arbor Proportionis
 
 .. _plates-architectural-arbor_proportionis-it:
 
-Folio 0311: Arbor Proportio et Proportionalitas
-===============================================
+Arbor Proportio et Proportionalitas
+===================================
 
 .. figure:: 0311.g1.png
    :align: center

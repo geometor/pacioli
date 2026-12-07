@@ -2,11 +2,13 @@
 :canonical_id: Letter R
 :folio: 0173
 :folios: 0173
+:title: Lettera R
+:breadcrumb_title: Lettera R
 
 .. _plates-alphabet-r-it:
 
-Lettera R (Folio 0173)
-======================
+Lettera R
+=========
 
 .. rubric:: Proporzioni costruttive della lettera r
 

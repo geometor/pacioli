@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXVII
 :folio: 0041
 :folios: 0041
+:title: Chapter XXXVII — Summary
+:breadcrumb_title: Chapter XXXVII
 
 .. _compendio-cap_37-summary:
 

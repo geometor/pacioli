@@ -6,14 +6,14 @@
 :excerpt: Structural and aesthetic treatment of faceted prismatic piers and pilasters (square, hexagonal, octagonal), closing with remarks on Archimedes and the quadrature of the circle.
 :card_image: de_divina_proportione/plates/polyhedra/plate_54/0297.g1.png
 :media_style: dark-plate
+:title: Chapter IX: On Lateral Columns
+:breadcrumb_title: Chapter IX
 
 .. _architectura-cap_09:
 .. _architectura-cap_09-en:
 
-Chapter IX: Lateral Columns in Architecture and Quadrature of the Circle
-========================================================================
-
-.. rubric:: On Lateral (Prismatic) Columns in Architecture, and on the Quadrature of the Circle.
+Chapter IX: On Lateral Columns
+==============================
 
 Having spoken sufficiently for your needs concerning round columns, it seems fitting to say a brief word also concerning **lateral (polygonal or prismatic) columns** (:term:`*colonne laterate* <colonna-laterata>`, such as square, hexagonal, and octagonal piers and pilasters), so that their fabrication may not seem useless among the others—seeing that besides bearing weight in buildings, they lend the greatest beauty and variety to the sight!
 

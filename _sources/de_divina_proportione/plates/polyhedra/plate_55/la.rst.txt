@@ -4,11 +4,13 @@
 :folios: 0299
 :excerpt: Tabula LIIII (1509): Columna laterata exagona vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LIIII — Columna Laterata Exagona Vacua
+:breadcrumb_title: Tabula LIIII
 
 .. _plates-polyhedra-plate_55-la:
 
-Tabula LIIII (Folio 0299) — Columna Laterata Exagona Vacua
-==========================================================
+Tabula LIIII — Columna Laterata Exagona Vacua
+=============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

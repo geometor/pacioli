@@ -4,6 +4,8 @@
 :canonical_id: Cap. LXIX
 :folio: 0058
 :folios: 0058, 0059
+:title: Chapter LXIX — Summary
+:breadcrumb_title: Chapter LXIX
 
 .. _compendio-cap_69-summary:
 

@@ -3,14 +3,17 @@
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fols. 198v–210v
 :card_image: summa_1494/dist_04_computis_quaderno/fig_06_quaderno_conservation.svg
+:title: Ninth Distinction: Particular Treatise on Accounts and Writings, and the Game of Ball
+:breadcrumb_title: Distinction IX
+:excerpt: The first printed exposition of Venetian double-entry bookkeeping (Inventory, Memorandum, Journal, and Great Ledger) alongside the interrupted-game Problem of Points.
 
 .. _summa-unit-04:
 .. _summa-unit-04-en:
 
-PARTICULARIS DE COMPUTIS ET SCRIPTURIS & THE PROBLEM OF POINTS
-==============================================================
+Ninth Distinction: Particular Treatise on Accounts and Writings, and the Game of Ball
+=====================================================================================
 
-.. rubric:: Part I, Distinctio IX, Tractatus X–XI: Interrupted Games of Chance (`fol. 197r–197v`) & Venetian Double-Entry Bookkeeping (`fols. 198v–210v`)
+.. rubric:: Part I, Ninth Distinction, Treatises X–XI: Interrupted Games of Chance and Venetian Double-Entry Bookkeeping
 
 .. rubric:: The Game of Ball (*Giuoco della Balla*) & Problem 51 (*A Balestrare*)
 

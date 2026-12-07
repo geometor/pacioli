@@ -4,11 +4,13 @@
 :folios: 0261
 :excerpt: Tabula XXXVI (1509): Vigintisex basium planum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XXXVI — Vigintisex Basium Planum Vacuum
+:breadcrumb_title: Tabula XXXVI
 
 .. _plates-polyhedra-plate_36-la:
 
-Tabula XXXVI (Folio 0261) — Vigintisex Basium Planum Vacuum
-===========================================================
+Tabula XXXVI — Vigintisex Basium Planum Vacuum
+==============================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

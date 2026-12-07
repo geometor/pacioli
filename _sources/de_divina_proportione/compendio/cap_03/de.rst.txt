@@ -4,13 +4,13 @@
 :canonical_id: Cap. III
 :folio: 0021
 :folios: 0021, 0022
+:title: Capitel III. Nachdem die Vorrede beendet, wird zunächst erklärt, was man unter diesem Worte „Mathematik“ zu verstehen habe
+:breadcrumb_title: Capitel III
 
 .. _compendio-cap_03-de:
 
-CAPITEL III
-===========
-
-.. rubric:: Nachdem die Vorrede beendet, wird zunächst erklärt, was man unter diesem Worte „Mathematik" zu verstehen habe.
+Capitel III. Nachdem die Vorrede beendet, wird zunächst erklärt, was man unter diesem Worte „Mathematik“ zu verstehen habe
+==========================================================================================================================
 
 Dieses Wort, erhabener Herzog, stammt aus dem Griechischen von: was in unserer Sprache etwa wie: „lehrbar" zu sagen klingt, und in unserem Falle versteht man unter mathematischen Wissenschaften und Disciplinen: Arithmetik, Geometrie, Astrologie, Musik, Perspective, Architektur, Kosmographie und einige andere davon abhängige Fächer. Nichtsdestoweniger werden von den Gelehrten gewöhnlich nur die vier ersten angenommen, nämlich Arithmetik, Geometrie, Astronomie und Musik, und die andern werden untergeordnete, d. h. von jenen vieren abhängige genannt. So wollen es :person:`Plato <plato>`, :person:`Aristoteles <aristotle>` und Isidoros in ihren Etymologien, und Severinus :person:`Boethius <boethius>` in seiner Arithmetik.
 

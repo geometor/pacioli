@@ -5,14 +5,15 @@
 :folios: 0040
 :card_image: de_divina_proportione/plates/polyhedra/plate_22/0233.g1.png
 :media_style: dark-plate
+:title: Chapter XXXII: On the Proportion of the Said Regular Bodies to One Another and to Their Dependents
+:breadcrumb_title: Chapter XXXII
+:excerpt: Volume ratios among the five regular solids in a common sphere (Hypsicles/Campanus Book XIV), highlighting the shared ratio of volumes and surfaces between dodecahedron and icosahedron.
 
 .. _compendio-cap_32:
 .. _compendio-cap_32-en:
 
-Chapter XXXII: On the Proportion of the Five Regular Bodies to One Another (Icosahedron to Dodecahedron)
-========================================================================================================
-
-.. rubric:: On the Proportion of the Said Regular Bodies to One Another, Especially that of the Ycocedron to the Duodecedron.
+Chapter XXXII: On the Proportion of the Said Regular Bodies to One Another and to Their Dependents
+==================================================================================================
 
 Having compared the sides of all five regular bodies inscribed in the same sphere according to the thirteenth book, we now proceed to the **fourteenth book** of our philosopher—composed by **Hypsicles of Alexandria** (*Ypsicle Alexandrino*) following the discoveries of **Aristaeus** (*Aristeo*) and **Apollonius** (*Apollonio*) and commented upon by :person:`**Campanus** <campanus>`—which investigates the admirable proportions of the surfaces and solid volumes of these bodies, above all the :term:`**ycocedron** <icosahedron>` and the :term:`**duodecedron** <dodecahedron>` inscribed in the same sphere (:just:`XIV.2`, :just:`XIV.6`, :just:`XIV.7`, :just:`XIV.8`).
 

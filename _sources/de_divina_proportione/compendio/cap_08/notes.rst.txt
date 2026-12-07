@@ -4,13 +4,15 @@
 :canonical_id: Cap. VIII
 :folio: 0025
 :folios: 0025
+:title: Chapter VIII — Critical Notes
+:breadcrumb_title: Chapter VIII
 
 .. _compendio-cap_08-notes:
 
-CHAPTER VIII — Critical Commentary & Notes
-==========================================
+Chapter VIII — Critical Notes
+=============================
 
-.. rubric:: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is to Be Understood
+.. rubric:: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is Understood
 
 Historical and Philological Commentary
 --------------------------------------
@@ -42,22 +44,6 @@ Philological and Folio Apparatus
 - **Winterberg 1889 German Source**: ``winterberg/03_divina_proportione_german/008_cap_VIII.txt``
 - **Marginal Woodcut Diagrams**: 0 figure(s) extracted from the 1509 Venice witness.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0025``
-     - f. 5r
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/pacioli/main/resources/de_divina_proportione/folios/0025.png>`_ · `Transcription (.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0025.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0025.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/pacioli/blob/main/resources/de_divina_proportione/folios/0025.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_divina_proportione/compendio/cap_08 <https://github.com/geometor/pacioli/blob/main/docsrc/de_divina_proportione/compendio/cap_08>`_.
+   **Archival Provenance:** Folio ``0025`` (p. f. 5r) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pacioli/tree/main/resources/de_divina_proportione/folios>`_ · `Edit this unit <https://github.com/geometor/pacioli/tree/main/docsrc/de_divina_proportione/compendio/cap_08>`_.

@@ -29,11 +29,11 @@ Summa de Arithmetica, Geometria, Proportioni et Proportionalita
 Indice dell'Opera
 -----------------
 
-* Dedica et Arithmetica Speculativa: :doc:`Italian <dist_01_dedication_arithmetica/it>` · :doc:`English <dist_01_dedication_arithmetica/index>`
-* Algebra e Regola della Cosa: :doc:`Italian <dist_02_algebra_cosa/it>` · :doc:`English <dist_02_algebra_cosa/index>`
-* De Proportioni et Proportionalita: :doc:`Italian <dist_03_proportioni/it>` · :doc:`English <dist_03_proportioni/index>`
-* De Computis et Scripturis: :doc:`Italian <dist_04_computis_quaderno/it>` · :doc:`English <dist_04_computis_quaderno/index>`
-* Tractatus Geometriae: :doc:`Italian <dist_05_tractatus_geometriae/it>` · :doc:`English <dist_05_tractatus_geometriae/index>`
+* Distinctione Prima — Epistole, Continentia et Arithmetica Speculativa: :doc:`Italiano <dist_01_dedication_arithmetica/it>` · :doc:`Inglese <dist_01_dedication_arithmetica/index>`
+* Distinctione Ottava — De l'Arte Maggiore e Regola dela Cosa: :doc:`Italiano <dist_02_algebra_cosa/it>` · :doc:`Inglese <dist_02_algebra_cosa/index>`
+* Distinctione Sesta — Tractato de Proportioni et Proportionalita: :doc:`Italiano <dist_03_proportioni/it>` · :doc:`Inglese <dist_03_proportioni/index>`
+* Distinctione Nona — Tractato de Computis et Scripturis: :doc:`Italiano <dist_04_computis_quaderno/it>` · :doc:`Inglese <dist_04_computis_quaderno/index>`
+* Parte Seconda — Tractatus Geometriae: :doc:`Italiano <dist_05_tractatus_geometriae/it>` · :doc:`Inglese <dist_05_tractatus_geometriae/index>`
 
 ----
 

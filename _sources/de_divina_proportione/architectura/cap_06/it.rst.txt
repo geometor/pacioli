@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. VI
 :folio: 0071
 :folios: 0071, 0072
+:title: Capitolo VI. Sequita lordine del stilobata ouero pilastro ouero basamento dela colonna comme si facia
+:breadcrumb_title: Capitolo VI
 
 .. _architectura-cap_06-it:
 
-CAPITOLO VI
-===========
-
-.. rubric:: Sequita lordine del stilobata ouer pilastro ouero basamento dela colonna corame si facia.
+Capitolo VI. Sequita lordine del stilobata ouero pilastro ouero basamento dela colonna comme si facia
+=====================================================================================================
 
 Lo :term:`stilobata <stilobata>` fia sustentamento dela colonna qual noichiamamo :term:`pilastrello <stilobata>` ouer :term:`basamento <stilobata>` dela colonna comme vedete in la figura edef. quadrilatera quale ha similmente sua basa abed. e suo :term:`capitello <capitello>` ouer cimasa efran. facte e adornate de lor gradi plinto tori scotiche quadre alibito. Ma epso elimitato in larghezza precise quanto la longhezza del plinto dela basa dela colonna alui sopra posta corarae vedete el plinto dela troncata hg. equale epero ala larghezza del :term:`stilobata <stilobata>` ef. e ed, aliuello che altramente non sustirebe el peso sopra postoli stando obhquo. E uedete corame tutta la basa dela colonna hgkl. sopra epso se posa. E quanto ben responde sua vnghezza alochio.
 

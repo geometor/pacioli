@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXXII
 :folio: 0040
 :folios: 0040
+:title: Chapter XXXII — Summary
+:breadcrumb_title: Chapter XXXII
 
 .. _compendio-cap_32-summary:
 

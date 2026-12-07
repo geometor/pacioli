@@ -4,14 +4,15 @@
 :folio: 0029
 :folios: 0029
 :card_image: summa_1494/dist_03_proportioni/fig_04_three_means_semicircle.svg
+:title: Chapter XIX: On Its Tenth Supreme Effect
+:breadcrumb_title: Chapter XIX
+:excerpt: Universal scale invariance across all magnitudes divided in extreme and mean ratio, verified numerically on 10 and 12 following Campanus XIV.2.
 
 .. _compendio-cap_19:
 .. _compendio-cap_19-en:
 
 Chapter XIX: On Its Tenth Supreme Effect
 ========================================
-
-.. rubric:: On Its Tenth Supreme Effect
 
 .. enunciation::
 

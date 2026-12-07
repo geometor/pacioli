@@ -4,13 +4,13 @@
 :canonical_id: Cap. LX
 :folio: 0052
 :folios: 0052, 0053
+:title: Capitel LX. Von den vierseitigen kantigen Säulen
+:breadcrumb_title: Capitel LX
 
 .. _compendio-cap_60-de:
 
-CAPITEL LX
-==========
-
-.. rubric:: Von den vierseitigen kantigen Säulen.
+Capitel LX. Von den vierseitigen kantigen Säulen
+================================================
 
 XLIII. XLVI. Von den kantigen ist die zweite Sorte vierseitige, und zwar sind es die, welche zwei auf besagte Art vierseitige Basen haben, und vier andere Oberflächen, die sie umgeben, sind ebenfalls vierseitig, gleich weit von einander entfernt, je nachdem sie sich gegenüberstehen, und diese sind ebenfalls bald gleich, bald ungleichseitig, der Beschaffenheit ihrer Grundflächen entsprechend.
 

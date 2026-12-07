@@ -4,6 +4,8 @@
 :canonical_id: Cap. XIX
 :folio: 0029
 :folios: 0029
+:title: Chapter XIX — Summary
+:breadcrumb_title: Chapter XIX
 
 .. _compendio-cap_19-summary:
 

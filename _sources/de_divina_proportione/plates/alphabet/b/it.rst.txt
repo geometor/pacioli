@@ -2,11 +2,13 @@
 :canonical_id: Letter B
 :folio: 0141
 :folios: 0141
+:title: Lettera B
+:breadcrumb_title: Lettera B
 
 .. _plates-alphabet-b-it:
 
-Lettera B (Folio 0141)
-======================
+Lettera B
+=========
 
 .. rubric:: Proporzioni costruttive della lettera b
 

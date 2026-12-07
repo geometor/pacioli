@@ -4,6 +4,8 @@
 :canonical_id: Cap. XVI
 :folio: 0028
 :folios: 0028
+:title: Chapter XVI — Summary
+:breadcrumb_title: Chapter XVI
 
 .. _compendio-cap_16-summary:
 

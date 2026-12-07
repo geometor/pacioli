@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. IV
 :folio: 0069
 :folios: 0069, 0070
+:title: Capitolo IV. Sequita dele colonne rotonde con sue basi e capitelli e pilastrelli o vero stilobate
+:breadcrumb_title: Capitolo IV
 
 .. _architectura-cap_04-it:
 
-CAPITOLO IV
-===========
-
-.. rubric:: Sequita dele colonne rotonde con sue basi e capitelli epilastrelli o vero stilobate.
+Capitolo IV. Sequita dele colonne rotonde con sue basi e capitelli e pilastrelli o vero stilobate
+=================================================================================================
 
 Volendone combreuita darue el bisogno dele colonne tonde questa parte diuidero in doi principali in la primu diro dela colonna e sua basa e :term:`capitello <capitello>` in laseconda del suo :term:`stilobata <stilobata>` o vero :term:`pilastrello <stilobata>` o ver :term:`basamento <stilobata>` dopo alcuni. Dico comme disopra douerse proportionare ogni membro de cadauno hedifìtio a tutto dicto hedifitio comma cadaun membro de l'homo a tutto l'homo fu facto el qual la natura negliochi per exemplo ciaposto. E acio li vocabuli strani! comme denanze per :person:`Victruuio <vitruvius>` e dicto non vi generi nella mente obscurita aleuolte chiamando le Joniche aleuolte le Doriche e Gorinthe.
 

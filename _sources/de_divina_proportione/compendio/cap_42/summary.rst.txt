@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLII
 :folio: 0042
 :folios: 0042
+:title: Chapter XLII — Summary
+:breadcrumb_title: Chapter XLII
 
 .. _compendio-cap_42-summary:
 

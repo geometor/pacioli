@@ -4,6 +4,8 @@
 :canonical_id: Cap. LII
 :folio: 0045
 :folios: 0045, 0046
+:title: Chapter LII — Summary
+:breadcrumb_title: Chapter LII
 
 .. _compendio-cap_52-summary:
 

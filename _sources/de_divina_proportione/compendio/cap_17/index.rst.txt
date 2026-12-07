@@ -3,14 +3,15 @@
 :canonical_id: Cap. XVII
 :folio: 0028
 :folios: 0028
+:title: Chapter XVII: On the Eighth Effect, the Converse of the Preceding
+:breadcrumb_title: Chapter XVII
+:excerpt: Converse hexagon-decagon theorem (Euclid XIII.9) and its application by Ptolemy in Almagest I.9 to compute the table of chords.
 
 .. _compendio-cap_17:
 .. _compendio-cap_17-en:
 
 Chapter XVII: On the Eighth Effect, the Converse of the Preceding
 =================================================================
-
-.. rubric:: On the Eighth Effect, the Converse of the Preceding
 
 .. enunciation::
 

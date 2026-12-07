@@ -4,6 +4,8 @@
 :canonical_id: Cap. XII
 :folio: 0027
 :folios: 0027
+:title: Chapter XII — Summary
+:breadcrumb_title: Chapter XII
 
 .. _compendio-cap_12-summary:
 

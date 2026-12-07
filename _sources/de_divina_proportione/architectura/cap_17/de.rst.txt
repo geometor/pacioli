@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. XVII
 :folio: 0079
 :folios: 0079
+:title: Capitel XVII. Von der Lage der Tygraphen
+:breadcrumb_title: Capitel XVII
 
 .. _architectura-cap_17-de:
 
-CAPITEL XVII
-============
-
-.. rubric:: Von der Lage der Tygraphen.
+Capitel XVII. Von der Lage der Tygraphen
+========================================
 
 Sodann werden über diese ganze Composition des Epistyls und Gesimses zuletzt nach allem Uebrigen die Tygraphen, d. h. gewisse kleine Strebepfeiler mit drei Rippen und zwei Canälen gemacht, wie gewisse kleine vierseitige Säulen, die eine von der andern um zwei mitunter drei ihrer Breiten entfernt, genau, wie die Säulen über denen sie stehen, genau, aber ohne leeren Zwischenraum, sondern massiv wie Brustwehren, aus guten Steinplatten gemacht, und in denselben pflegt man Ornamente anzubringen, wie Ochsen-Pferdeköpfe, Guirlanden, Becken, Rosen in Relief u. s. f.
 

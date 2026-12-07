@@ -4,11 +4,13 @@
 :folios: 0219
 :excerpt: Tabula XV (1509): Octahedron planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula XV — Octahedron Planum Solidum
+:breadcrumb_title: Tabula XV
 
 .. _plates-polyhedra-plate_15-la:
 
-Tabula XV (Folio 0219) — Octahedron Planum Solidum
-==================================================
+Tabula XV — Octahedron Planum Solidum
+=====================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

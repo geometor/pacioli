@@ -4,12 +4,14 @@
 :folio: Winterberg pp. 338–352
 :excerpt: Constantin Winterberg's seventeen substantive mathematical notes (1889) supplying modern algebraic proofs of Pacioli's golden-section theorems, correcting his octahedron-in-icosahedron claim, and classifying all twenty-one mutual inscriptions.
 :card_image: de_divina_proportione/compendio/cap_29/0036.g1.svg
+:title: Appendix IV: Winterberg's Mathematical Commentary
+:breadcrumb_title: Appendix IV
 
 .. _plates-anmerkungen-en:
 .. _plates-anmerkungen:
 
-Appendix IV: Winterberg's Mathematical Commentary (1889)
-========================================================
+Appendix IV: Winterberg's Mathematical Commentary
+=================================================
 
 .. rubric:: Substantive Mathematical Notes (Sachliche Anmerkungen 1–17) by Constantin Winterberg (Vienna, 1889, pp. 338–352)
 

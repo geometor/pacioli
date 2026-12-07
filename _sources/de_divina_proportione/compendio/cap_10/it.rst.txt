@@ -4,13 +4,13 @@
 :canonical_id: Cap. X
 :folio: 0026
 :folios: 0026
+:title: Capitolo X. Sequela del primo proposto effecto
+:breadcrumb_title: Capitolo X
 
 .. _compendio-cap_10-it:
 
-CAPITOLO X
-==========
-
-.. rubric:: Sequela del primo proposto effecto.
+Capitolo X. Sequela del primo proposto effecto
+==============================================
 
 Lequali cose ben notate al suo primo proposto effecto faciam regressso. E quello con euidenti exempli rendiam chiaro e a sua delucidatione reprehendase el medesimo caso de io inquel luogo aducto. senza più trauagliarse in altre laboriose quantità chel medesimo sempre in cadauna aduiene che in questo se dici. E per via de :term:`Arithmetica <arithmetica>` a più piena notitia de vostra celsitudine li altri tutti andaremo sequilando presuponendo tutta via le scientifiche prone de quel tutto chel nostro processo contirra nelli luoghi che aduremo dal nostro philosopho :person:`Euclide <euclid>` essere con ogni solertia Geometrice asegnate secondo la oportuna exigentia dele conclusioni.
 

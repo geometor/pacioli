@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXIV
 :folio: 0055
 :folios: 0055
+:title: Capitolo LXIV. Dele pyramidi e tutte loro differentie
+:breadcrumb_title: Capitolo LXIV
 
 .. _compendio-cap_64-it:
 
-CAPITOLO LXIV
-=============
-
-.. rubric:: Dele pyramidi e tutte lor differentie.
+Capitolo LXIV. Dele pyramidi e tutte loro differentie
+=====================================================
 
 Sequita in ordine exeelso Duca douer dire dele pyramidi elor diuersita. E prima de quelle che sonno dette :term:`pyramidi rotonde <pyramide-rotonda>` e poi successine de laltre tutte. Ea piena notitia diremo col nostro philosopho nel suo ii. la Pyramide tonda essere vna figura solida e fia el vestigio de vn triangolo reetangolo fermato vno deli suoi lati che contengano langol recto circonducto fin tanto che torni al luogo Donde se comenzo a mouerse e sei lato fermo sira equale al lato circonducto sira la figura rectangola. E sei sira più longo sira acutiangola. e sei sira più corto sira obtusiangola.
 

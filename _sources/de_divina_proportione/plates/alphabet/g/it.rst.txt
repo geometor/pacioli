@@ -2,11 +2,13 @@
 :canonical_id: Letter G
 :folio: 0151
 :folios: 0151
+:title: Lettera G
+:breadcrumb_title: Lettera G
 
 .. _plates-alphabet-g-it:
 
-Lettera G (Folio 0151)
-======================
+Lettera G
+=========
 
 .. rubric:: Proporzioni costruttive della lettera g
 

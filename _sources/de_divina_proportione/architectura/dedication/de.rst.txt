@@ -4,13 +4,15 @@
 :canonical_id: Arch. Prohemio
 :folio: 0061
 :folios: 0061, 0062, 0063, 0064, 0065
+:title: Widmung. Seinen theuersten Schülern und Zöglingen von Borgo San Sepolchro
+:breadcrumb_title: Widmung
 
 .. _architectura-dedication-de:
 
-WIDMUNG
-=======
+Widmung. Seinen theuersten Schülern und Zöglingen von Borgo San Sepolchro
+=========================================================================
 
-.. rubric:: Seinen theuersten Schülern und Zöglingen Cäsar dal Saxo, Gera del cera, Rainer Francesco de pippo, Bernardio und Mar- silio da monte und Hieronvmo de Jecciarino und Genossen von Borgo S. Sepulchro, würdigen Steinmetzen und emsigsten Ver- folgern des Sculptur- und architektonischen Faches, Fra Luca Paciuolo ihr Landsmann vom Orden der Minoriten und Pro- fessor der heiligen Theologie. So Gott will.
+.. rubric:: Seinen theuersten Schülern und Zöglingen Cäsar dal Saxo, Cera del Cera, Rainer Francesco de Pippo, Bernardino und Marsilio da Monte und Hieronymo del Fecciarino und Genossen von Borgo S. Sepulchro, würdigen Steinmetzen und emsigsten Verfolgern des Sculptur- und architektonischen Faches, Fra Luca Paciuolo ihr Landsmann vom Orden der Minoriten und Professor der heiligen Theologie. S. P. D.
 
 Da ich von euch mehrmals gebeten, euch ausser der praktischen Anwendung der Arithmetik und Geometrie, die ich euch zugleich gegeben, mit jenen euch auch einige Regeln und Methoden geben zu wollen, um den von euch gewünschten Erfolg in der Architektur zu erlangen, so kann ich nicht umhin (obgleich sehr beschäftigt zum gemeinsamen Nutzen der Gegenwärtigen und Zukünftigen mit der Ausfertigung unserer mathematischen Werke und Disciplinen, deren Druck ich mit aller Emsigkeit betreibe), wenn auch nicht im Ganzen, doch theilweise eurer humanen Bitte zu genügen, besonders in Bezug auf das, was zu euerm Zwecke kennen zu lernen nothwendig ist.
 

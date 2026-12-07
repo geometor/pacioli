@@ -3,12 +3,14 @@
 :folio: 0171
 :folios: 0171
 :media_style: dark-plate
+:title: Letter Q
+:breadcrumb_title: Letter Q
 
 .. _plates-alphabet-q:
 .. _plates-alphabet-q-en:
 
-Letter Q (Folio 0171)
-=====================
+Letter Q
+========
 
 .. rubric:: Constructive Proportions of Capital Letter Q
 

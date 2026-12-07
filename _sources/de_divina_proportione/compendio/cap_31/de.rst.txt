@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXXI
 :folio: 0038
 :folios: 0038, 0039, 0040
+:title: Capitel XXXI. Die Seiten aller fünf regelmässigen Körper zu finden
+:breadcrumb_title: Capitel XXXI
 
 .. _compendio-cap_31-de:
 
-CAPITEL XXXI
-============
-
-.. rubric:: Die Seiten aller fünf regelmässigen Körper zu finden.
+Capitel XXXI. Die Seiten aller fünf regelmässigen Körper zu finden
+==================================================================
 
 Die Seiten der fünf vorgenannten Körper, die sammtlich l genau von ein und derselben Kugel umschrieben worden, von ' welcher Kugel der Durchmesser uns allein vorliegt, durch den genannten Durchmesser zu finden wissen, — Es sei z. B. der Durchmesser irgend einer Kugel uns gegeben, mittelst dessen wir die Seiten der fünf vorhergenannten Körper finden sollen, welche sämmtlich als derselben Kugel einbeschrieben zu verstehen, so dass, wenn einer ihrer Eckpunkte sie berührt, sie alle berühren, d. h. dass genannte Kugel sie alle genau umschliesst.
 

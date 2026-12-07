@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXIX
 :folio: 0034
 :folios: 0034, 0035, 0036
+:title: Chapter XXIX — Summary
+:breadcrumb_title: Chapter XXIX
 
 .. _compendio-cap_29-summary:
 

@@ -21,8 +21,8 @@ geometor.pacioli.assemble
      all 92 treatise chapters, 2 Winterberg commentary units, and 88 art plates.
    - ``summaries/`` — 101 summaries (7 container summaries + 94 unit summaries).
    - ``notes/`` — 92 clean critical commentary prose sources augmented at assembly
-     time with auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance``
-     tables pointing to ``resources/de_divina_proportione/folios/<NNNN>.*``.
+     time with compact ``.. container:: provenance-colophon`` links pointing to
+     ``resources/de_divina_proportione/folios/<NNNN>.*``.
    - ``frontmatter/`` — standalone edition root pages (``title-it.rst``,
      ``glossary.rst``).
 

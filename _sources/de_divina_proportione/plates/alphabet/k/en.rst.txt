@@ -3,12 +3,14 @@
 :folio: 0157
 :folios: 0157
 :media_style: dark-plate
+:title: Letter K
+:breadcrumb_title: Letter K
 
 .. _plates-alphabet-k:
 .. _plates-alphabet-k-en:
 
-Letter K (Folio 0157)
-=====================
+Letter K
+========
 
 .. rubric:: Constructive Proportions of Capital Letter K
 

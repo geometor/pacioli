@@ -4,6 +4,8 @@
 :canonical_id: Cap. XLIX
 :folio: 0044
 :folios: 0044
+:title: Chapter XLIX — Summary
+:breadcrumb_title: Chapter XLIX
 
 .. _compendio-cap_49-summary:
 

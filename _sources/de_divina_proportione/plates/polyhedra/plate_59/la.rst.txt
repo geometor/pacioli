@@ -4,11 +4,13 @@
 :folios: 0307
 :excerpt: Tabula LVIII (1509): Pyramis rotunda solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LVIII — Pyramis Rotunda Solida
+:breadcrumb_title: Tabula LVIII
 
 .. _plates-polyhedra-plate_59-la:
 
-Tabula LVIII (Folio 0307) — Pyramis Rotunda Solida
-==================================================
+Tabula LVIII — Pyramis Rotunda Solida
+=====================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

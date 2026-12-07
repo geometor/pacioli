@@ -4,14 +4,14 @@
 :folio: 0053
 :folios: 0053
 :excerpt: Study of the pentagonal prism (Plates XLIX–L), recalling Euclid XIII.7 on equiangular pentagons and showing how polygonal prismatic columns extend to infinitely many sides.
+:title: Chapter LXI: On Five-Sided Lateral Columns
+:breadcrumb_title: Chapter LXI
 
 .. _compendio-cap_61:
 .. _compendio-cap_61-en:
 
-Chapter LXI: On Five-Sided Lateral Columns and How Lateral Columns Proceed to Infinity
-======================================================================================
-
-.. rubric:: On Five-Sided (Pentagonal) Lateral Columns and How the Species of Lateral Columns Proceed to Infinity (Plates XLIX–L).
+Chapter LXI: On Five-Sided Lateral Columns
+==========================================
 
 In the third place among lateral columns stand the **five-sided** or **pentagonal columns** (*colonne laterate pentagone*, :ref:`Plates XLIX–L <plates-polyhedra-en>`, and marginal diagram ``0054.g6.png``):
 

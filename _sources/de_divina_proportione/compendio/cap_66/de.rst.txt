@@ -4,13 +4,13 @@
 :canonical_id: Cap. LXVI
 :folio: 0056
 :folios: 0056
+:title: Capitel LXVI. Von der Art und dem Verfahren, jede Pyramide ausmessen zu können
+:breadcrumb_title: Capitel LXVI
 
 .. _compendio-cap_66-de:
 
-CAPITEL LXVI
-============
-
-.. rubric:: Von der Art und dem Verfahren, jede Pyramide ausmessen zu können.
+Capitel LXVI. Von der Art und dem Verfahren, jede Pyramide ausmessen zu können
+==============================================================================
 
 Die richtige und genaue Grösse und Mass von jeder ganzen Pyramide, erhabener Herzog-, sei sie rund oder kantig, wird aus der Grösse ihrer Säule auf folgende Art erhalten. Zuerst werden wir den Bogen oder Inhalt der Grundfläche der Pyramide, die wir zu messen beabsichtigen, mittelst der oben bei der Auffindung der körperlichen Masse aller runden und kantigen Säulen gegebenen Regeln bestimmen. Und nachdem jener gefunden, so werden wir ihn mit der Axe, d. h. Höhe genannter Pyramide multipliciren, und was das ausmacht, wird der Inhalt ihrer ganzen Säule sein.
 

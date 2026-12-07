@@ -4,12 +4,14 @@
 :folios: 0301
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the scalene (inequilateral) triangular pyramid illustrating irregular polygonal pyramids.
 :media_style: dark-plate
+:title: Plate LV — Solid Scalene Triangular Pyramid
+:breadcrumb_title: Plate LV
 
 .. _plates-polyhedra-plate_56:
 .. _plates-polyhedra-plate_56-en:
 
-Plate LV (Folio 0301) — Solid Scalene Triangular Pyramid
-========================================================
+Plate LV — Solid Scalene Triangular Pyramid
+===========================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

@@ -2,11 +2,13 @@
 :canonical_id: Letter F
 :folio: 0149
 :folios: 0149
+:title: Buchstabe F
+:breadcrumb_title: Buchstabe F
 
 .. _plates-alphabet-f-de:
 
-Buchstabe F (Folio 0149)
-========================
+Buchstabe F
+===========
 
 .. rubric:: Konstruktive Proportionen des Buchstabens F
 

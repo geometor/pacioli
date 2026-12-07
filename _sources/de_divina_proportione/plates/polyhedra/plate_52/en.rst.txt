@@ -4,12 +4,14 @@
 :folios: 0293
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the pentagonal pyramid rising from a regular five-sided base to a central apex.
 :media_style: dark-plate
+:title: Plate LI — Solid Pentagonal Pyramid
+:breadcrumb_title: Plate LI
 
 .. _plates-polyhedra-plate_52:
 .. _plates-polyhedra-plate_52-en:
 
-Plate LI (Folio 0293) — Solid Pentagonal Pyramid
-================================================
+Plate LI — Solid Pentagonal Pyramid
+===================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

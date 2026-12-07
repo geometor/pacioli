@@ -4,11 +4,13 @@
 :folios: 0305
 :excerpt: Tabula LVII (1509): Columna rotunda solida a Leonardo Vincio delineata.
 :media_style: dark-plate
+:title: Tabula LVII — Columna Rotunda Solida
+:breadcrumb_title: Tabula LVII
 
 .. _plates-polyhedra-plate_58-la:
 
-Tabula LVII (Folio 0305) — Columna Rotunda Solida
-=================================================
+Tabula LVII — Columna Rotunda Solida
+====================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

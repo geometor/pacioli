@@ -4,13 +4,15 @@
 :canonical_id: Arch. Cap. XI
 :folio: 0076
 :folios: 0076
+:title: Chapter XI — Summary
+:breadcrumb_title: Chapter XI
 
 .. _architectura-cap_11-summary:
 
-Chapter XI: Origin of Letters, Egyptian Hieroglyphs, and Tribute to Galeotto della Rovere
-=========================================================================================
+Chapter XI — Summary
+====================
 
-.. rubric:: Summary of Universal Geometric Epigraphy, the Venice Disputation Anecdote, and Hieroglyphic Origins of Writing
+.. rubric:: Universal Geometric Epigraphy, the Venice Disputation Anecdote, and Hieroglyphic Origins of Writing
 
 Reaffirming why the geometric Roman Alphabet (Appendix I) belongs inside an architectural manual, Pacioli maintains that straightedge (*libella*) and compass (*circino*) govern the exact proportions of scripts across all nations—Hebrew, Greek, Chaldean, and Latin—even independently of linguistic fluency. He illustrates the universality of geometry with a lively recollection from Venice's Piazza San Marco, where he challenged a Greek scholar before fifty Venetian patricians: so long as the geometric figure itself is preserved (without making a five-cornered square!), once the bare terms of Euclid are translated, mathematical demonstration transcends language. In the same passage he pays moving tribute to his late Venetian printing patron, Cardinal Galeotto Franciotti della Rovere, Vice-Chancellor of the Church and nephew of Pope Julius II (d. 1507).
 

@@ -2,11 +2,13 @@
 :canonical_id: Letter T
 :folio: 0177
 :folios: 0177
+:title: Lettera T
+:breadcrumb_title: Lettera T
 
 .. _plates-alphabet-t-it:
 
-Lettera T (Folio 0177)
-======================
+Lettera T
+=========
 
 .. rubric:: Proporzioni costruttive della lettera t
 

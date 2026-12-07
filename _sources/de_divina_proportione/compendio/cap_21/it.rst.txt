@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXI
 :folio: 0029
 :folios: 0029, 0030
+:title: Capitolo XXI. Del suo 12. quasi incomprehensibile effecto
+:breadcrumb_title: Capitolo XXI
 
 .. _compendio-cap_21-it:
 
-CAPITOLO XXI
-============
-
-.. rubric:: Del suo 12. quasi incomprehensibile effecto.
+Capitolo XXI. Del suo 12. quasi incomprehensibile effecto
+=========================================================
 
 Sei se diuide vna quantità secondo la nostra ditta proportione la radice del congionto del quadrato de tutta la quantità edel quadrato de la sua magior parte sira in proportione ala radice del congionto del quadrato de dieta quantità e quadrato dela sua menor parte commo el lato del cubo el lato del triangulo del corpo de 20 basi. Verbi gratia. Sia io. la quantità diuisa secondo la proportione hauente el mezzo e doi extremi che luna parte cioè la magiore sira cOmmó più volte se detto R. 125 m. 5. e la menore 1 5 m, R. i25.
 

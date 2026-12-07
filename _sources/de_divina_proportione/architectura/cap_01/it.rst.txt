@@ -4,13 +4,13 @@
 :canonical_id: Arch. Cap. I
 :folio: 0065
 :folios: 0065, 0066, 0067
+:title: Capitolo I. Della mesura e proportioni del corpo humano della testa e altri suoi membri simulacro delarchitectura
+:breadcrumb_title: Capitolo I
 
 .. _architectura-cap_01-it:
 
-CAPITOLO I
-==========
-
-.. rubric:: Dela mesura e proportioni del corpo humano. della testa e altri suoi membri simulacro delarchitectura.
+Capitolo I. Della mesura e proportioni del corpo humano della testa e altri suoi membri simulacro delarchitectura
+=================================================================================================================
 
 Dobiam considerare comme dici piatone nel suo thìmeo tractando dela natura de luniuerso. Idio plasmando l'homo li pose la testa in lasumita asimiUtudine dele roche e forteze nele cita acio la fosse guardia de tutto lo hedifitio corporale cioè de tutti li altri membri inferiori. E quella armo e muni de tutte le oportunita necessarie comme apare con 7. balestriere cioè 7. basi per li quali lo intellecto hauesse a imprendere le cose exteche riori equeste sonno le dei orechie li doi ochi li doi basi al naso. El septimo la bocca.
 

@@ -4,11 +4,13 @@
 :folios: 0189
 :excerpt: Tabula II (1509): Tetrahedron planum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
+:title: Tabula II — Tetrahedron Planum Vacuum
+:breadcrumb_title: Tabula II
 
 .. _plates-polyhedra-plate_02-la:
 
-Tabula II (Folio 0189) — Tetrahedron Planum Vacuum
-==================================================
+Tabula II — Tetrahedron Planum Vacuum
+=====================================
 
 .. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
 

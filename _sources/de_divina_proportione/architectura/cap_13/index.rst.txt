@@ -6,14 +6,14 @@
 :excerpt: Spacing and optical alignment of Doric triglyphs above the epistyle, coordinating axial rhythm across the entablature frieze with the supporting colonnade below.
 :card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
 :media_style: dark-plate
+:title: Chapter XIII: On the Intervals Between One Triglyph and Another
+:breadcrumb_title: Chapter XIII
 
 .. _architectura-cap_13:
 .. _architectura-cap_13-en:
 
-Chapter XIII: Intervals Between Adjacent Triglyphs
-==================================================
-
-.. rubric:: On the Intervals Between One Triglyph and Another.
+Chapter XIII: On the Intervals Between One Triglyph and Another
+===============================================================
 
 What we have just said concerning the spacing of columns applies equally to the spacing of the :term:`**triglyphs** <tygraphi>` (*tigrafi*), which are placed near the summit of buildings upon the frieze above the epistyle (:term:`architrave <epistilio>`):
 

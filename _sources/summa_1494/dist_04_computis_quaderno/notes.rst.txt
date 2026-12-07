@@ -3,13 +3,15 @@
 :canonical_id: Summa I, Dist. IX, Tract. X–XI
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fols. 198v–210v
+:title: Ninth Distinction — Critical Notes
+:breadcrumb_title: Distinction IX
 
 .. _summa-unit-04-notes:
 
-HISTORICAL, PHILOLOGICAL & DEDUCTIVE NOTES
-==========================================
+Ninth Distinction — Critical Notes
+==================================
 
-.. rubric:: Commentary on Venetian Double-Entry Symmetry, Benedetto Cotrugli & the Birth of Probability
+.. rubric:: Venetian Double-Entry Symmetry, Internal Auditing Controls, and the Birth of Probability
 
 1. Why Double-Entry Appears Inside a Treatise on Proportion
 -----------------------------------------------------------

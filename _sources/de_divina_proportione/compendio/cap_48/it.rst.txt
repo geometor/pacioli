@@ -4,13 +4,13 @@
 :canonical_id: Cap. XLVIII
 :folio: 0043
 :folios: 0043, 0044
+:title: Capitolo XLVIII. Dela forma e dispositione del tetracedron piano solido o ver vacuo e del absciso solido piano o ver vacuo e delo eleuato solido o ver vacuo
+:breadcrumb_title: Capitolo XLVIII
 
 .. _compendio-cap_48-it:
 
-CAPITOLO XLVIII
-===============
-
-.. rubric:: Dela forma edispositione del tetracedron piano solido o ver vacuo e del absciso solido piano o ver vacuo edelo eleuato solido o ver vacuo.
+Capitolo XLVIII. Dela forma e dispositione del tetracedron piano solido o ver vacuo e del absciso solido piano o ver vacuo e delo eleuato solido o ver vacuo
+============================================================================================================================================================
 
 I. II. El :term:`tetracedron <tetrahedron>` piano solido o ver vacuo fia formato da 6 linee equali quali contengano 12 anguli superficiali e 4 soHdi e fanno fraloro 4 basi triangulari equilatere e equiangule.
 

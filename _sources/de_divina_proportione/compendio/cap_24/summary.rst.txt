@@ -4,6 +4,8 @@
 :canonical_id: Cap. XXIV
 :folio: 0031
 :folios: 0031
+:title: Chapter XXIV — Summary
+:breadcrumb_title: Chapter XXIV
 
 .. _compendio-cap_24-summary:
 

@@ -4,12 +4,14 @@
 :folios: 0199
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the regular hexahedron or cube (six square faces), the Platonic solid of Earth.
 :media_style: dark-plate
+:title: Plate VII — Solid Regular Hexahedron or Cube
+:breadcrumb_title: Plate VII
 
 .. _plates-polyhedra-plate_07:
 .. _plates-polyhedra-plate_07-en:
 
-Plate VII (Folio 0199) — Solid Regular Hexahedron (Cube)
-========================================================
+Plate VII — Solid Regular Hexahedron or Cube
+============================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

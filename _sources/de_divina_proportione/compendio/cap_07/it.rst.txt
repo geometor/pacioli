@@ -4,13 +4,13 @@
 :canonical_id: Cap. VII
 :folio: 0023
 :folios: 0023, 0024, 0025
+:title: Capitolo VII. Del primo effecto de vna linea diuisa secondo la nostra proportione
+:breadcrumb_title: Capitolo VII
 
 .. _compendio-cap_07-it:
 
-CAPITOLO VII
-============
-
-.. rubric:: Del primo effecto de vna linea diuisa secondo la nostra proportione.
+Capitolo VII. Del primo effecto de vna linea diuisa secondo la nostra proportione
+=================================================================================
 
 Quando vna linea recta fia diuisa secondo la proportione hauente el mezzo e doi extremi (che cosi per altro nome dali sapienti fia nuncupata la nostra prelibata proportione) se ala sua magior parte se agionga la mita de tuta la linea cosi proportionalmente diuisa. Sequitara de necessita chel quadrato de lor congionto sempre sia quincuplo cioè 5 tanto del quadrato de dieta mita integrale. Nanze che più oltra se proceda e da chiarire commo dicta proportione fra le quantità la sabia intendere e interporre e commo dali sapientissimi in lor volumi fia chiamata.
 

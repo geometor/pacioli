@@ -3,13 +3,15 @@
 :canonical_id: Summa II, Dist. I–VIII
 :folio: Part II fols. 1r–9v
 :folios: Part II fols. 1r–9v, Part II fol. 31r & fols. 34r–43v, Part II fols. 68v–70r & 76r
+:title: Treatise on Geometry — Summary
+:breadcrumb_title: Treatise on Geometry
 
 .. _summa-unit-05-summary:
 
-GEOMETRIC & STEREOMETRIC SUMMARY
-================================
+Treatise on Geometry — Summary
+==============================
 
-.. rubric:: Exact Symbolic Invariants of *Tractatus Geometriae* (:mod:`geometor.pacioli.tractatus_geometriae`)
+.. rubric:: Exact Symbolic Invariants of Plane Mensuration, Surface Division, and Inscribed Polyhedra
 
 1. Heron's `(13, 14, 15)` Archetype (`Part II, fol. 9v`)
 --------------------------------------------------------

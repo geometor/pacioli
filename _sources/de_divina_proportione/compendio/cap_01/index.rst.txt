@@ -6,14 +6,16 @@
 :excerpt: Dedicatory epistle to Duke Ludovico Maria Sforza commemorating the February 1498 scientific duel at the Castello Sforzesco, Leonardo da Vinci's Last Supper and bronze horse, and the gift of sixty physical polyhedra models.
 :card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
 :media_style: dark-plate
+:title: Chapter I: Epistle to the Most Excellent Prince Ludovico Maria Sforza, Duke of Milan
+:breadcrumb_title: Chapter I
 
 .. _compendio-cap_01:
 .. _compendio-cap_01-en:
 
-Chapter I: Dedicatory Epistle on the Divine Proportion to Ludovico Maria Sforza
-===============================================================================
+Chapter I: Epistle to the Most Excellent Prince Ludovico Maria Sforza, Duke of Milan
+====================================================================================
 
-.. rubric:: Epistle on the Divine Proportion to the Most Excellent Prince Ludovico Maria Sforza Anglo, Duke of Milan, Ornament of Peace and War, by Brother Luca Pacioli of Borgo Sansepolcro of the Order of Minorites, Professor of Sacred Theology
+.. rubric:: Epistle on the Divine Proportion to the Most Excellent Prince Ludovico Maria Sforza Anglo, Duke of Milan, Ornament of Peace and War, by Brother Luca Pacioli of Borgo Sansepolcro of the Order of Minorites, Professor of Sacred Theology.
 
 In the course of the years of our salvation 1498, on the ninth day of February, Most Exalted Duke, when I was present before Your Excellency within the impregnable citadel of Your illustrious city of Milan—the most worthy seat of Your customary residence—at that laudable and scientific duel attended by so many most celebrated and wise men of every rank, both religious and secular, in whom Your magnificent court continually abounds:
 

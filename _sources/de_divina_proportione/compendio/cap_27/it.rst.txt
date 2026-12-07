@@ -4,13 +4,13 @@
 :canonical_id: Cap. XXVII
 :folio: 0032
 :folios: 0032, 0033
+:title: Capitolo XXVII. Dela fabrica del cubo e sua proportione ala spera
+:breadcrumb_title: Capitolo XXVII
 
 .. _compendio-cap_27-it:
 
-CAPITOLO XXVII
-==============
-
-.. rubric:: Dela fabrica del cubo e sua proportione ala spera.
+Capitolo XXVII. Dela fabrica del cubo e sua proportione ala spera
+=================================================================
 
 Sequita a demostrare commo se formi el cubo e qual sia la proportione fral lato suo elo :term:`dyametro <dyametro>` dela :term:`spera <spera>` che aponto lo circundasse, per la qual cosa dico dicto cubo doverse così formare: uerse cosi formare cioè. Prima se prenda el diametro dela :term:`spera <spera>`. Nela quale intendiamo aponto collocarlo. E questo sia la linea ab. sopra la quale faro el :term:`semicirculo <semicirculo>` adb. Epoi diuidaro el diametro nel poncto e. si commo feci in la formatione dela piramide precedente. Cioè che la parte ac. sia dopia ala parte bc. Etirise la linea ed. :term:`perpendiculare <catheto>` ala hnea ab. Etirinse ancora le linee db. e da. Dapoi se facia vnquadrato del quale tutti li lati sienno equali ala linea bd.
 

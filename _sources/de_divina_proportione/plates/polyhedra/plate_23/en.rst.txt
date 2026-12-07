@@ -4,12 +4,14 @@
 :folios: 0235
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated icosahedron, the iconic thirty-two-face Archimedean solid of twelve pentagons and twenty hexagons.
 :media_style: dark-plate
+:title: Plate XXIII — Solid Truncated Icosahedron
+:breadcrumb_title: Plate XXIII
 
 .. _plates-polyhedra-plate_23:
 .. _plates-polyhedra-plate_23-en:
 
-Plate XXIII (Folio 0235) — Solid Truncated Icosahedron
-======================================================
+Plate XXIII — Solid Truncated Icosahedron
+=========================================
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 

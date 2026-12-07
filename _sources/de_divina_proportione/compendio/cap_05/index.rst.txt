@@ -6,14 +6,14 @@
 :excerpt: Pacioli's historic naming of extreme and mean ratio as the Divine Proportion, grounded in five Scholastic and Platonic analogies: unicity, trinity of terms, ineffable irrationality, self-similar invariance, and cosmic form.
 :card_image: de_divina_proportione/plates/polyhedra/plate_27/0243.g1.png
 :media_style: dark-plate
+:title: Chapter V: On the Fitting Title of the Present Treatise
+:breadcrumb_title: Chapter V
 
 .. _compendio-cap_05:
 .. _compendio-cap_05-en:
 
 Chapter V: On the Fitting Title of the Present Treatise
 =======================================================
-
-.. rubric:: On the Fitting Title of the Present Treatise
 
 It seems to me, Most Exalted Duke, that the fitting title of our treatise ought to be *On the Divine Proportion* (*De la Divina Proportione*). And this is on account of many similar correspondences (*convenientie*) belonging to God Himself that I find in our proportion, whereof we intend to treat in this our most useful discourse. Among these correspondences, we shall take four—and a fifth—as sufficient for our purpose:
 
