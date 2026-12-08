@@ -24438,6 +24438,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/summa_1494/dist_01_dedication_arithmetica/fig_01_figurate_perfect.svg",
       "image_alt": "Summary of Arithmetic, Geometry, Proportions and Proportionality",
+      "media_style": "vector",
       "facets": {
         "author": "Fra Luca Pacioli",
         "year": "1494",

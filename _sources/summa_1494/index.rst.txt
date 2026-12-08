@@ -15,6 +15,7 @@
 :kicker: Venetian First Edition · 1494 · 5 Distinctions
 :description: The first printed encyclopedia of Renaissance mathematics, uniting speculative arithmetic, Cossic algebra, Euclidean proportion theory, practical geometry.
 :card_image: summa_1494/dist_01_dedication_arithmetica/fig_01_figurate_perfect.svg
+:media_style: vector
 
 .. _summa-1494-index:
 
