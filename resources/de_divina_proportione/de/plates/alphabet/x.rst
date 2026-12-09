@@ -16,6 +16,6 @@ Buchstabe X
    :align: center
    :class: archival-plate
 
-   Lettera X (Folio 0181)
+   Lettera X
 
 Dieser Buchstabe X bedarf seines ganzen Quadrats, indem sich seine Beine im Durchschnitt der Durchmesser kreuzen. Und das eine muss den neunten Theil der Höhe dick sein, das andere die Hälfte davon, beide diametral genommen, indem seine Beine mit erforderlicher Anmuth gemäss dem Zwange der kleinen Kreise endigen.

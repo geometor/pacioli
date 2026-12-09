@@ -32,7 +32,7 @@ Just as lateral columns have infinitely many species according to the polygons o
 
    4. **Short or Truncated Pyramids (*Pyramidi Curte, Troncate, ouer Scapezze*)**:
 
-      - Finally, there are pyramids that do not rise all the way to their apex (*cono*), having their top sliced off parallel to the base; these are called **short, truncated, or lopped pyramids** (*pyramidi curte, troncate, scapezze, ouer tagliate*), whether round (frustum of a cone, Figure ``A`` on Folio 0056) or lateral—such as the truncated triangular pyramid (Figure ``B``) and the truncated quadrangular pyramid (Figure ``C`` and :ref:`Plates LVII–LVIII (Piramide Tronca Solida / Vacua) <plates-polyhedra-en>`).
+      - Finally, there are pyramids that do not rise all the way to their apex (*cono*), having their top sliced off parallel to the base; these are called **short, truncated, or lopped pyramids** (*pyramidi curte, troncate, scapezze, ouer tagliate*), whether round (frustum of a cone, Figure ``A``) or lateral—such as the truncated triangular pyramid (Figure ``B``) and the truncated quadrangular pyramid (Figure ``C`` and :ref:`Plates LVII–LVIII (Piramide Tronca Solida / Vacua) <plates-polyhedra-en>`).
 
 .. qed::
 

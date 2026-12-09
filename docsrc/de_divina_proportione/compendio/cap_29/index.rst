@@ -23,7 +23,7 @@ Having constructed the first three regular bodies—whose edges are either comme
 
 .. assertion::
 
-   1. Let :math:`ab` be the diameter of the given sphere (see the marginal diagram ``0034.g1.png`` on Folio 0034), and divide :math:`ab` at point :math:`c` so that :math:`ac` is quadruple :math:`cb` (:math:`ac = 4\,cb`, so :math:`ab = 5\,cb`).
+   1. Let :math:`ab` be the diameter of the given sphere, and divide :math:`ab` at point :math:`c` so that :math:`ac` is quadruple :math:`cb` (:math:`ac = 4\,cb`, so :math:`ab = 5\,cb`).
    2. Describe the semicircle :math:`adb` upon diameter :math:`ab`, draw the perpendicular :math:`cd` meeting the arc at :math:`d`, and join :math:`db`. By the :just:`eighth of the sixth <VI.8>`, :math:`ab : cb = ab^{2} : db^{2} = 5 : 1` and :math:`ac : cb = cd^{2} : cb^{2} = 4 : 1`, so :math:`ab^{2} = 5\,db^{2}` and :math:`cd = 2\,cb`.
    3. Set out in a plane a circle :math:`efghk` whose radius (semidiameter) equals :math:`db`. Thus the square on the diameter :math:`ab` of the sphere is **quintuple** (:math:`5 : 1`) the square on the radius :math:`db` of circle :math:`efghk`.
    4. Inscribe in the circle :math:`efghk` the regular pentagon :math:`efghk` (:just:`IV.11`) and the regular decagon by bisecting the cinco arcs :math:`ef, fg, gh, hk, ke` at their midpoints. Then the side of the hexagon inscribed in circle :math:`efghk` equals the radius :math:`db` (:just:`IV.15` Corollary).

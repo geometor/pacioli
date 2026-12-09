@@ -16,6 +16,6 @@ Lettera D
    :align: center
    :class: archival-plate
 
-   Lettera D (Folio 0145)
+   Lettera D
 
 Questa letera D se cava del tondo e del quadro. La gamba derita vol esser de dentro le crosere grossa de nove parti luna; el corpo se ingrossa commo deli altri tondi. La apicatura desopra vol esser grossa el terzo de la :term:`gamba grossa <gamba-grossa>` et quella desotto el quarto over terzo.

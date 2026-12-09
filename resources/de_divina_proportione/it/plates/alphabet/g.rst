@@ -16,6 +16,6 @@ Lettera G
    :align: center
    :class: archival-plate
 
-   Lettera G (Folio 0151)
+   Lettera G
 
 Questa letera G si forma commel C del suo :term:`tondo e quadro <tondo-e-quadro>`. La gamba deritta de sotto vol esser alta un terzo del suo quadro: e grossa de le nove parti luna de lalteza del suo quadrato.

@@ -19,12 +19,12 @@ Following the same threefold order—regular, truncated (*absciso*), and elevate
 
 .. rubric:: 1. The Regular Exacedron or Cube — Solid (Plate VII) and Hollow (Plate VIII)
 
-- **Plate VII (Folio 0199, Exacedron Planum Solidu[m])** and **Plate VIII (Folio 0201, Exacedron Planum Vacuum)**:
+- **Plate VII (Exacedron Planum Solidu[m])** and **Plate VIII (Exacedron Planum Vacuum)**:
   This is the second regular body, the **cube** (*cubo* or :term:`*exacedron* <exahedron>`), whose construction in the sphere we proved in :ref:`Chapter XXVII <compendio-cap_27-en>` (:just:`XIII.15`). It has **6 equal square bases** (faces), **8 solid angles** (each contained by 3 right angles), and **12 equal edges**. Plate VII shows it solid, and Plate VIII shows it hollow in perspective.
 
 .. rubric:: 2. The Truncated Cube (*Exacedron Abscisum* / Cuboctahedron) — Solid (Plate IX) and Hollow (Plate X)
 
-- **Plate IX (Folio 0203, Exacedron Abscisum Solidu[m])** and **Plate X (Folio 0205, Exacedron Abscisum Vacuum)**:
+- **Plate IX (Exacedron Abscisum Solidu[m])** and **Plate X (Exacedron Abscisum Vacuum)**:
   This dependent body is formed from the cube by **bisecting all 12 edges of the cube at their midpoints** and slicing off all **8 corner pyramids** by plane cuts passing through the midpoints of the three edges meeting at each corner:
 
   1. In place of the **8 sliced-off solid angles** of the cube, there arise **8 equilateral triangles** (whose sides equal half the face diagonal of the cube).
@@ -34,7 +34,7 @@ Following the same threefold order—regular, truncated (*absciso*), and elevate
 
 .. rubric:: 3. The Elevated Cube (*Exacedron Elevatum*) — Solid (Plate XI) and Hollow (Plate XII)
 
-- **Plate XI (Folio 0207, Exacedron Elevatum Solidu[m])** and **Plate XII (Folio 0209, Exacedron Elevatum Vacuum)**:
+- **Plate XI (Exacedron Elevatum Solidu[m])** and **Plate XII (Exacedron Elevatum Vacuum)**:
   This body is formed by erecting upon each of the **6 square bases** of the core cube an **equilateral square pyramid** (each bounded by 4 equilateral triangles meeting at an outer apex or cone):
 
   - Externally it is bounded by :math:`6 \times 4 =` **24 equilateral triangular faces** (while the 6 square faces of the interior cube are enclosed within, visible in the hollow skeletal perspective of Plate XII).

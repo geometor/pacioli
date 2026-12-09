@@ -18,6 +18,6 @@ Letter I / J
    :align: center
    :class: archival-plate
 
-   Lettera I / J (Folio 0155)
+   Lettera I / J
 
 This letter I is drawn from the circle and the square; its thickness is one-ninth of the height, so that its formation is the easiest among the others.

@@ -16,6 +16,6 @@ Buchstabe O (Erste Weise)
    :align: center
    :class: archival-plate
 
-   Lettera O (primo modo perfectissimo) (Folio 0165)
+   Lettera O (primo modo perfectissimo)
 
 Dieses O ist sehr vollkommen.

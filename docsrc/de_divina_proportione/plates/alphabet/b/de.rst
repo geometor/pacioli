@@ -16,6 +16,6 @@ Buchstabe B
    :align: center
    :class: archival-plate
 
-   Lettera B (Folio 0141)
+   Lettera B
 
 Dieser Buchstabe B setzt sich aus zwei Kreisen zusammen und der untere ist der grössere: nämlich von den neun Theilen der Gesammthöhe muss er fünf zum Durchmesser haben, und der obere vier Neuntel, wie es sich dir hier oben im rechten Verhältniss den Augen darstellt.

@@ -27,7 +27,7 @@ Having described the forms of all columns, it is now fitting to give Your Ducal 
 
 .. assertion::
 
-   1. Let :math:`abcd` be a round column whose altitude :math:`ac = bd` is :math:`10` (*braccia*, *piedi*, *passi*, or *palmi*), and let the diameter of each circular base :math:`ab = cd` be :math:`7` (see the marginal diagrams ``0054.g7.png`` and ``0054.g8.png`` on Folio 0054).
+   1. Let :math:`abcd` be a round column whose altitude :math:`ac = bd` is :math:`10` (*braccia*, *piedi*, *passi*, or *palmi*), and let the diameter of each circular base :math:`ab = cd` be :math:`7`.
    2. Multiply the diameter :math:`7` by itself:
 
       .. math::

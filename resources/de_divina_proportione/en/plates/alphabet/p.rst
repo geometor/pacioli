@@ -18,6 +18,6 @@ Letter P
    :align: center
    :class: archival-plate
 
-   Lettera P (Folio 0169)
+   Lettera P
 
 This letter P is drawn from the circle and its square. Its thick stem is one-ninth in thickness. The form of the bowl is as large as the lower bowl of the B, and the thickness of its belly equals the thick stem; and the said letter begins at the intersections of the diagonals of the great circle, and thus will be most perfect.

@@ -16,6 +16,6 @@ Buchstabe T
    :align: center
    :class: archival-plate
 
-   Lettera T (Folio 0177)
+   Lettera T
 
 Dieser Buchstabe T wird aus dem Quadrat und Kreise entnommen. Das dicke Bein muss genau so sein, wie beim I gesagt worden. Das Querbein muss halb so dick sein wie das dicke, wie das obere beim E und F, und muss um eine halbe Kopflänge beiderseits von den Ecken seiner Quadratseite enden, und wird beim Anblick sehr anmuthig.

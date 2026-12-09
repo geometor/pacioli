@@ -1,3 +1,8 @@
+0.5.5 (2026-12-08)
+------------------
+
+- **fixed**: Scrubbed plate and alphabet caption folio leaks across EN/IT/DE resource tracks and purged stale HTML outputs; verified zero-diff ``publish assemble --check`` on *De Divina Proportione* and clean Sphinx HTML.
+
 0.5.4 (2026-12-06)
 ------------------
 

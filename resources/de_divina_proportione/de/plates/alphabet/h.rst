@@ -16,7 +16,7 @@ Buchstabe H
    :align: center
    :class: archival-plate
 
-   Lettera H (Folio 0153)
+   Lettera H
 
 Dieser Buchstabe H wird aus dem Kreise und seinem Vierseit abgeleitet. Seine dicken Beine werden mittelst der Kreuzungspunkte gemacht, d. h. wo die Peripherie des Kreises und die Diagonalen des Quadrats sich schneiden. Die Dicke besagter Beine muss einen der neun Theile der Höhe betragen, und das mittlere wird mittelst des Durchmessers gemacht. Seine Dicke muss den dritten Theil des dicken Beines betragen, wie der Querbalken des A.
 

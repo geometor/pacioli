@@ -16,6 +16,6 @@ Lettera F
    :align: center
    :class: archival-plate
 
-   Lettera F (Folio 0149)
+   Lettera F
 
 Questa lettera F se forma a quel modo come la lettera E ne più ne mancho excepto che F si e senza la terza gamba: come denanci havesti diffusamente al luoco de ditto E cum tutte suo proportioni, pero qui quello te basti.

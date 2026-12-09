@@ -23,7 +23,7 @@ Following the order of :person:`Campanus <campanus>` in the thirteenth book (whe
 
 .. assertion::
 
-   1. Let :math:`ab` be the diameter of the given sphere (see the marginal diagram ``0033.g1.png`` on Folio 0033), and divide :math:`ab` at point :math:`c` so that :math:`ac` is double :math:`cb` (:math:`ac = 2\,cb`, hence :math:`ab = 3\,cb`).
+   1. Let :math:`ab` be the diameter of the given sphere, and divide :math:`ab` at point :math:`c` so that :math:`ac` is double :math:`cb` (:math:`ac = 2\,cb`, hence :math:`ab = 3\,cb`).
    2. Describe the semicircle :math:`adb` on diameter :math:`ab`, draw :math:`cd` perpendicular to :math:`ab` meeting the arc at :math:`d`, and join :math:`db` and :math:`da`.
    3. By the :just:`thirty-first of the third <III.31>` and the :just:`eighth of the sixth <VI.8>`, in the right triangle :math:`adb`, :math:`ab : cb = db^{2} : cb^{2}` and :math:`ab : db = db : cb`, so :math:`db^{2} = ab \cdot cb`. Since :math:`ab = 3\,cb`, the square on :math:`ab` is triple the square on :math:`db`:
 

@@ -18,6 +18,6 @@ Letter K
    :align: center
    :class: archival-plate
 
-   Lettera K (Folio 0157)
+   Lettera K
 
 This letter K is drawn from the circle and its square by drawing a diagonal of the square, upon which the two oblique branches meet and terminate at the middle of the thick stem. The lower branch is one-ninth in thickness like the other thick stems; the upper branch is half as thick, like the left leg of the A. The lower branch extends to or slightly beyond the diagonal intersection; the upper remains within the intersection.

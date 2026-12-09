@@ -18,6 +18,6 @@ Letter F
    :align: center
    :class: archival-plate
 
-   Lettera F (Folio 0149)
+   Lettera F
 
 This letter F is formed in the exact same manner as the letter E, neither more nor less, except that F lacks the third [lowest] arm, as you had at length in the place of the said E with all its proportions; wherefore let that suffice here.

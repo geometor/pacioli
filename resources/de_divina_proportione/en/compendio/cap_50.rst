@@ -19,12 +19,12 @@ Next we describe the third regular body, the :term:`**octocedron** <octahedron>`
 
 .. rubric:: 1. The Regular Octocedron — Solid (Plate XIII) and Hollow (Plate XIV)
 
-- **Plate XIII (Folio 0217, Octocedron Planum Solidu[m])** and **Plate XIV (Folio 0219, Octocedron Planum Vacuum)**:
+- **Plate XIII (Octocedron Planum Solidu[m])** and **Plate XIV (Octocedron Planum Vacuum)**:
   This is the third regular body, whose construction in the sphere we demonstrated in :ref:`Chapter XXVIII <compendio-cap_28-en>` (:just:`XIII.14`). It has **8 equilateral triangular bases**, **6 solid angles** (each contained by 4 plane angles of :math:`\frac{2}{3}R`), and **12 equal edges**.
 
 .. rubric:: 2. The Truncated Octahedron (*Octocedron Abscisum*) — Solid (Plate XV) and Hollow (Plate XVI)
 
-- **Plate XV (Folio 0221, Octocedron Abscisum Solidu[m])** and **Plate XVI (Folio 0223, Octocedron Abscisum Vacuum)**:
+- **Plate XV (Octocedron Abscisum Solidu[m])** and **Plate XVI (Octocedron Abscisum Vacuum)**:
   This dependent body is formed from the regular :term:`octocedron <octahedron>`:
 
   - Note carefully the two ways of truncating the :term:`octocedron <octahedron>`:
@@ -34,7 +34,7 @@ Next we describe the third regular body, the :term:`**octocedron** <octahedron>`
 
 .. rubric:: 3. The Elevated Octahedron (*Octocedron Elevatum* / Stella Octangula) — Solid (Plate XVII) and Hollow (Plate XVIII)
 
-- **Plate XVII (Folio 0225, Octocedron Elevatum Solidu[m])** and **Plate XVIII (Folio 0227, Octocedron Elevatum Vacuum)**:
+- **Plate XVII (Octocedron Elevatum Solidu[m])** and **Plate XVIII (Octocedron Elevatum Vacuum)**:
   This body is formed by erecting upon each of the **8 equilateral triangular bases** of the core :term:`octocedron <octahedron>` an **equilateral triangular pyramid** (a small :term:`*tetracedron* <tetrahedron>`):
 
   - Externally it is bounded by :math:`8 \times 3 =` **24 equilateral triangular faces** (while the 8 triangular bases of the core :term:`octocedron <octahedron>` lie within).

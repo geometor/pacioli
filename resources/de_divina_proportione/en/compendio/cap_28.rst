@@ -23,7 +23,7 @@ Next we show how to form the third regular body, called the :term:`**octocedron*
 
 .. assertion::
 
-   1. Let :math:`ab` be the diameter of the given sphere (see the marginal diagram ``0033.g2.png`` on Folio 0033), and bisect :math:`ab` at its midpoint :math:`c` (:math:`ac = cb = \frac{1}{2}ab`).
+   1. Let :math:`ab` be the diameter of the given sphere, and bisect :math:`ab` at its midpoint :math:`c` (:math:`ac = cb = \frac{1}{2}ab`).
    2. Describe the semicircle :math:`adb` upon diameter :math:`ab`, draw :math:`cd` from the center :math:`c` perpendicular to :math:`ab` meeting the circumference at :math:`d`, and join the chord :math:`db` (and :math:`da`).
    3. Because :math:`ac = cb = cd` (all three being radii of the semicircle :math:`adb`), in the right triangle :math:`dcb` (:just:`I.47`), :math:`db^{2} = dc^{2} + cb^{2} = 2\,cb^{2}`. Meanwhile :math:`ab = 2\,cb \implies ab^{2} = 4\,cb^{2}`. Therefore the square on the diameter of the sphere (:math:`ab^{2}`) is **double** the square on :math:`db`:
 

@@ -16,6 +16,6 @@ Buchstabe F
    :align: center
    :class: archival-plate
 
-   Lettera F (Folio 0149)
+   Lettera F
 
 Dieser Buchstabe F bildet sich auf die Art wie der Buchstabe E, weder mehr noch weniger, ausgenommen dass F ohne das dritte Bein ist, wie du es deutlich am Ort besagten E vor Augen gehabt hast mit allen seinen Proportionen. Darum möge hier dieses dir genügen.

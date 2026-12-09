@@ -21,7 +21,7 @@ Another species of columns is called **lateral** or **faceted** (:term:`*colonne
 
 .. assertion::
 
-   1. Its two opposite bases—the upper (*suprema*) :math:`abc` and the lower (*inferiore*) :math:`def`—are **two equal and parallel triangles** separated by the height (altitude) of the column (see the marginal diagram ``0053.g1.png`` on Folio 0053).
+   1. Its two opposite bases—the upper (*suprema*) :math:`abc` and the lower (*inferiore*) :math:`def`—are **two equal and parallel triangles** separated by the height (altitude) of the column.
    2. Our author :person:`**Euclid** <euclid>` (in :person:`Campanus <campanus>` Book XI/XII) calls this triangular prism the **serratile body** (:term:`*corpo seratile* <corpo-seratile>`, from *serra*, a saw, because it is formed by sawing a parallelepiped diagonally in half!).
    3. Visually, when laid horizontally, it resembles the pitched ridge of a house roof (*el colmo de vn tecto de vna casa*) that slopes down on two sides with two triangular gables at the ends.
    4. Its two triangular bases may be either **equilateral** or **non-equilateral** (isosceles or scalene), while its **three lateral faces** joining the bases are always **right-angled parallelograms** (rectangles).

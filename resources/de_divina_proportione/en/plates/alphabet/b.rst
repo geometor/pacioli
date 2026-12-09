@@ -18,6 +18,6 @@ Letter B
    :align: center
    :class: archival-plate
 
-   Lettera B (Folio 0141)
+   Lettera B
 
 This letter B is composed of two circles, of which the lower is the larger by one-ninth—that is, its diameter must be five-ninths of the total height, and the upper circle four-ninths in diameter, as is proportionally presented to your eyes above.

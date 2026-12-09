@@ -16,6 +16,6 @@ Lettera I / J
    :align: center
    :class: archival-plate
 
-   Lettera I / J (Folio 0155)
+   Lettera I / J
 
 Questa lettera I se cava del tondo e del quadro; la sua grosseza vol esser de le nove parti luna che facil fia sua formatione fra laltre.

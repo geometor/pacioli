@@ -16,7 +16,7 @@ Buchstabe S
    :align: center
    :class: archival-plate
 
-   Lettera S (Folio 0175)
+   Lettera S
 
 Dieser Buchstabe S wird aus acht Kreisen entnommen und dieses ist sein Bildungsgesetz, wie hier im Beispiel erhellt. Nachdem du von diesen Kreisen mittelst ihrer Parallelen ihre Centra aufgefunden, so wirst du finden, dass die unteren um ein Drittel des Neuntels seines Quadrats grösser seien als die oberen. Der Bauch in der Mitte muss genau den neunten Theil der Höhe dick sein. Die dünneren Theile ein Drittel der Dicke, indem die Köpfe in anmuthiger Form endigen.
 

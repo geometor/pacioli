@@ -16,6 +16,6 @@ Lettera O (Primo Modo)
    :align: center
    :class: archival-plate
 
-   Lettera O (primo modo perfectissimo) (Folio 0165)
+   Lettera O (primo modo perfectissimo)
 
 Questo O è perfectissimo.

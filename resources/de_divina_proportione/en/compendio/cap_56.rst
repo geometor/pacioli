@@ -23,7 +23,7 @@ The sphere has been defined in various ways by many authors—above all by the w
 
 .. assertion::
 
-   1. Let :math:`adb` be a semicircle constructed upon any straight line :math:`ab` as diameter, with center :math:`c` and curved circumference :math:`adb` (see the marginal diagrams ``0049.g1.png`` and ``0049.g2.png`` on Folio 0049).
+   1. Let :math:`adb` be a semicircle constructed upon any straight line :math:`ab` as diameter, with center :math:`c` and curved circumference :math:`adb`.
    2. Hold the diameter :math:`ab` fixed like an immovable axle (*axe*), and revolve the plane semicircle :math:`adb` completely around :math:`ab`—starting from point :math:`d`, descending through the lower half, and rising through the upper half (or conversely) until the arc :math:`adb` returns to the exact place from which it began to move.
    3. The round solid body traced out (*el vestigio*) by the plane semicircle in its complete revolution is called a **spherical body** or **sphere** (*corpo sperico / spera*), and its center is the same point :math:`c` which was the center of the semicircle.
    4. And to grasp this properly in the imagination, conceive of the semicircle as a flat material half-trencher (*vn mezzo taglieri materiale*): for if only the curved line of the arc revolved without the plane surface inside it, it would leave only a hollow shell without solid body, since a line has neither breadth nor depth (:just:`I.Def.2`).

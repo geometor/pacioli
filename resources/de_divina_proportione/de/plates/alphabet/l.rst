@@ -16,6 +16,6 @@ Buchstabe L
    :align: center
    :class: archival-plate
 
-   Lettera L (Folio 0159)
+   Lettera L
 
 Dieser Buchstabe L wird aus dem Kreise und seinem Vierseit entnommen. Seine Dicke muss einen der neun Theile der Höhe betragen. Seine Breite die Hälfte der Quadratseite mit den darüber beschriebenen Rundungen. Das dünne Bein muss unten halb so dick sein wie das dicke, wie das des E und des F.

@@ -31,7 +31,7 @@ Having explained the vertical divisions of the facial profile :math:`mk`, we now
 
 .. assertion::
 
-   Returning now to the head in our gridded rectangle :math:`kmsb` (:ref:`Folio 0066 <architectura-cap_01-en>` and :ref:`Plate 0137 <plates-architectural-en>`):
+   Returning now to the head in our gridded rectangle :math:`kmsb` (:ref:`Chapter I <architectura-cap_01-en>` and :ref:`Caput Humanum <plates-architectural-en>`):
 
    1. **The Eye (*L'Ochio*)**: Including the upper and lower eyelids and eyebrow, its height is **one-sixth** (:math:`\frac{1}{6}`) of the facial profile :math:`mk`, and its width is likewise **one-sixth**.
    2. **The Ear (*L'Orechia*)**: Its height is **equal to the length of the nose**, namely **one-third** (:math:`\frac{1}{3}`) of the profile :math:`mk`; its width is **one-sixth** (:math:`\frac{1}{6}`) of the width :math:`ms` of the rectangle; and it is positioned midway between the nape (:math:`a`) and the bridge of the nose along the central perpendicular :math:`a`, terminating below at the level of the bottom of the nose and the beginning of the cheek.

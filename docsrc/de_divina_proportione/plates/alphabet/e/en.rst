@@ -18,6 +18,6 @@ Letter E
    :align: center
    :class: archival-plate
 
-   Lettera E (Folio 0147)
+   Lettera E
 
 This letter E is drawn from the circle and its square. The thick vertical stem is one-ninth of the height. The upper horizontal arm is half the thickness of the thick stem, and the lower arm likewise; the middle arm is one-third the thickness of the thick stem, like the crossbar of the A; and the said letter is half its square in width, and thus will be most perfect.

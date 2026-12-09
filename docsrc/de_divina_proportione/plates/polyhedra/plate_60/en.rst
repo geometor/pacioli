@@ -2,7 +2,7 @@
 :canonical_id: Plate LIX
 :folio: 0309
 :folios: 0309
-:excerpt: Leonardo da Vinci's 1509 woodcut of the solid sphere (printed Plate LXI, Folio 0309), the supreme enclosing body of all five Platonic solids.
+:excerpt: Leonardo da Vinci's 1509 woodcut of the solid sphere (printed Plate LXI), the supreme enclosing body of all five Platonic solids.
 :media_style: dark-plate
 :title: Plate LIX — Solid Sphere
 :breadcrumb_title: Plate LIX

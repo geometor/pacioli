@@ -18,6 +18,6 @@ Letter X
    :align: center
    :class: archival-plate
 
-   Lettera X (Folio 0181)
+   Lettera X
 
 This letter X requires its entire square, crossing its legs at the central intersection of the diagonals. One leg is one-ninth of the height in thickness, and the other half as thick, taken diametrically, terminating its legs with due grace according to the curvature of the small circles.

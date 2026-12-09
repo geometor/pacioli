@@ -25,7 +25,7 @@ Columns are of **two kinds**: **round** (*rotonde*, cylinders) and **lateral/fac
 
 .. assertion::
 
-   1. Let :math:`abcd` be a right-angled :term:`parallelogram <paralellogramo>` (rectangle), and hold its vertical side :math:`ab` fixed while revolving the rectangle :math:`abcd` completely around :math:`ab` until it returns to its starting position (see the marginal diagram ``0052.g1.png`` on Folio 0052, and :ref:`Plates XLIII–XLIV <plates-polyhedra-en>`).
+   1. Let :math:`abcd` be a right-angled :term:`parallelogram <paralellogramo>` (rectangle), and hold its vertical side :math:`ab` fixed while revolving the rectangle :math:`abcd` completely around :math:`ab` until it returns to its starting position (see the marginal diagram ``0052.g1.png``, and :ref:`Plates XLIII–XLIV <plates-polyhedra-en>`).
    2. The solid figure traced out by the revolution of :math:`abcd` is the **round column** (cylinder). Its fixed side :math:`ab` is the **axis** (*l'axe*) of the column; the horizontal sides :math:`bc` and :math:`ad` sweep out the two parallel **circular bases** with centers :math:`b` and :math:`a`; and the outer side :math:`cd` sweeps out the curved cylindrical surface.
    3. Now consider the rectangle :math:`abcd` at the moment when its revolution brings it to the opposite side :math:`abef` in the same plane, so that the two halves together form a single axial cross-section rectangle :math:`dcef`.
    4. Draw the diagonal :math:`de` across the axial rectangle :math:`dcef`, cutting the axis :math:`ab` at point :math:`g`. We say that :math:`de` is the **diameter of the column**, and that :math:`g` is the **common center** of the column, of the circle described on diameter :math:`de`, and of the sphere circumscribing the column!

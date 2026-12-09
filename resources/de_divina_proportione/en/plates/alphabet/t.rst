@@ -18,6 +18,6 @@ Letter T
    :align: center
    :class: archival-plate
 
-   Lettera T (Folio 0177)
+   Lettera T
 
 This letter T is drawn from its square and circle. The thick vertical stem is formed exactly as was said for the I. The horizontal crossbar is half the thickness of the vertical stem, like the upper arms of E and F, and terminates half a head [one-eighteenth] inside each side of its square, making it most pleasing to the sight.

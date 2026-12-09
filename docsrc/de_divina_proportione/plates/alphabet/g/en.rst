@@ -18,6 +18,6 @@ Letter G
    :align: center
    :class: archival-plate
 
-   Lettera G (Folio 0151)
+   Lettera G
 
 This letter G is formed like the C from its circle and square. The upright lower stem is one-third of its square in height, and one-ninth of the height of its square in thickness.

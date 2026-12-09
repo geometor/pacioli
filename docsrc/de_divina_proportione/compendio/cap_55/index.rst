@@ -42,7 +42,7 @@ Because there are in the entire created universe **five simple bodies**—namely
 
         12 \times 5 \times 6 = 12 \times 30 = 360\text{ triangles}
 
-     matching the **360 degrees of the Zodiac**! (See the two marginal woodcut diagrams ``0049.g1.png`` and ``0049.g2.png`` on Folio 0049.)
+     matching the **360 degrees of the Zodiac**!
 
 And if a sixth simple element could have existed in nature without a corresponding sixth regular solid, the Supreme Artificer (*el summo Opefice*) would have seemed lacking in foresight—which is impossible. Nor is the **sphere** excluded from perfection because only these five are called regular polyhedra: rather, the sphere is **most regular above all** (*sopra tutti regularissima*), having no diversity of faces or angles at all, but absolute uniformity everywhere, being the sublime cause and container from which all the other bodies derive!
 
