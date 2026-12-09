@@ -19,7 +19,7 @@ Continuing further along this path toward the sphere, we arrive at the celebrate
 
 .. rubric:: 1. Generation of the Seventy-Two-Base Body (Plates XXXIX–XL)
 
-- **Plate XXXIX (Folio 0269, Septuagintaduarum Basium Planum Solidu[m])** and **Plate XL (Folio 0271, Septuagintaduarum Basium Vacuum)**:
+- **Plate XXXIX (Septuagintaduarum Basium Planum Solidu[m])** and **Plate XL (Septuagintaduarum Basium Vacuum)**:
   How is this body generated in the sphere? By the method of the :just:`seventeenth of the twelfth book <XII.17>` (which is the fourteenth of the twelfth in :person:`Campanus <campanus>`), where our philosopher teaches how to inscribe a polyhedral solid inside the outer of two concentric spheres by dividing the great circle of the sphere into equal parts (for instance into **12** or **16** or **24** equal arcs) and drawing parallel latitudinal circles (*paralleli*) and longitudinal meridians (*meridiani*) from pole to pole!
 - Specifically, in the **72-base body**:
 

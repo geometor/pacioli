@@ -24,7 +24,7 @@ Now that we have shown how each of the five regular bodies is individually forme
 
 .. assertion::
 
-   1. Let :math:`ab` be the diameter of the sphere, and upon :math:`ab` describe the semicircle :math:`afdb` (see the marginal diagram ``0036.g1.png`` on Folio 0036).
+   1. Let :math:`ab` be the diameter of the sphere, and upon :math:`ab` describe the semicircle :math:`afdb`.
    2. Divide the diameter :math:`ab` at point :math:`c` so that :math:`ac = 2\,cb` (:math:`cb = \frac{1}{3}ab`), and at point :math:`e` so that :math:`ae = eb` (:math:`eb = \frac{1}{2}ab`). Erect the perpendiculars :math:`cd` and :math:`ef` to meet the circumference at :math:`d` and :math:`f`, and join the chords :math:`ad`, :math:`db`, and :math:`fb`.
 
       - By :ref:`Chapter XXVI <compendio-cap_26-en>` (:just:`XIII.13`), the chord :math:`ad` is the **side of the tetracedron**, and :math:`ab^{2} : ad^{2} = 3 : 2` (:math:`ad^{2} = \frac{2}{3}ab^{2}`).

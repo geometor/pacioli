@@ -16,6 +16,6 @@ Lettera E
    :align: center
    :class: archival-plate
 
-   Lettera E (Folio 0147)
+   Lettera E
 
 Questa lettera E se cava del tondo e del suo quadro. La :term:`gamba grossa <gamba-grossa>` vol esser de le nove parti luna. La gamba desopra vol esser per la mita de la :term:`gamba grossa <gamba-grossa>`, quella de sotto per simile. Quella de mezo per terza parte de la :term:`gamba grossa <gamba-grossa>` comme quella de mezo del A, e la detta lettera vol esser larga meza del suo quadro et sic erit perfectissima.

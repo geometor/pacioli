@@ -16,6 +16,6 @@ Lettera X
    :align: center
    :class: archival-plate
 
-   Lettera X (Folio 0181)
+   Lettera X
 
 Questa lettera X vol tutto el suo quadro incrociando sue gambe nella intersecatione de li diametri. E luna vol esser grossa la nona parte de laltezza. Laltra la mita prese diametraliter terminando sue gambe con debita gratia secondo la forza de li tondi piccoli.

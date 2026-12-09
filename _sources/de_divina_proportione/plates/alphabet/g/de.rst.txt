@@ -16,6 +16,6 @@ Buchstabe G
    :align: center
    :class: archival-plate
 
-   Lettera G (Folio 0151)
+   Lettera G
 
 Dieser Buchstabe G bildet sich wie das C aus seinem Kreise und Vierseit. Das untere gerade Bein muss ein Drittel seiner Quadratseite hoch und einen der neun Theile der Höhe seines Quadrats dick sein.

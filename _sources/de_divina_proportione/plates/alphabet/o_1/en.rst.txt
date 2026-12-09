@@ -19,6 +19,6 @@ Letter O (First Method)
    :align: center
    :class: archival-plate
 
-   Lettera O (primo modo perfectissimo) (Folio 0165)
+   Lettera O (primo modo perfectissimo)
 
 This O is most perfect (*Questo O è perfectissimo*).

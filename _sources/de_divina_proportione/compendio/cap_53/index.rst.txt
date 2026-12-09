@@ -19,7 +19,7 @@ Beyond the immediate truncations and elevations of the five regular bodies, anot
 
 .. rubric:: 1. The Twenty-Six-Base Body (*Vigintisex Basium*) — Solid (Plate XXXV) and Hollow (Plate XXXVI)
 
-- **Plate XXXV (Folio 0261, Vigintisex Basium Planum Solidu[m])** and **Plate XXXVI (Folio 0263, Vigintisex Basium Planum Vacuum)**:
+- **Plate XXXV (Vigintisex Basium Planum Solidu[m])** and **Plate XXXVI (Vigintisex Basium Planum Vacuum)**:
   This body of **26 bases** arises from the regular **cube** by uniform beveling (*smussatura*) of **both its 12 edges and its 8 solid angles**:
 
   - Imagine a cube whose 6 square faces are cut parallel to its 12 edges at an equal depth on every face so that:
@@ -40,5 +40,5 @@ Beyond the immediate truncations and elevations of the five regular bodies, anot
 
 .. rubric:: 2. The Elevated Twenty-Six-Base Body (*Vigintisex Basium Elevatum*) — Solid (Plate XXXVII) and Hollow (Plate XXXVIII)
 
-- **Plate XXXVII (Folio 0265, Vigintisex Basium Elevatum Solidu[m])** and **Plate XXXVIII (Folio 0267, Vigintisex Basium Elevatum Vacuum)**:
+- **Plate XXXVII (Vigintisex Basium Elevatum Solidu[m])** and **Plate XXXVIII (Vigintisex Basium Elevatum Vacuum)**:
   Formed by erecting **18 equilateral square pyramids** upon the 18 square bases of the 26-base body (:math:`18 \times 4 = 72` triangular faces) and **8 equilateral triangular pyramids** upon its 8 triangular bases (:math:`8 \times 3 = 24` triangular faces), producing a magnificent star-like polyhedron bounded externally by :math:`72 + 24 =` **96 equilateral triangular faces** and **26 projecting cones**!

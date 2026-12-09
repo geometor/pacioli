@@ -3934,13 +3934,13 @@
       "id": "changelog",
       "docname": "changelog",
       "type": "article",
-      "title": "0.5.4 (2026-12-06)",
+      "title": "0.5.5 (2026-12-08)",
       "url": "https://geometor.github.io/pacioli/changelog.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Publication-Grade Title & Track-Language Parity: Restored all 94 authentic 1509 Paganino de’ Paganini Italian chapter rubrics across De Divina Proportione (Compendio Caps. I–LXXI, Trattato dell’Architettura Caps. I–XX, and Plates) on…",
+      "description": "fixed: Scrubbed plate and alphabet caption folio leaks across EN/IT/DE resource tracks and purged stale HTML outputs; verified zero-diff publish assemble --check on De Divina Proportione and clean Sphinx HTML.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "0.5.4 (2026-12-06)"
+      "image_alt": "0.5.5 (2026-12-08)"
     },
     "concordance/bib-adolf-zeising": {
       "id": "concordance/bib-adolf-zeising",
@@ -20911,7 +20911,7 @@
       "title": "Plate XLVII bis — Solid Quadrangular Pyramid",
       "url": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_48/en.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Duplicate impression in the 1509 Venice witness of Leonardo da Vinci’s solid square-based lateral pyramid (Plate XLVII-bis, Folio 0285).",
+      "description": "Duplicate impression in the 1509 Venice witness of Leonardo da Vinci’s solid square-based lateral pyramid (Plate XLVII-bis).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0285.g1.png",
@@ -21619,7 +21619,7 @@
       "title": "Plate LIX — Solid Sphere",
       "url": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_60/en.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Leonardo da Vinci’s 1509 woodcut of the solid sphere (printed Plate LXI, Folio 0309), the supreme enclosing body of all five Platonic solids.",
+      "description": "Leonardo da Vinci’s 1509 woodcut of the solid sphere (printed Plate LXI), the supreme enclosing body of all five Platonic solids.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0309.g1.png",
@@ -21872,6 +21872,26 @@
           "codex",
           "graphics",
           "release"
+        ]
+      }
+    },
+    "log/26.342-193000/index": {
+      "id": "log/26.342-193000/index",
+      "docname": "log/26.342-193000/index",
+      "type": "log",
+      "title": "Polyhedra Plate Caption Cleanup & Clean HTML Rebuild (v0.5.5)",
+      "url": "https://geometor.github.io/pacioli/log/26.342-193000/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "fixed: Scrubbed plate and alphabet caption folio leaks across EN/IT/DE resource tracks and purged stale HTML outputs; verified zero-diff publish assemble --check on De Divina Proportione and clean Sphinx HTML.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image_alt": "Polyhedra Plate Caption Cleanup & Clean HTML Rebuild (v0.5.5)",
+      "facets": {
+        "author": "phi",
+        "date": "26.342-193000",
+        "tags": [
+          "release",
+          "v0.5.5"
         ]
       }
     },

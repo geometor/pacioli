@@ -19,7 +19,7 @@ Having demonstrated the theoretical generation, proportions, and mutual inscript
 
 .. rubric:: 1. The Regular Tetracedron — Solid (Plate I) and Hollow/Skeletal (Plate II)
 
-- **Plate I (Folio 0187, Tetracedron Planum Solidu[m])** and **Plate II (Folio 0189, Tetracedron Planum Vacuum)**:
+- **Plate I (Tetracedron Planum Solidu[m])** and **Plate II (Tetracedron Planum Vacuum)**:
   This first figure is the **regular tetracedron** itself, whose formation in the sphere we proved in :ref:`Chapter XXVI <compendio-cap_26-en>` (:just:`XIII.13`). It has **4** equilateral triangular bases (faces), **4** :term:`solid angles <angulo-solido>` (each contained by 3 plane angles of :math:`\frac{2}{3}R`), and **6** equal edges.
 
   - Under number **I** it is shown **solid** (*piano solido*), so that only the front faces turned toward the eye are seen, while the back faces are hidden by its corporeal mass.
@@ -27,7 +27,7 @@ Having demonstrated the theoretical generation, proportions, and mutual inscript
 
 .. rubric:: 2. The Truncated Tetracedron (*Tetracedron Abscisum*) — Solid (Plate III) and Hollow (Plate IV)
 
-- **Plate III (Folio 0191, Tetracedron Abscisum Solidu[m])** and **Plate IV (Folio 0193, Tetracedron Abscisum Vacuum)**:
+- **Plate III (Tetracedron Abscisum Solidu[m])** and **Plate IV (Tetracedron Abscisum Vacuum)**:
   This second body is derived (*dependente*) from the regular :term:`tetracedron <tetrahedron>` by **truncation** (*abscissione* or *taglio*):
 
   - If each of the **6 edges** of the regular :term:`tetracedron <tetrahedron>` is divided into **three equal parts** (:math:`\frac{1}{3}, \frac{1}{3}, \frac{1}{3}`), and the **4 solid angles** (corners) are sliced off by four plane cuts passing through those trisection points, then:
@@ -40,7 +40,7 @@ Having demonstrated the theoretical generation, proportions, and mutual inscript
 
 .. rubric:: 3. The Elevated Tetracedron (*Tetracedron Elevatum*) — Solid (Plate V) and Hollow (Plate VI)
 
-- **Plate V (Folio 0195, Tetracedron Elevatum Solidu[m])** and **Plate VI (Folio 0197, Tetracedron Elevatum Vacuum)**:
+- **Plate V (Tetracedron Elevatum Solidu[m])** and **Plate VI (Tetracedron Elevatum Vacuum)**:
   This third body is derived from the regular :term:`tetracedron <tetrahedron>` by **elevation** (*elevatione*):
 
   - Upon each of the **4 equilateral triangular bases** of the interior regular :term:`tetracedron <tetrahedron>`, erect outward an **equilateral triangular pyramid** (a small :term:`*tetracedron* <tetrahedron>`) whose base is that face of the :term:`tetracedron <tetrahedron>` and whose three rising lateral faces are equilateral triangles.

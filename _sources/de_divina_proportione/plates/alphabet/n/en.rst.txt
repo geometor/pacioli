@@ -18,7 +18,7 @@ Letter N
    :align: center
    :class: archival-plate
 
-   Lettera N (Folio 0163)
+   Lettera N
 
 This letter N is drawn from its circle and square. The first vertical leg stands outside the intersection of the diagonals; the middle diagonal stroke is one-ninth in thickness taken diametrically; the third leg stands outside the intersection. The first and last vertical legs are half the thickness of the thick diagonal stroke, namely half a head [one-eighteenth of the square].
 

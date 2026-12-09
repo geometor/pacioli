@@ -16,6 +16,6 @@ Buchstabe I / J
    :align: center
    :class: archival-plate
 
-   Lettera I / J (Folio 0155)
+   Lettera I / J
 
 Dieser Buchstabe I (J) wird aus dem Kreise und Vierseit entnommen. Seine Dicke muss einen von den neun Theilen betragen, so dass seine Bildung vor den übrigen leicht ist.

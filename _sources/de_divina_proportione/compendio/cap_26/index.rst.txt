@@ -23,7 +23,7 @@ Now that we have shown why there cannot be more than five regular bodies, we sha
 
 .. assertion::
 
-   1. Let :math:`ab` be the given diameter of the sphere (see the marginal diagram ``0032.g1.png`` on Folio 0032). Divide :math:`ab` at point :math:`c` so that :math:`ac` is double :math:`cb` (:math:`ac = 2\,cb`), whence :math:`ab` is triple :math:`cb` (:math:`ac = \frac{2}{3}ab`, :math:`cb = \frac{1}{3}ab`).
+   1. Let :math:`ab` be the given diameter of the sphere. Divide :math:`ab` at point :math:`c` so that :math:`ac` is double :math:`cb` (:math:`ac = 2\,cb`), whence :math:`ab` is triple :math:`cb` (:math:`ac = \frac{2}{3}ab`, :math:`cb = \frac{1}{3}ab`).
    2. Upon the diameter :math:`ab` describe the semicircle :math:`adb`, and from point :math:`c` erect the perpendicular :math:`cd` meeting the circumference at :math:`d`, and join the straight lines :math:`da` and :math:`db`.
    3. Because :math:`\angle adb` in a semicircle is a right angle (:just:`III.31`) and :math:`dc` is perpendicular to the base :math:`ab`, by the :just:`eighth of the sixth <VI.8>` the triangles :math:`adb`, :math:`adc`, and :math:`dcb` are similar, and :math:`ac : cd = cd : cb`, so :math:`cd^{2} = ac \cdot cb`. Moreover, :math:`ab : ac = da^{2} : ac^{2} \implies da^{2} = ab \cdot ac`.
    4. Since :math:`ab : ac = 3 : 2` (the :term:`*sesquialtera* <sexquialtera>` ratio), the square on the diameter of the sphere (:math:`ab^{2}`) has to the square on the chord :math:`da` (:math:`da^{2}`) the ratio :math:`3 : 2` (:math:`da^{2} = \frac{2}{3}ab^{2}`), and :math:`da^{2} : cd^{2} = ac : cb = 2 : 1`.

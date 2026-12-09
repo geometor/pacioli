@@ -18,7 +18,7 @@ Letter H
    :align: center
    :class: archival-plate
 
-   Lettera H (Folio 0153)
+   Lettera H
 
 This letter H is drawn from the circle and its square. Its two thick vertical stems are formed through the intersections where the circumference of the circle and the diagonals of the square cross. The thickness of the said stems is one-ninth of the height, and the crossbar is drawn along the horizontal diameter with a thickness equal to one-third of the thick stem, like the crossbar of the A.
 

@@ -16,7 +16,7 @@ Buchstabe N
    :align: center
    :class: archival-plate
 
-   Lettera N (Folio 0163)
+   Lettera N
 
 Dieser Buchstabe N wird aus seinem Kreise und aus dem Quadrat entnommen. Das erste Bein muss ausserhalb des Durchschnittes der Durchmesser liegen. Das mittlere Querbein muss einen der neun Theile, diametral genommen, dick sein. Das dritte Bein muss ausserhalb des Kreuzungspunktes liegen. Erstes und letztes Bein müssen halb so dick sein wie das dicke Bein, nämlich eine halbe Kopflänge (1/18 der Quadratseite).
 
