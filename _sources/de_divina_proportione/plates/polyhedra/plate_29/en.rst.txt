@@ -4,14 +4,15 @@
 :folios: 0247
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated dodecahedron (icosidodecahedron), bounded by twelve regular pentagons and twenty equilateral triangles.
 :media_style: dark-plate
-:title: Plate XXIX — Solid Truncated Dodecahedron
+:title: Plate XXIX
+:subtitle: Solid Truncated Dodecahedron
 :breadcrumb_title: Plate XXIX
 
 .. _plates-polyhedra-plate_29:
 .. _plates-polyhedra-plate_29-en:
 
-Plate XXIX — Solid Truncated Dodecahedron
-=========================================
+Plate XXIX
+==========
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 
@@ -20,3 +21,16 @@ Plate XXIX — Solid Truncated Dodecahedron
    :class: archival-plate
 
    **Solid Truncated Dodecahedron (Icosidodecahedron)** — :term:`*Dodecahedron Abscisum Solidum* <dodecahedron-abscisum>` (:term:`Δωδεκάεδρον ἀποτετμημένον <dodecahedron-abscisum>` :term:`στερεόν <solidum>`)
+
+.. rubric:: Symbolic 3D Reconstruction & Geometric Commentary
+
+.. picture:: poly_29.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Dodecaedron Abscisum Solidum (Solid Icosidodecahedron)
+
+Rectified dodecahedron/icosahedron bounded by 12 pentagons and 20 equilateral triangles along 6 great decagons.
+
+- **Latin Designation**: *Dodecaedron Abscisum Solidum* (Solid Icosidodecahedron)
+- **Form & Topology**: Solidum (Closed Polyhedron) — :math:`V = 30`, :math:`E = 60`, :math:`F = 32` (Euler :math:`\chi = 2`)
+- **Exact Number Field**: :math:`\mathbb{Q}(\phi)`
+- **Dual Polyhedron**: Rhombic Triacontahedron
+- **Treatise Reference**: :ref:`Chapter LII <compendio-cap_52-en>`

@@ -3,6 +3,7 @@
 :folio: 0157
 :folios: 0157
 :title: Buchstabe K
+:subtitle: Konstruktive Proportionen des Buchstabens K
 :breadcrumb_title: Buchstabe K
 
 .. _plates-alphabet-k-de:

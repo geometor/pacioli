@@ -3,6 +3,7 @@
 :folio: 0165
 :folios: 0165
 :title: Lettera O (Primo Modo)
+:subtitle: Proporzioni costruttive della lettera o (primo modo)
 :breadcrumb_title: Lettera O (Primo Modo)
 
 .. _plates-alphabet-o_1-it:

@@ -5,6 +5,7 @@
 :folio: 0058
 :folios: 0058, 0059
 :title: Capitolo LXIX. Dela mesura de tutti li altri corpi regulari e dependenti
+:subtitle: Dela mesura de tutti li altri corpi regulari e dependenti
 :breadcrumb_title: Capitolo LXIX
 
 .. _compendio-cap_69-it:

@@ -5,6 +5,7 @@
 :folio: 0030
 :folios: 0030
 :title: Chapter XXII — Summary
+:subtitle: On Its Thirteenth Most Worthy Effect
 :breadcrumb_title: Chapter XXII
 
 .. _compendio-cap_22-summary:

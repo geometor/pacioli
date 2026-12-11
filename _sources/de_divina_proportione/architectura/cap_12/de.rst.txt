@@ -5,6 +5,7 @@
 :folio: 0077
 :folios: 0077
 :title: Capitel XII. Von der Anordnung der runden Säulen, wie sie bei den Gebäuden mit ihrer Basis festgestellt werden müssen
+:subtitle: Von der Anordnung der runden Säulen, wie sie bei den Gebäuden mit ihrer Basis festgestellt werden müssen
 :breadcrumb_title: Capitel XII
 
 .. _architectura-cap_12-de:

@@ -3,6 +3,7 @@
 :folio: 0157
 :folios: 0157
 :title: Lettera K
+:subtitle: Proporzioni costruttive della lettera k
 :breadcrumb_title: Lettera K
 
 .. _plates-alphabet-k-it:

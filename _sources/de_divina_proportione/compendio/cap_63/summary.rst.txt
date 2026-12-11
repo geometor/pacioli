@@ -5,6 +5,7 @@
 :folio: 0054
 :folios: 0054
 :title: Chapter LXIII — Summary
+:subtitle: On the Way to Know How to Measure All Lateral Columns
 :breadcrumb_title: Chapter LXIII
 
 .. _compendio-cap_63-summary:

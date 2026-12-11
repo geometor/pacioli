@@ -5,6 +5,7 @@
 :excerpt: Tabula L (1509): Columna laterata penthagona vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
 :title: Tabula L — Columna Laterata Penthagona Vacua
+:subtitle: Columna Laterata Penthagona Vacua
 :breadcrumb_title: Tabula L
 
 .. _plates-polyhedra-plate_51-la:
@@ -19,3 +20,5 @@ Tabula L — Columna Laterata Penthagona Vacua
    :class: archival-plate
 
    *Columna Laterata Penthagona Vacua* (:term:`Κίων πλευρώδης πεντάγωνος <colonna-pentagona>` κενός)
+
+- **Inscriptio Marginalis (1509)**: *Cion Pleurodis pentagonos Cenos*

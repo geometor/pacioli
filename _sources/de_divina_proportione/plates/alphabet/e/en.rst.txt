@@ -4,7 +4,9 @@
 :folios: 0147
 :media_style: dark-plate
 :title: Letter E
+:subtitle: Constructive Proportions of Capital Letter E
 :breadcrumb_title: Letter E
+:excerpt: Constructed inside half the width of the square with a vertical stem of one-ninth height, upper and lower arms of half thickness, and middle arm of one-third.
 
 .. _plates-alphabet-e:
 .. _plates-alphabet-e-en:

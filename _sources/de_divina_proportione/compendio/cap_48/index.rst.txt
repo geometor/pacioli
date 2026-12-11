@@ -4,16 +4,17 @@
 :folio: 0043
 :folios: 0043, 0044
 :excerpt: Catalog of the regular tetrahedron and its truncated and elevated derivatives rendered in solid and hollow skeletal perspective across Leonardo da Vinci's Plates I–VI.
-:card_image: de_divina_proportione/plates/polyhedra/plate_01/0187.g1.png
-:media_style: dark-plate
-:title: Chapter XLVIII: On the Form and Disposition of the Plane, Truncated, and Elevated Tetrahedron, Solid or Hollow
+:title: Chapter XLVIII
+:subtitle: On the Form and Disposition of the Plane, Truncated, and Elevated Tetrahedron, Solid or Hollow
 :breadcrumb_title: Chapter XLVIII
 
 .. _compendio-cap_48:
 .. _compendio-cap_48-en:
 
-Chapter XLVIII: On the Form and Disposition of the Plane, Truncated, and Elevated Tetrahedron, Solid or Hollow
-==============================================================================================================
+Chapter XLVIII
+==============
+
+.. rubric:: *Capitolo XLVIII. Dela forma e dispositione del tetracedron piano solido o ver vacuo e del absciso solido piano o ver vacuo e delo eleuato solido o ver vacuo*
 
 Having demonstrated the theoretical generation, proportions, and mutual inscriptions of all five regular bodies, we now present to Your Ducal Highness's eyes their true perspective images—drawn by the hand of our :person:`**Leonardo da Vinci** <leonardo>`—together with their **truncated** (:term:`*abscisi* <abscisum>` or *tagliati*) and **elevated** (*elevati* or :term:`*pontuti* <elevatum>`) dependent bodies, beginning with the first regular body, the :term:`**tetracedron** <tetrahedron>` (:ref:`Plates I–VI <plates-polyhedra-en>`).
 

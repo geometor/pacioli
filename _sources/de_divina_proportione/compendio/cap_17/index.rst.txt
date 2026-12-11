@@ -3,15 +3,18 @@
 :canonical_id: Cap. XVII
 :folio: 0028
 :folios: 0028
-:title: Chapter XVII: On the Eighth Effect, the Converse of the Preceding
+:title: Chapter XVII
+:subtitle: On the Eighth Effect, the Converse of the Preceding
 :breadcrumb_title: Chapter XVII
 :excerpt: Converse hexagon-decagon theorem (Euclid XIII.9) and its application by Ptolemy in Almagest I.9 to compute the table of chords.
 
 .. _compendio-cap_17:
 .. _compendio-cap_17-en:
 
-Chapter XVII: On the Eighth Effect, the Converse of the Preceding
-=================================================================
+Chapter XVII
+============
+
+.. rubric:: *Capitolo XVII. Del 8. effecto conuerso del precedente*
 
 .. enunciation::
 
@@ -26,9 +29,3 @@ Chapter XVII: On the Eighth Effect, the Converse of the Preceding
 .. qed::
 
    Of this converse :person:`**Ptolemy** <ptolemy>` makes great use in the ninth [tenth] chapter of the First Book (*prima dictione*) of his :cite:`*Almagest* <ptolemy:almagest:I.9>` to demonstrate the lengths of the chords of circular arcs (*la quantità dele corde degli archi del cerchio*); and it is similarly demonstrated openly in the commentary upon the aforesaid ninth proposition of the Thirteenth Book (:just:`XIII.9`) geometrically.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0028.g1.svg
-   :alt: Calibrated vector diagram for 0028.g1.png

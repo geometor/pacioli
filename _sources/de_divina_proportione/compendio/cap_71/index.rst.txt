@@ -4,16 +4,17 @@
 :folio: 0059
 :folios: 0059, 0060, 0061
 :excerpt: Twelve-entry mathematical glossary defining key geometric terms—including hypothesis, hypotenuse, corausto, pentagonal chord, cathetus, parallelogram, diagonal, and sagitta—closing Part I on December 14, 1498.
-:card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
-:media_style: dark-plate
-:title: Chapter LXXI: What Is Understood by These Terms Used Among Mathematicians
+:title: Chapter LXXI
+:subtitle: What Is Understood by These Terms Used Among Mathematicians
 :breadcrumb_title: Chapter LXXI
 
 .. _compendio-cap_71:
 .. _compendio-cap_71-en:
 
-Chapter LXXI: What Is Understood by These Terms Used Among Mathematicians
-=========================================================================
+Chapter LXXI
+============
+
+.. rubric:: *Capitolo LXXI. De quello se intenda per questi vocabuli fra le mathematici vsitati*
 
 .. rubric:: What Is Understood by These Terms Used Among Mathematicians: Hypothesis, Hypotenuse, Corausto, Pyramidal Cone, Pentagonal Chord, Perpendicular, Cathetus, Diameter, Parallelogram, Diagonal, Center, and Sagitta.
 
@@ -34,7 +35,7 @@ There are certain technical terms (*vocabuli*), most lofty Duke, introduced by t
 6. **Perpendiculare (Perpendicular)**:
    *Perpendicular* means a straight line erected or standing upon another straight line (or upon a plane surface) **at a right angle** (*a squadro*), making one or more right angles around itself (:just:`I.Def.10`, :just:`XI.Def.3`). In triangles it is commonly found in order to measure their area (multiplying the perpendicular altitude by half the base).
 7. **Catheto (Cathetus / Altitude)**:
-   *Cathetus* (from the Greek :g:`kathetos`, "let fall like a plumb-line") means the exact same thing as the *perpendicular*; among vernacular practitioners (*per li vulgari*) in triangles it is coarsely called the :term:`*saetta* <saetta>` (arrow) of the triangle.
+   *Cathetus* (from the Greek *kathetos*, "let fall like a plumb-line") means the exact same thing as the *perpendicular*; among vernacular practitioners (*per li vulgari*) in triangles it is coarsely called the :term:`*saetta* <saetta>` (arrow) of the triangle.
 8. **Dyametro (Diameter)**:
    Properly, in a **circle**, *diameter* means a straight line passing through its center and touching the circumference at both extremities, dividing the circle into two equal parts (:just:`I.Def.17`). By extension it is also used in **squares** for the line joining opposite angles; and to avoid equivocation one says *diameter of the circle* (*dyametro de cerchio*) and *diameter of the square* (*dyametro del quadrato*).
 9. **Parallelogrammo (Parallelogram)**:

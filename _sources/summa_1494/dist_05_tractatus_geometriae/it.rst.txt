@@ -4,6 +4,7 @@
 :folio: Part II fol. 9v
 :folios: Part II fol. 9v, Part II fol. 31r & fol. 57r, Part II fols. 69v–70r, Part II fol. 76r
 :title: Parte Seconda. Tractatus Geometriae — De Triangoli, Cerchi, Divisione de Superficie e Corpi Regolari
+:subtitle: De Triangoli, Cerchi, Divisione de Superficie e Corpi Regolari
 :breadcrumb_title: Tractatus Geometriae
 
 .. _summa-unit-05-it:

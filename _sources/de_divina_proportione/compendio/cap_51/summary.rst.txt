@@ -5,6 +5,7 @@
 :folio: 0045
 :folios: 0045
 :title: Chapter LI — Summary
+:subtitle: On the Plane, Truncated, and Elevated Icosahedron, Solid or Hollow
 :breadcrumb_title: Chapter LI
 
 .. _compendio-cap_51-summary:

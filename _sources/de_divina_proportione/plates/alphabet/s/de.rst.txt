@@ -3,6 +3,7 @@
 :folio: 0175
 :folios: 0175
 :title: Buchstabe S
+:subtitle: Konstruktive Proportionen des Buchstabens S
 :breadcrumb_title: Buchstabe S
 
 .. _plates-alphabet-s-de:

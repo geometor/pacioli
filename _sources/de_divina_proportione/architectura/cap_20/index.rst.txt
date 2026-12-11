@@ -4,16 +4,17 @@
 :folio: 0081
 :folios: 0081, 0082
 :excerpt: Vitruvian diminution rules for superimposed multi-story colonnades, recollections of the 1498 Milan disputation with Count Onofrio Paganini, and the June 1, 1509 Venice colophon.
-:card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
-:media_style: dark-plate
-:title: Chapter XX: On Columns Placed Above Other Columns in Buildings
+:title: Chapter XX
+:subtitle: On Columns Placed Above Other Columns in Buildings
 :breadcrumb_title: Chapter XX
 
 .. _architectura-cap_20:
 .. _architectura-cap_20-en:
 
-Chapter XX: On Columns Placed Above Other Columns in Buildings
-==============================================================
+Chapter XX
+==========
+
+.. rubric:: *Capitolo XX. Dele colonne situate sopra altre colonne nelli hedifitii*
 
 Because up to this point we have spoken only of columns standing on the ground floor, it remains to explain how **columns placed in a second story above other columns** (*colonne situate sopra altre colonne*, as in two-story cloisters, loggias, and basilicas—such as the noble cloister of our convent of **Santa Croce in Florence** and many other buildings in Italy) must be proportioned both for structural stability and for visual grace.
 
@@ -60,4 +61,4 @@ Let this suffice for the present until our larger promised work, with the help o
 
 .. rubric:: Colophon of the 1509 First Printed Edition (Venice, June 1, 1509)
 
-**Printed at Venice by the upright man Paganino de' Paganini of Brescia (*Venetiis impressum per probum virum :person:`Paganinum de Paganinis <paganino-de-paganini>` de Briscia*). With a public decree of the Venetian Senate that no one in this city or throughout the entire Venetian Dominion may print or cause this work to be printed, or import copies printed elsewhere under any pretext, for the space of fifteen years (*annorum XV curriculo*), under the penalties contained in the said privilege. In the Year of Our Redemption M.DIX [1509], on the Kalends of June [June 1, 1509], while Leonardo Loredan governed the Venetian Republic, in the Sixth Year of the Pontificate of Pope Julius II.**
+**Printed at Venice by the upright man Paganino de' Paganini of Brescia** (*Venetiis impressum per probum virum* :person:`Paganinum de Paganinis <paganino-de-paganini>` *de Briscia*). **With a public decree of the Venetian Senate that no one in this city or throughout the entire Venetian Dominion may print or cause this work to be printed, or import copies printed elsewhere under any pretext, for the space of fifteen years (*annorum XV curriculo*), under the penalties contained in the said privilege. In the Year of Our Redemption M.DIX [1509], on the Kalends of June [June 1, 1509], while Leonardo Loredan governed the Venetian Republic, in the Sixth Year of the Pontificate of Pope Julius II.**

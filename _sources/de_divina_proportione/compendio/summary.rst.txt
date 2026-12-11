@@ -1,6 +1,7 @@
 :type: summary
 :tracks: Overview: index | Summary: summary
 :layout: book
+:subtitle: Overview of the Seventy-One Chapters of *Compendio de Divina Proportione* (Milan, 1498 / Venice, 1509)
 
 .. _compendio-summary:
 

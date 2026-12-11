@@ -3,6 +3,7 @@
 :folio: 0141
 :folios: 0141
 :title: Lettera B
+:subtitle: Proporzioni costruttive della lettera b
 :breadcrumb_title: Lettera B
 
 .. _plates-alphabet-b-it:

@@ -5,6 +5,7 @@
 :folio: 0017
 :folios: 0017, 0018
 :title: Chapter I — Summary
+:subtitle: Epistle to the Most Excellent Prince Ludovico Maria Sforza, Duke of Milan
 :breadcrumb_title: Chapter I
 
 .. _compendio-cap_01-summary:

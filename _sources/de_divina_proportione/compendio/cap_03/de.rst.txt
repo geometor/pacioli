@@ -5,6 +5,7 @@
 :folio: 0021
 :folios: 0021, 0022
 :title: Capitel III. Nachdem die Vorrede beendet, wird zunächst erklärt, was man unter diesem Worte „Mathematik“ zu verstehen habe
+:subtitle: Nachdem die Vorrede beendet, wird zunächst erklärt, was man unter diesem Worte „Mathematik“ zu verstehen habe
 :breadcrumb_title: Capitel III
 
 .. _compendio-cap_03-de:

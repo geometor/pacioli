@@ -3,15 +3,16 @@
 :folio: [prelim. fol. 1r–1v]
 :folios: [prelim. fol. 1r–1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
 :card_image: summa_1494/dist_01_dedication_arithmetica/fig_01_figurate_perfect.svg
-:title: First Distinction: Dedicatory Epistles, General Contents, and Speculative Arithmetic
+:title: First Distinction
+:subtitle: Dedicatory Epistles, General Contents, and Speculative Arithmetic
 :breadcrumb_title: Distinction I
 :excerpt: Preliminaries, general contents (Continentia), dedicatory epistles to Marco Sanudo and Duke Guidobaldo da Montefeltro, Boethian division of quantity, and Euclid's perfect number theorem.
 
 .. _summa-unit-01:
 .. _summa-unit-01-en:
 
-First Distinction: Dedicatory Epistles, General Contents, and Speculative Arithmetic
-====================================================================================
+First Distinction
+=================
 
 .. rubric:: Preliminaries and Part I, First Distinction: Continuous and Discrete Quantity, Figurate and Perfect Numbers
 

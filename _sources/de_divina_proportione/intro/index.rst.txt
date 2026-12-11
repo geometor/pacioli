@@ -5,14 +5,15 @@
 :excerpt: Constantin Winterberg's 1889 Vienna introduction surveying Pacioli's collaboration with Piero della Francesca and Leonardo da Vinci, the visual rhythm of the golden section, and the architecture of the 1509 Venice edition.
 :card_image: de_divina_proportione/plates/architectural/arbor_proportionis/0311.g1.png
 :media_style: dark-plate
-:title: Winterberg's Critical Introduction
+:title: Critical Introduction
+:subtitle: Preface and Historical-Mathematical Introduction by Constantin Winterberg (Vienna, 1889)
 :breadcrumb_title: Critical Introduction
 
 .. _winterberg-intro-en:
 .. _winterberg-intro:
 
-Winterberg's Critical Introduction
-==================================
+Critical Introduction
+=====================
 
 .. rubric:: Preface and Historical-Mathematical Introduction by Constantin Winterberg (Vienna, 1889)
 
@@ -100,7 +101,7 @@ The copy of the 1509 Venice edition (:person:`**Paganino de' Paganini** <paganin
 2. **Footnote 2 (p. 2)**: :person:`**Jean-Étienne Montucla** <montucla>`, :cite:`*Histoire des mathématiques* <montucla:histoire>`.
 3. **Footnote 3 (p. 2)**: :person:`**Giorgio Vasari** <vasari>`, :cite:`*Vite de' più eccellenti pittori, scultori, e architettori* <vasari:vite>`.
 4. **Footnote 4 (p. 4)**: :person:`**Adolf Zeising** <adolf-zeising>`, :cite:`*Neue Lehre von den Proportionen des menschlichen Körpers* <zeising:proportionen>` (Leipzig, 1854).
-5. **Footnote 5 (p. 5)**: Unless a misprint in the 1509 Venice edition (`"in ogibilibus"`) is to be assumed and read as `":term:`in agibilibus <in-agibilibus>`"` (compare Compendio Chapter LIV and Architectura Chapter XIX).
+5. **Footnote 5 (p. 5)**: Unless a misprint in the 1509 Venice edition (`"in ogibilibus"`) is to be assumed and read as ``"in agibilibus"`` (compare Compendio Chapter LIV and Architectura Chapter XIX).
 6. **Footnote 6 (p. 9)**: :person:`**Constantin Winterberg** <winterberg>`, :cite:`*"Das Malerbuch Lionardo da Vinci's"* <winterberg:malerbuch-1887>`, in :cite:`*Jahrbücher der königlich preussischen Kunstsammlungen* <winterberg:malerbuch-1887>` (1887).
 7. **Footnote 7 (p. 9)**: If by :math:`a, b` and :math:`a', b'` we understand not numerical magnitudes, but pairs of linear forces meeting at an angle, and by :math:`c, c'` their resultants in magnitude and direction, then the composition of the latter two yields a new resultant force :math:`c + c'`, and so forth.
 8. **Footnote 8 (p. 11)**: :person:`**Niccolò Tartaglia** <niccolo-tartaglia>`, :cite:`*General Trattato di Numeri et Misure* <tartaglia:general-trattato>` (:cite:`*General-Trattato di Matematiche* <tartaglia:general-trattato>`, Venice, 1556–1560).

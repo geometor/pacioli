@@ -5,6 +5,7 @@
 :folio: 0061
 :folios: 0061, 0062, 0063, 0064, 0065
 :title: Prohemio — Summary
+:subtitle: To His Dearest Disciples and Pupils of Borgo Sansepolcro
 :breadcrumb_title: Prohemio
 
 .. _architectura-dedication-summary:

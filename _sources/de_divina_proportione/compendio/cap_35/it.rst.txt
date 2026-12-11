@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Capitolo XXXV. Commo dicto tetracedron se formi e collochi nel cubo
+:subtitle: Commo dicto tetracedron se formi e collochi nel cubo
 :breadcrumb_title: Capitolo XXXV
 
 .. _compendio-cap_35-it:

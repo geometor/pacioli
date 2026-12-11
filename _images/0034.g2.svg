@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 520" width="300" height="520" class="euclid-graphic" data-graphic-id="0034.g2" data-folio="0034" data-graphic="g2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 655" width="325" height="655" class="euclid-graphic" data-graphic-id="0034.g2" data-folio="0034" data-graphic="g2" data-coord-space="pixel">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -168,62 +168,62 @@
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
     </marker>
   </defs>
-  <g id="elements">
-    <circle id="el-circ" data-ref="( K F )" data-type="circle" class="geom-circle" cx="150" cy="260" r="118" />
+  <g id="graphics" data-layer="graphics">
+    <polygon id="el-sq-fehg" data-ref="&lt; F E H G &gt;" data-type="polygon" points="55.69,220.25 268.31,220.25 268.31,436.89 55.69,436.89" class="geom-polygon" />
+    <path id="el-FE" data-ref="/ F E /" data-type="segment" class="geom-line" d="M 55.69 220.25 L 162 220.25 L 268.31 220.25" />
+    <path id="el-EH" data-ref="/ E H /" data-type="segment" class="geom-line" d="M 268.31 220.25 L 268.31 328.57 L 268.31 436.89" />
+    <path id="el-HG" data-ref="/ H G /" data-type="segment" class="geom-line" d="M 268.31 436.89 L 162 436.89 L 55.69 436.89" />
+    <path id="el-GF" data-ref="/ G F /" data-type="segment" class="geom-line" d="M 55.69 436.89 L 55.69 328.57 L 55.69 220.25" />
+    <path id="el-FH" data-ref="/ F H /" data-type="segment" class="geom-line" d="M 55.69 220.25 L 162 328.57 L 268.31 436.89" />
+    <path id="el-GE" data-ref="/ G E /" data-type="segment" class="geom-line" d="M 55.69 436.89 L 162 328.57 L 268.31 220.25" />
+    <path id="el-IM" data-ref="/ I M /" data-type="segment" class="geom-line" d="M 162 49.47 L 162 328.57 L 162 607.67" />
+    <path id="el-IF" data-ref="/ I F /" data-type="segment" class="geom-line" d="M 162 49.47 L 108.84 134.86 L 55.69 220.25" />
+    <path id="el-IE" data-ref="/ I E /" data-type="segment" class="geom-line" d="M 162 49.47 L 215.16 134.86 L 268.31 220.25" />
+    <path id="el-IG" data-ref="/ I G /" data-type="segment" class="geom-line" d="M 162 49.47 L 108.84 243.18 L 55.69 436.89" />
+    <path id="el-IH" data-ref="/ I H /" data-type="segment" class="geom-line" d="M 162 49.47 L 215.16 243.18 L 268.31 436.89" />
+    <path id="el-MF" data-ref="/ M F /" data-type="segment" class="geom-line" d="M 162 607.67 L 108.84 413.96 L 55.69 220.25" />
+    <path id="el-ME" data-ref="/ M E /" data-type="segment" class="geom-line" d="M 162 607.67 L 215.16 413.96 L 268.31 220.25" />
+    <path id="el-MG" data-ref="/ M G /" data-type="segment" class="geom-line" d="M 162 607.67 L 108.84 522.28 L 55.69 436.89" />
+    <path id="el-MH" data-ref="/ M H /" data-type="segment" class="geom-line" d="M 162 607.67 L 215.16 522.28 L 268.31 436.89" />
   </g>
-  <g id="graphics">
-    <polygon id="el-sq-fehg" data-ref="&lt; F E H G &gt;" data-type="polygon" points="66.56,176.56 233.44,176.56 233.44,343.44 66.56,343.44" class="geom-polygon" />
-    <path id="el-FE" data-ref="/ F E /" data-type="segment" class="geom-line" d="M 66.56 176.56 L 150 176.56 L 233.44 176.56" />
-    <path id="el-EH" data-ref="/ E H /" data-type="segment" class="geom-line" d="M 233.44 176.56 L 233.44 260 L 233.44 343.44" />
-    <path id="el-HG" data-ref="/ H G /" data-type="segment" class="geom-line" d="M 233.44 343.44 L 150 343.44 L 66.56 343.44" />
-    <path id="el-GF" data-ref="/ G F /" data-type="segment" class="geom-line" d="M 66.56 343.44 L 66.56 260 L 66.56 176.56" />
-    <path id="el-FH" data-ref="/ F H /" data-type="segment" class="geom-line" d="M 66.56 176.56 L 150 260 L 233.44 343.44" />
-    <path id="el-GE" data-ref="/ G E /" data-type="segment" class="geom-line" d="M 66.56 343.44 L 150 260 L 233.44 176.56" />
-    <path id="el-IM" data-ref="/ I M /" data-type="segment" class="geom-line" d="M 150 45 L 150 260 L 150 475" />
-    <path id="el-IF" data-ref="/ I F /" data-type="segment" class="geom-line" d="M 150 45 L 108.28 110.78 L 66.56 176.56" />
-    <path id="el-IE" data-ref="/ I E /" data-type="segment" class="geom-line" d="M 150 45 L 191.72 110.78 L 233.44 176.56" />
-    <path id="el-IG" data-ref="/ I G /" data-type="segment" class="geom-line" d="M 150 45 L 108.28 194.22 L 66.56 343.44" />
-    <path id="el-IH" data-ref="/ I H /" data-type="segment" class="geom-line" d="M 150 45 L 191.72 194.22 L 233.44 343.44" />
-    <path id="el-MF" data-ref="/ M F /" data-type="segment" class="geom-line" d="M 150 475 L 108.28 325.78 L 66.56 176.56" />
-    <path id="el-ME" data-ref="/ M E /" data-type="segment" class="geom-line" d="M 150 475 L 191.72 325.78 L 233.44 176.56" />
-    <path id="el-MG" data-ref="/ M G /" data-type="segment" class="geom-line" d="M 150 475 L 108.28 409.22 L 66.56 343.44" />
-    <path id="el-MH" data-ref="/ M H /" data-type="segment" class="geom-line" d="M 150 475 L 191.72 409.22 L 233.44 343.44" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <circle id="hl-circ" data-ref="( K F )" class="geom-circle geom-overlay" cx="162" cy="328.57" r="151.76" />
+    <polygon id="hl-sq-fehg" data-ref="&lt; F E H G &gt;" points="55.69,220.25 268.31,220.25 268.31,436.89 55.69,436.89" class="geom-polygon geom-overlay" />
+    <path id="hl-FE" data-ref="/ F E /" class="geom-line geom-overlay" d="M 55.69 220.25 L 162 220.25 L 268.31 220.25" />
+    <path id="hl-EH" data-ref="/ E H /" class="geom-line geom-overlay" d="M 268.31 220.25 L 268.31 328.57 L 268.31 436.89" />
+    <path id="hl-HG" data-ref="/ H G /" class="geom-line geom-overlay" d="M 268.31 436.89 L 162 436.89 L 55.69 436.89" />
+    <path id="hl-GF" data-ref="/ G F /" class="geom-line geom-overlay" d="M 55.69 436.89 L 55.69 328.57 L 55.69 220.25" />
+    <path id="hl-FH" data-ref="/ F H /" class="geom-line geom-overlay" d="M 55.69 220.25 L 162 328.57 L 268.31 436.89" />
+    <path id="hl-GE" data-ref="/ G E /" class="geom-line geom-overlay" d="M 55.69 436.89 L 162 328.57 L 268.31 220.25" />
+    <path id="hl-IM" data-ref="/ I M /" class="geom-line geom-overlay" d="M 162 49.47 L 162 328.57 L 162 607.67" />
+    <path id="hl-IF" data-ref="/ I F /" class="geom-line geom-overlay" d="M 162 49.47 L 108.84 134.86 L 55.69 220.25" />
+    <path id="hl-IE" data-ref="/ I E /" class="geom-line geom-overlay" d="M 162 49.47 L 215.16 134.86 L 268.31 220.25" />
+    <path id="hl-IG" data-ref="/ I G /" class="geom-line geom-overlay" d="M 162 49.47 L 108.84 243.18 L 55.69 436.89" />
+    <path id="hl-IH" data-ref="/ I H /" class="geom-line geom-overlay" d="M 162 49.47 L 215.16 243.18 L 268.31 436.89" />
+    <path id="hl-MF" data-ref="/ M F /" class="geom-line geom-overlay" d="M 162 607.67 L 108.84 413.96 L 55.69 220.25" />
+    <path id="hl-ME" data-ref="/ M E /" class="geom-line geom-overlay" d="M 162 607.67 L 215.16 413.96 L 268.31 220.25" />
+    <path id="hl-MG" data-ref="/ M G /" class="geom-line geom-overlay" d="M 162 607.67 L 108.84 522.28 L 55.69 436.89" />
+    <path id="hl-MH" data-ref="/ M H /" class="geom-line geom-overlay" d="M 162 607.67 L 215.16 522.28 L 268.31 436.89" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <circle id="hl-circ" data-ref="( K F )" class="geom-circle geom-overlay" cx="150" cy="260" r="118" />
-    <polygon id="hl-sq-fehg" data-ref="&lt; F E H G &gt;" points="66.56,176.56 233.44,176.56 233.44,343.44 66.56,343.44" class="geom-polygon geom-overlay" />
-    <path id="hl-FE" data-ref="/ F E /" class="geom-line geom-overlay" d="M 66.56 176.56 L 150 176.56 L 233.44 176.56" />
-    <path id="hl-EH" data-ref="/ E H /" class="geom-line geom-overlay" d="M 233.44 176.56 L 233.44 260 L 233.44 343.44" />
-    <path id="hl-HG" data-ref="/ H G /" class="geom-line geom-overlay" d="M 233.44 343.44 L 150 343.44 L 66.56 343.44" />
-    <path id="hl-GF" data-ref="/ G F /" class="geom-line geom-overlay" d="M 66.56 343.44 L 66.56 260 L 66.56 176.56" />
-    <path id="hl-FH" data-ref="/ F H /" class="geom-line geom-overlay" d="M 66.56 176.56 L 150 260 L 233.44 343.44" />
-    <path id="hl-GE" data-ref="/ G E /" class="geom-line geom-overlay" d="M 66.56 343.44 L 150 260 L 233.44 176.56" />
-    <path id="hl-IM" data-ref="/ I M /" class="geom-line geom-overlay" d="M 150 45 L 150 260 L 150 475" />
-    <path id="hl-IF" data-ref="/ I F /" class="geom-line geom-overlay" d="M 150 45 L 108.28 110.78 L 66.56 176.56" />
-    <path id="hl-IE" data-ref="/ I E /" class="geom-line geom-overlay" d="M 150 45 L 191.72 110.78 L 233.44 176.56" />
-    <path id="hl-IG" data-ref="/ I G /" class="geom-line geom-overlay" d="M 150 45 L 108.28 194.22 L 66.56 343.44" />
-    <path id="hl-IH" data-ref="/ I H /" class="geom-line geom-overlay" d="M 150 45 L 191.72 194.22 L 233.44 343.44" />
-    <path id="hl-MF" data-ref="/ M F /" class="geom-line geom-overlay" d="M 150 475 L 108.28 325.78 L 66.56 176.56" />
-    <path id="hl-ME" data-ref="/ M E /" class="geom-line geom-overlay" d="M 150 475 L 191.72 325.78 L 233.44 176.56" />
-    <path id="hl-MG" data-ref="/ M G /" class="geom-line geom-overlay" d="M 150 475 L 108.28 409.22 L 66.56 343.44" />
-    <path id="hl-MH" data-ref="/ M H /" class="geom-line geom-overlay" d="M 150 475 L 191.72 409.22 L 233.44 343.44" />
+  <g id="elements" data-layer="elements">
+    <circle id="el-circ" data-ref="( K F )" data-type="circle" class="geom-circle" cx="162" cy="328.57" r="151.76" />
   </g>
-  <g id="points">
-    <circle id="el-pt-I" data-ref="I" data-type="point" cx="150" cy="45" r="3.2" class="geom-point" />
-    <circle id="el-pt-M" data-ref="M" data-type="point" cx="150" cy="475" r="3.2" class="geom-point" />
-    <circle id="el-pt-K" data-ref="K" data-type="point" cx="150" cy="260" r="3.2" class="geom-point" />
-    <circle id="el-pt-F" data-ref="F" data-type="point" cx="66.56" cy="176.56" r="3.2" class="geom-point" />
-    <circle id="el-pt-E" data-ref="E" data-type="point" cx="233.44" cy="176.56" r="3.2" class="geom-point" />
-    <circle id="el-pt-G" data-ref="G" data-type="point" cx="66.56" cy="343.44" r="3.2" class="geom-point" />
-    <circle id="el-pt-H" data-ref="H" data-type="point" cx="233.44" cy="343.44" r="3.2" class="geom-point" />
+  <g id="points" data-layer="points">
+    <circle id="el-pt-I" data-ref="I" data-type="point" cx="162" cy="49.47" r="3.2" class="geom-point" />
+    <circle id="el-pt-M" data-ref="M" data-type="point" cx="162" cy="607.67" r="3.2" class="geom-point" />
+    <circle id="el-pt-K" data-ref="K" data-type="point" cx="162" cy="328.57" r="3.2" class="geom-point" />
+    <circle id="el-pt-F" data-ref="F" data-type="point" cx="55.69" cy="220.25" r="3.2" class="geom-point" />
+    <circle id="el-pt-E" data-ref="E" data-type="point" cx="268.31" cy="220.25" r="3.2" class="geom-point" />
+    <circle id="el-pt-G" data-ref="G" data-type="point" cx="55.69" cy="436.89" r="3.2" class="geom-point" />
+    <circle id="el-pt-H" data-ref="H" data-type="point" cx="268.31" cy="436.89" r="3.2" class="geom-point" />
   </g>
-  <g id="labels">
-    <text id="lbl-i" data-ref="I" x="150" y="33" text-anchor="middle" class="geom-label">i</text>
-    <text id="lbl-m" data-ref="M" x="150" y="493" text-anchor="middle" class="geom-label">m</text>
-    <text id="lbl-k" data-ref="K" x="162" y="260" text-anchor="middle" class="geom-label">k</text>
-    <text id="lbl-f" data-ref="F" x="54.56" y="170.56" text-anchor="middle" class="geom-label">f</text>
-    <text id="lbl-e" data-ref="E" x="245.44" y="170.56" text-anchor="middle" class="geom-label">e</text>
-    <text id="lbl-g" data-ref="G" x="52.56" y="353.44" text-anchor="middle" class="geom-label">g</text>
-    <text id="lbl-h" data-ref="H" x="247.44" y="353.44" text-anchor="middle" class="geom-label">h</text>
+  <g id="labels" data-layer="labels">
+    <text id="lbl-i" data-ref="I" x="162" y="33.89" text-anchor="middle" class="geom-label">i</text>
+    <text id="lbl-m" data-ref="M" x="162" y="631.04" text-anchor="middle" class="geom-label">m</text>
+    <text id="lbl-k" data-ref="K" x="177.29" y="328.57" text-anchor="middle" class="geom-label">k</text>
+    <text id="lbl-f" data-ref="F" x="40.4" y="212.46" text-anchor="middle" class="geom-label">f</text>
+    <text id="lbl-e" data-ref="E" x="283.6" y="212.46" text-anchor="middle" class="geom-label">e</text>
+    <text id="lbl-g" data-ref="G" x="37.85" y="449.87" text-anchor="middle" class="geom-label">g</text>
+    <text id="lbl-h" data-ref="H" x="286.15" y="449.87" text-anchor="middle" class="geom-label">h</text>
   </g>
 </svg>

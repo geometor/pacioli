@@ -3,6 +3,7 @@
 :folio: 0177
 :folios: 0177
 :title: Lettera T
+:subtitle: Proporzioni costruttive della lettera t
 :breadcrumb_title: Lettera T
 
 .. _plates-alphabet-t-it:

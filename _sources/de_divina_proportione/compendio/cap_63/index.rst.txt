@@ -3,15 +3,19 @@
 :canonical_id: Cap. LXIII
 :folio: 0054
 :folios: 0054
-:title: Chapter LXIII: On the Way to Know How to Measure All Lateral Columns
+:title: Chapter LXIII
+:subtitle: On the Way to Know How to Measure All Lateral Columns
 :breadcrumb_title: Chapter LXIII
 :excerpt: General volume rule for every polygonal prism: compute the exact area of its base polygon and multiply by the column altitude.
+:card_image: de_divina_proportione/compendio/cap_63/0054.g5.svg
 
 .. _compendio-cap_63:
 .. _compendio-cap_63-en:
 
-Chapter LXIII: On the Way to Know How to Measure All Lateral Columns
-====================================================================
+Chapter LXIII
+=============
+
+.. rubric:: *Capitolo LXIII. Del modo a saper mesurare tutte le colonne laterate*
 
 Having shown the rule for measuring round columns, we now give the general—and **exact**—rule for measuring all **lateral columns** (:term:`*colonne laterate* <colonna-laterata>`, prisms).
 
@@ -24,6 +28,21 @@ Having shown the rule for measuring round columns, we now give the general—and
       \text{Volume}_{\text{prism}} = \text{Area}_{\text{base}} \times h
 
 .. rubric:: Worked Numerical Example and General Application
+
+.. picture:: 0054.g5.svg
+   :alt: Right trapezoid base c for lateral column area measurement (Paganini 1509, f. 19v)
+
+.. picture:: 0054.g8.svg
+   :alt: Square prism column a-c-b of altitude 10 and base side 6 (Paganini 1509, f. 19v)
+
+.. picture:: 0055.g2.svg
+   :alt: Cube (CVBO) illustrative prism of unit solid volume (Paganini 1509, f. 20r)
+
+.. picture:: 0054.g6.svg
+   :alt: Three planar triangle species c, e, a for polygonal triangulation (Paganini 1509, f. 19v)
+
+.. picture:: 0054.g7.svg
+   :alt: Hexagonal prism column with bases a and b (Paganini 1509, f. 19v)
 
 .. assertion::
 
@@ -47,18 +66,3 @@ Having shown the rule for measuring round columns, we now give the general—and
    4. And if the bases are inequilateral or irregular quadrilaterals (:term:`*elmuariffe* <elmuariffe>`), or if the column is **triangular** (3-sided), **pentagonal** (5-sided), **hexagonal** (6-sided), **heptagonal** (7-sided), *et sic de singulis*, first measure the polygonal base by the rules of triangles, pentagons, or hexagons set forth at length in our printed great work (:cite:`*Summa de Arithmetica* <pacioli:summa>`, 1494—to which access is easy for everyone, since it has been printed in copious multitude and spread throughout the world!), and multiply that base area by the altitude of the column.
 
 .. qed::
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0054.g5.svg
-   :alt: Calibrated vector diagram for 0054.g5.png
-
-.. picture:: 0054.g6.svg
-   :alt: Calibrated vector diagram for 0054.g6.png
-
-.. picture:: 0054.g8.svg
-   :alt: Calibrated vector diagram for 0054.g8.png
-
-.. picture:: 0054.g7.svg
-   :alt: Calibrated vector diagram for 0054.g7.png

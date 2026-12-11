@@ -5,6 +5,7 @@
 :folio: 0075
 :folios: 0075, 0076
 :title: Capitolo IX. Dele colonne laterate
+:subtitle: Dele colonne laterate
 :breadcrumb_title: Capitolo IX
 
 .. _architectura-cap_09-it:

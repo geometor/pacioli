@@ -4,14 +4,15 @@
 :folios: 0265
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated rhombicuboctahedron, displaying twenty-six radiating open pyramidal cages.
 :media_style: dark-plate
-:title: Plate XXXVIII — Hollow Elevated 26-Base Body
+:title: Plate XXXVIII
+:subtitle: Hollow Elevated 26-Base Body
 :breadcrumb_title: Plate XXXVIII
 
 .. _plates-polyhedra-plate_38:
 .. _plates-polyhedra-plate_38-en:
 
-Plate XXXVIII — Hollow Elevated 26-Base Body
-============================================
+Plate XXXVIII
+=============
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 
@@ -20,3 +21,16 @@ Plate XXXVIII — Hollow Elevated 26-Base Body
    :class: archival-plate
 
    **Hollow Elevated 26-Base Body** — :term:`*Vigintisex Basium Abscisum Elevatum Vacuum* <vigintisex-basium>` (:term:`Εἰκοσιεξάεδρον <vigintisex-basium>` :term:`ἀποτετμημένον <abscisum>` :term:`ἐπηρμένον <elevatum>` :term:`κενόν <vacuum>`)
+
+.. rubric:: Symbolic 3D Reconstruction & Geometric Commentary
+
+.. picture:: poly_38.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Vigintisex Basium Elevatum Vacuum (Hollow Elevated Rhombicuboctahedron)
+
+Openwork skeletal elevation of the 96-face augmented rhombicuboctahedron.
+
+- **Latin Designation**: *Vigintisex Basium Elevatum Vacuum* (Hollow Elevated Rhombicuboctahedron)
+- **Form & Topology**: Vacuum (Openwork Skeletal Frame via ``vacuate``) — :math:`V = 676`, :math:`E = 1728`, :math:`F = 864` (Euler :math:`\chi = -188`)
+- **Exact Number Field**: :math:`\mathbb{Q}(\sqrt{2})`
+- **Dual Polyhedron**: Architectural augmentation
+- **Treatise Reference**: :ref:`Chapter LIV <compendio-cap_54-en>`

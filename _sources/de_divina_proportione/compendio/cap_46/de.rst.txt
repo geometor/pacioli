@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Capitel XLVI. Warum der in Rede stehenden Einbeschreibungen nicht mehr sein können
+:subtitle: Warum der in Rede stehenden Einbeschreibungen nicht mehr sein können
 :breadcrumb_title: Capitel XLVI
 
 .. _compendio-cap_46-de:

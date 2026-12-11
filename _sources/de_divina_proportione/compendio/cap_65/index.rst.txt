@@ -3,15 +3,19 @@
 :canonical_id: Cap. LXV
 :folio: 0055
 :folios: 0055, 0056
-:title: Chapter LXV: On Lateral Pyramids and Their Varieties
+:title: Chapter LXV
+:subtitle: On Lateral Pyramids and Their Varieties
 :breadcrumb_title: Chapter LXV
 :excerpt: Classification of polygonal lateral pyramids—right, inclined (oblique), and truncated frusta (pyramidi corte)—corresponding to every lateral column base.
+:card_image: de_divina_proportione/compendio/cap_65/0056.g1.svg
 
 .. _compendio-cap_65:
 .. _compendio-cap_65-en:
 
-Chapter LXV: On Lateral Pyramids and Their Varieties
-====================================================
+Chapter LXV
+===========
+
+.. rubric:: *Capitolo LXV. Dele piramidi laterate e sue diuersità*
 
 Just as lateral columns have infinitely many species according to the polygons of their bases, so **lateral pyramids** (:term:`*pyramidi laterate* <pyramide-laterata>`, :ref:`Plates LI–LIX <plates-polyhedra-en>`) have infinitely many species derived from their corresponding lateral columns.
 
@@ -20,6 +24,15 @@ Just as lateral columns have infinitely many species according to the polygons o
    In the :just:`eleventh book <XI.Def.12>`, our philosopher defines the **lateral pyramid** as a solid figure contained by plane surfaces that rise from a single plane base to meet at a single opposite point overhead, called the **cone** or **apex** (:term:`*cono dela pyramide* <cono-pyramidale>`).
 
 .. rubric:: Properties and Classification of Lateral Pyramids
+
+.. picture:: 0056.g1.svg
+   :alt: Triangular lateral pyramid b-a (Paganini 1509, f. 20v)
+
+.. picture:: 0056.g2.svg
+   :alt: Quadrangular lateral pyramid c-d (Paganini 1509, f. 20v)
+
+.. picture:: 0056.g3.svg
+   :alt: Pentagonal lateral pyramid g-f (Paganini 1509, f. 20v)
 
 .. assertion::
 
@@ -35,18 +48,3 @@ Just as lateral columns have infinitely many species according to the polygons o
       - Finally, there are pyramids that do not rise all the way to their apex (*cono*), having their top sliced off parallel to the base; these are called **short, truncated, or lopped pyramids** (*pyramidi curte, troncate, scapezze, ouer tagliate*), whether round (frustum of a cone, Figure ``A``) or lateral—such as the truncated triangular pyramid (Figure ``B``) and the truncated quadrangular pyramid (Figure ``C`` and :ref:`Plates LVII–LVIII (Piramide Tronca Solida / Vacua) <plates-polyhedra-en>`).
 
 .. qed::
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0055.g3.svg
-   :alt: Calibrated vector diagram for 0055.g3.png
-
-.. picture:: 0056.g1.svg
-   :alt: Calibrated vector diagram for 0056.g1.png
-
-.. picture:: 0056.g2.svg
-   :alt: Calibrated vector diagram for 0056.g2.png
-
-.. picture:: 0056.g3.svg
-   :alt: Calibrated vector diagram for 0056.g3.png

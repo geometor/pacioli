@@ -5,6 +5,7 @@
 :folio: 0067
 :folios: 0067, 0068
 :title: Chapter II — Summary
+:subtitle: On the Distance from the Profile to the Nape of the Said Head, and the Parts Between Them, Eye and Ear
 :breadcrumb_title: Chapter II
 
 .. _architectura-cap_02-summary:

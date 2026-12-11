@@ -4,6 +4,7 @@
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73r 83r, Part I fols. 73v–74r, Part I Dist. VI & Part II Dist. VIII
 :title: Sixth Distinction — Summary
+:subtitle: Summary
 :breadcrumb_title: Distinction VI
 
 .. _summa-unit-03-summary:
@@ -62,5 +63,5 @@ Collinear points :math:`O=(0,0)`, :math:`P_b=(b,0)`, :math:`P_H=(H,0)`, :math:`P
 ----------------------------------------------------------------------------
 
 - **Continuous Proportion**: :math:`10 : (\sqrt{125} - 5) = (\sqrt{125} - 5) : (15 - \sqrt{125}) = \phi = \frac{1 + \sqrt{5}}{2}`.
-- **Euclidean Rectangle Identity (:just:`II.11`)**: :math:`10 \cdot (15 - \sqrt{125}) = (\sqrt{125} - 5)^2 = 150 - 50\sqrt{5}`.
-- **First Marvelous Effect (:just:`XIII.1`)**: :math:`(\text{Major} + 5)^2 = 125 = 5 \cdot 5^2`.
+- **Euclidean Rectangle Identity** (:just:`II.11`): :math:`10 \cdot (15 - \sqrt{125}) = (\sqrt{125} - 5)^2 = 150 - 50\sqrt{5}`.
+- **First Marvelous Effect** (:just:`XIII.1`): :math:`(\text{Major} + 5)^2 = 125 = 5 \cdot 5^2`.

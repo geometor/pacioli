@@ -4,7 +4,9 @@
 :folios: 0179
 :media_style: dark-plate
 :title: Letter V
+:subtitle: Constructive Proportions of Capital Letter V
 :breadcrumb_title: Letter V
+:excerpt: Spanned across the square by a thick left diagonal leg of one-ninth thickness and a thin right diagonal leg of half thickness meeting at the base.
 
 .. _plates-alphabet-v:
 .. _plates-alphabet-v-en:

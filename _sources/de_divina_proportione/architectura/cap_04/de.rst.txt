@@ -5,6 +5,7 @@
 :folio: 0069
 :folios: 0069, 0070
 :title: Capitel IV. Es folgt von den runden Säulen mit ihren Basen und Capitellen und Pilastern oder Stilobaten
+:subtitle: Es folgt von den runden Säulen mit ihren Basen und Capitellen und Pilastern oder Stilobaten
 :breadcrumb_title: Capitel IV
 
 .. _architectura-cap_04-de:

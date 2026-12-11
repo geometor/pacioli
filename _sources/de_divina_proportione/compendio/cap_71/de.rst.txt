@@ -5,6 +5,7 @@
 :folio: 0059
 :folios: 0059, 0060, 0061
 :title: Capitel LXXI. Ueber das, was unter diesen in der Mathematik gebräuchlichen Ausdrücken verstanden wird
+:subtitle: Ueber das, was unter diesen in der Mathematik gebräuchlichen Ausdrücken verstanden wird
 :breadcrumb_title: Capitel LXXI
 
 .. _compendio-cap_71-de:
@@ -42,7 +43,7 @@ Pfeil wird die grade Linie genannt, die sich vom Mittelpunkt des ßogens irgend 
 
 Und obgleich sehr viele andere Ausdrücke gebraucht werden, wovon wir vollständig in unserem grossen Werke gehandelt haben, so kümmere ich mich nicht, sie hier anzuführen, sondern es schien mir nur nöthig, diese zum Verständniss des gegenwärtigen Compendiums Euer Hoheit vorzuführen, worin, wenn auch bei einer solchen Anzahl Blätter nicht abgeschlossen, doch von nicht geringerem Inhalt und höchsten Speculationen gehandelt worden ist. Und in der That, erhabener Herzog, ich sage, ohne zu lügen, Euer Hoheit, dass die Speculation der Mathematiker sich der Qualität nach nicht hoher ausdehnen kann, davon abgesehen, dass manchmal die Quantitäten grösser und kleiner sind.
 
-Und mit diesen beschloss und beendigte unser Megarenser Philosoph sein ganzes Volumen der Arithmetik, Geometrie, Proportionen und Proportionalität in i5 besondere Bücher geordnet, wie es dem Einsichtigen klar ist.
+Und mit diesen beschloss und beendigte unser Megarenser Philosoph sein ganzes Volumen der Arithmetik, Geometrie, Proportionen und Proportionalität in 15 besondere Bücher geordnet, wie es dem Einsichtigen klar ist.
 
 Und deswegen wird Ihrer vorerwähnten werthvollsten Bibliothek nicht wenig Gunst und Würde erwachsen, wie wir zuvor in unserm Briefe sagten; sofern dies als das einzigste und alleinige in seiner Art von mir entworfen, und bis jetzt (mit Ausnahme Euer Hoheit) dem ganzen Universum unbekannt ist, und zwar hier in Ihrer berühmten grossen Stadt Mailand mit nicht unbedeutenden Sorgen und langen Nachtwachen unter dem Schatten Euer Hoheit und Ihres mir wie ein Sohn Unverdientermassen, besondern und einzigen Beschützers, des Erlauchten San Galeazzo Sforza Seuerino von Aragonien, der Niemand in der Kriegskunst nachsteht, und höchster Liebhaber unserer Disciplinen, der heutzutage vor Allen die nützlichste und süsse Frucht seiner eifrigen Lection derselben kostet.
 

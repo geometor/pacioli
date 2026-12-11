@@ -3,15 +3,18 @@
 :canonical_id: Cap. LXIV
 :folio: 0055
 :folios: 0055
-:title: Chapter LXIV: On Pyramids and All Their Differences
+:title: Chapter LXIV
+:subtitle: On Pyramids and All Their Differences
 :breadcrumb_title: Chapter LXIV
 :excerpt: Euclidean kinematic definition of the round pyramid (cone) by revolving a right triangle and classification into right-angled, acute-angled, and obtuse-angled cones.
 
 .. _compendio-cap_64:
 .. _compendio-cap_64-en:
 
-Chapter LXIV: On Pyramids and All Their Differences
-===================================================
+Chapter LXIV
+============
+
+.. rubric:: *Capitolo LXIV. Dele pyramidi e tutte loro differentie*
 
 It now follows in order, most lofty Duke, to treat of **pyramids** and their varieties—first those called **round pyramids** (:term:`*pyramidi rotonde* <pyramide-rotonda>`, cones, :ref:`Plates XLIII–XLIV <plates-polyhedra-en>`), and then all the **lateral pyramids** (:term:`*pyramidi laterate* <pyramide-laterata>`).
 
@@ -37,12 +40,3 @@ It now follows in order, most lofty Duke, to treat of **pyramids** and their var
       If the axis :math:`ab` is shorter than the radius :math:`bc`, then by :just:`I.19` and :just:`I.32`, :math:`\angle cab > \angle acb`, so :math:`\angle cab` is **greater than half a right angle** (:math:`> 45^{\circ}`). Therefore the full apex angle :math:`\angle cad = 2\,\angle cab` is **greater than a right angle** (obtuse), and the cone is called **obtuse-angled** (*pyramide obtusiangola*).
 
 .. qed::
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0055.g1.svg
-   :alt: Calibrated vector diagram for 0055.g1.png
-
-.. picture:: 0055.g2.svg
-   :alt: Calibrated vector diagram for 0055.g2.png

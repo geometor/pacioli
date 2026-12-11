@@ -4,16 +4,17 @@
 :folio: 0045
 :folios: 0045, 0046
 :excerpt: Catalog of the dodecahedron in regular, truncated (icosidodecahedron), and elevated forms, together with the compounded elevated truncated cuboctahedron and icosidodecahedron (Plates XXV–XXXIV).
-:card_image: de_divina_proportione/plates/polyhedra/plate_32/0253.g1.png
-:media_style: dark-plate
-:title: Chapter LII: On the Plane, Truncated, Elevated, and Elevated Truncated Dodecahedron, Solid or Hollow, and Its Origin
+:title: Chapter LII
+:subtitle: On the Plane, Truncated, Elevated, and Elevated Truncated Dodecahedron, Solid or Hollow, and Its Origin
 :breadcrumb_title: Chapter LII
 
 .. _compendio-cap_52:
 .. _compendio-cap_52-en:
 
-Chapter LII: On the Plane, Truncated, Elevated, and Elevated Truncated Dodecahedron, Solid or Hollow, and Its Origin
-====================================================================================================================
+Chapter LII
+===========
+
+.. rubric:: *Capitolo LII. Del duodecedron piano solido o ver vacuo e delo absciso solido o ver vacuo e delo eleuato solido o ver vacuo e delo absciso eleuato solido o ver vacuo e sua origine o ver dependentia*
 
 Now we describe the fifth and noblest regular body, the :term:`**duodecedron** <dodecahedron>` of twelve regular pentagonal bases, together with its truncated (*absciso*) and elevated (*elevato*) dependents, as well as the further bodies formed by **elevating the truncated bodies** (*abscisi elevati*) (:ref:`Plates XXV–XXXIV <plates-polyhedra-en>`).
 

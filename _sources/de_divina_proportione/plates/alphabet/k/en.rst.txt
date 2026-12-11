@@ -4,7 +4,9 @@
 :folios: 0157
 :media_style: dark-plate
 :title: Letter K
+:subtitle: Constructive Proportions of Capital Letter K
 :breadcrumb_title: Letter K
+:excerpt: Formed from the vertical stem of the I with an upper oblique branch of one-third thickness and a lower descending leg of full one-ninth thickness.
 
 .. _plates-alphabet-k:
 .. _plates-alphabet-k-en:

@@ -4,14 +4,18 @@
 :folio: 0065
 :folios: 0065, 0066, 0067
 :excerpt: Human proportions as the archetype of architecture, grounding design in the Vitruvian man within circle and square and the equilateral-triangle proportional canon of the human head.
-:title: Chapter I: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
+:title: Chapter I
+:subtitle: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
 :breadcrumb_title: Chapter I
+:card_image: de_divina_proportione/architectura/cap_01/0066.g1.svg
 
 .. _architectura-cap_01:
 .. _architectura-cap_01-en:
 
-Chapter I: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
-=========================================================================================================================
+Chapter I
+=========
+
+.. rubric:: *Capitolo I. Della mesura e proportioni del corpo humano della testa e altri suoi membri simulacro delarchitectura*
 
 We must first consider, as :person:`**Plato** <plato>` says in his :cite:`*Timaeus* <plato:timaeus:53c-56c>` when treating of the nature of the universe, that when God fashioned man, He placed the **head** at the highest summit of the body in the likeness of the **citadels and fortresses** (*rocche e fortezze*) in cities, so that it might stand as the watchtower and guardian of the entire bodily edifice and all its lower members.
 
@@ -30,6 +34,9 @@ Therefore Nature, minister of the Divinity, in forming man disposed his head and
 
 .. rubric:: The Vitruvian Man in the Circle and the Square (Vitruvius III.1.3)
 
+.. picture:: 0066.g1.svg
+   :alt: Proportional profile of the human head on the 7x7 square grid and equilateral triangle amk (Paganini 1509, f. 25v)
+
 .. assertion::
 
    1. **The Circle in the Human Body**: If a man lies supine on his back and spreads out his arms and legs as wide as possible, his **navel** (*el bellico*) is the exact **center** of the whole figure: fixing one end of a cord at the navel and sweeping the other end around, it touches equally the crown of the head (*la summita del capo*), the tips of the middle fingers of the outstretched hands, and the tips of the great toes of the feet—fulfilling the exact definition of the circle given by our :person:`**Euclid** <euclid>` at the beginning of his first book (:just:`I.Def.15`)!
@@ -41,7 +48,7 @@ Therefore Nature, minister of the Divinity, in forming man disposed his head and
 
    Furthermore, if we examine man's noblest exterior member—the **head**—we find its profile formed upon the **very first rectilinear figure** placed by our :person:`**Euclid** <euclid>` as the foundation and first proposition of his first book (:just:`I.1`: *Triangulum aequilaterum supra datam lineam rectam collocare*, "To construct an equilateral triangle upon a given finite straight line"), as your eye clearly sees in the marginal diagrams and in the full-page plate :ref:`Caput Humanum (Divina Proportio) <plates-architectural-en>`:
 
-   1. Let :math:`amk` be an **equilateral triangle** (:g:`isopleuron`), upon whose vertical side :math:`mk` (representing the front profile of the face from the hairline :math:`m` to the bottom of the chin :math:`k`) is constructed the oblong rectangle (:term:`*tetragono longo* <tetragono-longo>`) :math:`kmsb`, whose width :math:`ms = kb` equals the perpendicular altitude (:term:`*catheto* <catheto>`) drawn from the back vertex :math:`a` (at the nape of the neck, *el cotozzo*) to the front profile line :math:`mk`.
+   1. Let :g:`amk <0066.g1:/ A M />` be an **equilateral triangle** (:g:`isopleuron`), upon whose vertical side :math:`mk` (representing the front profile of the face from the hairline :math:`m` to the bottom of the chin :math:`k`) is constructed the oblong rectangle (:term:`*tetragono longo* <tetragono-longo>`) :math:`kmsb`, whose width :math:`ms = kb` equals the perpendicular altitude (:term:`*catheto* <catheto>`) drawn from the back vertex :math:`a` (at the nape of the neck, *el cotozzo*) to the front profile line :math:`mk`.
    2. The vertical profile line :math:`mk` is divided into **three equal parts** (thirds):
 
       - **First Third (Forehead)**: From the hairline at the top of the forehead (:math:`m`) down to the brow and root of the nose equals **one-third** (:math:`\frac{1}{3}mk`).
@@ -63,9 +70,3 @@ Observe, however, that the curve of the chin recedes slightly inward from the st
 For **art imitates nature as far as it is able** (*l'arte imita la natura quanto li sia possibile*): if human artifice could reproduce with absolute identity everything that Nature makes, it would no longer be called *art*, but *a second Nature* identical to the first! And this is why the sages declare that the mathematical sciences are **abstract from matter** (*abstracte dala materia*): no human hand with pen or chisel can ever form a true mathematical point, line, or surface. For although we call that visible mark made by the tip of a pen or stylus a "point," it is not the true mathematical point defined by our :person:`Euclid <euclid>` in the very first words of his *Elements* (:just:`I.Def.1`): *Punctus est cuius pars non est* ("A point is that which has no part")—we merely use the names *point*, *line*, and *surface* for visible signs because we lack other words to express those pure intellectual concepts.
 
 .. qed::
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0066.g1.svg
-   :alt: Calibrated vector diagram for 0066.g1.png

@@ -5,6 +5,7 @@
 :folio: 0071
 :folios: 0071, 0072
 :title: Chapter VI — Summary
+:subtitle: On the Order of the Stylobate, Pillar, or Pedestal of the Column and How It Is Made
 :breadcrumb_title: Chapter VI
 
 .. _architectura-cap_06-summary:

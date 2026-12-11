@@ -5,6 +5,7 @@
 :folio: 0059
 :folios: 0059, 0060, 0061
 :title: Capitolo LXXI. De quello se intenda per questi vocabuli fra le mathematici vsitati
+:subtitle: De quello se intenda per questi vocabuli fra le mathematici vsitati
 :breadcrumb_title: Capitolo LXXI
 
 .. _compendio-cap_71-it:
@@ -26,7 +27,7 @@ Per la ypothumissa in tutte le figure rectilinee maxime se intende la linea che 
 
 :term:`Corda pentagonica <corda-pentagonica>` ouer pentagonale o vogliamo dire delangolo pentagonico tutto se intende vna linea tirata deritta ucla figura pentagona de vno deli suoi qual si voglia angulo a l'altro a quello opposito commo più volte se facto.
 
-La :term:`perpendiculare <catheto>` voi dir vna linea recta eleuata ouer situata sopra vnaltra a squadro cioè che facia vno o più angoli recti intorno a se. E cosi ancora quando ella stesse al modo dicto situata in su vna pian superficie. E coraunamente se costuma trouarla neli triangoli per lor mesura commo in dieta nostra opera a suo luogo dicemmo.
+La :term:`perpendiculare <catheto>` voi dir vna linea recta eleuata ouer situata sopra vnaltra a squadro cioè che facia vno o più angoli recti intorno a se. E cosi ancora quando ella stesse al modo dicto situata in su vna pian superficie. E coraunamente se costuma trouarla neli triangoli per lor mesura commo in dicta nostra opera a suo luogo dicemmo.
 
 :term:`Catheto <catheto>` inporta el medesimo che la :term:`perpendiculare <catheto>` e per li vulgari grossamente neli trianguli fia dicto comuniter :term:`saetta <saetta>` del triangulo e vene dal greco vocabulo.
 

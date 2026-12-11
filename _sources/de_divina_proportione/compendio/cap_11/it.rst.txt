@@ -5,6 +5,7 @@
 :folio: 0026
 :folios: 0026
 :title: Capitolo XI. Del suo secondo essentiale effecto
+:subtitle: Del suo secondo essentiale effecto
 :breadcrumb_title: Capitolo XI
 
 .. _compendio-cap_11-it:

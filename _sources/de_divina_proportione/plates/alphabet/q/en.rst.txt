@@ -4,7 +4,9 @@
 :folios: 0171
 :media_style: dark-plate
 :title: Letter Q
+:subtitle: Constructive Proportions of Capital Letter Q
 :breadcrumb_title: Letter Q
+:excerpt: Formed directly from the O with a sweeping tail extending three-ninths below the square and nine-ninths in total length.
 
 .. _plates-alphabet-q:
 .. _plates-alphabet-q-en:

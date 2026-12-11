@@ -3,6 +3,7 @@
 :folio: 0151
 :folios: 0151
 :title: Buchstabe G
+:subtitle: Konstruktive Proportionen des Buchstabens G
 :breadcrumb_title: Buchstabe G
 
 .. _plates-alphabet-g-de:

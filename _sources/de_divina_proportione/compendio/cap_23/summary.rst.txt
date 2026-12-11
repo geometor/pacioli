@@ -5,6 +5,7 @@
 :folio: 0030
 :folios: 0030, 0031
 :title: Chapter XXIII — Summary
+:subtitle: How, Out of Reverence for Our Salvation, the Said Effects Conclude
 :breadcrumb_title: Chapter XXIII
 
 .. _compendio-cap_23-summary:

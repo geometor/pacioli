@@ -3,6 +3,7 @@
 :folio: 0151
 :folios: 0151
 :title: Lettera G
+:subtitle: Proporzioni costruttive della lettera g
 :breadcrumb_title: Lettera G
 
 .. _plates-alphabet-g-it:

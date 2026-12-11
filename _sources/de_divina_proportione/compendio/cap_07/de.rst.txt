@@ -5,6 +5,7 @@
 :folio: 0023
 :folios: 0023, 0024, 0025
 :title: Capitel VII. Von der ersten Wirkung einer nach unserer Proportion getheilten Linie
+:subtitle: Von der ersten Wirkung einer nach unserer Proportion getheilten Linie
 :breadcrumb_title: Capitel VII
 
 .. _compendio-cap_07-de:

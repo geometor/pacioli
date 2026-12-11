@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Capitel XXXVI. Vom Einschluss des Oktaeders in den Kubus
+:subtitle: Vom Einschluss des Oktaeders in den Kubus
 :breadcrumb_title: Capitel XXXVI
 
 .. _compendio-cap_36-de:

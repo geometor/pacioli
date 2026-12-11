@@ -1,6 +1,7 @@
 :type: summary
 :tracks: Overview: index | Summary: summary
 :layout: book
+:subtitle: Overview of the Four Illustrated and Analytical Appendices to *De Divina Proportione* (1509 / 1889)
 
 .. _plates-summary:
 

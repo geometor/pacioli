@@ -5,6 +5,7 @@
 :excerpt: Tabula XIX (1509): Octahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XIX — Octahedron Elevatum Solidum
+:subtitle: Octahedron Elevatum Solidum
 :breadcrumb_title: Tabula XIX
 
 .. _plates-polyhedra-plate_19-la:
@@ -19,3 +20,5 @@ Tabula XIX — Octahedron Elevatum Solidum
    :class: archival-plate
 
    :term:`*Octahedron Elevatum Solidum* <octahedron-elevatum>` (:term:`Ὀκτάεδρον ἐπηρμένον <octahedron-elevatum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Octaedron Epirmenon Stereon*

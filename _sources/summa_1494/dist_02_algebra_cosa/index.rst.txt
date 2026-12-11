@@ -3,15 +3,16 @@
 :folio: Part I fols. 19r–67v
 :folios: Part I fols. 19r–67v, Part I fols. 112r–125v, Part I fols. 145r–146r, Part I fols. 149v–150r
 :card_image: summa_1494/dist_02_algebra_cosa/fig_02_cossic_gnomon.svg
-:title: Eighth Distinction: On the Great Art, Called the Rule of the Thing, or Algebra and Almucabala
+:title: Eighth Distinction
+:subtitle: On the Great Art, Called the Rule of the Thing, or Algebra and Almucabala
 :breadcrumb_title: Distinction VIII
 :excerpt: Practical Hindu-Arabic algorism (Distinctions II–V), Cossic algebraic notation, Euclid Book X binomials and apotomes, the six canonical quadratic equations, and Pacioli's historic verdict on cubics.
 
 .. _summa-unit-02:
 .. _summa-unit-02-en:
 
-Eighth Distinction: On the Great Art, Called the Rule of the Thing, or Algebra and Almucabala
-=============================================================================================
+Eighth Distinction
+==================
 
 .. rubric:: Part I, Distinctions II–V and Eighth Distinction: Practical Algorism, Euclidean Surds, and the Six Canonical Equations
 

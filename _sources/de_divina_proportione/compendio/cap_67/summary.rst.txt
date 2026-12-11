@@ -5,6 +5,7 @@
 :folio: 0056
 :folios: 0056, 0057
 :title: Chapter LXVII — Summary
+:subtitle: How It Is Manifestly Shown of Lateral Pyramids That Each Is One-Third of Its Column
 :breadcrumb_title: Chapter LXVII
 
 .. _compendio-cap_67-summary:

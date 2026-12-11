@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Capitel XXXVII. Die Einstellung des Hexaeders ins Oktaeder
+:subtitle: Die Einstellung des Hexaeders ins Oktaeder
 :breadcrumb_title: Capitel XXXVII
 
 .. _compendio-cap_37-de:

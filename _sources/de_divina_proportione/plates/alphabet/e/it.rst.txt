@@ -3,6 +3,7 @@
 :folio: 0147
 :folios: 0147
 :title: Lettera E
+:subtitle: Proporzioni costruttive della lettera e
 :breadcrumb_title: Lettera E
 
 .. _plates-alphabet-e-it:

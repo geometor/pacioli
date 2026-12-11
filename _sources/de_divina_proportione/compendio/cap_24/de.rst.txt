@@ -5,6 +5,7 @@
 :folio: 0031
 :folios: 0031
 :title: Capitel XXIV. Wie die genannten Wirkungen zur Zusammensetzung aller regelmässigen Körper und der von ihnen abhängigen beitragen
+:subtitle: Wie die genannten Wirkungen zur Zusammensetzung aller regelmässigen Körper und der von ihnen abhängigen beitragen
 :breadcrumb_title: Capitel XXIV
 
 .. _compendio-cap_24-de:

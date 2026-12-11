@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Chapter XVI — Summary
+:subtitle: On the Composition of the Cornice
 :breadcrumb_title: Chapter XVI
 
 .. _architectura-cap_16-summary:

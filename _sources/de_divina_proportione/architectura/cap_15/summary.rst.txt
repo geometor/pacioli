@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Chapter XV — Summary
+:subtitle: On the Zophorus Above the Epistyle
 :breadcrumb_title: Chapter XV
 
 .. _architectura-cap_15-summary:

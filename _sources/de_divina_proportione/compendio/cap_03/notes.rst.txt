@@ -5,6 +5,7 @@
 :folio: 0021
 :folios: 0021, 0022
 :title: Chapter III — Critical Notes
+:subtitle: What Is to Be Understood by the Name "Mathematical"
 :breadcrumb_title: Chapter III
 
 .. _compendio-cap_03-notes:
@@ -24,7 +25,7 @@ Historical and Philological Commentary
    - **Mathematical Object**: Measure of the visual ray (*linea visuale*) and natural number vs. sonorous number (*numero sonoro*) and musical time (*tempo de sue prolationi*).
    - **Proportional Scope**: Arithmetic and geometric proportions of foreshortening vs. harmonic proportions.
 
-3. **Second Ekphrasis of Leonardo's *:term:`Last Supper <simulacro>`***: Pacioli specifies the exact dramatic moment depicted by Leonardo in the refectory of Santa Maria delle Grazie: Christ's words *Unus vestrum me traditurus est* (Matthew 26:21), capturing the Apostles' *acti e gesti* ("actions and gestures", corresponding directly to Leonardo's theory of *moti mentali* expressed through bodily movements).
+3. **Second Ekphrasis of Leonardo's** :term:`Last Supper <simulacro>`: Pacioli specifies the exact dramatic moment depicted by Leonardo in the refectory of Santa Maria delle Grazie: Christ's words *Unus vestrum me traditurus est* (Matthew 26:21), capturing the Apostles' *acti e gesti* ("actions and gestures", corresponding directly to Leonardo's theory of *moti mentali* expressed through bodily movements).
 
 Constantin Winterberg's Commentary (1889 Edition)
 -------------------------------------------------

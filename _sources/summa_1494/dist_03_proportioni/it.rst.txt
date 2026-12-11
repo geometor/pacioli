@@ -4,6 +4,7 @@
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73v, Part I fol. 74r
 :title: Distinctione Sesta. Tractato de Proportioni et Proportionalita
+:subtitle: Tractato de Proportioni et Proportionalita
 :breadcrumb_title: Distinctione VI
 
 .. _summa-unit-03-it:

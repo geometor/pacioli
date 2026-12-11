@@ -3,6 +3,7 @@
 :folio: 0181
 :folios: 0181
 :title: Lettera X
+:subtitle: Proporzioni costruttive della lettera x
 :breadcrumb_title: Lettera X
 
 .. _plates-alphabet-x-it:

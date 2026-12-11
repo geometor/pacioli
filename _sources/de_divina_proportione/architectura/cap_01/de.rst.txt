@@ -5,6 +5,7 @@
 :folio: 0065
 :folios: 0065, 0066, 0067
 :title: Capitel I. Von dem Maass und Verhältnissen des menschlichen Körpers, vom Kopf und seinen übrigen Gliedern, als Sinnbild der Architektur
+:subtitle: Von dem Maass und Verhältnissen des menschlichen Körpers, vom Kopf und seinen übrigen Gliedern, als Sinnbild der Architektur
 :breadcrumb_title: Capitel I
 
 .. _architectura-cap_01-de:
@@ -17,6 +18,9 @@ Wir müssen.betrachten, wie :person:`Plato <plato>` in seinem :cite:`Timäus <pl
 Denn, wie die maxima philosophica sagt, nichts ist in dem Geiste, ohne dass es vorher nicht in den Sinnen war. Daher sind der menschlichen Empfindungen fünf, nämlich Sehen, Hören, Riechen, Fühlen und Schmecken, und daher stammt das buchstäbliche Sprichwort, welches sagt: „Wenn das Haupt schmerzt, so leiden auch die übrigen Glieder" nach Art der besagten Festungen in den Städten, wenn sie von den Feinden mit Kriegsmaschinen der Artillerie, Steinwurfmaschinen, Schleudern, Katapulten, Bailisten, Bombarden, Feldgeschützen, Flinten, Hakenbüchsen, Stutzen, Feldschlangen und andern schädlichen Dingen beunruhigt und belästigt werden. Die ganze Stadt empfindet darüber Leid bei grosser Ungewissheit für ihr Wohlergehen.
 
 Ebenso geschieht es bei dem Menschen, dass wenn er im Kopf belästigt oder behindert, alle übrigen Glieder darunter leiden. Und darum ordnete die Natur, die Dienerin der Gottheit, als sie den Menschen bildete, sein Haupt mit allen nothwendigen, allen andern Theilen seines Körpers entsprechenden Verhältnissen an. Und aus diesem Grundel richteten die Alten, nachdem sie die angemessene Anordnung des menschlichen Körpers erwogen, alle ihre Werke, insbesondere die heiligen Tempel nach seinem Verhältniss. Denn in ihm fanden sie die zwei hauptsächlichsten Figuren, ohne die es nicht möglich, irgend etwas zu bewerkstelligen, nämlich die höchst vollkommene Kreislinie und von allen gleichen Umfangs die vom grÖssten Inhalt, wie :person:`Dionysius <dionysius>` in seinem Werk von den Kugeln sagt. Die andere ist die gleichseitige quadratische.
+
+.. picture:: 0066.g1.svg
+   :alt: Proportional profile of the human head on the 7x7 square grid and equilateral triangle amk (Paganini 1509, f. 25v)
 
 Und dies sind diejenigen, die von den beiden Hauptlinien, nämlich krummer und gerader hervorgebracht werden.
 
@@ -41,9 +45,3 @@ Aber wo die Irrationalität der Proportion eintritt, d. h. so dass man sie auf k
 Und von daher stammt es, dass die Weisen sagen, die mathematischen Wissenschaften und Disciplinen seien abstract und es ist niemals in der Wirklichkeit möglich, sie an ihnen sichtbar darzustellen. Deshalb kann die Hand niemals den Punkt, die Linie, Oberfläche und jede andere Figur bilden. Und obgleich wir Punkt jenes Zeichen nennen, was man mit der Spitze der Feder oder eines andern Stifts macht, so ist es doch nicht jener von ihm definirte mathematische Punkt, wie ihn unser :person:`Euklid <euclid>` in den ersten Worten seiner Elemente erklärt, als er sagt: „Punkt ist, dessen Theil nicht ist." Und ebenso sagen wir bezüglich aller übrigen mathematischen Principien und Figuren, dass man sie von der Materie abgetrennt verstehen müsse.
 
 Und obwohl wir sie Punkt, Linie u. s. w. nennen, so thun wir es, weil wir keine geeigneteren Worte haben, ihre Begriffe auszudrücken u. s. f. Und dies genüge, soweit es sich auf die proportionale Eintheilung des Profils des menschlichen Kopfes bezieht, wenn derselbe richtig gebildet, indem ich das Ueberflussige dem Gefallen des Künstlers überlasse, wie die Wölbung der Augenbrauen und die Nasenspitze. Obgleich man von den Nasenlöchern bis zu besagter Spitze gewöhnlich ein Neuntel des Profils gibt, so kann man es doch nicht genau aus uns bekannten Verhältnissen bestimmen, wie oben hinsichtlich des Kinns gesagt worden. Daher u. s. f.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0066.g1.svg
-   :alt: Calibrated vector diagram for 0066.g1.png

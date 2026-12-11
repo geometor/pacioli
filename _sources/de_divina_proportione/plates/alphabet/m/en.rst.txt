@@ -4,7 +4,9 @@
 :folios: 0161
 :media_style: dark-plate
 :title: Letter M
+:subtitle: Constructive Proportions of Capital Letter M
 :breadcrumb_title: Letter M
+:excerpt: Spanned across the square with two inclined outer legs—left half-thick, right full ninth—and a central V-vertex descending to the baseline.
 
 .. _plates-alphabet-m:
 .. _plates-alphabet-m-en:

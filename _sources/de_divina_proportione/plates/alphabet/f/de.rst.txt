@@ -3,6 +3,7 @@
 :folio: 0149
 :folios: 0149
 :title: Buchstabe F
+:subtitle: Konstruktive Proportionen des Buchstabens F
 :breadcrumb_title: Buchstabe F
 
 .. _plates-alphabet-f-de:

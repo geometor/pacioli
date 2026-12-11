@@ -5,6 +5,7 @@
 :excerpt: Tabula XXXIIII (1509): Dodecahedron abscisum elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXXIIII — Dodecahedron Abscisum Elevatum Vacuum
+:subtitle: Dodecahedron Abscisum Elevatum Vacuum
 :breadcrumb_title: Tabula XXXIIII
 
 .. _plates-polyhedra-plate_34-la:
@@ -19,3 +20,5 @@ Tabula XXXIIII — Dodecahedron Abscisum Elevatum Vacuum
    :class: archival-plate
 
    :term:`*Dodecahedron Abscisum Elevatum Vacuum* <dodecahedron-abscisum-elevatum>` (:term:`Δωδεκάεδρον ἀποτετμημένον ἐπηρμένον <dodecahedron-abscisum-elevatum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Dodecaedron Apotetmimenon Epirmenon Cenon*

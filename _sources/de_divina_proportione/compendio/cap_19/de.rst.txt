@@ -5,6 +5,7 @@
 :folio: 0029
 :folios: 0029
 :title: Capitel XIX. Ueber ihre 10. höchste Wirkung
+:subtitle: Ueber ihre 10. höchste Wirkung
 :breadcrumb_title: Capitel XIX
 
 .. _compendio-cap_19-de:

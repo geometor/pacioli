@@ -5,6 +5,7 @@
 :folio: 0023
 :folios: 0023
 :title: Chapter VI — Summary
+:subtitle: On Its Worthy Commendation
 :breadcrumb_title: Chapter VI
 
 .. _compendio-cap_06-summary:

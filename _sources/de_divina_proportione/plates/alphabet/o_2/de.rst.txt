@@ -3,6 +3,7 @@
 :folio: 0167
 :folios: 0167
 :title: Buchstabe O (Zweite Weise)
+:subtitle: Konstruktive Proportionen des Buchstabens Modo)
 :breadcrumb_title: Buchstabe O (Zweite Weise)
 
 .. _plates-alphabet-o_2-de:

@@ -5,6 +5,7 @@
 :folio: 0025
 :folios: 0025
 :title: Chapter VIII — Summary
+:subtitle: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is Understood
 :breadcrumb_title: Chapter VIII
 
 .. _compendio-cap_08-summary:

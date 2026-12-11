@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitolo XXXVIII. Dela inscriptione del tetracedron in loctocedron
+:subtitle: Dela inscriptione del tetracedron in loctocedron
 :breadcrumb_title: Capitolo XXXVIII
 
 .. _compendio-cap_38-it:

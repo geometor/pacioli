@@ -3,6 +3,7 @@
 :folio: 0155
 :folios: 0155
 :title: Lettera I / J
+:subtitle: Proporzioni costruttive della lettera i / j
 :breadcrumb_title: Lettera I / J
 
 .. _plates-alphabet-i-it:

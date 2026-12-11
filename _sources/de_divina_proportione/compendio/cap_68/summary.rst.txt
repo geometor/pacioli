@@ -5,6 +5,7 @@
 :folio: 0057
 :folios: 0057, 0058
 :title: Chapter LXVIII — Summary
+:subtitle: How Short Pyramids Are Measured
 :breadcrumb_title: Chapter LXVIII
 
 .. _compendio-cap_68-summary:

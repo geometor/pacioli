@@ -5,6 +5,7 @@
 :folio: 0038
 :folios: 0038, 0039, 0040
 :title: Capitel XXXI. Die Seiten aller fünf regelmässigen Körper zu finden
+:subtitle: Die Seiten aller fünf regelmässigen Körper zu finden
 :breadcrumb_title: Capitel XXXI
 
 .. _compendio-cap_31-de:

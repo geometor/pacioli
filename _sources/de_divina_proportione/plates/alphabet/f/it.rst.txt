@@ -3,6 +3,7 @@
 :folio: 0149
 :folios: 0149
 :title: Lettera F
+:subtitle: Proporzioni costruttive della lettera f
 :breadcrumb_title: Lettera F
 
 .. _plates-alphabet-f-it:

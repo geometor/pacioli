@@ -5,6 +5,7 @@
 :folio: 0034
 :folios: 0034, 0035, 0036
 :title: Chapter XXIX — Critical Notes
+:subtitle: On the Construction and Formation of the Body Called the Icosahedron
 :breadcrumb_title: Chapter XXIX
 
 .. _compendio-cap_29-notes:

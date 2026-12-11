@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Capitolo XXXVI. Dela inclusione deloctocedron nel cubo
+:subtitle: Dela inclusione deloctocedron nel cubo
 :breadcrumb_title: Capitolo XXXVI
 
 .. _compendio-cap_36-it:

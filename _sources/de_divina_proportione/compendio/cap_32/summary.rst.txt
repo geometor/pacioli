@@ -5,6 +5,7 @@
 :folio: 0040
 :folios: 0040
 :title: Chapter XXXII — Summary
+:subtitle: On the Proportion of the Said Regular Bodies to One Another and to Their Dependents
 :breadcrumb_title: Chapter XXXII
 
 .. _compendio-cap_32-summary:

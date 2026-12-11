@@ -4,7 +4,9 @@
 :folios: 0151
 :media_style: dark-plate
 :title: Letter G
+:subtitle: Constructive Proportions of Capital Letter G
 :breadcrumb_title: Letter G
+:excerpt: Drawn like the C from the circle and square, adding a rising upright lower stem one-third of the square in height and one-ninth in thickness.
 
 .. _plates-alphabet-g:
 .. _plates-alphabet-g-en:

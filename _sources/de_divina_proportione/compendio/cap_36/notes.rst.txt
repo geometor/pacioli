@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Chapter XXXVI — Critical Notes
+:subtitle: On the Inclusion of the Octahedron in the Cube
 :breadcrumb_title: Chapter XXXVI
 
 .. _compendio-cap_36-notes:

@@ -4,6 +4,7 @@
 :canonical_id: Appendix IV
 :folio: Winterberg pp. 338–352
 :title: Appendix IV: Winterberg's Mathematical Commentary — Summary
+:subtitle: Winterberg's Mathematical Commentary (Sachliche Anmerkungen 1–17, Vienna, 1889)
 :breadcrumb_title: Appendix IV
 
 .. _plates-anmerkungen-summary:

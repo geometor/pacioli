@@ -3,6 +3,7 @@
 :folio: 0153
 :folios: 0153
 :title: Lettera H
+:subtitle: Proporzioni costruttive della lettera h
 :breadcrumb_title: Lettera H
 
 .. _plates-alphabet-h-it:

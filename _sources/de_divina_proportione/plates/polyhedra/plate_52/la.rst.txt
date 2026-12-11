@@ -5,6 +5,7 @@
 :excerpt: Tabula LI (1509): Pyramis laterata penthagona solida a Leonardo Vincio delineata.
 :media_style: dark-plate
 :title: Tabula LI — Pyramis Laterata Penthagona Solida
+:subtitle: Pyramis Laterata Penthagona Solida
 :breadcrumb_title: Tabula LI
 
 .. _plates-polyhedra-plate_52-la:
@@ -19,3 +20,5 @@ Tabula LI — Pyramis Laterata Penthagona Solida
    :class: archival-plate
 
    *Pyramis Laterata Penthagona Solida* (:term:`Πυραμὶς πλευρώδης πεντάγωνος <pyramide-pentagona>` στερεά)
+
+- **Inscriptio Marginalis (1509)**: *Pyramis pleurodis pentagonos sterea*

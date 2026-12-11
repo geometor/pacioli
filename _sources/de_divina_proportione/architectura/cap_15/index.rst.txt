@@ -4,16 +4,17 @@
 :folio: 0079
 :folios: 0079
 :excerpt: Proportions and sculptural ornament of the zophorus (frieze) crowning the epistyle, balancing visual height between plain bands and carved animal or foliate reliefs.
-:card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
-:media_style: dark-plate
-:title: Chapter XV: On the Zophorus Above the Epistyle
+:title: Chapter XV
+:subtitle: On the Zophorus Above the Epistyle
 :breadcrumb_title: Chapter XV
 
 .. _architectura-cap_15:
 .. _architectura-cap_15-en:
 
-Chapter XV: On the Zophorus Above the Epistyle
-==============================================
+Chapter XV
+==========
+
+.. rubric:: *Capitolo XV. Del zophoro nel epistilio*
 
 Directly upon the top taenia (:math:`h`) of the epistyle rests the **zophorus** (:term:`*zophoro* <zophoro>`, marked :math:`V` in :ref:`Plate 0215 <plates-architectural-en>`), which our modern craftsmen call the **frieze** (:term:`*fregio* <zophoro>`).
 

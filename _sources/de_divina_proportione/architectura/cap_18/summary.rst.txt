@@ -5,6 +5,7 @@
 :folio: 0080
 :folios: 0080
 :title: Chapter XVIII — Summary
+:subtitle: How Stonemasons and Other Sculptors Are Commended for the Said Bodies
 :breadcrumb_title: Chapter XVIII
 
 .. _architectura-cap_18-summary:

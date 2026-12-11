@@ -5,6 +5,7 @@
 :folio: 0058
 :folios: 0058, 0059
 :title: Chapter LXIX — Critical Notes
+:subtitle: On the Measure of All the Other Regular and Dependent Bodies
 :breadcrumb_title: Chapter LXIX
 
 .. _compendio-cap_69-notes:

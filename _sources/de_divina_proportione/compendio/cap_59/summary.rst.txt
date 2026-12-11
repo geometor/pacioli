@@ -5,6 +5,7 @@
 :folio: 0052
 :folios: 0052
 :title: Chapter LIX — Summary
+:subtitle: On Lateral Columns, and First on the Three-Sided Columns
 :breadcrumb_title: Chapter LIX
 
 .. _compendio-cap_59-summary:

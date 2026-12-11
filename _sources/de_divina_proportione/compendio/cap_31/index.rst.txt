@@ -3,16 +3,18 @@
 :canonical_id: Cap. XXXI
 :folio: 0038
 :folios: 0038, 0039, 0040
-:card_image: de_divina_proportione/compendio/cap_29/0036.g1.svg
-:title: Chapter XXXI: To Find the Sides of All Five Regular Bodies
+:title: Chapter XXXI
+:subtitle: To Find the Sides of All Five Regular Bodies
 :breadcrumb_title: Chapter XXXI
 :excerpt: Euclid XIII.18 unified semicircle diagram constructing all five regular polyhedron edges in one sphere and proving their strict descending size ordering.
 
 .. _compendio-cap_31:
 .. _compendio-cap_31-en:
 
-Chapter XXXI: To Find the Sides of All Five Regular Bodies
-==========================================================
+Chapter XXXI
+============
+
+.. rubric:: *Capitolo XXXI. A trouar li lati de tutti 5 corpi regulari*
 
 Now that we have shown how each of the five regular bodies is individually formed and placed in a sphere, it remains, in accordance with the :just:`eighteenth and last proposition of the thirteenth book <XIII.18>`, to set all five sides together in a single figure upon the diameter of one and the same sphere and compare their magnitudes and proportions with one another.
 

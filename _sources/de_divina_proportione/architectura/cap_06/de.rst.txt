@@ -5,6 +5,7 @@
 :folio: 0071
 :folios: 0071, 0072
 :title: Capitel VI. Es folgt, wie die Anordnung des Stilobaten oder Pilaster oder Basament der Säule getroffen werde
+:subtitle: Es folgt, wie die Anordnung des Stilobaten oder Pilaster oder Basament der Säule getroffen werde
 :breadcrumb_title: Capitel VI
 
 .. _architectura-cap_06-de:

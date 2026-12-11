@@ -5,6 +5,7 @@
 :folio: 0045
 :folios: 0045, 0046
 :title: Capitel LII. Vom ebenen vollen oder hohlen, und vom abgeschnittenen vollen oder hohlen, und vom erhöhten vollen oder hohlen und abgeschnittenen erhöhten vollen oder hohlen Dodekaeder, und seiner Erzeugung oder Abhängigkeit
+:subtitle: Vom ebenen vollen oder hohlen, und vom abgeschnittenen vollen oder hohlen, und vom erhöhten vollen oder hohlen und abgeschnittenen erhöhten vollen oder hohlen Dodekaeder, und seiner Erzeugung oder Abhängigkeit
 :breadcrumb_title: Capitel LII
 
 .. _compendio-cap_52-de:

@@ -5,6 +5,7 @@
 :folio: 0033
 :folios: 0033, 0034
 :title: Chapter XXVIII — Critical Notes
+:subtitle: How the Octahedron Exactly Inscribable in the Sphere Is Formed, and Its Proportion to the Sphere
 :breadcrumb_title: Chapter XXVIII
 
 .. _compendio-cap_28-notes:

@@ -3,6 +3,7 @@
 :folio: 0183
 :folios: 0183
 :title: Lettera Y
+:subtitle: Proporzioni costruttive della lettera y
 :breadcrumb_title: Lettera Y
 
 .. _plates-alphabet-y-it:

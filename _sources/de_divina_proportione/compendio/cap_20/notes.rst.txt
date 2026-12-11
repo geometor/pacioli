@@ -5,6 +5,7 @@
 :folio: 0029
 :folios: 0029
 :title: Chapter XX — Critical Notes
+:subtitle: On Its Eleventh Most Excellent Effect
 :breadcrumb_title: Chapter XX
 
 .. _compendio-cap_20-notes:

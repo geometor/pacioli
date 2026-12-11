@@ -5,6 +5,7 @@
 :folio: 0068
 :folios: 0068, 0069
 :title: Chapter III — Critical Notes
+:subtitle: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth
 :breadcrumb_title: Chapter III
 
 .. _architectura-cap_03-notes:

@@ -5,6 +5,7 @@
 :folio: 0017
 :folios: 0017, 0018
 :title: Chapter I — Critical Notes
+:subtitle: Epistle to the Most Excellent Prince Ludovico Maria Sforza, Duke of Milan
 :breadcrumb_title: Chapter I
 
 .. _compendio-cap_01-notes:
@@ -28,7 +29,7 @@ Historical and Philological Commentary
 3. **Leonardo da Vinci's Works in Milan**:
 
    - **The Sforza Equestrian Monument**: :person:`Pacioli <pacioli>` records the exact dimensions of :person:`Leonardo's <leonardo>` colossal clay model for the monument to :person:`Francesco Sforza <francesco-sforza>`: 12 Milanese *braccia* from the horse'spoll (*cervice*, misprinted *cerulee* in 1509) to the ground, which :person:`Pacioli <pacioli>` calibrates directly against a printed reference segment :g:`ab` on Folio 0017r (:math:`37\frac{4}{5}` times :g:`ab`), and an estimated bronze casting weight of 200,000 Milanese *libbre* (at 12 ounces per pound).
-   - **The Last Supper (*:term:`Cenacolo <simulacro>`*)**: Described as *el ligiadro de l'ardente desiderio de nostra salute :term:`simulacro <simulacro>`* ("the graceful simulacrum of the ardent desire for our salvation", alluding to Luke 22:15, *Desiderio desideravi hoc pascha manducare vobiscum*) in the refectory of :term:`Santa Maria delle Grazie <santa-maria-delle-grazie>`.
+   - **The Last Supper** (:term:`Cenacolo <simulacro>`): Described as *el ligiadro de l'ardente desiderio de nostra salute* :term:`simulacro <simulacro>` ("the graceful simulacrum of the ardent desire for our salvation", alluding to Luke 22:15, *Desiderio desideravi hoc pascha manducare vobiscum*) in the refectory of :term:`Santa Maria delle Grazie <santa-maria-delle-grazie>`.
    - **Leonardo's Treatises**: :person:`Pacioli <pacioli>` provides priceless documentary testimony that by 1498 :person:`Leonardo <leonardo>` had already completed a treatise on painting and human movements (:cite:`*libro de pictura e movimenti humani* <leonardo:pittura>`) and was actively writing a treatise on mechanics: local motion, percussion, weights, and accidental forces (*del moto locale, dele percussioni e pesi e dele forze tutte*).
    - :person:`**Giacomo Andrea da Ferrara** <giacomo-andrea>`: Architect and commentator on :person:`Vitruvius <vitruvius>`, closely bound to :person:`Leonardo <leonardo>` as a brother (*suo quanto fratello*, misprinted *quarto fratello* in the 1509 edition, as :person:`Winterberg <winterberg>` notes). He was executed by the French in May 1500 after the fall of Milan.
 

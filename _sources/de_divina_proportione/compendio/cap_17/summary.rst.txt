@@ -5,6 +5,7 @@
 :folio: 0028
 :folios: 0028
 :title: Chapter XVII — Summary
+:subtitle: On the Eighth Effect, the Converse of the Preceding
 :breadcrumb_title: Chapter XVII
 
 .. _compendio-cap_17-summary:

@@ -5,6 +5,7 @@
 :folio: 0040
 :folios: 0040
 :title: Capitolo XXXII. Dela proportione de dicti regulari fra loro e lor dependenti
+:subtitle: Dela proportione de dicti regulari fra loro e lor dependenti
 :breadcrumb_title: Capitolo XXXII
 
 .. _compendio-cap_32-it:
@@ -18,4 +19,4 @@ Le proportioni de luno alaltro sempre siranno irrational! per rispecto dela nost
 
 Duca altro douerne dire perche serebe crescere el volume de infinite irrationalita in le quali più presto lo intellecto seueria aconfundere che aprenderne piacer: alcui fine el nostro studio sempre fia intento equel tanto acio me pare douer esser bastante che in lo particular nostro tractato de dicti corpi composto nellopera nostra se detto al quale per la multitudine aluniuerso communicata facile fia el recorso. E medianti loro dimensioni in quel luogo poste secundo la peregrinezza deli ingegni sempre seneporra con lutilita reportarne grandilecto. E cosi similmente dico de tutti loro dependenti deli quali in quel luogo alquanti vene sonno posti.
 
-Vero e che per la io. del 14. la proportione del :term:`duodecedron <dodecahedron>` alo :term:`ycocedron <icosahedron>` quando ambe doi sieno facti in la medesima :term:`spera <spera>` se conclude essere aponto corno quella de tutte le sue superficie atutte le superficie di quello insiemi gionte. Eia i6. del dicto dici lo :term:`octocedron <octahedron>` esser diuisibile in 2 piramidi de altezza equali che fia para al semidiametro dela :term:`spera <spera>` doue fosse fabricato eie lor basi sonno quadrate. El qual quadrato superficiale fia sul duplo al quadrato del diametro dela :term:`spera <spera>`. La qual notitia a noi per sua niesura asai gioua eraediante quella amuolte altre sepo deuenire.
+Vero e che per la io. del 14. la proportione del :term:`duodecedron <dodecahedron>` alo :term:`ycocedron <icosahedron>` quando ambe doi sieno facti in la medesima :term:`spera <spera>` se conclude essere aponto como quella de tutte le sue superficie atutte le superficie di quello insiemi gionte. Eia 16. del dicto dici lo :term:`octocedron <octahedron>` esser diuisibile in 2 piramidi de altezza equali che fia para al semidiametro dela :term:`spera <spera>` doue fosse fabricato eie lor basi sonno quadrate. El qual quadrato superficiale fia sul duplo al quadrato del diametro dela :term:`spera <spera>`. La qual notitia a noi per sua niesura asai gioua eraediante quella amuolte altre sepo deuenire.

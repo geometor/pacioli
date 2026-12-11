@@ -5,6 +5,7 @@
 :folio: 0076
 :folios: 0076
 :title: Capitel XI. Vom Ursprung der Buchstaben bei allen Nationen
+:subtitle: Vom Ursprung der Buchstaben bei allen Nationen
 :breadcrumb_title: Capitel XI
 
 .. _architectura-cap_11-de:

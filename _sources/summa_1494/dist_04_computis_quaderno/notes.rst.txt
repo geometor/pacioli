@@ -4,6 +4,7 @@
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fols. 198v–210v
 :title: Ninth Distinction — Critical Notes
+:subtitle: Critical Notes
 :breadcrumb_title: Distinction IX
 
 .. _summa-unit-04-notes:

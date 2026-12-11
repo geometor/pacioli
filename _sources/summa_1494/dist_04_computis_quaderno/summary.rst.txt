@@ -4,6 +4,7 @@
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fols. 198v–210v
 :title: Ninth Distinction — Summary
+:subtitle: Summary
 :breadcrumb_title: Distinction IX
 
 .. _summa-unit-04-summary:

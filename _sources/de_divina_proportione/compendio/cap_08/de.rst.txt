@@ -5,6 +5,7 @@
 :folio: 0025
 :folios: 0025
 :title: Capitel VIII. Wie die nach der Proportion von einem mittleren und zwei äusseren Abschnitten getheilte Grösse verstanden wird
+:subtitle: Wie die nach der Proportion von einem mittleren und zwei äusseren Abschnitten getheilte Grösse verstanden wird
 :breadcrumb_title: Capitel VIII
 
 .. _compendio-cap_08-de:

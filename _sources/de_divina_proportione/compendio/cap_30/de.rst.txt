@@ -5,6 +5,8 @@
 :folio: 0036
 :folios: 0036, 0037, 0038
 :title: Capitel XXX. Den Körper aus zwölf gleichseitigen und gleichwinkligen Fünfecken herstellen zu können, so dass die angenommene Kugel ihn genau einschliesse
+:card_image: de_divina_proportione/compendio/cap_30/0036.g1.svg
+:subtitle: Den Körper aus zwölf gleichseitigen und gleichwinkligen Fünfecken herstellen zu können, so dass die angenommene Kugel ihn genau einschliesse
 :breadcrumb_title: Capitel XXX
 
 .. _compendio-cap_30-de:
@@ -13,6 +15,9 @@ Capitel XXX. Den Körper aus zwölf gleichseitigen und gleichwinkligen Fünfecke
 =========================================================================================================================================================
 
 Die Seite des genannten Körpers wird offenbar irrational sein, was Rest genannt wird. Man zeichne einen Kubus auf die von uns gelehrte Art, so dass ihn die angenommene Kugel genau umgebe. Und es seien von diesem Kubuo die beiden Oberflächen ab und ac, und stellen wir uns jetzt vor, dass ab die obere davon, und die Fläche ac eine der Seitenflächen sei. Und die Linie ad sei diesen beiden Flächen gemeinsam. Man halbire nun in der Fläche ab die zwei gegenüberliegenden Seiten, nämlich bd und die ihr gegenüberstehende Seite und verbinde die Theilpunkte mittelst der Linie ef.
+
+.. picture:: 0036.g1.svg
+   :alt: Dodecahedron pentagonal roof construction upon the inscribed cube face abcd (Paganini 1509, f. 10v)
 
 Und ebenso halbire man die Seite ad und die ihr gegenüberliegende in der Fläche ac, und die Theilpunkte verbinde man durch eine gerade Linie, deren Hälfte gh sei, und es sei der Punkt h der Mittelpunkt der Linie ad. Ebenso halbire man die Linie ef im Punkt k und ziehe hk. Sodann wirst du jede der drei Linien ek, kf und hg nach der Proportion, die einen mittlem und zwei äussere Abschnitte hat in den drei Punkten l, m, q, theilen und es seien ihre grössern Abschnitte Ik, km, gq, die offenbar einander gleich sind, sofern alle getheilten Linien gleich, d. h. jede von ihnen gleich der halben Kubusseite war.
 
@@ -32,7 +37,7 @@ Es ist ausserdem nach der schon zweimal erwähnten vorletzten des elften klar, d
 
 Auf dieselbe Art wirst du beweisen, dass der <C dpn = <! dra sei, da du zeigen wirst, dass das Quadrat von dn gleich dem Vierfachen der halben Kubusseite ist. Insofern nun dem hier Gesagten zufolge das Pentagon gleichseitig ist und drei gleiche Winkel hat, so wird es nach der siebenten des dreizehnten gleichwinklig sein.
 
-Wenn wir daher auf diesem Wege und mit ähnlichem Verfahren über jeder der andern Seiten des Kubus ein gleichseitiges und gleichwinkliges Pentagon errichten werden, so wird sich ein fester, von zwölf gleichseitigen und auch gleichwinkligen Pentagonen entscil. wegen der aus obiger Proportion folgenden Aehnlichkeit der beiden Dreiecke ksh und qrh, da die Summe der beiden anstossenden Winkel plus dem durch die beiden Kubusflächen eingeschlossenen zusammen gleich iSo\*\* sind.
+Wenn wir daher auf diesem Wege und mit ähnlichem Verfahren über jeder der andern Seiten des Kubus ein gleichseitiges und gleichwinkliges Pentagon errichten werden, so wird sich ein fester, von zwölf gleichseitigen und auch gleichwinkligen Pentagonen entscil. wegen der aus obiger Proportion folgenden Aehnlichkeit der beiden Dreiecke ksh und qrh, da die Summe der beiden anstossenden Winkel plus dem durch die beiden Kubusflächen eingeschlossenen zusammen gleich 180° sind.
 
 Der Kürze wegen ist hier und im Folgenden dieser Ausdruck für den gleichbedeutenden: „nach der Proponion, die einen mittlem und zwei äussere Abschnitte'' hat, gesetzt worden. haltener Körper ergeben. Denn der Kubus hat zwölf Kanten. Es bleibt jetzt noch zu zeigen, dass ebendieser Körper genau von der gegebenen Kugel umgrenzt sei, was folgendermassen sich ergeben wird, nämlich: Man lege durch die Linie 5Ä: zwei Ebenen, welche den Kubus theilen, wovon die eine ihn in der Linie hlc, die andere in der Linie ef schneiden möge. Und nach der vierzigsten des elften wird die gemeinsame DurchschnittsUnie dieser beiden Ebenen den Durchmesser i) des Kubus halbiren und ebenso umgekehrt wird sie selbst vom genannten Durchmesser halbirt.
 

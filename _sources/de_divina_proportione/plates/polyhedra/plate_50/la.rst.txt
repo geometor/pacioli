@@ -5,6 +5,7 @@
 :excerpt: Tabula XLIX (1509): Columna laterata penthagona solida a Leonardo Vincio delineata.
 :media_style: dark-plate
 :title: Tabula XLIX — Columna Laterata Penthagona Solida
+:subtitle: Columna Laterata Penthagona Solida
 :breadcrumb_title: Tabula XLIX
 
 .. _plates-polyhedra-plate_50-la:
@@ -19,3 +20,5 @@ Tabula XLIX — Columna Laterata Penthagona Solida
    :class: archival-plate
 
    *Columna Laterata Penthagona Solida* (:term:`Κίων πλευρώδης πεντάγωνος <colonna-pentagona>` στερεός)
+
+- **Inscriptio Marginalis (1509)**: *Cion Pleurodis pentagonos Stereos*

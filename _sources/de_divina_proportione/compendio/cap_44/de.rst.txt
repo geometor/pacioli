@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitel XLIV. Wie der Kubus im Ikosaeder gebildet wird
+:subtitle: Wie der Kubus im Ikosaeder gebildet wird
 :breadcrumb_title: Capitel XLIV
 
 .. _compendio-cap_44-de:

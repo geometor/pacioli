@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Capitolo XVI. Dela compositione del cornicione
+:subtitle: Dela compositione del cornicione
 :breadcrumb_title: Capitolo XVI
 
 .. _architectura-cap_16-it:

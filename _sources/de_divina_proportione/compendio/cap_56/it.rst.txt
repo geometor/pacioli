@@ -5,6 +5,7 @@
 :folio: 0049
 :folios: 0049, 0050
 :title: Capitolo LVI. Del corpo sperico la sua formatione
+:subtitle: Del corpo sperico la sua formatione
 :breadcrumb_title: Capitolo LVI
 
 .. _compendio-cap_56-it:
@@ -16,10 +17,7 @@ XL. Per molti la :term:`spera <spera>` e stata diffinita che cosa la sia. maxime
 
 Cioè facto el :term:`semicirculo <semicirculo>` sopra qual voi linea fermando quella el dicto :term:`semicirculo <semicirculo>` se meni atorno con tutta suareuolutione quel tal corpo che cosi fia descripto si chiama :term:`spera <spera>`. Del quale el centro fia el centro del dicto :term:`semicirculo <semicirculo>` cosi circonducto. Commo fia el :term:`semicirculo <semicirculo>` e. facto sopra la linea ab. facto centro el ponto e. e tutto larco suo sia la parte dela circumferentia adb.
 
-Dico che fermando la dieta linea ab. qual fia :term:`dyametro <dyametro>` de dicto :term:`semicirculo <semicirculo>` e quello '/? sopra lei circumducendo. commenzando dal pontQ d. andando verso la parte inferiore e tornando verso la superiore con suo arco el ) dicto ponto d. onde prima se mosse, ouer per lopposito. andando verso la supcriore e tornando verso la superiore pur con larco al dicto ponto d. quel tal rotondo facto da dicto :term:`semicirculo <semicirculo>` in sua reuolutione fia dicto corpo sperico: e :term:`spera <spera>` yraaginando coromo se deue che dicto :term:`semicirculo <semicirculo>` gratia exempli fia vn mezzo taglieri materiale che aliter non formarla corpo, peroche solo larco circunducto non fa vestigio siando linea senza ampiezà e profondita e questo a sua notitia e causatione sia detto.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
 .. picture:: 0049.g2.svg
-   :alt: Calibrated vector diagram for 0049.g2.png
+   :alt: Semicircle aeb revolved about fixed diameter ab to generate the sphere (Paganini 1509, f. 17r)
+
+Dico che fermando la dicta linea ab. qual fia :term:`dyametro <dyametro>` de dicto :term:`semicirculo <semicirculo>` e quello '/? sopra lei circumducendo. commenzando dal pontQ d. andando verso la parte inferiore e tornando verso la superiore con suo arco el ) dicto ponto d. onde prima se mosse, ouer per lopposito. andando verso la supcriore e tornando verso la superiore pur con larco al dicto ponto d. quel tal rotondo facto da dicto :term:`semicirculo <semicirculo>` in sua reuolutione fia dicto corpo sperico: e :term:`spera <spera>` yraaginando coromo se deue che dicto :term:`semicirculo <semicirculo>` gratia exempli fia vn mezzo taglieri materiale che aliter non formarla corpo, peroche solo larco circunducto non fa vestigio siando linea senza ampiezà e profondita e questo a sua notitia e causatione sia detto.

@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XL — Critical Notes
+:subtitle: On the Placement of the Icosahedron in the Dodecahedron
 :breadcrumb_title: Chapter XL
 
 .. _compendio-cap_40-notes:

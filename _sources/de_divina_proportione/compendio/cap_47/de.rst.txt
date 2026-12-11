@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Capitel XLVII. Wie in jedem der genannten regulären Körper die Kugel gebildet werde
+:subtitle: Wie in jedem der genannten regulären Körper die Kugel gebildet werde
 :breadcrumb_title: Capitel XLVII
 
 .. _compendio-cap_47-de:

@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Chapter XVI — Critical Notes
+:subtitle: On the Composition of the Cornice
 :breadcrumb_title: Chapter XVI
 
 .. _architectura-cap_16-notes:

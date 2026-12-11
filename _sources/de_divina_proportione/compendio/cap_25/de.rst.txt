@@ -5,6 +5,7 @@
 :folio: 0031
 :folios: 0031, 0032
 :title: Capitel XXV. Warum es nicht mehr als fünf regelmässige Körper geben kann
+:subtitle: Warum es nicht mehr als fünf regelmässige Körper geben kann
 :breadcrumb_title: Capitel XXV
 
 .. _compendio-cap_25-de:
@@ -25,9 +26,3 @@ Daher ist es möglich, aus drei Winkeln einer solchen ebenen Figur einen körper
 Daher kann man aus sechs Winkeln oder mehr von ebensolchen Dreiecken keinen körperlichen Winkel bilden, aber aus drei und vier und aus fünf kann man ihn bilden. Und sofern drei Winkel des gleichseitigen Dreiecks einen körperlichen Winkel enthalten, deshalb wird aus gleichseitigen Dreiecken der von vier gleichseitigen Dreiecksflächen begrenzte Körper gebildet, :term:`Tetraeder <tetrahedron>` genannt. Und wenn ferner vier solche Dreiecke zusammenlaufen, entsteht der achtflächige Körper, :term:`Oktaeder <octahedron>` genannt, und wenn fünf gleichseitige Dreiecke einen körperlichen Winkel enthalten, dann bildet sich der :term:`Ikosaeder <icosahedron>` genannte Körper zu zwanzig gleichseitigen und gleichwinkligen Dreiecksflächen.
 
 Es ist daher nach dem was wir gesagt, völlig klar, warum der regelmässigen Körper soviele und solche und nicht mehr existiren etc.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0032.g1.svg
-   :alt: Calibrated vector diagram for 0032.g1.png

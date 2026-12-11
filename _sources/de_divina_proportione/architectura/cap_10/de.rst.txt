@@ -5,6 +5,7 @@
 :folio: 0076
 :folios: 0076
 :title: Capitel X. Von den runden und eckigen Pyramiden
+:subtitle: Von den runden und eckigen Pyramiden
 :breadcrumb_title: Capitel X
 
 .. _architectura-cap_10-de:

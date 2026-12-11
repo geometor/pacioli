@@ -3,6 +3,7 @@
 :folio: 0161
 :folios: 0161
 :title: Buchstabe M
+:subtitle: Konstruktive Proportionen des Buchstabens M
 :breadcrumb_title: Buchstabe M
 
 .. _plates-alphabet-m-de:

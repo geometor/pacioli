@@ -5,6 +5,7 @@
 :folio: 0027
 :folios: 0027
 :title: Chapter XIV — Critical Notes
+:subtitle: On Its Fifth Marvelous Effect
 :breadcrumb_title: Chapter XIV
 
 .. _compendio-cap_14-notes:

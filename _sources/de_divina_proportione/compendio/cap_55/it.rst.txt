@@ -5,6 +5,7 @@
 :folio: 0048
 :folios: 0048, 0049
 :title: Capitolo LV. Del modo a saperne oltra li dicti più formare e commo loro forme in infinito procedano
+:subtitle: Del modo a saperne oltra li dicti più formare e commo loro forme in infinito procedano
 :breadcrumb_title: Capitolo LV
 
 .. _compendio-cap_55-it:
@@ -20,6 +21,9 @@ Equella del :term:`tetracedron <tetrahedron>` la dette alo elemento del fuoco pe
 
 Perochó conciosia che lasia circundata de più basi che alcuna de laltre: li parse che la conuenisse in la :term:`spera <spera>` più presto al moto dela cosa che spargendo scende: che de quella che ascende. Eia forma del 1 2 basi pentagone atribui al cielo si commo a quello che e receptaculo de tutte le cose, questo :term:`duodecedron <dodecahedron>` el simile fia receptaculo e albergo de tutti glialtri 4 :term:`corpi regulari <corpi-regulari>` commo apare in le loro inscriptioni vno in laltro. E ancora commo dici Alcinouo sopra el :cite:`Timeo <plato:timaeus:53c-56c>` de :person:`Platone <plato>`, perche si commo nel cielo sonno 12 segni nel suo zodiaco e ognuno de quelli in 30 equali parti se diuide che tutta la sua annuale reuolutione fia 360.
 
+.. picture:: 0049.g1.svg
+   :alt: Twenty-rayed polyhedral elevation profile in a regular pentagon (Paganini 1509, f. 17r)
+
 Cosi questo :term:`duodecedron <dodecahedron>` ha in se 12 basi pentagone de lequali ognuna in 5 trianguli resoluta fermando el ponte in mezzo e ognuno de dicti triangoli in 6 scaleni: che in tutte basi son 3o triangulari per vna: che fra tutte sonno 360 commo dicto zodiaco. E queste tali forme da :person:`Calcidio <chalcidius>` celeberrimo philosopho exponendo el dicto :cite:`Timeo <plato:timaeus:53c-56c>` molto sonno commendate. E cosi da :person:`Macrobio <macrobius>`.
 
 :person:`Apuleio <apuleius>` e moltissimi altri: perche in vero sonno de ogni commend,atione degni, per le ragioni che in loro fabriche se aducano mostrando la sufficientia de diete 5 forme si commo el numero de dicti simplici non si pò in natura accrescere, cosi queste 5 regulari non e possibile asegnarne più che de basi e de lati e de anguli sienno equali: e che in :term:`spera <spera>` collocati toccando vnangolo tutti tocchino. Perche se in natura se potesse vn sexto corpo semplice asegnare el sumrao opefice verebbe a esser stato in le sue cose diminuto e senza prudenza da giudicarlo, non hauendo a principio tutto el bisogno oportuno a lei cognosciuto.
@@ -27,9 +31,3 @@ Cosi questo :term:`duodecedron <dodecahedron>` ha in se 12 basi pentagone de leq
 E per questo certamente e non per altro mosso comprendo :person:`Platone <plato>` queste tali commo e dicto a ciascuno deli dicti semplici altribuisse cosi argumentando: cioè commo buonissimo geometra e profondissimo mathematjco. vedendo le 5 varie forme de questi non poter per alcun modo alcunaltra che al sperico tenda de lati basi e angoli commo e dicto equali ymaginarse ne formare commo in la penultima del 13. se mostra e per noi aloportuno saduci non immeritamente argui le ditte aduenire ali 5 semplici. Eda quelli ognaltra forma dependere.
 
 E auenga che questi 5 sienno soli chiamati regulari non pero se exclude la :term:`spera <spera>` che non sia sopra tutti regularissima: e ognaltro da quella deriuarse commo dala causa dele cause più sublime: e in lei non e varietà alcuna ma vniformita per tutto e in ogni luogo ha suo principio e fine e dextro e sinistro. La cui forma onde se causi qui sequente ponendo fine a dicti dependenti lo diremo: e successiuamente de tutti glialtri corpi oblonghi: cioè che più longhi che larghi sonno.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0049.g1.svg
-   :alt: Calibrated vector diagram for 0049.g1.png

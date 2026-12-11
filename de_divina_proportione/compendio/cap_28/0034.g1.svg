@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" class="euclid-graphic" data-graphic-id="0034.g1" data-folio="0034" data-graphic="g1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 226" width="325" height="226" class="euclid-graphic" data-graphic-id="0034.g1" data-folio="0034" data-graphic="g1" data-coord-space="pixel">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -168,34 +168,34 @@
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
     </marker>
   </defs>
-  <g id="elements">
-    <path id="el-semi" data-ref="( C B )" data-type="arc" class="geom-circle" d="M 292 178 A 132 132 0 0 0 28 178" />
+  <g id="graphics" data-layer="graphics">
+    <polygon id="el-tri-adb" data-ref="&lt; A D B &gt;" data-type="polygon" points="16.5,184.84 165,36.35 313.5,184.84" class="geom-polygon" />
+    <path id="el-AB" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 16.5 184.84 L 165 184.84 L 313.5 184.84" />
+    <path id="el-AD" data-ref="/ A D /" data-type="segment" class="geom-line" d="M 16.5 184.84 L 90.75 110.59 L 165 36.35" />
+    <path id="el-CD" data-ref="/ C D /" data-type="segment" class="geom-line" d="M 165 184.84 L 165 110.59 L 165 36.35" />
+    <path id="el-DB" data-ref="/ D B /" data-type="segment" class="geom-line" d="M 165 36.35 L 239.25 110.59 L 313.5 184.84" />
   </g>
-  <g id="graphics">
-    <polygon id="el-tri-adb" data-ref="&lt; A D B &gt;" data-type="polygon" points="28,178 160,46 292,178" class="geom-polygon" />
-    <path id="el-AB" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 28 178 L 160 178 L 292 178" />
-    <path id="el-AD" data-ref="/ A D /" data-type="segment" class="geom-line" d="M 28 178 L 94 112 L 160 46" />
-    <path id="el-CD" data-ref="/ C D /" data-type="segment" class="geom-line" d="M 160 178 L 160 112 L 160 46" />
-    <path id="el-DB" data-ref="/ D B /" data-type="segment" class="geom-line" d="M 160 46 L 226 112 L 292 178" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <path id="hl-semi" data-ref="( C B )" class="geom-circle geom-overlay" d="M 313.5 184.84 A 148.5 148.5 0 0 0 16.5 184.84" />
+    <polygon id="hl-tri-adb" data-ref="&lt; A D B &gt;" points="16.5,184.84 165,36.35 313.5,184.84" class="geom-polygon geom-overlay" />
+    <path id="hl-AB" data-ref="/ A B /" class="geom-bold geom-overlay" d="M 16.5 184.84 L 165 184.84 L 313.5 184.84" />
+    <path id="hl-AD" data-ref="/ A D /" class="geom-line geom-overlay" d="M 16.5 184.84 L 90.75 110.59 L 165 36.35" />
+    <path id="hl-CD" data-ref="/ C D /" class="geom-line geom-overlay" d="M 165 184.84 L 165 110.59 L 165 36.35" />
+    <path id="hl-DB" data-ref="/ D B /" class="geom-line geom-overlay" d="M 165 36.35 L 239.25 110.59 L 313.5 184.84" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path id="hl-semi" data-ref="( C B )" class="geom-circle geom-overlay" d="M 292 178 A 132 132 0 0 0 28 178" />
-    <polygon id="hl-tri-adb" data-ref="&lt; A D B &gt;" points="28,178 160,46 292,178" class="geom-polygon geom-overlay" />
-    <path id="hl-AB" data-ref="/ A B /" class="geom-bold geom-overlay" d="M 28 178 L 160 178 L 292 178" />
-    <path id="hl-AD" data-ref="/ A D /" class="geom-line geom-overlay" d="M 28 178 L 94 112 L 160 46" />
-    <path id="hl-CD" data-ref="/ C D /" class="geom-line geom-overlay" d="M 160 178 L 160 112 L 160 46" />
-    <path id="hl-DB" data-ref="/ D B /" class="geom-line geom-overlay" d="M 160 46 L 226 112 L 292 178" />
+  <g id="elements" data-layer="elements">
+    <path id="el-semi" data-ref="( C B )" data-type="arc" class="geom-circle" d="M 313.5 184.84 A 148.5 148.5 0 0 0 16.5 184.84" />
   </g>
-  <g id="points">
-    <circle id="el-pt-A" data-ref="A" data-type="point" cx="28" cy="178" r="3.2" class="geom-point" />
-    <circle id="el-pt-C" data-ref="C" data-type="point" cx="160" cy="178" r="3.2" class="geom-point" />
-    <circle id="el-pt-B" data-ref="B" data-type="point" cx="292" cy="178" r="3.2" class="geom-point" />
-    <circle id="el-pt-D" data-ref="D" data-type="point" cx="160" cy="46" r="3.2" class="geom-point" />
+  <g id="points" data-layer="points">
+    <circle id="el-pt-A" data-ref="A" data-type="point" cx="16.5" cy="184.84" r="3.2" class="geom-point" />
+    <circle id="el-pt-C" data-ref="C" data-type="point" cx="165" cy="184.84" r="3.2" class="geom-point" />
+    <circle id="el-pt-B" data-ref="B" data-type="point" cx="313.5" cy="184.84" r="3.2" class="geom-point" />
+    <circle id="el-pt-D" data-ref="D" data-type="point" cx="165" cy="36.35" r="3.2" class="geom-point" />
   </g>
-  <g id="labels">
-    <text id="lbl-a" data-ref="A" x="24" y="196" text-anchor="middle" class="geom-label">a</text>
-    <text id="lbl-c" data-ref="C" x="160" y="196" text-anchor="middle" class="geom-label">c</text>
-    <text id="lbl-b" data-ref="B" x="296" y="196" text-anchor="middle" class="geom-label">b</text>
-    <text id="lbl-d" data-ref="D" x="160" y="34" text-anchor="middle" class="geom-label">d</text>
+  <g id="labels" data-layer="labels">
+    <text id="lbl-a" data-ref="A" x="12" y="205.09" text-anchor="middle" class="geom-label">a</text>
+    <text id="lbl-c" data-ref="C" x="165" y="205.09" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-b" data-ref="B" x="318" y="205.09" text-anchor="middle" class="geom-label">b</text>
+    <text id="lbl-d" data-ref="D" x="165" y="22.85" text-anchor="middle" class="geom-label">d</text>
   </g>
 </svg>

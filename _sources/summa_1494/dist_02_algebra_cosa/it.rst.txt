@@ -4,6 +4,7 @@
 :folio: Part I fol. 112r & fol. 144v
 :folios: Part I fol. 112r & fol. 144v, Part I fol. 145r, Part I fol. 146r, Part I fol. 150r
 :title: Distinctione Ottava. De l'Arte Maggiore, ditta la Regola dela Cosa ouer Alghebra e Almucabala
+:subtitle: De l'Arte Maggiore, ditta la Regola dela Cosa ouer Alghebra e Almucabala
 :breadcrumb_title: Distinctione VIII
 
 .. _summa-unit-02-it:

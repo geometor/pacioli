@@ -5,6 +5,7 @@
 :folio: 0080
 :folios: 0080
 :title: Capitel XVIII. Wie Steinmetzen und andern Sculptoren besagte Körper empfohlen werden
+:subtitle: Wie Steinmetzen und andern Sculptoren besagte Körper empfohlen werden
 :breadcrumb_title: Capitel XVIII
 
 .. _architectura-cap_18-de:

@@ -4,6 +4,7 @@
 :folio: [prelim. fol. 1r–1v]
 :folios: [prelim. fol. 1r–1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
 :title: First Distinction — Critical Notes
+:subtitle: Critical Notes
 :breadcrumb_title: Distinction I
 
 .. _summa-unit-01-notes:

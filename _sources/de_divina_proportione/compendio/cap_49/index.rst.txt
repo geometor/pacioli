@@ -4,16 +4,17 @@
 :folio: 0044
 :folios: 0044
 :excerpt: Catalog of the cube or hexahedron in regular, truncated (cuboctahedron), and elevated forms across solid and skeletal perspective views (Plates VII–XII).
-:card_image: de_divina_proportione/plates/polyhedra/plate_09/0203.g1.png
-:media_style: dark-plate
-:title: Chapter XLIX: On the Plane, Truncated, Elevated, and Elevated Truncated Hexahedron, Solid or Hollow
+:title: Chapter XLIX
+:subtitle: On the Plane, Truncated, Elevated, and Elevated Truncated Hexahedron, Solid or Hollow
 :breadcrumb_title: Chapter XLIX
 
 .. _compendio-cap_49:
 .. _compendio-cap_49-en:
 
-Chapter XLIX: On the Plane, Truncated, Elevated, and Elevated Truncated Hexahedron, Solid or Hollow
-===================================================================================================
+Chapter XLIX
+============
+
+.. rubric:: *Capitolo XLIX. Delo exacedron piano solido o ver vacuo absciso solido o ver vacuo eleuato piano et eleuato absciso*
 
 Following the same threefold order—regular, truncated (*absciso*), and elevated (*elevato*), each in solid (*solido*) and hollow (*vacuo*) perspective—we now describe the second regular body, the :term:`**exacedron** <exahedron>` or **cube**, and its immediate dependents (:ref:`Plates VII–XII <plates-polyhedra-en>`).
 

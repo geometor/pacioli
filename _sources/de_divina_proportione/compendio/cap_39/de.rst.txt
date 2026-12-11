@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitel XXXIX. Von der Bildung des Dodekaeders im Ikosaeder
+:subtitle: Von der Bildung des Dodekaeders im Ikosaeder
 :breadcrumb_title: Capitel XXXIX
 
 .. _compendio-cap_39-de:

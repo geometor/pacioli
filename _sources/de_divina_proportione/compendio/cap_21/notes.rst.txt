@@ -5,6 +5,7 @@
 :folio: 0029
 :folios: 0029, 0030
 :title: Chapter XXI — Critical Notes
+:subtitle: On Its Twelfth Almost Incomprehensible Effect
 :breadcrumb_title: Chapter XXI
 
 .. _compendio-cap_21-notes:
@@ -29,7 +30,7 @@ Historical and Philological Commentary
 
    - In :person:`Campanus <campanus>`'s Latin text of Book XIV, Proposition 9 proves this exact relation between the cube edge and :term:`icosahedron <icosahedron>` edge via the segments of a line cut in :term:`extreme and mean ratio <extrema-et-media-ratio>`.
 
-2. **Universal / Bound Roots (*Radici Universali / Radici Legate*)**: Pacioli introduces the Renaissance algebraic term *:term:`radice universale <radice-universale>`* or *:term:`radice legata <radice-universale>`* (written *R.V.* in the *Summa*, Distinctio VIII, Tractatus 3, f. 120r), where the radical sign governs an entire binomial or :term:`apotome <residuo>` (:math:`\sqrt{250 - \sqrt{12500}}`).
+2. **Universal / Bound Roots (*Radici Universali / Radici Legate*)**: Pacioli introduces the Renaissance algebraic term :term:`radice universale <radice-universale>` or :term:`radice legata <radice-universale>` (written *R.V.* in the *Summa*, Distinctio VIII, Tractatus 3, f. 120r), where the radical sign governs an entire binomial or :term:`apotome <residuo>` (:math:`\sqrt{250 - \sqrt{12500}}`).
 
 Constantin Winterberg's Commentary (1889 Edition)
 -------------------------------------------------

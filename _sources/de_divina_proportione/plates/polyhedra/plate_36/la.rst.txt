@@ -5,6 +5,7 @@
 :excerpt: Tabula XXXVI (1509): Vigintisex basium planum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXXVI — Vigintisex Basium Planum Vacuum
+:subtitle: Vigintisex Basium Planum Vacuum
 :breadcrumb_title: Tabula XXXVI
 
 .. _plates-polyhedra-plate_36-la:
@@ -19,3 +20,5 @@ Tabula XXXVI — Vigintisex Basium Planum Vacuum
    :class: archival-plate
 
    :term:`*Vigintisex Basium Planum Vacuum* <vigintisex-basium>` (:term:`Εἰκοσιεξάεδρον <vigintisex-basium>` :term:`ἐπίπεδον <planum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Icosiexaedron. Epipedon Cenon*

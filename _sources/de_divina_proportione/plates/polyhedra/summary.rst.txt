@@ -3,6 +3,7 @@
 :layout: book
 :canonical_id: Appendix III
 :folio: 0187–0309
+:subtitle: Overview of Leonardo da Vinci's Sixty Perspective Woodcuts of Solid and Skeletal Polyhedra (Folios 0187–0309)
 
 .. _plates-polyhedra-summary:
 

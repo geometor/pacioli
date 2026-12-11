@@ -5,6 +5,7 @@
 :folio: 0028
 :folios: 0028
 :title: Chapter XVIII — Summary
+:subtitle: On Its Ninth Effect, Surpassing All the Others
 :breadcrumb_title: Chapter XVIII
 
 .. _compendio-cap_18-summary:

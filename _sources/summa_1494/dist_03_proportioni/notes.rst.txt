@@ -4,6 +4,7 @@
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73r 83r, Part I fols. 73v–74r, Part I Dist. VI & Part II Dist. VIII
 :title: Sixth Distinction — Critical Notes
+:subtitle: Critical Notes
 :breadcrumb_title: Distinction VI
 
 .. _summa-unit-03-notes:

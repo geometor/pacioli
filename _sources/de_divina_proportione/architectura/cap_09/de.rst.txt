@@ -5,6 +5,7 @@
 :folio: 0075
 :folios: 0075, 0076
 :title: Capitel IX. Von den kantigen Säulen
+:subtitle: Von den kantigen Säulen
 :breadcrumb_title: Capitel IX
 
 .. _architectura-cap_09-de:

@@ -5,6 +5,7 @@
 :folio: 0048
 :folios: 0048, 0049
 :title: Chapter LV — Summary
+:subtitle: On the Way to Form Still More Bodies Beyond Those Mentioned, and How Their Forms Proceed to Infinity
 :breadcrumb_title: Chapter LV
 
 .. _compendio-cap_55-summary:

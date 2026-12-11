@@ -4,16 +4,17 @@
 :folio: 0067
 :folios: 0067, 0068
 :excerpt: Horizontal profile-to-nape subdivisions of the human head, modular ratios of the eye and ear, and the painter's perspective grid (rete) used to transfer proportions faithfully.
-:card_image: de_divina_proportione/plates/architectural/caput_humanum/0137.g1.png
-:media_style: dark-plate
-:title: Chapter II: On the Distance from the Profile to the Nape of the Said Head, and the Parts Between Them, Eye and Ear
+:title: Chapter II
+:subtitle: On the Distance from the Profile to the Nape of the Said Head, and the Parts Between Them, Eye and Ear
 :breadcrumb_title: Chapter II
 
 .. _architectura-cap_02:
 .. _architectura-cap_02-en:
 
-Chapter II: On the Distance from the Profile to the Nape of the Said Head, and the Parts Between Them, Eye and Ear
-==================================================================================================================
+Chapter II
+==========
+
+.. rubric:: *Capitolo II. Dela distantia del profilo al cotozzo de dicta testa e dele parti che in quella se interpongano, ochio e oregia*
 
 Having explained the vertical divisions of the facial profile :math:`mk`, we now set forth the horizontal divisions across the width of the head from the front profile :math:`mk` to the nape (:term:`*cotozzo* <cotozzo>`) :math:`a`, the proportions of the **eye**, **ear**, **neck**, **occiput**, and **crown**, and the instrument called the **net** (*la rete*) used by painters.
 

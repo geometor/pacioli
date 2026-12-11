@@ -5,6 +5,7 @@
 :folio: 0078
 :folios: 0078
 :title: Capitel XIII. Vom Intervall zwischen einem Tygraphen und dem andern
+:subtitle: Vom Intervall zwischen einem Tygraphen und dem andern
 :breadcrumb_title: Capitel XIII
 
 .. _architectura-cap_13-de:

@@ -4,6 +4,7 @@
 :folio: Part I fols. 19r–67v
 :folios: Part I fols. 19r–67v, Part I fols. 112r–125v, Part I fols. 145r–146r, Part I fols. 149v–150r
 :title: Eighth Distinction — Summary
+:subtitle: Summary
 :breadcrumb_title: Distinction VIII
 
 .. _summa-unit-02-summary:

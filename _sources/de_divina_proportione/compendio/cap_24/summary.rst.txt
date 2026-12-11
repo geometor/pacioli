@@ -5,6 +5,7 @@
 :folio: 0031
 :folios: 0031
 :title: Chapter XXIV — Summary
+:subtitle: How the Said Effects Concur in the Composition of All the Regular Bodies and Their Dependents
 :breadcrumb_title: Chapter XXIV
 
 .. _compendio-cap_24-summary:

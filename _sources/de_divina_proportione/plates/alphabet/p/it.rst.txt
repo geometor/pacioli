@@ -3,6 +3,7 @@
 :folio: 0169
 :folios: 0169
 :title: Lettera P
+:subtitle: Proporzioni costruttive della lettera p
 :breadcrumb_title: Lettera P
 
 .. _plates-alphabet-p-it:

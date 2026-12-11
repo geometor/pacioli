@@ -5,6 +5,7 @@
 :folio: 0053
 :folios: 0053
 :title: Capitel LXI. Von den kantigen fünfseitigen Säulen
+:subtitle: Von den kantigen fünfseitigen Säulen
 :breadcrumb_title: Capitel LXI
 
 .. _compendio-cap_61-de:
@@ -19,9 +20,3 @@ Jedes Pentagon aber, was drei unter sich gleiche Winkel hat, wird, wenn es gleic
 Und weil, erhabener Herzog, die Arten der kantigen Säulen ins Unendliche anwachsen können, der Verschiedenheit der gradlinigen Figuren von mehr oder weniger Seiten entsprechend: Da bei jeder kantigen Säule ihre beiden Grundflächen, d. h. höchste und tiefste, nothwendigerweise zwei gradlinige gleiche Figuren sein müssen, d. h. dass sie in der Seitenzahl übereinstimmen, so dass nicht etwa die eine Basis drei, die andere vierseitig ist, und auch von gleichen Seiten und Winkeln unter einander der Gleichartigkeit der Säulen entsprechend, wie verschieden sie auch Varietäten unter sich machen mögen, indem sie dieselben bald gleichseitig und bald ungleichseitig bilden, deswegen scheint es mir nicht am Platze, mich in den genannten weiter zu verbreiten, sondern nur in Erinnerung zu bringen, dass ihre Benennung stets von den Grundflächen abgeleitet wird, d. h. je nachdem die Basen sind, werden sie benannt, z. B. wenn die Basen dreieckig sind, wie es vorher bei dem riegelförmigen Körper der Fall, so werden sie dreiseitig genannt.
 
 Und wenn dieselben tetragonisch oder vierseitig sind, werden sie vierseitige genannt, und wenn pentagonisch, fünfseitige, und wenn sie von sechs Seiten, werden sie sechsseitige genannt u. s. f. Aber mögen die Grundflächen sein, welcherart sie wollen, stets werden die Seitenflächen jeder vierseitig, rechtwinklig sein. Und von beiden der bis hierher erwähnten, zeigen ihre materiellen Formen dem Auge, was hinsichtlich der Zahl gesagt, in ihrer Tabelle dargestellt. Und auch bei diesem i) hier unten in der ebenen in Perspective gesetzten Figur hinsichtlich derselben Anzahl, wie Euer Hoheit wird ersehen können.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0053.g1.svg
-   :alt: Calibrated vector diagram for 0053.g1.png
