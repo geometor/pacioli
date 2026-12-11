@@ -5,6 +5,7 @@
 :folio: 0044
 :folios: 0044, 0045
 :title: Capitolo L. Delo octocedron piano solido o vero vacuo e absciso solido o ver vacuo e delo eleuato solido o ver vacuo
+:subtitle: Delo octocedron piano solido o vero vacuo e absciso solido o ver vacuo e delo eleuato solido o ver vacuo
 :breadcrumb_title: Capitolo L
 
 .. _compendio-cap_50-it:

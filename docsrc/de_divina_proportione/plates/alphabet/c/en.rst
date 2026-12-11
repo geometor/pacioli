@@ -4,7 +4,9 @@
 :folios: 0143
 :media_style: dark-plate
 :title: Letter C
+:subtitle: Constructive Proportions of Capital Letter C
 :breadcrumb_title: Letter C
+:excerpt: Drawn from the inscribed circle and square, thickening along the curves by a quarter-part and terminating above and beyond the diagonal intersections.
 
 .. _plates-alphabet-c:
 .. _plates-alphabet-c-en:

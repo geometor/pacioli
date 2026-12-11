@@ -3,6 +3,7 @@
 :folio: 0155
 :folios: 0155
 :title: Buchstabe I / J
+:subtitle: Konstruktive Proportionen des Buchstabens J
 :breadcrumb_title: Buchstabe I / J
 
 .. _plates-alphabet-i-de:

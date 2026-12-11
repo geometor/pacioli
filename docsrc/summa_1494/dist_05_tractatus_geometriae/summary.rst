@@ -4,6 +4,7 @@
 :folio: Part II fols. 1r–9v
 :folios: Part II fols. 1r–9v, Part II fol. 31r & fols. 34r–43v, Part II fols. 68v–70r & 76r
 :title: Treatise on Geometry — Summary
+:subtitle: Summary
 :breadcrumb_title: Treatise on Geometry
 
 .. _summa-unit-05-summary:

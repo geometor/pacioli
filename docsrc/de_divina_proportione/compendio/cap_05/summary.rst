@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022, 0023
 :title: Chapter V — Summary
+:subtitle: On the Fitting Title of the Present Treatise
 :breadcrumb_title: Chapter V
 
 .. _compendio-cap_05-summary:

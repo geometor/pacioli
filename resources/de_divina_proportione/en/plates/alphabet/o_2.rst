@@ -4,7 +4,9 @@
 :folios: 0167
 :media_style: dark-plate
 :title: Letter O (Second Method)
+:subtitle: Constructive Proportions of Capital Letter O (Second Method)
 :breadcrumb_title: Letter O (Second Method)
+:excerpt: Alternative circular capital O divided by four diameters with inclined thick bellies of one-ninth thickness and upper/lower thin arcs of one-third.
 
 .. _plates-alphabet-o_2:
 .. _plates-alphabet-o_2-en:

@@ -4,15 +4,17 @@
 :folio: 0025
 :folios: 0025
 :excerpt: Worked Cossic numerical exemplar dividing the rational magnitude 10 in extreme and mean ratio into the apotomes sqrt(125) - 5 and 15 - sqrt(125), verifying that the product of the extremes equals the square of the mean.
-:card_image: summa_1494/dist_02_algebra_cosa/fig_03_book_x_binomial_apotome.svg
-:title: Chapter VIII: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is Understood
+:title: Chapter VIII
+:subtitle: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is Understood
 :breadcrumb_title: Chapter VIII
 
 .. _compendio-cap_08:
 .. _compendio-cap_08-en:
 
-Chapter VIII: How a Quantity Divided According to the Proportion Having a Mean and Two Extremes Is Understood
-=============================================================================================================
+Chapter VIII
+============
+
+.. rubric:: *Capitolo VIII. Comme se intendi la quantita diuisa secondo la proportione hauente el mezzo e doi extremi*
 
 We must know, once these things have been well noted, that to divide a quantity according to the proportion having a mean and two extremes means to make of it **two unequal parts** such that the **product of the lesser part and the whole undivided quantity** is equal to the **square of the greater part**, as our Philosopher declares in the third definition of the Sixth Book (:just:`VI.def.3`):
 

@@ -4,7 +4,9 @@
 :folios: 0175
 :media_style: dark-plate
 :title: Letter S
+:subtitle: Constructive Proportions of Capital Letter S
 :breadcrumb_title: Letter S
+:excerpt: Constructed from tangent circles within the square, swelling to one-ninth thickness across the central serpentine belly and tapering to one-third at the ends.
 
 .. _plates-alphabet-s:
 .. _plates-alphabet-s-en:

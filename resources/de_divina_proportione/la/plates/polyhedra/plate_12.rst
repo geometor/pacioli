@@ -5,6 +5,7 @@
 :excerpt: Tabula XII (1509): Exahedron elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XII — Exahedron Elevatum Vacuum
+:subtitle: Exahedron Elevatum Vacuum
 :breadcrumb_title: Tabula XII
 
 .. _plates-polyhedra-plate_12-la:
@@ -19,3 +20,5 @@ Tabula XII — Exahedron Elevatum Vacuum
    :class: archival-plate
 
    :term:`*Exahedron Elevatum Vacuum* <exahedron-elevatum>` (:term:`Ἑξάεδρον ἐπηρμένον <exahedron-elevatum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Hexaedron. Cubos epirmenon cenon*

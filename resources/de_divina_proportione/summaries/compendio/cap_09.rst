@@ -5,6 +5,7 @@
 :folio: 0026
 :folios: 0026
 :title: Chapter IX — Summary
+:subtitle: What the Root of a Number and of Any Other Quantity Is
 :breadcrumb_title: Chapter IX
 
 .. _compendio-cap_09-summary:

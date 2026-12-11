@@ -3,6 +3,7 @@
 :folio: 0139
 :folios: 0139
 :title: Buchstabe A
+:subtitle: Konstruktive Proportionen des Buchstabens A
 :breadcrumb_title: Buchstabe A
 
 .. _plates-alphabet-a-de:

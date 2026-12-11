@@ -5,6 +5,7 @@
 :folio: 0067
 :folios: 0067, 0068
 :title: Capitel II. Vom Abstand des Profils zum Hinterhauptbein besagten Kopfes und von den Theilen, welche dazwischen liegen, Auge und Ohr
+:subtitle: Vom Abstand des Profils zum Hinterhauptbein besagten Kopfes und von den Theilen, welche dazwischen liegen, Auge und Ohr
 :breadcrumb_title: Capitel II
 
 .. _architectura-cap_02-de:

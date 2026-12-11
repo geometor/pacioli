@@ -10,15 +10,6 @@
 Folio 0032 (f. 8v) — Cap. XXV, Cap. XXVI, Cap. XXVII (f. 8v) — Commo non possino essere più. 5. corpi regulari.
 ===============================================================================================================
 
-.. picture:: 0032.g1.png
-   :alt: Folio 0032 Figura g1
-
-.. picture:: 0032.g2.png
-   :alt: Folio 0032 Figura g2
-
-.. picture:: 0032.g3.png
-   :alt: Folio 0032 Figura g3
-
 .. picture:: 0032.c1.png
    :alt: Folio 0032 Capolettera c1
 
@@ -27,12 +18,21 @@ Cap. XXV: Commo non possino essere più. 5. corpi regulari. (continuatio)
 
 Peroche ogni figura quadrilatera se la sira equilatera e anco de angoli equali quella per la diffinitìone sira quadrata, perche tutti li suoi anguli siranno recti commo se mostra :cite:`per la 32 del primo <euclid:elements:I.32>`. Onde de 3 angoli adonca de tal figura superficiale fia possibile formare vnangol solido. Ma de 4 suoi e de più e impossibile. Per laqual cosa de tali figure superficiali lequali conciosiacosa che le sienno quadrilatere equilatere e de angoli equali sene pò formare vn solido el quale noi chiamamo cubo elquale e vn corpo contenuto da 6 superficie quadrate e ha 12 lati e 8 angoli solidi.
 
-E deli triangoli equilateri li 6 angofi sonno equali a 4 recti per dieta 32. del primo. Adonca manco de 6 sonno menori de 4 recti, e più de 6 sonno magiori de 4 recti. E pero de 6 angoli e de più de simili triangoli non se pò formare vnangolo solido, ma de 5. e de 4. e de 3. se pò formare. E conciosia che 3 angoli del triangolo :term:`equilatero <equilatero>` contenghino vnangol solido pero de triangoli equilateri se forma el corpo de 4 basi triangulari de lati equali dicto :term:`tetracedron <tetrahedron>`, E quando concorgano 4 tali triangoli se forma el corpo de 8 basi detto :term:`octocedron <octahedron>`.
+E deli triangoli equilateri li 6 angofi sonno equali a 4 recti per dicta 32. del primo. Adonca manco de 6 sonno menori de 4 recti, e più de 6 sonno magiori de 4 recti. E pero de 6 angoli e de più de simili triangoli non se pò formare vnangolo solido, ma de 5. e de 4. e de 3. se pò formare. E conciosia che 3 angoli del triangolo :term:`equilatero <equilatero>` contenghino vnangol solido pero de triangoli equilateri se forma el corpo de 4 basi triangulari de lati equali dicto :term:`tetracedron <tetrahedron>`, E quando concorgano 4 tali triangoli se forma el corpo de 8 basi detto :term:`octocedron <octahedron>`.
 
 E se 5 triangoli equilateri contengano vnangol solido alor se forma el corpo detto :term:`ycocedron <icosahedron>` de 20 basi triangulari e de lati equali. Onde perche sienno tanti e tali li :term:`corpi regulari <corpi-regulari>` e perche ancora non sienno più per quel che dicto habiamo a pieno fia manifesto etc.
 
 Cap. XXVI: De fabrica seu formatione eorum 5 regularium et de proportione cuiusque ad diametrum spere et primo de tetracedron.
 ------------------------------------------------------------------------------------------------------------------------------
+
+.. picture:: 0032.g1.svg
+   :alt: Calibrated vector diagram 0032.g1.svg (Paganini 1509)
+
+.. picture:: 0032.g2.svg
+   :alt: Calibrated vector diagram 0032.g2.svg (Paganini 1509)
+
+.. picture:: 0032.g3.svg
+   :alt: Calibrated vector diagram 0032.g3.svg (Paganini 1509)
 
 Veduto e inteso che sienno li :term:`corpi regulari <corpi-regulari>` e quanti aponto seque ora adire commo se formino acio sienno aponto circondati da vna :term:`spera <spera>` e ancora che proportione e denotatione de loro overo suoi lati al :term:`dyametro <dyametro>` dela :term:`spera <spera>` che aponto li circundasse. mediante laquale se vene in notitia de lor tutti. E pero prima diremo del :term:`tetracedron <tetrahedron>` cioè del 4 basi trianguläre :term:`equilatero <equilatero>` e poi de cadauno deli altri successiuamente per ordine sequendo se dira.
 

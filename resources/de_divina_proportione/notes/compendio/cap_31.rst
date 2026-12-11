@@ -5,6 +5,7 @@
 :folio: 0038
 :folios: 0038, 0039, 0040
 :title: Chapter XXXI — Critical Notes
+:subtitle: To Find the Sides of All Five Regular Bodies
 :breadcrumb_title: Chapter XXXI
 
 .. _compendio-cap_31-notes:

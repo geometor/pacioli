@@ -3,6 +3,7 @@
 :folio: 0139
 :folios: 0139
 :title: Lettera A
+:subtitle: Proporzioni costruttive della lettera a
 :breadcrumb_title: Lettera A
 
 .. _plates-alphabet-a-it:

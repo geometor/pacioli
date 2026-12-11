@@ -3,6 +3,7 @@
 :folio: 0143
 :folios: 0143
 :title: Buchstabe C
+:subtitle: Konstruktive Proportionen des Buchstabens C
 :breadcrumb_title: Buchstabe C
 
 .. _plates-alphabet-c-de:

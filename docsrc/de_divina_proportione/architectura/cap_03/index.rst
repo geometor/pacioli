@@ -4,18 +4,25 @@
 :folio: 0068
 :folios: 0068, 0069
 :excerpt: Skeletal proportions of the well-formed human body quoted verbatim from Vitruvius Book III, connected to Euclid's perfect number 6, Plato's 10, and the Roman architectural module 16.
-:title: Chapter III: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth
+:title: Chapter III
+:subtitle: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth
 :breadcrumb_title: Chapter III
+:card_image: de_divina_proportione/architectura/cap_03/0069.g1.svg
 
 .. _architectura-cap_03:
 .. _architectura-cap_03-en:
 
-Chapter III: On the Proportion of the Whole Well-Disposed Human Body to Its Head and Other Members According to Length and Breadth
-==================================================================================================================================
+Chapter III
+===========
+
+.. rubric:: *Capitolo III. Dela proportione de tutto el corpo humano che sia ben disposto ala sua testa e altri membri secondo sua longhezza e larghezza*
 
 Having treated sufficiently of the proportions of the head, we now set forth the proportions of the **entire human body** to its head and other exterior members—measured always on the **bare bone stripped of flesh** (*del puro osso netto dale carni*), since some men are corpulent and others lean, whereas the skeleton is firm and invariable—so that after this canon you may proportion your columns and buildings.
 
 .. rubric:: Vitruvian Canon of the Human Body (Vitruvius III.1.2)
+
+.. picture:: 0069.g1.svg
+   :alt: Vitruvian vertical scale bar a-c-d-e-f-g-h-k-l-m-b of the standing human body (Paganini 1509, f. 27r)
 
 .. assertion::
 
@@ -40,8 +47,8 @@ Having treated sufficiently of the proportions of the head, we now set forth the
 .. assertion::
 
    1. **The Philosophical Perfect Number Ten (*Denario / Teleon*)**:
-      Those who divide the human body into **10 parts** follow the natural philosophers and :person:`**Plato** <plato>`, calling **10** the *perfect number* (Greek :g:`teleion`) both because all things fall under :person:`Aristotle <aristotle>`'s **10 Categories** (*X Predicamenti*: *quoniam numero denario omnes philosophi sunt contenti*) and because Nature formed **10 fingers** on the hands and **10 toes** on the feet from individual units (*monades*).
-   2. **The Mathematical Perfect Number Six (:just:`IX.36`)**:
+      Those who divide the human body into **10 parts** follow the natural philosophers and :person:`**Plato** <plato>`, calling **10** the *perfect number* (Greek *teleion*) both because all things fall under :person:`Aristotle <aristotle>`'s **10 Categories** (*X Predicamenti*: *quoniam numero denario omnes philosophi sunt contenti*) and because Nature formed **10 fingers** on the hands and **10 toes** on the feet from individual units (*monades*).
+   2. **The Mathematical Perfect Number Six** (:just:`IX.36`):
       Mathematicians, however, call a number **perfect** when it is equal to the sum of all its proper aliquot parts (divisors)—of which the first is **6** (:math:`= 1 + 2 + 3`, matching the 6 feet of a man's height!) and the second is **28** (:math:`= 1 + 2 + 4 + 7 + 14`), as we explained in our great work (*Summa*, Dist. I, Tract. 2) and as our :person:`**Euclid** <euclid>` proves in the :just:`last proposition of the ninth book <IX.36>`:
 
       .. math::
@@ -56,9 +63,3 @@ Having treated sufficiently of the proportions of the head, we now set forth the
 To keep all these human proportions before your eyes at a single opening of the compass, I have placed in the marginal diagram the graduated scale line :math:`ab` divided into 10 equal parts at points :math:`c, d, e, f, g, h, k, l, m`, by which you can scale any figure—whether life-sized, a giant (*gigante*), or a dwarf (*nanino*)—just as cosmographers use their degree-scales on world maps (*mappamondi*) and nautical charts (*carte naviganti*).
 
 .. qed::
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0069.g1.svg
-   :alt: Calibrated vector diagram for 0069.g1.png

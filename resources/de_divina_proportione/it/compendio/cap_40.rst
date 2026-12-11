@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitolo XL. Della collocatione delo ycocedron nel duodecedron
+:subtitle: Della collocatione delo ycocedron nel duodecedron
 :breadcrumb_title: Capitolo XL
 
 .. _compendio-cap_40-it:

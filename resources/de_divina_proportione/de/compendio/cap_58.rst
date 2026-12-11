@@ -5,6 +5,8 @@
 :folio: 0051
 :folios: 0051, 0052
 :title: Capitel LVIII. Von den oblongen Körpern, d. h. den mehr langen oder hohen als breiten
+:card_image: de_divina_proportione/compendio/cap_58/0053.g2.svg
+:subtitle: Von den oblongen Körpern, d. h. den mehr langen oder hohen als breiten
 :breadcrumb_title: Capitel LVIII
 
 .. _compendio-cap_58-de:
@@ -22,14 +24,11 @@ Es sei z. B. das Parallelogramm abcd, d. h. vierseitige ebene Figur von equidist
 
 Und wenn wir uns das Parallelogramm abcd vorstellen, wenn es bei seiner Drehung in die Lage abef gelangt, so verbinde man sie mit der Lage, von der es anfing sich zu bewegen der Verlängerung der ebenen Fläche gemäss, so nämlich, dass das Ganze ein einziges Parallelogramm dcef sei, und dass wir darin den Durchmesser de geführt haben, welcher Durchmesser de auch Durchmesser der Säule sein wird. Das was von der Säule und der Kugel und dem Kreise gesagt, dass sie ein und denselben Mittelpunkt haben, ist so zu verstehen, sofern von diesen ein und derselbe Durchmesser vorhanden, z. B. wir haben gesagt, dass de Durchmesser dieser Säule sei.
 
+.. picture:: 0053.g2.svg
+   :alt: Axial rectangle dcef rotated around axis ab with intersecting diagonal de at center g (Paganini 1509, f. 19r)
+
 Daher i) Nebenstehende Figur ist nur zur Krläuterung des Textes hinzugefügt. müssen die Kugel und der Kreis, deren Durchmesser die Linie de ist, nothwendigerweise ein und dasselbe Centrum, wie das Centrum der vorliegenden Säule haben. Es möge also die Linie de die Linie ab im Punkte g theilen, i) und g wird Centrum der Säule sein. Denn er halbirt die Axe der Säule und auch den Durchmesser der Säule, wie durch die sechsundzwanzigste des ersten bewiesen wird, weil die Winkel, welche bei g liegen, nach der fünfzehnten des ersten gleich sind. Und die Winke], die bei a, und bei b liegen, sind nach Voraussetzung Rechte.
 
 Und die Linie ad ist ferner gleich bc, daher ist dg = eg und ebenso ag = gb. Und sofern die Winkel e und/ Rechte sind, so wird, wenn man über dem Punkte g-, mit dem Intervall dg (und auch) über der Linie de einen Kreis beschreibt, derselbe nach der Umkehrung des ersten Theils der dreissigsten des dritten durch die Punkte c und / gehen. Daher ist der Punkt g Mittelpunkt des Kreises, dessen Durchmesser Durchmesser der Säule ist, und darum ist er es auch von der Kugel.
 
 Und hieraus offenbart es sich, dass jedem rechtwinkligen Parallelogramme der Kreis, und jeder Säule die Kugel umschrieben werden kann. Und so ist klar, was uns jenes Theorem unseres Philosophen in der genannten Definition der runden Säule hat vorführen wollen; worüber bis hierher genug sei, und wir werden im Folgenden von den kantigen sprechen, wie versprochen ward.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0052.g1.svg
-   :alt: Calibrated vector diagram for 0052.g1.png

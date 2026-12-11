@@ -5,6 +5,7 @@
 :folio: 0023
 :folios: 0023, 0024, 0025
 :title: Chapter VII — Critical Notes
+:subtitle: On the First Effect of a Line Divided According to Our Proportion
 :breadcrumb_title: Chapter VII
 
 .. _compendio-cap_07-notes:

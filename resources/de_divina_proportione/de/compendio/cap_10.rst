@@ -5,6 +5,7 @@
 :folio: 0026
 :folios: 0026
 :title: Capitel X. Folgerung aus der ersten vorgeführten Wirkung
+:subtitle: Folgerung aus der ersten vorgeführten Wirkung
 :breadcrumb_title: Capitel X
 
 .. _compendio-cap_10-de:
@@ -16,4 +17,4 @@ Kehren wir nun, nachdem diese Dinge wohl gemerkt, zu ihrer zuerst angegebenen Wi
 
 Ich sage also, dass, wenn man zehn nach unserer Proportion theilt, und der grössere Abschnitt √125 − 5 ist, wenn man zu diesem, der genannten Wirkung entsprechend, fünf, d. h. die Hälfte der ganzen Grösse zehn hinzufügt, dass dies genau √125, macht denn diese Zahl, weniger fünf ergänzt und vervollständigt sich mittelst plus fünf, der Hälfte von zehn. Diese Summe, d. h. j/l25, mit sich selbst multiplicirt was 125 für ihr Quadrat macht, ist fünfmal so viel als das Quadrat der Hälfte von zehn welche fünf, und deren Quadrat 25 ist.
 
-Daher ist i25 genau das fünffache des genannten 25, Quadrat der genannten Hälfte von zehn, wie gesagt worden. Und diese Wirkung hat bei jeder Grösse statt, welcher Art sie auch sei, wie es offenkundig der erste des i3. unseres Führers zeigt.
+Daher ist 125 genau das fünffache des genannten 25, Quadrat der genannten Hälfte von zehn, wie gesagt worden. Und diese Wirkung hat bei jeder Grösse statt, welcher Art sie auch sei, wie es offenkundig der erste des 13. unseres Führers zeigt.

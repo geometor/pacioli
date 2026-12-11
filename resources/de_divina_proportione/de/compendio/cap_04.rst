@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022
 :title: Capitel IV. Von den Dingen, welche der Leser zum Verständniss dieses Werkes zu beobachten habe
+:subtitle: Von den Dingen, welche der Leser zum Verständniss dieses Werkes zu beobachten habe
 :breadcrumb_title: Capitel IV
 
 .. _compendio-cap_04-de:

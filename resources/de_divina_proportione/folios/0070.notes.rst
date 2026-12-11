@@ -1,3 +1,5 @@
+
+
 Folio 0070 (f. 27v) — Transcription & Graphic Calibration Notes
 ===============================================================
 
@@ -6,7 +8,7 @@ Summary & Folio Continuity
 
 - **Preceding Folio** (``0069.rst``): Folio f. 27r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. III, Cap. IV (f. 27r) — Dela proportione de tutto el corpo humano che sia ben d
 - **Current Folio** (``0070.rst``): Folio f. 27v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` [``02_architectura``] — Cap. IV (f. 27v) — Sequita dele :term:`colonne rotonde <colonna-rotonda>` con sue basi e capitelli e
-- **Following Folio** (``0071.rst``): Folio f. 28r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dieta colonna.
+- **Following Folio** (``0071.rst``): Folio f. 28r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dicta colonna.
 
 Graphic Extraction & Calibration
 --------------------------------

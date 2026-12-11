@@ -1,3 +1,5 @@
+
+
 Folio 0030 (f. 7v) — Transcription & Graphic Calibration Notes
 ==============================================================
 
@@ -44,7 +46,7 @@ Historical and Philological Commentary
      - By the Fifth Effect (Chapter XIV, :cite:`Euclid XIII.4 <euclid:elements:XIII.4>`), $(a+b)^2 + b^2 = 3a^2 = 450 - \sqrt{112500} = 3 \times 50(3 - \sqrt{5})$!
      - Wait: notice that $\frac{\sqrt{(a+b)^2 + b^2}}{\sqrt{(a+b)^2 + a^2}} = \frac{\sqrt{3a^2}}{\sqrt{(a+b)^2 + a^2}} = \frac{\sqrt{3} \cdot a}{\sqrt{(a+b)^2 + a^2}}$. Since $(a+b)^2 + a^2$ is the square of the hypotenuse of a right triangle with legs $a+b$ (radius of the pentagon's/:term:`icosahedron <icosahedron>`'s defining circle) and $a$ (the decagon side), by :cite:`Euclid XIII.10 <euclid:elements:XIII.10>` ($s_5^2 = s_6^2 + s_{10}^2$), $\sqrt{(a+b)^2 + a^2}$ is the **side of the pentagon** ($s_{\text{icosa}}$) inscribed in the circle of radius $a+b$, while $a$ is the decagon side!
    - In :person:`Campanus <campanus>`'s Latin text of Book XIV, Proposition 9 proves this exact relation between the cube edge and :term:`icosahedron <icosahedron>` edge via the segments of a line cut in :term:`extreme and mean ratio <extrema-et-media-ratio>`.
-2. **Universal / Bound Roots (*Radici Universali / Radici Legate*)**: Pacioli introduces the Renaissance algebraic term *:term:`radice universale <radice-universale>`* or *:term:`radice legata <radice-universale>`* (written *R.V.* in the *Summa*, Distinctio VIII, Tractatus 3, f. 120r), where the radical sign governs an entire binomial or :term:`apotome <residuo>` ($\sqrt{250 - \sqrt{12500}}$).
+2. **Universal / Bound Roots (*Radici Universali / Radici Legate*)**: Pacioli introduces the Renaissance algebraic term :term:`radice universale <radice-universale>` or :term:`radice legata <radice-universale>` (written *R.V.* in the *Summa*, Distinctio VIII, Tractatus 3, f. 120r), where the radical sign governs an entire binomial or :term:`apotome <residuo>` ($\sqrt{250 - \sqrt{12500}}$).
 
 Cap. XXII — On Its Thirteenth Most Worthy Effect
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -61,4 +63,4 @@ Cap. XXIII — How, Out of Reverence for Our Salvation, the Said Effects Conclud
 Historical and Philological Commentary
 --------------------------------------
 
-1. **Numerological Closure ($13 = 1 + 12$) and Leonardo's *:term:`Cenacolo <simulacro>`***: Pacioli brings Section 2 (Chapters VII–XXIII, the Thirteen Effects of the Divine Proportion) to a close by linking the number **13** to the 13 Articles of the Scholastic Apostles' Creed and to Christ surrounded by the Twelve Apostles ($1 + 12 = 13$). In a masterstroke of courtly rhetoric, he ties this theological-mathematical structure directly back to Ludovico Sforza's patronage of Leonardo da Vinci's *:term:`Last Supper <simulacro>`* in the refectory of :term:`Santa Maria delle Grazie <santa-maria-delle-grazie>` (already praised in Chapters I and III), where Christ and the twelve Apostles form a visible thirteenfold harmonic composition before the viewer's eyes.
+1. **Numerological Closure ($13 = 1 + 12$) and Leonardo's** :term:`Cenacolo <simulacro>`: Pacioli brings Section 2 (Chapters VII–XXIII, the Thirteen Effects of the Divine Proportion) to a close by linking the number **13** to the 13 Articles of the Scholastic Apostles' Creed and to Christ surrounded by the Twelve Apostles ($1 + 12 = 13$). In a masterstroke of courtly rhetoric, he ties this theological-mathematical structure directly back to Ludovico Sforza's patronage of Leonardo da Vinci's :term:`Last Supper <simulacro>` in the refectory of :term:`Santa Maria delle Grazie <santa-maria-delle-grazie>` (already praised in Chapters I and III), where Christ and the twelve Apostles form a visible thirteenfold harmonic composition before the viewer's eyes.

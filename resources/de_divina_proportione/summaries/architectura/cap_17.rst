@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Chapter XVII — Summary
+:subtitle: On the Placement of the Triglyphs
 :breadcrumb_title: Chapter XVII
 
 .. _architectura-cap_17-summary:

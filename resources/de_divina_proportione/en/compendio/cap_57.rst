@@ -4,16 +4,17 @@
 :folio: 0050
 :folios: 0050, 0051
 :excerpt: Practical workshop method enabling stonemasons to carve any of the five regular solids out of a spherical stone, accompanied by Pacioli's Roman anecdote of Count Girolamo Riario and Melozzo da Forli.
-:card_image: de_divina_proportione/plates/polyhedra/plate_60/0309.g1.png
-:media_style: dark-plate
-:title: Chapter LVII: How All Five Regular Bodies Are Placed in the Sphere
+:title: Chapter LVII
+:subtitle: How All Five Regular Bodies Are Placed in the Sphere
 :breadcrumb_title: Chapter LVII
 
 .. _compendio-cap_57:
 .. _compendio-cap_57-en:
 
-Chapter LVII: How All Five Regular Bodies Are Placed in the Sphere
-==================================================================
+Chapter LVII
+============
+
+.. rubric:: *Capitolo LVII. Commo in la spera se collochino tutti li 5 corpi regulari*
 
 In this sphere, most lofty Duke, all five regular bodies are imagined and carved in the following manner—an explanation that will also show how a stonemason (*lapicida* or *scarpellino*) can fashion any of the five regular bodies out of a spherical stone cannonball (*vna pietra de bombarda / balotta*):
 

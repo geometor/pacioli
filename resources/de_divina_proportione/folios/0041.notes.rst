@@ -1,3 +1,5 @@
+
+
 Folio 0041 (f. 13r) — Transcription & Graphic Calibration Notes
 ===============================================================
 
@@ -62,7 +64,7 @@ Historical & Mathematical Commentary
 ------------------------------------
 
 - **Paganini 1509 Marginal Diagram**: Folio 0038 (``f. 11v``) shows diagram ``0038.g1.png`` with the :term:`tetrahedron <tetrahedron>` :math:`abcd` and the midpoint :term:`octahedron <octahedron>` inscribed inside it.
-- **Connection to Rectification (*Abscission*)**: This inscription is the exact geometric foundation of the **truncated tetrahedron** (*:term:`tetracedron <tetrahedron>` absciso*, Plate III, ``Cap. XLVIII``): cutting the tetrahedron one-third of the way along each edge yields the semi-regular truncated tetrahedron, whereas cutting all the way to the midpoints (rectification) yields the regular *:term:`*octahedron* <octahedron>`*! Furthermore, since the 4 corner tetrahedra each have edge :math:`\frac{1}{2}a_{4}` (hence volume :math:`\frac{1}{8}V_{\text{tetra}}`), the remaining central octahedron of edge :math:`\frac{1}{2}a_{4}` has volume :math:`V_{\text{tetra}} - 4\left(\frac{1}{8}V_{\text{tetra}}\right) = \frac{1}{2}V_{\text{tetra}}`, proving immediately that an octahedron of edge :math:`s` has **four times** the volume of a :term:`tetrahedron <tetrahedron>` of the same edge :math:`s`!
+- **Connection to Rectification (*Abscission*)**: This inscription is the exact geometric foundation of the **truncated tetrahedron** (:term:`tetracedron <tetrahedron>` *absciso*, Plate III, ``Cap. XLVIII``): cutting the tetrahedron one-third of the way along each edge yields the semi-regular truncated tetrahedron, whereas cutting all the way to the midpoints (rectification) yields the regular :term:`octahedron <octahedron>`! Furthermore, since the 4 corner tetrahedra each have edge :math:`\frac{1}{2}a_{4}` (hence volume :math:`\frac{1}{8}V_{\text{tetra}}`), the remaining central octahedron of edge :math:`\frac{1}{2}a_{4}` has volume :math:`V_{\text{tetra}} - 4\left(\frac{1}{8}V_{\text{tetra}}\right) = \frac{1}{2}V_{\text{tetra}}`, proving immediately that an octahedron of edge :math:`s` has **four times** the volume of a :term:`tetrahedron <tetrahedron>` of the same edge :math:`s`!
 
 Cap. XXXVI — How the Tetracedron Is Placed in the Cube.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -70,7 +72,7 @@ Cap. XXXVI — How the Tetracedron Is Placed in the Cube.
 Historical & Mathematical Commentary
 ------------------------------------
 
-- **Johannes Kepler's *:term:`Stella Octangula <octahedron-elevatum>`* and the Volume Ratio**: Slicing away the four right-angled corner pyramids (:math:`abcf`, :math:`acdh`, :math:`aefh`, :math:`cfgh`) from the cube of side :math:`s` leaves the regular tetrahedron :math:`afch` of edge :math:`s\sqrt{2}`. Since each corner pyramid has three mutually perpendicular legs of length :math:`s` and therefore volume :math:`\frac{1}{6}s^{3}`, the four corner pyramids have total volume :math:`4 \times \frac{1}{6}s^{3} = \frac{2}{3}s^{3}`, leaving **one-third** of the cube's volume (:math:`\frac{1}{3}s^{3}`) for the inscribed :term:`tetrahedron <tetrahedron>`!
+- **Johannes Kepler's** :term:`Stella Octangula <octahedron-elevatum>` **and the Volume Ratio**: Slicing away the four right-angled corner pyramids (:math:`abcf`, :math:`acdh`, :math:`aefh`, :math:`cfgh`) from the cube of side :math:`s` leaves the regular tetrahedron :math:`afch` of edge :math:`s\sqrt{2}`. Since each corner pyramid has three mutually perpendicular legs of length :math:`s` and therefore volume :math:`\frac{1}{6}s^{3}`, the four corner pyramids have total volume :math:`4 \times \frac{1}{6}s^{3} = \frac{2}{3}s^{3}`, leaving **one-third** of the cube's volume (:math:`\frac{1}{3}s^{3}`) for the inscribed :term:`tetrahedron <tetrahedron>`!
 
 Cap. XXXVII — How the Octocedron Is Placed in the Cube.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

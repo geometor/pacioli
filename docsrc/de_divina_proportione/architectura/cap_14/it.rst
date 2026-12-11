@@ -5,6 +5,7 @@
 :folio: 0078
 :folios: 0078
 :title: Capitolo XIV. Delo epistilio ouero architraue secondo li moderni e suo zophoro, e corona ouero cornicione per li moderni
+:subtitle: Delo epistilio ouero architraue secondo li moderni e suo zophoro, e corona ouero cornicione per li moderni
 :breadcrumb_title: Capitolo XIV
 
 .. _architectura-cap_14-it:

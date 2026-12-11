@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Capitel XV. Vom Zophoros (Bilderfries) am Epistyl
+:subtitle: Vom Zophoros (Bilderfries) am Epistyl
 :breadcrumb_title: Capitel XV
 
 .. _architectura-cap_15-de:

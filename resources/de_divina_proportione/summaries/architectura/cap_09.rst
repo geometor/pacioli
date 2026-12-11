@@ -5,6 +5,7 @@
 :folio: 0075
 :folios: 0075, 0076
 :title: Chapter IX — Summary
+:subtitle: On Lateral Columns
 :breadcrumb_title: Chapter IX
 
 .. _architectura-cap_09-summary:

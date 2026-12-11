@@ -4,14 +4,15 @@
 :folios: 0223
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated octahedron, an Archimedean solid bounded by six squares and eight regular hexagons.
 :media_style: dark-plate
-:title: Plate XVII — Solid Truncated Octahedron
+:title: Plate XVII
+:subtitle: Solid Truncated Octahedron
 :breadcrumb_title: Plate XVII
 
 .. _plates-polyhedra-plate_17:
 .. _plates-polyhedra-plate_17-en:
 
-Plate XVII — Solid Truncated Octahedron
-=======================================
+Plate XVII
+==========
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 
@@ -20,3 +21,16 @@ Plate XVII — Solid Truncated Octahedron
    :class: archival-plate
 
    **Solid Truncated Octahedron** — :term:`*Octahedron Abscisum Solidum* <octahedron-abscisum>` (:term:`Ὀκτάεδρον ἀποτετμημένον <octahedron-abscisum>` :term:`στερεόν <solidum>`)
+
+.. rubric:: Symbolic 3D Reconstruction & Geometric Commentary
+
+.. picture:: poly_17.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Octaedron Abscisum Solidum (Solid Truncated Octahedron)
+
+Archimedean 14-faced space-filling solid composed of 6 squares and 8 regular hexagons.
+
+- **Latin Designation**: *Octaedron Abscisum Solidum* (Solid Truncated Octahedron)
+- **Form & Topology**: Solidum (Closed Polyhedron) — :math:`V = 24`, :math:`E = 36`, :math:`F = 14` (Euler :math:`\chi = 2`)
+- **Exact Number Field**: :math:`\mathbb{Q}`
+- **Dual Polyhedron**: Tetrakis Hexahedron
+- **Treatise Reference**: :ref:`Chapter L <compendio-cap_50-en>`

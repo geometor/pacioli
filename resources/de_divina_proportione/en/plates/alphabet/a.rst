@@ -4,7 +4,9 @@
 :folios: 0139
 :media_style: dark-plate
 :title: Letter A
+:subtitle: Constructive Proportions of Capital Letter A
 :breadcrumb_title: Letter A
+:excerpt: Constructed from the square and circle, with right leg one-ninth of the height, left leg half as thick, and middle crossbar one-third, meeting at the diagonal crossings.
 
 .. _plates-alphabet-a:
 .. _plates-alphabet-a-en:

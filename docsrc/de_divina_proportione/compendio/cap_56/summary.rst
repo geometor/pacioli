@@ -5,6 +5,7 @@
 :folio: 0049
 :folios: 0049, 0050
 :title: Chapter LVI — Summary
+:subtitle: On the Spherical Body and Its Formation
 :breadcrumb_title: Chapter LVI
 
 .. _compendio-cap_56-summary:

@@ -4,7 +4,9 @@
 :folios: 0141
 :media_style: dark-plate
 :title: Letter B
+:subtitle: Constructive Proportions of Capital Letter B
 :breadcrumb_title: Letter B
+:excerpt: Composed of two tangential circles within the square, the lower bowl five-ninths of the total height and the upper bowl four-ninths.
 
 .. _plates-alphabet-b:
 .. _plates-alphabet-b-en:

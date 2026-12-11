@@ -5,6 +5,7 @@
 :folio: 0077
 :folios: 0077
 :title: Chapter XII — Critical Notes
+:subtitle: On the Order of Round Columns and How They Should Be Set with Their Bases in Buildings
 :breadcrumb_title: Chapter XII
 
 .. _architectura-cap_12-notes:

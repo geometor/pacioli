@@ -5,6 +5,7 @@
 :folio: 0076
 :folios: 0076
 :title: Chapter XI — Critical Notes
+:subtitle: On the Origin of the Letters of Every Nation
 :breadcrumb_title: Chapter XI
 
 .. _architectura-cap_11-notes:

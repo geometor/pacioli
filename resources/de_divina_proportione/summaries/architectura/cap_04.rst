@@ -5,6 +5,7 @@
 :folio: 0069
 :folios: 0069, 0070
 :title: Chapter IV — Summary
+:subtitle: On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates
 :breadcrumb_title: Chapter IV
 
 .. _architectura-cap_04-summary:

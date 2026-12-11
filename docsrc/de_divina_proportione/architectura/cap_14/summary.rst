@@ -5,6 +5,7 @@
 :folio: 0078
 :folios: 0078
 :title: Chapter XIV — Summary
+:subtitle: On the Epistyle or Architrave, Its Zophorus, and the Corona or Cornice
 :breadcrumb_title: Chapter XIV
 
 .. _architectura-cap_14-summary:

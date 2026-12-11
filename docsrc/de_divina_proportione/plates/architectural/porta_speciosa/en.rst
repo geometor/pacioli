@@ -4,16 +4,17 @@
 :folios: 0185
 :media_style: dark-plate
 :excerpt: Full-page 1509 woodcut of the Porta Speciosa temple portal uniting columns, stylobates, triglyphs, epistyle, frieze, and crowning cornice into one proportional ensemble (Architectura Chapter XVII).
-:title: The Gate of the Lord's Temple Called Speciosa
+:title: Porta Speciosa
+:subtitle: The Gate of the Lord's Temple Called Beautiful (Architectura Chapter XVII)
 :breadcrumb_title: Porta Speciosa
 
 .. _plates-architectural-porta_speciosa:
 .. _plates-architectural-porta_speciosa-en:
 
-The Gate of the Lord's Temple Called Speciosa
-=============================================
+Porta Speciosa
+==============
 
-.. rubric:: *Porta Templi Domini Dicta Speciosa*
+.. rubric:: *Porta Templi Domini Dicta Speciosa* — *Hierosolimis* (Venice, 1509)
 
 .. figure:: 0185.g1.png
    :align: center
@@ -21,4 +22,6 @@ The Gate of the Lord's Temple Called Speciosa
 
    :term:`Porta Templi Domini Dicta Speciosa <porta-speciosa>`
 
-:term:`PORTA TEMPLI DOMINI DICTA SPECIOSA <porta-speciosa>` (The Gate of the Lord's Temple Called Beautiful): In the present figure of the gate called Speciosa, the two parts adduced here—namely the round column with its capital, base, :term:`stylobate <stilobata>`, and :term:`stereobate <steriobata>`, and the epistyle with its frieze (zophorus) and cornice—are duly presented to your discerning eye.
+**Pediment Inscription**: *HIEROSOLIMIS* (In Jerusalem) · **Frieze Inscription**: :term:`*PORTA TEMPLI DOMINI DICTA SPECIOSA* <porta-speciosa>` (The Gate of the Lord's Temple Called Beautiful) · **Pedestal Monograms**: ``MA.`` (left stylobate) and ``LV.`` (right stylobate).
+
+In the present figure of the gate called *Speciosa*, the two parts adduced here—namely the round column with its capital, base, :term:`stylobate <stilobata>`, and :term:`stereobate <steriobata>`, and the :term:`epistyle <epistilio>` with its frieze (:term:`zophorus <zophoro>`) and :term:`cornice <cornicione>`—are duly presented to your discerning eye.

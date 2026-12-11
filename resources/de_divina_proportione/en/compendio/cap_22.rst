@@ -3,16 +3,18 @@
 :canonical_id: Cap. XXII
 :folio: 0030
 :folios: 0030
-:card_image: de_divina_proportione/compendio/cap_21/0029.g2.svg
-:title: Chapter XXII: On Its Thirteenth Most Worthy Effect
+:title: Chapter XXII
+:subtitle: On Its Thirteenth Most Worthy Effect
 :breadcrumb_title: Chapter XXII
 :excerpt: Construction of the isosceles golden triangle, the regular pentagon, and the dodecahedron—the Platonic figure of the cosmos—via Euclid IV.10–12 and II.11.
 
 .. _compendio-cap_22:
 .. _compendio-cap_22-en:
 
-Chapter XXII: On Its Thirteenth Most Worthy Effect
-==================================================
+Chapter XXII
+============
+
+.. rubric:: *Capitolo XXII. Del 13. suo dignissimo effecto*
 
 .. enunciation::
 
@@ -32,4 +34,4 @@ Chapter XXII: On Its Thirteenth Most Worthy Effect
 
 .. qed::
 
-   Therefore, for the purpose of the said triangle in :just:`IV.10`, he does not say "divide the said line according to the proportion having a mean and two extremes," but says instead: **"by the eleventh proposition of the Second Book (:just:`II.11`), divide it into two such parts that the square of one part is equal to the product [rectangle] of the other part and the whole line"**—which in substance and power means nothing other than dividing it according to our :term:`Divine Proportion <divina-proportione>`, as appears from the third definition of the Sixth Book (:just:`VI.def.3`) and the twenty-ninth [thirtieth] proposition of the same Book (:just:`VI.30`), and as we ourselves explained above when we clarified how its mean and its extremes are to be understood under the First Effect [Chapter VII].
+   Therefore, for the purpose of the said triangle in :just:`IV.10`, he does not say "divide the said line according to the proportion having a mean and two extremes," but says instead: **"by the eleventh proposition of the Second Book** (:just:`II.11`), **divide it into two such parts that the square of one part is equal to the product [rectangle] of the other part and the whole line"**—which in substance and power means nothing other than dividing it according to our :term:`Divine Proportion <divina-proportione>`, as appears from the third definition of the Sixth Book (:just:`VI.def.3`) and the twenty-ninth [thirtieth] proposition of the same Book (:just:`VI.30`), and as we ourselves explained above when we clarified how its mean and its extremes are to be understood under the First Effect [Chapter VII].

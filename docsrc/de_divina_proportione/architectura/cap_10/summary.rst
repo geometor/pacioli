@@ -5,6 +5,7 @@
 :folio: 0076
 :folios: 0076
 :title: Chapter X — Summary
+:subtitle: On Round and Lateral Pyramids
 :breadcrumb_title: Chapter X
 
 .. _architectura-cap_10-summary:

@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Capitel XVII. Von der Lage der Tygraphen
+:subtitle: Von der Lage der Tygraphen
 :breadcrumb_title: Capitel XVII
 
 .. _architectura-cap_17-de:

@@ -5,6 +5,7 @@
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
 :title: Capitolo II. Prohemio del presente tractato ouer compendio dela diuina proportione
+:subtitle: Prohemio del presente tractato ouer compendio dela diuina proportione
 :breadcrumb_title: Capitolo II
 
 .. _compendio-cap_02-it:

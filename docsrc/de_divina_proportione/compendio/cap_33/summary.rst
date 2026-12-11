@@ -5,6 +5,7 @@
 :folio: 0040
 :folios: 0040, 0041
 :title: Chapter XXXIII — Summary
+:subtitle: On the Proportion of All Their Surfaces to One Another
 :breadcrumb_title: Chapter XXXIII
 
 .. _compendio-cap_33-summary:

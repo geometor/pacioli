@@ -3,6 +3,7 @@
 :folio: 0173
 :folios: 0173
 :title: Buchstabe R
+:subtitle: Konstruktive Proportionen des Buchstabens R
 :breadcrumb_title: Buchstabe R
 
 .. _plates-alphabet-r-de:

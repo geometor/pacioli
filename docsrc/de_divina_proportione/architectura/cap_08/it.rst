@@ -5,6 +5,7 @@
 :folio: 0074
 :folios: 0074, 0075
 :title: Capitolo VIII. Doue ora se trouino colonne più debitamente facte per Italia dali antichi e ancor moderni
+:subtitle: Doue ora se trouino colonne più debitamente facte per Italia dali antichi e ancor moderni
 :breadcrumb_title: Capitolo VIII
 
 .. _architectura-cap_08-it:

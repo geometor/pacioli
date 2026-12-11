@@ -5,6 +5,7 @@
 :folio: 0032
 :folios: 0032
 :title: Chapter XXVI — Critical Notes
+:subtitle: On the Formation of the Five Regular Bodies and the Proportion of Each to the Diameter of the Sphere, and First of the Tetrahedron
 :breadcrumb_title: Chapter XXVI
 
 .. _compendio-cap_26-notes:

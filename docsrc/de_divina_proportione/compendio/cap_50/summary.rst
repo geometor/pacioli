@@ -5,6 +5,7 @@
 :folio: 0044
 :folios: 0044, 0045
 :title: Chapter L — Summary
+:subtitle: On the Plane, Truncated, and Elevated Octahedron, Solid or Hollow
 :breadcrumb_title: Chapter L
 
 .. _compendio-cap_50-summary:

@@ -5,6 +5,7 @@
 :folio: 0055
 :folios: 0055
 :title: Capitel LXIV. Von den Pyramiden und allen ihren Verschiedenheiten
+:subtitle: Von den Pyramiden und allen ihren Verschiedenheiten
 :breadcrumb_title: Capitel LXIV
 
 .. _compendio-cap_64-de:
@@ -23,12 +24,3 @@ Und weil nach der zweiunddreissigsten des ersten und nach der fünften des genan
 Und daher wird der ganze Winkel caß? kleiner als ein rechter und spitz sein, daher ist besagte Pyramide spitzwinklig, und wenn die Seite ab kleiner als Seite bc ist, wird nach der zweiunddreissigsten des ersten und der neunzehnten des genannten der <; cab grösser, als die Hälfte des rechten, und der ganze <:cad der das Doppelte von eben diesem cab ist, grösser als ein rechter und ein stumpfer sein. Daher wird die Pyramide alsdann passend stumpfwinklig genannt. Und Axe dieser Pyramide wird die Linie ab genannt, und ihre Basis ist der von der Linie bc beschriebene Kreis, indem jene so um das Centrum b herumgeführt wird.
 
 Und diese wird Pyramide der runden Säule genannt, d. h, von der, welche das Parallelogramm erzeugen würde, welches aus den beiden Linien ab und bc entstände, indem die Seite ab fest bliebe, wie es vorher von der runden Säule gesagt. Und dies genüge von der runden Pyramide und ihren verschiedenen Arten zum genannten Zwecke, und es werde von den übrigen gesprochen.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0055.g1.svg
-   :alt: Calibrated vector diagram for 0055.g1.png
-
-.. picture:: 0055.g2.svg
-   :alt: Calibrated vector diagram for 0055.g2.png

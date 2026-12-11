@@ -5,6 +5,7 @@
 :folio: 0065
 :folios: 0065, 0066, 0067
 :title: Chapter I — Summary
+:subtitle: On the Measure and Proportions of the Human Body, the Head, and Its Other Members as the Image of Architecture
 :breadcrumb_title: Chapter I
 
 .. _architectura-cap_01-summary:

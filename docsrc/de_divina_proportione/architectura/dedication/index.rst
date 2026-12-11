@@ -4,16 +4,17 @@
 :folio: 0061
 :folios: 0061, 0062, 0063, 0064, 0065
 :excerpt: Venetian epistle of May 1, 1509 dedicating the Treatise on Architecture to Pacioli's stonemason pupils of Borgo Sansepolcro, framing architecture under Vitruvius's triad of defense, religion, and civil habitation.
-:card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
-:media_style: dark-plate
-:title: Prohemio: To His Dearest Disciples and Pupils of Borgo Sansepolcro
+:title: Prohemio
+:subtitle: To His Dearest Disciples and Pupils of Borgo Sansepolcro
 :breadcrumb_title: Prohemio
 
 .. _architectura-dedication:
 .. _architectura-dedication-en:
 
-Prohemio: To His Dearest Disciples and Pupils of Borgo Sansepolcro
-==================================================================
+Prohemio
+========
+
+.. rubric:: *Prohemio. Ali suoi carissimi discipuli e alieui de Borgo San Sepulchro*
 
 .. rubric:: To His Dearest Disciples and Pupils—Cesare dal Sasso, Cera del Cera, Rainer Francesco di Pippo, Bernardino and Marsilio da Monte, Girolamo del Fecciarino, and Companions of Borgo Sansepolcro, Worthy Stonemasons and Zealous Followers of the Sculptural and Architectural Art—Fra Luca Pacioli, Their Fellow Countryman of the Order of Friars Minor and Professor of Sacred Theology, Sends Warmest Greeting.
 
@@ -67,10 +68,10 @@ Concerning this second part of Architecture—public defense by walls, counter-w
 
 Because this science of fortification has grown vast in our times on account of modern artillery unknown to :person:`Vitruvius <vitruvius>`—and because the third part of Architecture (palaces, houses, theaters, baths, and aqueducts, treated by :person:`**Vitruvius** <vitruvius>` and by :person:`**Frontinus** <frontinus>` in *De aquaeductibus*, as seen in the ancient Roman arches toward :person:`Marino <marinus-of-tyre>` directed to the Baths of Diocletian, and the baths of Pozzuoli and Viterbo) also requires a large volume—we reserve both for our future work.
 
-Here we shall treat of a fourth cross-cutting discipline indispensable to all three parts of Architecture and above all to you stonemasons and sculptors who emulate :person:`**Phidias** <phidias>` and :person:`**Praxiteles** <praxiteles>` (whose marble horsemen on **Monte Cavallo** [the Quirinal Hill] in Rome render them immortal): namely **the geometric proportions of the human body, of marble columns, capitals, bases, stylobates, architraves, friezes, cornices, the ancient Roman alphabet, and the Temple Portal (*:term:`Porta Speciosa <porta-speciosa>`*)**.
+Here we shall treat of a fourth cross-cutting discipline indispensable to all three parts of Architecture and above all to you stonemasons and sculptors who emulate :person:`**Phidias** <phidias>` and :person:`**Praxiteles** <praxiteles>` (whose marble horsemen on **Monte Cavallo** [the Quirinal Hill] in Rome render them immortal): namely **the geometric proportions of the human body, of marble columns, capitals, bases, stylobates, architraves, friezes, cornices, the ancient Roman alphabet, and the Temple Portal** (:term:`Porta Speciosa <porta-speciosa>`).
 
 For as :person:`**Vitruvius** <vitruvius>` writes in the Preface to his fifth book:
 
    *Id autem in architecturae conscriptionibus non potest fieri, quod vocabula ex artis propria necessitate concepta in consueto sermone obiiciunt sensibus obscuritatem...* ("In architectural writings, however, this cannot be done, because the technical terms conceived out of the special necessity of the art cast obscurity upon the understanding in ordinary speech...")
 
-Therefore, dividing our discourse into **three succinct parts**—(1) Human Proportion, from which every architectural measure (*braccio, passo, piede, palma, cubito, digito, testa*) derives; (2) Round Columns, Capitals, Bases, Stylobates, and Entablatures; and (3) their union in the :term:`**Porta Speciosa** <porta-speciosa>` (modeled on the gate of :person:`Solomon <solomon>`'s Temple in Jerusalem foretold by the prophet Ezekiel) and the Roman Alphabet—I shall endeavor to make :person:`Vitruvius <vitruvius>`'s obscure terms clear and open to every good stonemason who possesses some skill in drawing and in the use of the **level/square (*libella*)** and **compass (*:term:`circino <circino>` ouer sexto*)**, that is, the **straight line** and the **curved line**.
+Therefore, dividing our discourse into **three succinct parts**—(1) Human Proportion, from which every architectural measure (*braccio, passo, piede, palma, cubito, digito, testa*) derives; (2) Round Columns, Capitals, Bases, Stylobates, and Entablatures; and (3) their union in the :term:`**Porta Speciosa** <porta-speciosa>` (modeled on the gate of :person:`Solomon <solomon>`'s Temple in Jerusalem foretold by the prophet Ezekiel) and the Roman Alphabet—I shall endeavor to make :person:`Vitruvius <vitruvius>`'s obscure terms clear and open to every good stonemason who possesses some skill in drawing and in the use of the **level/square** (*libella*) and **compass** (:term:`circino <circino>` *ouer sexto*), that is, the **straight line** and the **curved line**.

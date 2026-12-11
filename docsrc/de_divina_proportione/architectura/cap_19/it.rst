@@ -5,6 +5,7 @@
 :folio: 0080
 :folios: 0080, 0081
 :title: Capitolo XIX. Comme nelli loghi angusti lo architetto se habia a regere in sua dispositione
+:subtitle: Comme nelli loghi angusti lo architetto se habia a regere in sua dispositione
 :breadcrumb_title: Capitolo XIX
 
 .. _architectura-cap_19-it:

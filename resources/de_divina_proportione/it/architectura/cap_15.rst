@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Capitolo XV. Del zophoro nel epistilio
+:subtitle: Del zophoro nel epistilio
 :breadcrumb_title: Capitolo XV
 
 .. _architectura-cap_15-it:

@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XXXIX — Summary
+:subtitle: On the Formation of the Dodecahedron in the Icosahedron
 :breadcrumb_title: Chapter XXXIX
 
 .. _compendio-cap_39-summary:

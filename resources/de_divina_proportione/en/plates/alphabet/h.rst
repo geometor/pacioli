@@ -4,7 +4,9 @@
 :folios: 0153
 :media_style: dark-plate
 :title: Letter H
+:subtitle: Constructive Proportions of Capital Letter H
 :breadcrumb_title: Letter H
+:excerpt: Built across the full square from two vertical stems of one-ninth thickness joined by a central crossbar of one-third thickness.
 
 .. _plates-alphabet-h:
 .. _plates-alphabet-h-en:

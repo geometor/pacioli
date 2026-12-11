@@ -3,21 +3,28 @@
 :canonical_id: Cap. XX
 :folio: 0029
 :folios: 0029
-:title: Chapter XX: On Its Eleventh Most Excellent Effect
+:title: Chapter XX
+:subtitle: On Its Eleventh Most Excellent Effect
 :breadcrumb_title: Chapter XX
 :excerpt: Dividing the side of an equilateral hexagon in extreme and mean ratio directly yields the side of the regular decagon inscribed in the same circle (Campanus XIV.3).
+:card_image: de_divina_proportione/compendio/cap_20/0029.g1.svg
 
 .. _compendio-cap_20:
 .. _compendio-cap_20-en:
 
-Chapter XX: On Its Eleventh Most Excellent Effect
-=================================================
+Chapter XX
+==========
+
+.. rubric:: *Capitolo XX. Del suo 11. excellentissimo effecto*
 
 .. enunciation::
 
    If the **side of an equilateral hexagon** be divided according to our :term:`Divine Proportion <divina-proportione>`, its **greater part** will of necessity always be the **side of the regular decagon** circumscribed by the very same circle as the hexagon (:just:`XIV.3` [:person:`Campanus <campanus>` corollary to :just:`XIII.9`]).
 
 .. rubric:: Numerical Demonstration
+
+.. picture:: 0029.g1.svg
+   :alt: Hexagon and decagon construction segment a-c-b divided in extreme and mean ratio (Paganini 1509, f. 7r)
 
 .. assertion::
 
@@ -26,9 +33,3 @@ Chapter XX: On Its Eleventh Most Excellent Effect
 .. qed::
 
    Whence, manifestly, once the side of either polygon is known, the side of the other is easily found; and likewise, given the diameter of the circle, or its circumference, or its area, or any part thereof, we can always arrive through it at the knowledge of either the hexagon or the decagon from the other, and conversely in every way for the circle, hexagon, decagon, and also the equilateral triangle—operating arithmetically and geometrically, which is a most useful thing, just as was stated above in the Ninth Effect [Chapter XVIII] concerning the pentagon.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0029.g1.svg
-   :alt: Calibrated vector diagram for 0029.g1.png

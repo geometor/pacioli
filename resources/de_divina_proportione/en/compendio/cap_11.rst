@@ -3,16 +3,18 @@
 :canonical_id: Cap. XI
 :folio: 0026
 :folios: 0026
-:card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
-:title: Chapter XI: On Its Second Essential Effect
+:title: Chapter XI
+:subtitle: On Its Second Essential Effect
 :breadcrumb_title: Chapter XI
 :excerpt: Converse of the quintuple-square theorem (Euclid XIII.2), demonstrating numerically on 10 that the quintuple-square condition characterizes extreme and mean ratio.
 
 .. _compendio-cap_11:
 .. _compendio-cap_11-en:
 
-Chapter XI: On Its Second Essential Effect
-==========================================
+Chapter XI
+==========
+
+.. rubric:: *Capitolo XI. Del suo secondo essentiale effecto*
 
 .. enunciation::
 

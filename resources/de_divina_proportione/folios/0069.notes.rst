@@ -1,10 +1,12 @@
+
+
 Folio 0069 (f. 27r) — Transcription & Graphic Calibration Notes
 ===============================================================
 
 Summary & Folio Continuity
 --------------------------
 
-- **Preceding Folio** (``0068.rst``): Folio f. 26v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. II, Cap. III (f. 26v) — Dela distantia del profilo al :term:`cotozzo <cotozzo>` de dieta testa ci
+- **Preceding Folio** (``0068.rst``): Folio f. 26v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. II, Cap. III (f. 26v) — Dela distantia del profilo al :term:`cotozzo <cotozzo>` de dicta testa ci
 - **Current Folio** (``0069.rst``): Folio f. 27r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` [``02_architectura``] — Cap. III, Cap. IV (f. 27r) — Dela proportione de tutto el corpo humano che sia ben d
 - **Following Folio** (``0070.rst``): Folio f. 27v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. IV (f. 27v) — Sequita dele :term:`colonne rotonde <colonna-rotonda>` con sue basi e capitelli e
 
@@ -36,7 +38,7 @@ Historical & Mathematical Commentary
 ------------------------------------
 
 - **Paganini 1509 Marginal Diagram**: Folio 0069 (``f. 27r``) includes the vertical graduated scale ``0069.g1.png`` marking the proportional divisions of the human body (:math:`\frac{1}{10}`, :math:`\frac{1}{8}`, :math:`\frac{1}{6}`, :math:`\frac{1}{4}`).
-- **Even Perfect Numbers** (:ref:`Euclid IX.36 <euclid:ix.36>`) **and Algebraic** :term:`*Censo de Censo* <censo-de-censo>`: Pacioli weaves together Vitruvius III.1.5–8 (on the numbers 10, 6, and 16), Euclid's theorem on even perfect numbers (:ref:`Euclid IX.36 <euclid:ix.36>`: :math:`2^{n-1}(2^n - 1)` when :math:`2^n - 1` is a Mersenne prime, e.g. :math:`2 \times 3 = 6`, :math:`4 \times 7 = 28`), and Cossic algebra (*censo primo* :math:`= x^2 = 4`, *:term:`censo de censo <censo-de-censo>`* :math:`= x^4 = 16`).
+- **Even Perfect Numbers** (:ref:`Euclid IX.36 <euclid:ix.36>`) **and Algebraic** :term:`*Censo de Censo* <censo-de-censo>`: Pacioli weaves together Vitruvius III.1.5–8 (on the numbers 10, 6, and 16), Euclid's theorem on even perfect numbers (:ref:`Euclid IX.36 <euclid:ix.36>`: :math:`2^{n-1}(2^n - 1)` when :math:`2^n - 1` is a Mersenne prime, e.g. :math:`2 \times 3 = 6`, :math:`4 \times 7 = 28`), and Cossic algebra (*censo primo* :math:`= x^2 = 4`, :term:`censo de censo <censo-de-censo>` :math:`= x^4 = 16`).
 
 Cap. IV — On Round Columns with Their Bases, Capitals, and Pedestals or Stylobates, and How the Corinthian Capital and Its Four Tetrants Are Constructed.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

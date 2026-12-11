@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Capitolo XXXIV. Dele inclusioni deli 5 regulari vno in laltro e laltro in luno e quante sienno in tutto e perche
+:subtitle: Dele inclusioni deli 5 regulari vno in laltro e laltro in luno e quante sienno in tutto e perche
 :breadcrumb_title: Capitolo XXXIV
 
 .. _compendio-cap_34-it:

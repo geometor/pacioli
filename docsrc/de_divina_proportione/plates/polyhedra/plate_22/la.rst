@@ -5,6 +5,7 @@
 :excerpt: Tabula XXII (1509): Icosahedron planum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXII — Icosahedron Planum Vacuum
+:subtitle: Icosahedron Planum Vacuum
 :breadcrumb_title: Tabula XXII
 
 .. _plates-polyhedra-plate_22-la:
@@ -19,3 +20,5 @@ Tabula XXII — Icosahedron Planum Vacuum
    :class: archival-plate
 
    :term:`*Icosahedron Planum Vacuum* <icosahedron>` (:term:`Εἰκοσάεδρον <icosahedron>` :term:`ἐπίπεδον <planum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Icosaedron Epipedon Cenon*

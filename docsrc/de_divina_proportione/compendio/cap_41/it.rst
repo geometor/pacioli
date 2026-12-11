@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitolo XLI. Dela situatione del cubo in lo duodecedron
+:subtitle: Dela situatione del cubo in lo duodecedron
 :breadcrumb_title: Capitolo XLI
 
 .. _compendio-cap_41-it:

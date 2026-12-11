@@ -5,6 +5,7 @@
 :folio: 0047
 :folios: 0047, 0048
 :title: Chapter LIV — Critical Notes
+:subtitle: On the Plane Body of Seventy-Two Bases, Solid and Hollow
 :breadcrumb_title: Chapter LIV
 
 .. _compendio-cap_54-notes:

@@ -5,6 +5,7 @@
 :folio: 0045
 :folios: 0045
 :title: Capitolo LI. De lo ycocedron piano solido o ver vacuo e delo absciso solido over vacuo e delo eleuato solido o ver vacuo
+:subtitle: De lo ycocedron piano solido o ver vacuo e delo absciso solido over vacuo e delo eleuato solido o ver vacuo
 :breadcrumb_title: Capitolo LI
 
 .. _compendio-cap_51-it:

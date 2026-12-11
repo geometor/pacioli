@@ -3,6 +3,7 @@
 :folio: 0143
 :folios: 0143
 :title: Lettera C
+:subtitle: Proporzioni costruttive della lettera c
 :breadcrumb_title: Lettera C
 
 .. _plates-alphabet-c-it:

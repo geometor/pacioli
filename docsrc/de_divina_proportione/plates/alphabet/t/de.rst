@@ -3,6 +3,7 @@
 :folio: 0177
 :folios: 0177
 :title: Buchstabe T
+:subtitle: Konstruktive Proportionen des Buchstabens T
 :breadcrumb_title: Buchstabe T
 
 .. _plates-alphabet-t-de:

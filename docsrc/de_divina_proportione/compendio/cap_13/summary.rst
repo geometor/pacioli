@@ -5,6 +5,7 @@
 :folio: 0027
 :folios: 0027
 :title: Chapter XIII — Summary
+:subtitle: On Its Fourth Ineffable Effect
 :breadcrumb_title: Chapter XIII
 
 .. _compendio-cap_13-summary:

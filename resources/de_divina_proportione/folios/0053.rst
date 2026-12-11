@@ -10,12 +10,6 @@
 Folio 0053 (f. 19r) — Cap. LX, Cap. LXI, Cap. LXII (f. 19r) — Dele colonne laterate quadrilatere.
 =================================================================================================
 
-.. picture:: 0053.g1.png
-   :alt: Folio 0053 Figura g1
-
-.. picture:: 0053.g2.png
-   :alt: Folio 0053 Figura g2
-
 .. picture:: 0053.c1.png
    :alt: Folio 0053 Capolettera c1
 
@@ -25,6 +19,9 @@ Folio 0053 (f. 19r) — Cap. LX, Cap. LXI, Cap. LXII (f. 19r) — Dele colonne l
 Cap. LX: Dele colonne laterate quadrilatere. (continuatio)
 ----------------------------------------------------------
 
+.. picture:: 0053.g2.svg
+   :alt: Calibrated vector diagram 0053.g2.svg (Paganini 1509)
+
 Or secondo tutte queste diuersita de basi possano variarse dicte colonne quadrilatere. Ma commo se voglia sempre la equidistantia fra le lor basi per altezza se deue intendere. E questi tali possiamo chiamar regulari a similitudine di lor basi, lüaltre regulari ouer elmuaritfe.
 
 Cap. LXI: Dele colonne laterate pentagone.
@@ -32,7 +29,7 @@ Cap. LXI: Dele colonne laterate pentagone.
 
 XLIX. L. Nel terzo luogo sonno le colonne laterale pentagone cioè quelle de 5 facce commo qui la figura A. B. che ciascuna fia tetragona ouer quadrilatera. E le basi di queste simili colonne sempre sonno doi pentagoni cioè doi figure rectilinee de 5 lati ouer anguli. Peroche in tutte le figure rectilinee el numero deli angoli se aguaglia al numero deli suoi lati, e altramente non possano stare. E queste ancora hano a essere equilatere e inequilatere secondo chele lor basi permetteranno: si commo poco inanze dele laterale quadrilatere se diclo.
 
-Conciosia che alcuni pentagoni sienno equilateri e equianguli. e altri inequilateri e per consequente inequianguli. Ma ogni :term:`pentagono <pentagono>` che habia 3 anguli fra loro equali sei sira :term:`equilatero <equilatero>` de necessita sira ancora equiangulo. commo demo.stra la septima del 13. Questo se dici perche poteria el :term:`pentagono <pentagono>` hauere lati equali con doi angoli fra loro equali, non pero serebe tutto equiangulo. E questi doi pentagoni cioè superiore e inferiore pur similmente con la equidistantia de loro altezza in dieta colonna se hano a intendere. O sienno le colonne equilatere o inequilatere commo se voglino.
+Conciosia che alcuni pentagoni sienno equilateri e equianguli. e altri inequilateri e per consequente inequianguli. Ma ogni :term:`pentagono <pentagono>` che habia 3 anguli fra loro equali sei sira :term:`equilatero <equilatero>` de necessita sira ancora equiangulo. commo demo.stra la septima del 13. Questo se dici perche poteria el :term:`pentagono <pentagono>` hauere lati equali con doi angoli fra loro equali, non pero serebe tutto equiangulo. E questi doi pentagoni cioè superiore e inferiore pur similmente con la equidistantia de loro altezza in dicta colonna se hano a intendere. O sienno le colonne equilatere o inequilatere commo se voglino.
 
 E perche excelso Duca le specie dele colonne laterale possano in infinito acrescere secondo la varietà dele figure rectilinee de più e manco lati. Peroche de ogni colonna laterata conuengano le suoi doi basi, cioè suprema e inferiore de necessita essere doi figure rectilinee simili, cioè che conuenghino nel numero de lati non fosse vna triangola e laltra tetragona, e ancora equilatere e equiangole fra loro ala vniformita dele colonne quantunca diuersamenle facino varietà in epse fermandole aleuolte equilatere e aleuolte inequilatere.
 
@@ -42,6 +39,9 @@ E de luna e de laltra fin qua le lor forme materiali alochio demostrano quello s
 
 Cap. LXII: Del modo a mesurare tutte sorte colonne e prima dele rotonde.
 ------------------------------------------------------------------------
+
+.. picture:: 0053.g1.svg
+   :alt: Calibrated vector diagram 0053.g1.svg (Paganini 1509)
 
 Conuenientemente ormai el modo asapere mesurare tutte sorte colonne me par se ponga, auenga che apieno de ciò nelopera nostra grande nabiam tractato. pur succincte qui per vn cenno a vostra celsitudine lo induro e prima de tutte le tonde per le quali questa sie regola generale. Prima se mesuri vna dele suoi basi recandola a quadrata secondo el modo proximano dal nobile Geometra :person:`Archimede <archimedes>` trouato posto nel suo volume sub rubrica de quadratura circuii, ein lopera nostra grande aducto con sua demostratione cioè cosi.
 

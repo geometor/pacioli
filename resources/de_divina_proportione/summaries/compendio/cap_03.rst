@@ -5,6 +5,7 @@
 :folio: 0021
 :folios: 0021, 0022
 :title: Chapter III — Summary
+:subtitle: What Is to Be Understood by the Name "Mathematical"
 :breadcrumb_title: Chapter III
 
 .. _compendio-cap_03-summary:

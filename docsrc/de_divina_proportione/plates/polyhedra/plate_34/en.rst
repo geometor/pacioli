@@ -4,14 +4,15 @@
 :folios: 0257
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated icosidodecahedron, revealing its intricate network of one hundred twenty triangular star slopes.
 :media_style: dark-plate
-:title: Plate XXXIIII — Hollow Elevated Truncated Dodecahedron
+:title: Plate XXXIIII
+:subtitle: Hollow Elevated Truncated Dodecahedron
 :breadcrumb_title: Plate XXXIIII
 
 .. _plates-polyhedra-plate_34:
 .. _plates-polyhedra-plate_34-en:
 
-Plate XXXIIII — Hollow Elevated Truncated Dodecahedron
-======================================================
+Plate XXXIIII
+=============
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 
@@ -20,3 +21,16 @@ Plate XXXIIII — Hollow Elevated Truncated Dodecahedron
    :class: archival-plate
 
    **Hollow Elevated Truncated Dodecahedron** — :term:`*Dodecahedron Abscisum Elevatum Vacuum* <dodecahedron-abscisum-elevatum>` (:term:`Δωδεκάεδρον ἀποτετμημένον ἐπηρμένον <dodecahedron-abscisum-elevatum>` :term:`κενόν <vacuum>`)
+
+.. rubric:: Symbolic 3D Reconstruction & Geometric Commentary
+
+.. picture:: poly_34.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Dodecaedron Abscisum Elevatum Vacuum (Hollow Elevated Icosidodecahedron)
+
+Hollow skeletal 120-face elevated icosidodecahedron.
+
+- **Latin Designation**: *Dodecaedron Abscisum Elevatum Vacuum* (Hollow Elevated Icosidodecahedron)
+- **Form & Topology**: Vacuum (Openwork Skeletal Frame via ``vacuate``) — :math:`V = 844`, :math:`E = 2160`, :math:`F = 1080` (Euler :math:`\chi = -236`)
+- **Exact Number Field**: :math:`\mathbb{Q}(\sqrt{5 - \sqrt{5}}, \sqrt{2})`
+- **Dual Polyhedron**: Architectural augmentation
+- **Treatise Reference**: :ref:`Chapter LIII <compendio-cap_53-en>`

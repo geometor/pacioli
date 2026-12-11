@@ -5,6 +5,7 @@
 :folio: 0074
 :folios: 0074, 0075
 :title: Chapter VIII — Critical Notes
+:subtitle: Where Columns Most Duly Made by the Ancients and Moderns Are Now Found in Italy
 :breadcrumb_title: Chapter VIII
 
 .. _architectura-cap_08-notes:

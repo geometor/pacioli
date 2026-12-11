@@ -5,6 +5,7 @@
 :excerpt: Tabula LIX (1509): Sphera solida a Leonardo Vincio delineata.
 :media_style: dark-plate
 :title: Tabula LIX — Sphera Solida
+:subtitle: Sphera Solida
 :breadcrumb_title: Tabula LIX
 
 .. _plates-polyhedra-plate_60-la:
@@ -19,3 +20,5 @@ Tabula LIX — Sphera Solida
    :class: archival-plate
 
    *Sphera Solida* (:term:`Σφαῖρα <spera>` στερεά)
+
+- **Inscriptio Marginalis (1509)**: *Sphaera sterea*

@@ -5,6 +5,7 @@
 :folio: 0068
 :folios: 0068, 0069
 :title: Capitel III. Vom Verhältniss des ganzen menschlichen Körpers, der zu seinem Kopfe und andern Gliedern seiner Länge und Breite nach wohl geordnet sei
+:subtitle: Vom Verhältniss des ganzen menschlichen Körpers, der zu seinem Kopfe und andern Gliedern seiner Länge und Breite nach wohl geordnet sei
 :breadcrumb_title: Capitel III
 
 .. _architectura-cap_03-de:
@@ -13,6 +14,9 @@ Capitel III. Vom Verhältniss des ganzen menschlichen Körpers, der zu seinem Ko
 ====================================================================================================================================================
 
 Nachdem wir zur Genüge das Verhältniss des Kopfes zu seinen wesentlichen Theilen seiner Breite und Profil nach besprochen, so werden wir jetzt vom Verhältniss eben des Kopfes mit Bezug auf seinen ganzen Körper und die andern äussern Glieder sprechen, damit eure Arbeiten sich leichter proportioniren können, besonders bei. den Säulen, die an den Gebäuden zur Unterstützung ihres Gewichts und Schönheit ihrer Anlage angebracht, wie weiter unten von ihnen noch genug die Rede sein wird, mit Bezug auf eure Absicht.
+
+.. picture:: 0069.g1.svg
+   :alt: Vitruvian vertical scale bar a-c-d-e-f-g-h-k-l-m-b of the standing human body (Paganini 1509, f. 27r)
 
 Und daher sagen wir mit den Alten, besonders unserm :person:`Vitruv <vitruvius>`, die ganze Länge des Menschen, d. h. von den Fusssohlen, der Grundflachen der körperlichen Masse selbst, sei gewöhnlich zehnmal so gross, wie vom Kinn zum höchsten Theile der Stirn, d. h. zu den Haarwurzeln, so dass besagter Schädel, d. h. der Knochen von eben dieser Höhe den zehnten Theil bezüglich seiner Höhe bis zur höchsten Spitze besagter Stirn beträgt. Und diese Höhe wird gewöhnlieh von den Malern und alten Bildhauern als Kopflänge bei ihren Werken angenommen, wie bei Statuen und andern Figuren in Rom die Erfahrung uns stets bewiesen hat und wie stets von Neuem die unsrigen bei aller Sorgfalt dasselbe zeigen.
 
@@ -41,9 +45,3 @@ Und damit werdet ihr den Fuss haben, weil die erste Höhe, wie :person:`Vitruv <
 Und nach ähnlicher Methode verhalten sich die Kosmographen in ihren Welt- und sonstigen Seekarten, indem sie ihren Maassstab zur Seite setzen, mit dem sie die ganze Welt proportioniren u. s. w. Es würden hierüber viel andere im Menschen gelegte Theile zu nennen sein, sofern er von den Weisen kleine Welt genannt worden. Gleichwohl, da ich hier nicht beabsichtige von besagter Architektur, wie wir vorher gesagt haben, vollständig zu handeln, indem wir uns die schon erwähnten für mehr Müsse vorbehalten, so will ich sie für euren Zweck hinsichtlich der Skulptur genug sein lassen.
 
 Und wir werden im Folgenden zur beabsichtigten Aufgabe nämlich zum Entwurf runder Säulen, und ihrer Pilaster, Basen und Capitelle gelangen, wie ich euch versprochen, indem wir sie nach der menschlichen Gestalt proportioniren, von der wir sie zuerst abgeleitet, wie ihr aus unserm :person:`Vitruv <vitruvius>` verstehen werdet und wir werden ihn in jenem Theile anführen, indem wir seine Worte wörtlich hersetzen, so dass ihr aufmerksam sein, und mit Eifer sie euch merken werdet.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0069.g1.svg
-   :alt: Calibrated vector diagram for 0069.g1.png

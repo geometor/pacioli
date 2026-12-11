@@ -4,7 +4,9 @@
 :folios: 0145
 :media_style: dark-plate
 :title: Letter D
+:subtitle: Constructive Proportions of Capital Letter D
 :breadcrumb_title: Letter D
+:excerpt: Formed from the square and circle with a straight vertical stem of one-ninth thickness between the diagonal intersections and a circular curved body.
 
 .. _plates-alphabet-d:
 .. _plates-alphabet-d-en:

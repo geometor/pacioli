@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Chapter XLVI — Summary
+:subtitle: Why the Said Inscriptions Cannot Be More
 :breadcrumb_title: Chapter XLVI
 
 .. _compendio-cap_46-summary:

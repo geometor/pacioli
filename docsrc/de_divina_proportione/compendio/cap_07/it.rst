@@ -5,6 +5,7 @@
 :folio: 0023
 :folios: 0023, 0024, 0025
 :title: Capitolo VII. Del primo effecto de vna linea diuisa secondo la nostra proportione
+:subtitle: Del primo effecto de vna linea diuisa secondo la nostra proportione
 :breadcrumb_title: Capitolo VII
 
 .. _compendio-cap_07-it:
@@ -12,7 +13,7 @@
 Capitolo VII. Del primo effecto de vna linea diuisa secondo la nostra proportione
 =================================================================================
 
-Quando vna linea recta fia diuisa secondo la proportione hauente el mezzo e doi extremi (che cosi per altro nome dali sapienti fia nuncupata la nostra prelibata proportione) se ala sua magior parte se agionga la mita de tuta la linea cosi proportionalmente diuisa. Sequitara de necessita chel quadrato de lor congionto sempre sia quincuplo cioè 5 tanto del quadrato de dieta mita integrale. Nanze che più oltra se proceda e da chiarire commo dicta proportione fra le quantità la sabia intendere e interporre e commo dali sapientissimi in lor volumi fia chiamata.
+Quando vna linea recta fia diuisa secondo la proportione hauente el mezzo e doi extremi (che cosi per altro nome dali sapienti fia nuncupata la nostra prelibata proportione) se ala sua magior parte se agionga la mita de tuta la linea cosi proportionalmente diuisa. Sequitara de necessita chel quadrato de lor congionto sempre sia quincuplo cioè 5 tanto del quadrato de dicta mita integrale. Nanze che più oltra se proceda e da chiarire commo dicta proportione fra le quantità la sabia intendere e interporre e commo dali sapientissimi in lor volumi fia chiamata.
 
 Onde dico lei esser detta proportio habens medium et duo extrema cioè proportione hauente el mezzo e doi extremi. qual fia propria passione dogni ternario. Peroche qual voi ternario asegnato quello sempre bara el mezzo con li doi suoi extremi. perche mai el mezzo senza lor se intende. E in tal modo se insegna dmidere vna quantità nella 19. del 6. hauendo prima descrìpto nella 3. diffinitione del 6. commo cosi diuiderla se debia intendere.
 

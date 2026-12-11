@@ -44,7 +44,7 @@ def _clone_edition_sources(src_edition: Path, dst_edition: Path) -> None:
     """Copy/hardlink source-first edition assets (excluding large PDFs) into ``dst_edition``."""
     dst_edition.mkdir(parents=True, exist_ok=True)
     shutil.copy2(src_edition / "structure_map.json", dst_edition / "structure_map.json")
-    for folder in ("folios", "en", "it", "de", "la", "summaries", "notes", "frontmatter"):
+    for folder in ("folios", "polyhedra", "en", "it", "de", "la", "summaries", "notes", "frontmatter"):
         src_dir = src_edition / folder
         dst_dir = dst_edition / folder
         for src_file in src_dir.rglob("*"):
@@ -84,7 +84,7 @@ def test_assembler_check_mode_is_clean() -> None:
     assert res["diffs"] == [], res["diffs"][:10]
     assert res["ok"] is True
     assert res["collections_count"] == 7
-    assert res["synced_svgs"] == 42
+    assert res["synced_svgs"] == 102
     assert res["inverted_plates"] == 88
 
 
@@ -140,17 +140,17 @@ def test_source_first_cold_rebuild_and_idempotence(tmp_path: Path) -> None:
     _clone_edition_sources(RES_DIR, tmp_repo / "resources" / EDITION_SLUG)
     (tmp_repo / "docsrc").mkdir(parents=True, exist_ok=True)
 
-    # Empty docsrc fails --check with all 816 expected files reported as diffs
+    # Empty docsrc fails --check with all 876 expected files reported as diffs
     pre_check = assemble_edition(tmp_repo, check=True)
     assert pre_check["ok"] is False
-    assert len(pre_check["diffs"]) == 816
+    assert len(pre_check["diffs"]) == 876
 
     # Cold assembly builds the entire codex cleanly from scratch
     built = assemble_edition(tmp_repo, check=False)
     assert built["ok"] is True
     assert built["audit"]["ok"] is True
     assert built["collections_count"] == 7
-    assert built["synced_svgs"] == 42
+    assert built["synced_svgs"] == 102
     assert built["inverted_plates"] == 88
     assert len(built["units"]) == 182
 
@@ -168,7 +168,7 @@ def test_source_first_cold_rebuild_and_idempotence(tmp_path: Path) -> None:
         p.relative_to(rebuilt_book).as_posix() for p in rebuilt_book.rglob("*") if p.is_file()
     )
     assert rebuilt_rel == expected_rel
-    assert len(rebuilt_rel) == 816
+    assert len(rebuilt_rel) == 876
 
     for rel in expected_rel:
         assert (rebuilt_book / rel).read_bytes() == (BOOK_DIR / rel).read_bytes(), (
@@ -213,9 +213,9 @@ def test_docsrc_pngs_are_strictly_88_inverted_art_plates() -> None:
 
 
 def test_all_svgs_are_valid_xml_and_non_sketch() -> None:
-    """All 51 content SVGs must parse cleanly and contain zero Hough-line sketch dumps."""
+    """All 111 content SVGs must parse cleanly and contain zero Hough-line sketch dumps."""
     svgs = [p for p in sorted(DOCSRC.rglob("*.svg")) if p.name != "medallion.svg"]
-    assert len(svgs) == 51
+    assert len(svgs) == 111
     for svg in svgs:
         root = ET.fromstring(svg.read_text(encoding="utf-8"))
         geom_lines = 0

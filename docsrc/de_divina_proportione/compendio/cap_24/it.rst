@@ -5,6 +5,7 @@
 :folio: 0031
 :folios: 0031
 :title: Capitolo XXIV. Commo li dicti effecti concorrino ala compositione de tutti li corpi regulari e lor dependenti
+:subtitle: Commo li dicti effecti concorrino ala compositione de tutti li corpi regulari e lor dependenti
 :breadcrumb_title: Capitolo XXIV
 
 .. _compendio-cap_24-it:

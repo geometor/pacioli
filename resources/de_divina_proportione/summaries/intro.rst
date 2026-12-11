@@ -4,6 +4,7 @@
 :canonical_id: Winterberg (1889)
 :folio: pp. III–V, 1–15
 :title: Winterberg's Critical Introduction — Summary
+:subtitle: Preface and Historical-Mathematical Introduction by Constantin Winterberg (Vienna, 1889)
 :breadcrumb_title: Critical Introduction
 
 .. _winterberg-intro-summary:

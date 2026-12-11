@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XLIV — Summary
+:subtitle: On the Construction of the Cube in the Icosahedron
 :breadcrumb_title: Chapter XLIV
 
 .. _compendio-cap_44-summary:

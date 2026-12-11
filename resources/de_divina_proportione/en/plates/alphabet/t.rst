@@ -4,7 +4,9 @@
 :folios: 0177
 :media_style: dark-plate
 :title: Letter T
+:subtitle: Constructive Proportions of Capital Letter T
 :breadcrumb_title: Letter T
+:excerpt: Built on the vertical stem of the I crowned by a horizontal crossbar half as thick, stopping half a ninth inside each edge of the square.
 
 .. _plates-alphabet-t:
 .. _plates-alphabet-t-en:

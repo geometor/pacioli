@@ -5,6 +5,7 @@
 :excerpt: Tabula XXV (1509): Icosahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXV — Icosahedron Elevatum Solidum
+:subtitle: Icosahedron Elevatum Solidum
 :breadcrumb_title: Tabula XXV
 
 .. _plates-polyhedra-plate_25-la:
@@ -19,3 +20,5 @@ Tabula XXV — Icosahedron Elevatum Solidum
    :class: archival-plate
 
    :term:`*Icosahedron Elevatum Solidum* <icosahedron-elevatum>` (:term:`Εἰκοσάεδρον ἐπηρμένον <icosahedron-elevatum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Icosaedron Epirmenon stereon*

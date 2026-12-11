@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Capitolo XLVI. Perche dicte inscriptioni non possano esser più
+:subtitle: Perche dicte inscriptioni non possano esser più
 :breadcrumb_title: Capitolo XLVI
 
 .. _compendio-cap_46-it:

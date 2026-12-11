@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Chapter XXXV — Summary
+:subtitle: How the Said Tetrahedron Is Formed and Placed in the Cube
 :breadcrumb_title: Chapter XXXV
 
 .. _compendio-cap_35-summary:

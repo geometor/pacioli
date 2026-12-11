@@ -4,16 +4,17 @@
 :folio: 0080
 :folios: 0080
 :excerpt: Exhortation to architects and sculptors to adorn capitals, keystones, and vaults with regular and dependent polyhedra, citing Phidias's icosahedron in the Temple of Ceres in Rome.
-:card_image: de_divina_proportione/plates/polyhedra/plate_21/0231.g1.png
-:media_style: dark-plate
-:title: Chapter XVIII: How Stonemasons and Other Sculptors Are Commended for the Said Bodies
+:title: Chapter XVIII
+:subtitle: How Stonemasons and Other Sculptors Are Commended for the Said Bodies
 :breadcrumb_title: Chapter XVIII
 
 .. _architectura-cap_18:
 .. _architectura-cap_18-en:
 
-Chapter XVIII: How Stonemasons and Other Sculptors Are Commended for the Said Bodies
-====================================================================================
+Chapter XVIII
+=============
+
+.. rubric:: *Capitolo XVIII. Comme lapicidi e altri scultori in dicti corpi sieno commendati*
 
 Having discoursed sufficiently for your needs, beyond all that we have said above, I remind you that **your architectural and sculptural works will win the highest praise if, wherever it seems fitting to you, you place as a base, capital, finial, or ornament some of those mathematical bodies of ours** (*qualcuno de quelli nostri corpi mathematici*, :ref:`Plates I–LIX <plates-polyhedra-en>`), which I have so often shown you in physical three-dimensional models!
 

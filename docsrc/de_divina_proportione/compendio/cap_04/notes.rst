@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022
 :title: Chapter IV — Critical Notes
+:subtitle: Things the Reader Must Observe for the Understanding of This Treatise
 :breadcrumb_title: Chapter IV
 
 .. _compendio-cap_04-notes:

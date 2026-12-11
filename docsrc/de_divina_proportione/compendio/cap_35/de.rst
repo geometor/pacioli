@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Capitel XXXV. Wie das genannte Tetraeder gebildet und in den Kubus eingestellt werde
+:subtitle: Wie das genannte Tetraeder gebildet und in den Kubus eingestellt werde
 :breadcrumb_title: Capitel XXXV
 
 .. _compendio-cap_35-de:

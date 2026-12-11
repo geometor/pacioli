@@ -5,6 +5,7 @@
 :folio: 0027
 :folios: 0027
 :title: Chapter XII — Critical Notes
+:subtitle: On Its Third Singular Effect
 :breadcrumb_title: Chapter XII
 
 .. _compendio-cap_12-notes:

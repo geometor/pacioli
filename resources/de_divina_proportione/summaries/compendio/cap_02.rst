@@ -5,6 +5,7 @@
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
 :title: Chapter II — Summary
+:subtitle: Preface to the Compendium on the Divine Proportion
 :breadcrumb_title: Chapter II
 
 .. _compendio-cap_02-summary:

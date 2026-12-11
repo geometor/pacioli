@@ -5,6 +5,7 @@
 :folio: 0027
 :folios: 0027
 :title: Chapter XV — Critical Notes
+:subtitle: On Its Sixth Inexpressible Effect
 :breadcrumb_title: Chapter XV
 
 .. _compendio-cap_15-notes:

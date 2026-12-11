@@ -5,6 +5,7 @@
 :folio: 0045
 :folios: 0045, 0046
 :title: Capitolo LII. Del duodecedron piano solido o ver vacuo e delo absciso solido o ver vacuo e delo eleuato solido o ver vacuo e delo absciso eleuato solido o ver vacuo e sua origine o ver dependentia
+:subtitle: Del duodecedron piano solido o ver vacuo e delo absciso solido o ver vacuo e delo eleuato solido o ver vacuo e delo absciso eleuato solido o ver vacuo e sua origine o ver dependentia
 :breadcrumb_title: Capitolo LII
 
 .. _compendio-cap_52-it:

@@ -5,6 +5,7 @@
 :folio: 0059
 :folios: 0059
 :title: Capitel LXX. Wie alle besagten Körper der Reihe nach aufzufinden seien
+:subtitle: Wie alle besagten Körper der Reihe nach aufzufinden seien
 :breadcrumb_title: Capitel LXX
 
 .. _compendio-cap_70-de:

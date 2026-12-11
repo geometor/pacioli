@@ -5,6 +5,7 @@
 :excerpt: Tabula XXIII (1509): Icosahedron abscisum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXIII — Icosahedron Abscisum Solidum
+:subtitle: Icosahedron Abscisum Solidum
 :breadcrumb_title: Tabula XXIII
 
 .. _plates-polyhedra-plate_23-la:
@@ -19,3 +20,5 @@ Tabula XXIII — Icosahedron Abscisum Solidum
    :class: archival-plate
 
    :term:`*Icosahedron Abscisum Solidum* <icosahedron-abscisum>` (:term:`Εἰκοσάεδρον ἀποτετμημένον <icosahedron-abscisum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Icosaedron Apotetmimenon Stereon*

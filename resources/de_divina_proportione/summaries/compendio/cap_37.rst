@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Chapter XXXVII — Summary
+:subtitle: The Construction of the Hexahedron in the Octahedron
 :breadcrumb_title: Chapter XXXVII
 
 .. _compendio-cap_37-summary:

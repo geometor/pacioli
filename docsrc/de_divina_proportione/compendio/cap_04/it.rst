@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022
 :title: Capitolo IV. De quelle cose chel lectore ala intelligentia de questo debia obseruare
+:subtitle: De quelle cose chel lectore ala intelligentia de questo debia obseruare
 :breadcrumb_title: Capitolo IV
 
 .. _compendio-cap_04-it:

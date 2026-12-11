@@ -3,6 +3,7 @@
 :folio: 0161
 :folios: 0161
 :title: Lettera M
+:subtitle: Proporzioni costruttive della lettera m
 :breadcrumb_title: Lettera M
 
 .. _plates-alphabet-m-it:

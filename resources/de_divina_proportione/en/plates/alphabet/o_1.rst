@@ -5,6 +5,7 @@
 :media_style: dark-plate
 :excerpt: First 1509 geometric woodcut of the Roman capital letter O constructed from concentric and offset circles within the master square—praised by Pacioli as most perfect.
 :title: Letter O (First Method)
+:subtitle: Constructive Proportions of Capital Letter O (First Method)
 :breadcrumb_title: Letter O (First Method)
 
 .. _plates-alphabet-o_1:

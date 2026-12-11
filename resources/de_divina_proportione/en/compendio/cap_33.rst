@@ -4,15 +4,17 @@
 :folio: 0040
 :folios: 0040, 0041
 :excerpt: Comparison of surface areas and solid volumes among the regular polyhedra inscribed in the same sphere, extending Hypsicles' Book XIV relations to the tetrahedron, cube, octahedron, icosahedron, and dodecahedron.
-:card_image: summa_1494/dist_05_tractatus_geometriae/fig_09_inscribed_polyhedra.svg
-:title: Chapter XXXIII: On the Proportion of All Their Surfaces to One Another
+:title: Chapter XXXIII
+:subtitle: On the Proportion of All Their Surfaces to One Another
 :breadcrumb_title: Chapter XXXIII
 
 .. _compendio-cap_33:
 .. _compendio-cap_33-en:
 
-Chapter XXXIII: On the Proportion of All Their Surfaces to One Another
-======================================================================
+Chapter XXXIII
+==============
+
+.. rubric:: *Capitolo XXXIII. Dela proportione de tutte loro superficie lune alaltre*
 
 Continuing with the fourteenth book of our author (with the additions and commentaries of :person:`Campanus <campanus>`), we summarize how the surfaces and volumes of the other regular bodies—the :term:`tetracedron <tetrahedron>`, the cube, and the :term:`octocedron <octahedron>`—are compared when inscribed in the same sphere (:just:`XIV.9`, :just:`XIV.10`).
 
@@ -41,7 +43,7 @@ Continuing with the fourteenth book of our author (with the additions and commen
 
         .. math::
 
-           \frac{\text{Vol}(\text{Cube})}{\text{Vol}(\text{:term:`Octahedron <octahedron>`})} = \frac{\text{Area}(\text{Cube})}{\text{Area}(\text{:term:`Octahedron <octahedron>`})} = \frac{6 \cdot \frac{1}{3}D^{2}}{8 \cdot \frac{\sqrt{3}}{4} \cdot \frac{1}{2}D^{2}} = \frac{2}{\sqrt{3}} = \sqrt{\frac{4}{3}}
+           \frac{\text{Vol}(\text{Cube})}{\text{Vol}(\text{Octahedron})} = \frac{\text{Area}(\text{Cube})}{\text{Area}(\text{Octahedron})} = \frac{6 \cdot \frac{1}{3}D^{2}}{8 \cdot \frac{\sqrt{3}}{4} \cdot \frac{1}{2}D^{2}} = \frac{2}{\sqrt{3}} = \sqrt{\frac{4}{3}}
 
    4. **Volume Proportion of Tetrahedron and Octahedron**:
 

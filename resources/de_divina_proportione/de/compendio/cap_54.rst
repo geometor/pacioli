@@ -5,6 +5,7 @@
 :folio: 0047
 :folios: 0047, 0048
 :title: Capitel LIV. Vom ebenen, vollen oder hohlen Zweiundsiebzigflächner
+:subtitle: Vom ebenen, vollen oder hohlen Zweiundsiebzigflächner
 :breadcrumb_title: Capitel LIV
 
 .. _compendio-cap_54-de:

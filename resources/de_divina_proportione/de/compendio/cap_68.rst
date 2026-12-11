@@ -5,6 +5,7 @@
 :folio: 0057
 :folios: 0057, 0058
 :title: Capitel LXVIII. Wie die abgekürzten Pyramiden ausgemessen werden
+:subtitle: Wie die abgekürzten Pyramiden ausgemessen werden
 :breadcrumb_title: Capitel LXVIII
 
 .. _compendio-cap_68-de:

@@ -4,14 +4,15 @@
 :folios: 0297
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the hexagonal prismatic column (two regular hexagonal bases and six rectangular faces).
 :media_style: dark-plate
-:title: Plate LIII — Solid Hexagonal Prism
+:title: Plate LIII
+:subtitle: Solid Hexagonal Prism
 :breadcrumb_title: Plate LIII
 
 .. _plates-polyhedra-plate_54:
 .. _plates-polyhedra-plate_54-en:
 
-Plate LIII — Solid Hexagonal Prism
-==================================
+Plate LIII
+==========
 
 .. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
 
@@ -20,3 +21,16 @@ Plate LIII — Solid Hexagonal Prism
    :class: archival-plate
 
    **Solid Hexagonal Prism** — :term:`*Columna Laterata Exagona Solida* <colonna-exagona>` (:term:`Κίων πλευρώδης ἑξάγωνος <colonna-exagona>` στερεός)
+
+.. rubric:: Symbolic 3D Reconstruction & Geometric Commentary
+
+.. picture:: poly_54.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Columna Laterata Exagona Solida (Solid Hexagonal Prism)
+
+Six-sided lateral column bounded by 2 regular hexagons and 6 rectangular lateral faces.
+
+- **Latin Designation**: *Columna Laterata Exagona Solida* (Solid Hexagonal Prism)
+- **Form & Topology**: Solidum (Closed Polyhedron) — :math:`V = 12`, :math:`E = 18`, :math:`F = 8` (Euler :math:`\chi = 2`)
+- **Exact Number Field**: :math:`\mathbb{Q}(\sqrt{3})`
+- **Dual Polyhedron**: Hexagonal Dipyramid
+- **Treatise Reference**: :ref:`Chapter LXI <compendio-cap_61-en>`

@@ -5,6 +5,7 @@
 :folio: 0073
 :folios: 0073, 0074
 :title: Chapter VII — Summary
+:subtitle: Wherein the Three Species of the Said Columns Differ from One Another
 :breadcrumb_title: Chapter VII
 
 .. _architectura-cap_07-summary:

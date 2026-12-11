@@ -5,6 +5,7 @@
 :folio: 0076
 :folios: 0076
 :title: Capitolo X. Dele pyramidi tonde e laterate
+:subtitle: Dele pyramidi tonde e laterate
 :breadcrumb_title: Capitolo X
 
 .. _architectura-cap_10-it:

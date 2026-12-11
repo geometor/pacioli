@@ -4,16 +4,17 @@
 :folio: 0059
 :folios: 0059
 :excerpt: Master concordance table guiding readers across the chapter descriptions, Leonardo da Vinci's sixty perspective woodcut plates, and Pacioli's physical wooden models.
-:card_image: de_divina_proportione/plates/polyhedra/plate_30/0249.g1.png
-:media_style: dark-plate
-:title: Chapter LXX: How to Find All the Said Bodies in Order
+:title: Chapter LXX
+:subtitle: How to Find All the Said Bodies in Order
 :breadcrumb_title: Chapter LXX
 
 .. _compendio-cap_70:
 .. _compendio-cap_70-en:
 
-Chapter LXX: How to Find All the Said Bodies in Order
-=====================================================
+Chapter LXX
+===========
+
+.. rubric:: *Capitolo LXX. Commo se habino a retrouare tutti li dicti corpi ordinatamente*
 
 .. rubric:: How to Locate in Order All the Said Bodies Placed Here in Perspective, as Well as Their Material Forms According to Their Particular Public Table.
 

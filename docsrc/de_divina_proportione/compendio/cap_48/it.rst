@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043, 0044
 :title: Capitolo XLVIII. Dela forma e dispositione del tetracedron piano solido o ver vacuo e del absciso solido piano o ver vacuo e delo eleuato solido o ver vacuo
+:subtitle: Dela forma e dispositione del tetracedron piano solido o ver vacuo e del absciso solido piano o ver vacuo e delo eleuato solido o ver vacuo
 :breadcrumb_title: Capitolo XLVIII
 
 .. _compendio-cap_48-it:

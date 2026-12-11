@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XLII — Summary
+:subtitle: How the Octahedron Is Formed in the Dodecahedron
 :breadcrumb_title: Chapter XLII
 
 .. _compendio-cap_42-summary:

@@ -3,6 +3,7 @@
 :folio: 0137
 :folios: 0137
 :title: Divina Proportio — Caput Humanum
+:subtitle: Proportional Profile of the Human Head (Architectura Chapters I–II)
 :breadcrumb_title: Caput Humanum
 
 .. _plates-architectural-caput_humanum-it:

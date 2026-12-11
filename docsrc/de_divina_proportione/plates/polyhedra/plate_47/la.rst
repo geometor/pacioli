@@ -5,6 +5,7 @@
 :excerpt: Tabula XLVII (1509): Pyramis laterata quadrangula solida a Leonardo Vincio delineata.
 :media_style: dark-plate
 :title: Tabula XLVII — Pyramis Laterata Quadrangula Solida
+:subtitle: Pyramis Laterata Quadrangula Solida
 :breadcrumb_title: Tabula XLVII
 
 .. _plates-polyhedra-plate_47-la:
@@ -19,3 +20,5 @@ Tabula XLVII — Pyramis Laterata Quadrangula Solida
    :class: archival-plate
 
    *Pyramis Laterata Quadrangula Solida* (Πυραμὶς πλευρώδης τετράγωνος στερεά)
+
+- **Inscriptio Marginalis (1509)**: *Pyramis pleurodis Tetragonos Sterea*

@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XXXVIII — Critical Notes
+:subtitle: On the Inscription of the Tetrahedron in the Octahedron
 :breadcrumb_title: Chapter XXXVIII
 
 .. _compendio-cap_38-notes:

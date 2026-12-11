@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitolo XLIII. Dela inclusione del tetracedron in dicto duodecedron
+:subtitle: Dela inclusione del tetracedron in dicto duodecedron
 :breadcrumb_title: Capitolo XLIII
 
 .. _compendio-cap_43-it:

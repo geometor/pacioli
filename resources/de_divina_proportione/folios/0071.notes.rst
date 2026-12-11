@@ -1,3 +1,5 @@
+
+
 Folio 0071 (f. 28r) — Transcription & Graphic Calibration Notes
 ===============================================================
 
@@ -5,7 +7,7 @@ Summary & Folio Continuity
 --------------------------
 
 - **Preceding Folio** (``0070.rst``): Folio f. 27v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. IV (f. 27v) — Sequita dele :term:`colonne rotonde <colonna-rotonda>` con sue basi e capitelli e
-- **Current Folio** (``0071.rst``): Folio f. 28r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` [``02_architectura``] — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dieta colonna.
+- **Current Folio** (``0071.rst``): Folio f. 28r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` [``02_architectura``] — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dicta colonna.
 - **Following Folio** (``0072.rst``): Folio f. 28v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. VI (f. 28v) — Sequita lordine del :term:`stilobata <stilobata>` ouer :term:`pilastro <pilastro>` ouero basam
 
 Graphic Extraction & Calibration

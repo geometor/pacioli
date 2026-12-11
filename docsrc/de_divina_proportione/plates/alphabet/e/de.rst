@@ -3,6 +3,7 @@
 :folio: 0147
 :folios: 0147
 :title: Buchstabe E
+:subtitle: Konstruktive Proportionen des Buchstabens E
 :breadcrumb_title: Buchstabe E
 
 .. _plates-alphabet-e-de:

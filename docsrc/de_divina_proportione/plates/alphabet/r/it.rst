@@ -3,6 +3,7 @@
 :folio: 0173
 :folios: 0173
 :title: Lettera R
+:subtitle: Proporzioni costruttive della lettera r
 :breadcrumb_title: Lettera R
 
 .. _plates-alphabet-r-it:

@@ -5,6 +5,7 @@
 :excerpt: Tabula XIIII (1509): Exahedron abscisum elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XIIII — Exahedron Abscisum Elevatum Vacuum
+:subtitle: Exahedron Abscisum Elevatum Vacuum
 :breadcrumb_title: Tabula XIIII
 
 .. _plates-polyhedra-plate_14-la:
@@ -19,3 +20,5 @@ Tabula XIIII — Exahedron Abscisum Elevatum Vacuum
    :class: archival-plate
 
    :term:`*Exahedron Abscisum Elevatum Vacuum* <exahedron-abscisum-elevatum>` (:term:`Ἑξάεδρον ἀποτετμημένον ἐπηρμένον <exahedron-abscisum-elevatum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Hexaedron apotetmimenon Epirmenon Cenon*

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 420" width="340" height="420" class="euclid-graphic" data-graphic-id="0035.g2" data-folio="0035" data-graphic="g2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 434" width="350" height="434" class="euclid-graphic" data-graphic-id="0035.g2" data-folio="0035" data-graphic="g2" data-coord-space="pixel">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -168,91 +168,91 @@
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
     </marker>
   </defs>
-  <g id="elements">
-    <circle id="el-circ" data-ref="( L F )" data-type="circle" class="geom-circle" cx="165" cy="245" r="130" />
-    <path id="el-ext" data-ref="( P N )" data-type="arc" class="geom-arc" d="M 120 320 A 155 155 0 0 1 265 70" />
+  <g id="graphics" data-layer="graphics">
+    <path id="el-d0" data-ref="/ P0 P1 /" data-type="segment" class="geom-line" d="M 179.5 79.86 L 228.37 95.4 L 277.24 110.94" />
+    <path id="el-p0" data-ref="/ P0 P2 /" data-type="segment" class="geom-line" d="M 179.5 79.86 L 254.41 135.34 L 329.33 190.82" />
+    <path id="el-d1" data-ref="/ P1 P2 /" data-type="segment" class="geom-line" d="M 277.24 110.94 L 303.28 150.88 L 329.33 190.82" />
+    <path id="el-p1" data-ref="/ P1 P3 /" data-type="segment" class="geom-line" d="M 277.24 110.94 L 302.16 201.92 L 327.08 292.9" />
+    <path id="el-d2" data-ref="/ P2 P3 /" data-type="segment" class="geom-line" d="M 329.33 190.82 L 328.2 241.86 L 327.08 292.9" />
+    <path id="el-p2" data-ref="/ P2 P4 /" data-type="segment" class="geom-line" d="M 329.33 190.82 L 300.66 281.42 L 271.99 372.02" />
+    <path id="el-d3" data-ref="/ P3 P4 /" data-type="segment" class="geom-line" d="M 327.08 292.9 L 299.53 332.46 L 271.99 372.02" />
+    <path id="el-p3" data-ref="/ P3 P5 /" data-type="segment" class="geom-line" d="M 327.08 292.9 L 251.04 345.38 L 175 397.86" />
+    <path id="el-d4" data-ref="/ P4 P5 /" data-type="segment" class="geom-line" d="M 271.99 372.02 L 223.5 384.94 L 175 397.86" />
+    <path id="el-p4" data-ref="/ P4 P6 /" data-type="segment" class="geom-line" d="M 271.99 372.02 L 175.75 370.52 L 79.51 369.02" />
+    <path id="el-d5" data-ref="/ P5 P6 /" data-type="segment" class="geom-line" d="M 175 397.86 L 127.25 383.44 L 79.51 369.02" />
+    <path id="el-p5" data-ref="/ P5 P7 /" data-type="segment" class="geom-line" d="M 175 397.86 L 96.71 343.5 L 18.42 289.15" />
+    <path id="el-d6" data-ref="/ P6 P7 /" data-type="segment" class="geom-line" d="M 79.51 369.02 L 48.97 329.08 L 18.42 289.15" />
+    <path id="el-p6" data-ref="/ P6 P8 /" data-type="segment" class="geom-line" d="M 79.51 369.02 L 51.97 275.42 L 24.42 181.82" />
+    <path id="el-d7" data-ref="/ P7 P8 /" data-type="segment" class="geom-line" d="M 18.42 289.15 L 21.42 235.48 L 24.42 181.82" />
+    <path id="el-p7" data-ref="/ P7 P9 /" data-type="segment" class="geom-line" d="M 18.42 289.15 L 48.97 198.17 L 79.51 107.19" />
+    <path id="el-d8" data-ref="/ P8 P9 /" data-type="segment" class="geom-line" d="M 24.42 181.82 L 51.97 144.5 L 79.51 107.19" />
+    <path id="el-p8" data-ref="/ P8 P0 /" data-type="segment" class="geom-line" d="M 24.42 181.82 L 101.96 130.84 L 179.5 79.86" />
+    <path id="el-d9" data-ref="/ P9 P0 /" data-type="segment" class="geom-line" d="M 79.51 107.19 L 129.5 93.53 L 179.5 79.86" />
+    <path id="el-p9" data-ref="/ P9 P1 /" data-type="segment" class="geom-line" d="M 79.51 107.19 L 178.38 109.06 L 277.24 110.94" />
+    <path id="el-r0" data-ref="/ L P0 /" data-type="segment" class="geom-line" d="M 175 235.11 L 177.25 157.49 L 179.5 79.86" />
+    <path id="el-r1" data-ref="/ L P1 /" data-type="segment" class="geom-line" d="M 175 235.11 L 226.12 173.03 L 277.24 110.94" />
+    <path id="el-r3" data-ref="/ L P3 /" data-type="segment" class="geom-line" d="M 175 235.11 L 251.04 264 L 327.08 292.9" />
+    <path id="el-r5" data-ref="/ L P5 /" data-type="segment" class="geom-line" d="M 175 235.11 L 175 316.49 L 175 397.86" />
+    <path id="el-r7" data-ref="/ L P7 /" data-type="segment" class="geom-line" d="M 175 235.11 L 96.71 262.13 L 18.42 289.15" />
+    <path id="el-r9" data-ref="/ L P9 /" data-type="segment" class="geom-line" d="M 175 235.11 L 127.25 171.15 L 79.51 107.19" />
+    <path id="el-PN" data-ref="/ P N /" class="geom-line" d="M 128 318 L 201.5 188 L 275 58" data-type="segment" />
   </g>
-  <g id="graphics">
-    <path id="el-d0" data-ref="/ P0 P1 /" data-type="segment" class="geom-line" d="M 165 115 L 203.21 127.41 L 241.41 139.83" />
-    <path id="el-p0" data-ref="/ P0 P2 /" data-type="segment" class="geom-line" d="M 165 115 L 226.82 159.91 L 288.64 204.83" />
-    <path id="el-d1" data-ref="/ P1 P2 /" data-type="segment" class="geom-line" d="M 241.41 139.83 L 265.02 172.33 L 288.64 204.83" />
-    <path id="el-p1" data-ref="/ P1 P3 /" data-type="segment" class="geom-line" d="M 241.41 139.83 L 265.02 212.5 L 288.64 285.17" />
-    <path id="el-d2" data-ref="/ P2 P3 /" data-type="segment" class="geom-line" d="M 288.64 204.83 L 288.64 245 L 288.64 285.17" />
-    <path id="el-p2" data-ref="/ P2 P4 /" data-type="segment" class="geom-line" d="M 288.64 204.83 L 265.02 277.5 L 241.41 350.17" />
-    <path id="el-d3" data-ref="/ P3 P4 /" data-type="segment" class="geom-line" d="M 288.64 285.17 L 265.02 317.67 L 241.41 350.17" />
-    <path id="el-p3" data-ref="/ P3 P5 /" data-type="segment" class="geom-line" d="M 288.64 285.17 L 226.82 330.09 L 165 375" />
-    <path id="el-d4" data-ref="/ P4 P5 /" data-type="segment" class="geom-line" d="M 241.41 350.17 L 203.21 362.59 L 165 375" />
-    <path id="el-p4" data-ref="/ P4 P6 /" data-type="segment" class="geom-line" d="M 241.41 350.17 L 165 350.17 L 88.59 350.17" />
-    <path id="el-d5" data-ref="/ P5 P6 /" data-type="segment" class="geom-line" d="M 165 375 L 126.79 362.59 L 88.59 350.17" />
-    <path id="el-p5" data-ref="/ P5 P7 /" data-type="segment" class="geom-line" d="M 165 375 L 103.18 330.09 L 41.36 285.17" />
-    <path id="el-d6" data-ref="/ P6 P7 /" data-type="segment" class="geom-line" d="M 88.59 350.17 L 64.98 317.67 L 41.36 285.17" />
-    <path id="el-p6" data-ref="/ P6 P8 /" data-type="segment" class="geom-line" d="M 88.59 350.17 L 64.98 277.5 L 41.36 204.83" />
-    <path id="el-d7" data-ref="/ P7 P8 /" data-type="segment" class="geom-line" d="M 41.36 285.17 L 41.36 245 L 41.36 204.83" />
-    <path id="el-p7" data-ref="/ P7 P9 /" data-type="segment" class="geom-line" d="M 41.36 285.17 L 64.98 212.5 L 88.59 139.83" />
-    <path id="el-d8" data-ref="/ P8 P9 /" data-type="segment" class="geom-line" d="M 41.36 204.83 L 64.98 172.33 L 88.59 139.83" />
-    <path id="el-p8" data-ref="/ P8 P0 /" data-type="segment" class="geom-line" d="M 41.36 204.83 L 103.18 159.91 L 165 115" />
-    <path id="el-d9" data-ref="/ P9 P0 /" data-type="segment" class="geom-line" d="M 88.59 139.83 L 126.79 127.41 L 165 115" />
-    <path id="el-p9" data-ref="/ P9 P1 /" data-type="segment" class="geom-line" d="M 88.59 139.83 L 165 139.83 L 241.41 139.83" />
-    <path id="el-r0" data-ref="/ L P0 /" data-type="segment" class="geom-line" d="M 165 245 L 165 180 L 165 115" />
-    <path id="el-r1" data-ref="/ L P1 /" data-type="segment" class="geom-line" d="M 165 245 L 203.21 192.41 L 241.41 139.83" />
-    <path id="el-r3" data-ref="/ L P3 /" data-type="segment" class="geom-line" d="M 165 245 L 226.82 265.09 L 288.64 285.17" />
-    <path id="el-r5" data-ref="/ L P5 /" data-type="segment" class="geom-line" d="M 165 245 L 165 310 L 165 375" />
-    <path id="el-r7" data-ref="/ L P7 /" data-type="segment" class="geom-line" d="M 165 245 L 103.18 265.09 L 41.36 285.17" />
-    <path id="el-r9" data-ref="/ L P9 /" data-type="segment" class="geom-line" d="M 165 245 L 126.79 192.41 L 88.59 139.83" />
-    <path id="el-PN" data-ref="/ P N /" data-type="segment" class="geom-line" d="M 120 320 L 192.5 195 L 265 70" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <circle id="hl-circ" data-ref="( L F )" class="geom-circle geom-overlay" cx="177" cy="242" r="158" />
+    <path id="hl-d0" data-ref="/ P0 P1 /" class="geom-line geom-overlay" d="M 179.5 79.86 L 228.37 95.4 L 277.24 110.94" />
+    <path id="hl-p0" data-ref="/ P0 P2 /" class="geom-line geom-overlay" d="M 179.5 79.86 L 254.41 135.34 L 329.33 190.82" />
+    <path id="hl-d1" data-ref="/ P1 P2 /" class="geom-line geom-overlay" d="M 277.24 110.94 L 303.28 150.88 L 329.33 190.82" />
+    <path id="hl-p1" data-ref="/ P1 P3 /" class="geom-line geom-overlay" d="M 277.24 110.94 L 302.16 201.92 L 327.08 292.9" />
+    <path id="hl-d2" data-ref="/ P2 P3 /" class="geom-line geom-overlay" d="M 329.33 190.82 L 328.2 241.86 L 327.08 292.9" />
+    <path id="hl-p2" data-ref="/ P2 P4 /" class="geom-line geom-overlay" d="M 329.33 190.82 L 300.66 281.42 L 271.99 372.02" />
+    <path id="hl-d3" data-ref="/ P3 P4 /" class="geom-line geom-overlay" d="M 327.08 292.9 L 299.53 332.46 L 271.99 372.02" />
+    <path id="hl-p3" data-ref="/ P3 P5 /" class="geom-line geom-overlay" d="M 327.08 292.9 L 251.04 345.38 L 175 397.86" />
+    <path id="hl-d4" data-ref="/ P4 P5 /" class="geom-line geom-overlay" d="M 271.99 372.02 L 223.5 384.94 L 175 397.86" />
+    <path id="hl-p4" data-ref="/ P4 P6 /" class="geom-line geom-overlay" d="M 271.99 372.02 L 175.75 370.52 L 79.51 369.02" />
+    <path id="hl-d5" data-ref="/ P5 P6 /" class="geom-line geom-overlay" d="M 175 397.86 L 127.25 383.44 L 79.51 369.02" />
+    <path id="hl-p5" data-ref="/ P5 P7 /" class="geom-line geom-overlay" d="M 175 397.86 L 96.71 343.5 L 18.42 289.15" />
+    <path id="hl-d6" data-ref="/ P6 P7 /" class="geom-line geom-overlay" d="M 79.51 369.02 L 48.97 329.08 L 18.42 289.15" />
+    <path id="hl-p6" data-ref="/ P6 P8 /" class="geom-line geom-overlay" d="M 79.51 369.02 L 51.97 275.42 L 24.42 181.82" />
+    <path id="hl-d7" data-ref="/ P7 P8 /" class="geom-line geom-overlay" d="M 18.42 289.15 L 21.42 235.48 L 24.42 181.82" />
+    <path id="hl-p7" data-ref="/ P7 P9 /" class="geom-line geom-overlay" d="M 18.42 289.15 L 48.97 198.17 L 79.51 107.19" />
+    <path id="hl-d8" data-ref="/ P8 P9 /" class="geom-line geom-overlay" d="M 24.42 181.82 L 51.97 144.5 L 79.51 107.19" />
+    <path id="hl-p8" data-ref="/ P8 P0 /" class="geom-line geom-overlay" d="M 24.42 181.82 L 101.96 130.84 L 179.5 79.86" />
+    <path id="hl-d9" data-ref="/ P9 P0 /" class="geom-line geom-overlay" d="M 79.51 107.19 L 129.5 93.53 L 179.5 79.86" />
+    <path id="hl-p9" data-ref="/ P9 P1 /" class="geom-line geom-overlay" d="M 79.51 107.19 L 178.38 109.06 L 277.24 110.94" />
+    <path id="hl-r0" data-ref="/ L P0 /" class="geom-line geom-overlay" d="M 175 235.11 L 177.25 157.49 L 179.5 79.86" />
+    <path id="hl-r1" data-ref="/ L P1 /" class="geom-line geom-overlay" d="M 175 235.11 L 226.12 173.03 L 277.24 110.94" />
+    <path id="hl-r3" data-ref="/ L P3 /" class="geom-line geom-overlay" d="M 175 235.11 L 251.04 264 L 327.08 292.9" />
+    <path id="hl-r5" data-ref="/ L P5 /" class="geom-line geom-overlay" d="M 175 235.11 L 175 316.49 L 175 397.86" />
+    <path id="hl-r7" data-ref="/ L P7 /" class="geom-line geom-overlay" d="M 175 235.11 L 96.71 262.13 L 18.42 289.15" />
+    <path id="hl-r9" data-ref="/ L P9 /" class="geom-line geom-overlay" d="M 175 235.11 L 127.25 171.15 L 79.51 107.19" />
+    <path id="hl-PN" data-ref="/ P N /" class="geom-line geom-overlay" d="M 128 318 L 201.5 188 L 275 58" />
+    <path id="hl-arc-pn" data-ref="( P N )" class="geom-circle geom-overlay" d="M 128 318 C 56 245 58 145 79.5 107.2 C 126 36 208 20 275 58" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <circle id="hl-circ" data-ref="( L F )" class="geom-circle geom-overlay" cx="165" cy="245" r="130" />
-    <path id="hl-d0" data-ref="/ P0 P1 /" class="geom-line geom-overlay" d="M 165 115 L 203.21 127.41 L 241.41 139.83" />
-    <path id="hl-p0" data-ref="/ P0 P2 /" class="geom-line geom-overlay" d="M 165 115 L 226.82 159.91 L 288.64 204.83" />
-    <path id="hl-d1" data-ref="/ P1 P2 /" class="geom-line geom-overlay" d="M 241.41 139.83 L 265.02 172.33 L 288.64 204.83" />
-    <path id="hl-p1" data-ref="/ P1 P3 /" class="geom-line geom-overlay" d="M 241.41 139.83 L 265.02 212.5 L 288.64 285.17" />
-    <path id="hl-d2" data-ref="/ P2 P3 /" class="geom-line geom-overlay" d="M 288.64 204.83 L 288.64 245 L 288.64 285.17" />
-    <path id="hl-p2" data-ref="/ P2 P4 /" class="geom-line geom-overlay" d="M 288.64 204.83 L 265.02 277.5 L 241.41 350.17" />
-    <path id="hl-d3" data-ref="/ P3 P4 /" class="geom-line geom-overlay" d="M 288.64 285.17 L 265.02 317.67 L 241.41 350.17" />
-    <path id="hl-p3" data-ref="/ P3 P5 /" class="geom-line geom-overlay" d="M 288.64 285.17 L 226.82 330.09 L 165 375" />
-    <path id="hl-d4" data-ref="/ P4 P5 /" class="geom-line geom-overlay" d="M 241.41 350.17 L 203.21 362.59 L 165 375" />
-    <path id="hl-p4" data-ref="/ P4 P6 /" class="geom-line geom-overlay" d="M 241.41 350.17 L 165 350.17 L 88.59 350.17" />
-    <path id="hl-d5" data-ref="/ P5 P6 /" class="geom-line geom-overlay" d="M 165 375 L 126.79 362.59 L 88.59 350.17" />
-    <path id="hl-p5" data-ref="/ P5 P7 /" class="geom-line geom-overlay" d="M 165 375 L 103.18 330.09 L 41.36 285.17" />
-    <path id="hl-d6" data-ref="/ P6 P7 /" class="geom-line geom-overlay" d="M 88.59 350.17 L 64.98 317.67 L 41.36 285.17" />
-    <path id="hl-p6" data-ref="/ P6 P8 /" class="geom-line geom-overlay" d="M 88.59 350.17 L 64.98 277.5 L 41.36 204.83" />
-    <path id="hl-d7" data-ref="/ P7 P8 /" class="geom-line geom-overlay" d="M 41.36 285.17 L 41.36 245 L 41.36 204.83" />
-    <path id="hl-p7" data-ref="/ P7 P9 /" class="geom-line geom-overlay" d="M 41.36 285.17 L 64.98 212.5 L 88.59 139.83" />
-    <path id="hl-d8" data-ref="/ P8 P9 /" class="geom-line geom-overlay" d="M 41.36 204.83 L 64.98 172.33 L 88.59 139.83" />
-    <path id="hl-p8" data-ref="/ P8 P0 /" class="geom-line geom-overlay" d="M 41.36 204.83 L 103.18 159.91 L 165 115" />
-    <path id="hl-d9" data-ref="/ P9 P0 /" class="geom-line geom-overlay" d="M 88.59 139.83 L 126.79 127.41 L 165 115" />
-    <path id="hl-p9" data-ref="/ P9 P1 /" class="geom-line geom-overlay" d="M 88.59 139.83 L 165 139.83 L 241.41 139.83" />
-    <path id="hl-r0" data-ref="/ L P0 /" class="geom-line geom-overlay" d="M 165 245 L 165 180 L 165 115" />
-    <path id="hl-r1" data-ref="/ L P1 /" class="geom-line geom-overlay" d="M 165 245 L 203.21 192.41 L 241.41 139.83" />
-    <path id="hl-r3" data-ref="/ L P3 /" class="geom-line geom-overlay" d="M 165 245 L 226.82 265.09 L 288.64 285.17" />
-    <path id="hl-r5" data-ref="/ L P5 /" class="geom-line geom-overlay" d="M 165 245 L 165 310 L 165 375" />
-    <path id="hl-r7" data-ref="/ L P7 /" class="geom-line geom-overlay" d="M 165 245 L 103.18 265.09 L 41.36 285.17" />
-    <path id="hl-r9" data-ref="/ L P9 /" class="geom-line geom-overlay" d="M 165 245 L 126.79 192.41 L 88.59 139.83" />
-    <path id="hl-ext" data-ref="( P N )" class="geom-arc geom-overlay" d="M 120 320 A 155 155 0 0 1 265 70" />
-    <path id="hl-PN" data-ref="/ P N /" class="geom-line geom-overlay" d="M 120 320 L 192.5 195 L 265 70" />
+  <g id="elements" data-layer="elements">
+    <circle id="el-circ" data-ref="( L F )" data-type="circle" class="geom-circle" cx="177" cy="242" r="158" />
+    <path id="el-arc-pn" data-ref="( P N )" class="geom-circle" d="M 128 318 C 56 245 58 145 79.5 107.2 C 126 36 208 20 275 58" data-type="arc" />
   </g>
-  <g id="points">
-    <circle id="el-pt-F" data-ref="F" data-type="point" cx="88.59" cy="139.83" r="3.2" class="geom-point" />
-    <circle id="el-pt-E" data-ref="E" data-type="point" cx="241.41" cy="139.83" r="3.2" class="geom-point" />
-    <circle id="el-pt-G" data-ref="G" data-type="point" cx="41.36" cy="285.17" r="3.2" class="geom-point" />
-    <circle id="el-pt-H" data-ref="H" data-type="point" cx="165" cy="375" r="3.2" class="geom-point" />
-    <circle id="el-pt-K" data-ref="K" data-type="point" cx="288.64" cy="285.17" r="3.2" class="geom-point" />
-    <circle id="el-pt-N" data-ref="N" data-type="point" cx="265" cy="70" r="3.2" class="geom-point" />
-    <circle id="el-pt-P" data-ref="P" data-type="point" cx="120" cy="320" r="3.2" class="geom-point" />
-    <circle id="el-pt-L" data-ref="L" data-type="point" cx="165" cy="245" r="3.2" class="geom-point" />
+  <g id="points" data-layer="points">
+    <circle id="el-pt-F" data-ref="F" data-type="point" cx="79.51" cy="107.19" r="3.2" class="geom-point" />
+    <circle id="el-pt-E" data-ref="E" data-type="point" cx="277.24" cy="110.94" r="3.2" class="geom-point" />
+    <circle id="el-pt-G" data-ref="G" data-type="point" cx="18.42" cy="289.15" r="3.2" class="geom-point" />
+    <circle id="el-pt-H" data-ref="H" data-type="point" cx="175" cy="397.86" r="3.2" class="geom-point" />
+    <circle id="el-pt-K" data-ref="K" data-type="point" cx="327.08" cy="292.9" r="3.2" class="geom-point" />
+    <circle id="el-pt-N" data-ref="N" data-type="point" cx="275" cy="58" r="3.2" class="geom-point" />
+    <circle id="el-pt-P" data-ref="P" data-type="point" cx="128" cy="318" r="3.2" class="geom-point" />
+    <circle id="el-pt-L" data-ref="L" data-type="point" cx="175" cy="235.11" r="3.2" class="geom-point" />
   </g>
-  <g id="labels">
-    <text id="lbl-f" data-ref="F" x="78.59" y="129.83" text-anchor="middle" class="geom-label">f</text>
-    <text id="lbl-e" data-ref="E" x="251.41" y="129.83" text-anchor="middle" class="geom-label">e</text>
-    <text id="lbl-g" data-ref="G" x="27.36" y="295.17" text-anchor="middle" class="geom-label">g</text>
-    <text id="lbl-h" data-ref="H" x="165" y="393" text-anchor="middle" class="geom-label">h</text>
-    <text id="lbl-k" data-ref="K" x="302.64" y="295.17" text-anchor="middle" class="geom-label">k</text>
-    <text id="lbl-n" data-ref="N" x="273" y="62" text-anchor="middle" class="geom-label">n</text>
-    <text id="lbl-p" data-ref="P" x="110" y="336" text-anchor="middle" class="geom-label">p</text>
-    <text id="lbl-l" data-ref="L" x="175" y="261" text-anchor="middle" class="geom-label">l</text>
-    <text id="lbl-m" data-ref="M" x="217" y="107" text-anchor="middle" class="geom-label">m</text>
-    <text id="lbl-q" data-ref="Q" x="147" y="190" text-anchor="middle" class="geom-label">q</text>
-    <text id="lbl-num16" x="230" y="235" text-anchor="middle" class="geom-label-sm">16</text>
+  <g id="labels" data-layer="labels">
+    <text id="lbl-f" data-ref="F" x="81.71" y="90.67" text-anchor="middle" class="geom-label">f</text>
+    <text id="lbl-e" data-ref="E" x="277.54" y="101.42" text-anchor="middle" class="geom-label">e</text>
+    <text id="lbl-g" data-ref="G" x="15.2" y="314.17" text-anchor="middle" class="geom-label">g</text>
+    <text id="lbl-h" data-ref="H" x="170" y="420.39" text-anchor="middle" class="geom-label">h</text>
+    <text id="lbl-k" data-ref="K" x="333.3" y="315.42" text-anchor="middle" class="geom-label">k</text>
+    <text id="lbl-n" data-ref="N" x="288" y="40" text-anchor="middle" class="geom-label" style="font-size: 17.0px;">n</text>
+    <text id="lbl-p" data-ref="P" x="134" y="344" text-anchor="middle" class="geom-label" style="font-size: 16.0px;">p</text>
+    <text id="lbl-l" data-ref="L" x="187.3" y="265.64" text-anchor="middle" class="geom-label">l</text>
+    <text id="lbl-m" data-ref="M" x="232" y="82" text-anchor="middle" class="geom-label" style="font-size: 17.0px;">m</text>
+    <text id="lbl-q" data-ref="Q" x="159.36" y="155.75" text-anchor="middle" class="geom-label">q</text>
+    <text id="lbl-num16" x="260" y="218" text-anchor="middle" class="geom-label-sm" style="font-size: 18.0px;">16</text>
   </g>
 </svg>

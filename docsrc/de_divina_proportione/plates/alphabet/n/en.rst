@@ -4,7 +4,9 @@
 :folios: 0163
 :media_style: dark-plate
 :title: Letter N
+:subtitle: Constructive Proportions of Capital Letter N
 :breadcrumb_title: Letter N
+:excerpt: Framed in the square with two thin vertical legs of half-ninth thickness joined by a thick diagonal stroke of one-ninth passing through the center.
 
 .. _plates-alphabet-n:
 .. _plates-alphabet-n-en:

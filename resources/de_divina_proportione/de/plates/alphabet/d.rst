@@ -3,6 +3,7 @@
 :folio: 0145
 :folios: 0145
 :title: Buchstabe D
+:subtitle: Konstruktive Proportionen des Buchstabens D
 :breadcrumb_title: Buchstabe D
 
 .. _plates-alphabet-d-de:

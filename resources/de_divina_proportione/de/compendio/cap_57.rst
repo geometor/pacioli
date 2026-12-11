@@ -5,6 +5,7 @@
 :folio: 0050
 :folios: 0050, 0051
 :title: Capitel LVII. Wie sich in die Kugel alle fünf regelmässigen Körper stellen lassen
+:subtitle: Wie sich in die Kugel alle fünf regelmässigen Körper stellen lassen
 :breadcrumb_title: Capitel LVII
 
 .. _compendio-cap_57-de:

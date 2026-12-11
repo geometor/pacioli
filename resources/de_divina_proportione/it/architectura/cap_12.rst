@@ -5,6 +5,7 @@
 :folio: 0077
 :folios: 0077
 :title: Capitolo XII. De lordine dele colonne rotonde comme le se debino nelli hedifitii fermare con lor basi
+:subtitle: De lordine dele colonne rotonde comme le se debino nelli hedifitii fermare con lor basi
 :breadcrumb_title: Capitolo XII
 
 .. _architectura-cap_12-it:

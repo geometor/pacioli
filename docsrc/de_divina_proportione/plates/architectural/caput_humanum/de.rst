@@ -3,6 +3,7 @@
 :folio: 0137
 :folios: 0137
 :title: Proportionalprofil des menschlichen Kopfes
+:subtitle: Proportional Profile of the Human Head (Architectura Chapters I–II)
 :breadcrumb_title: Menschlicher Kopf
 
 .. _plates-architectural-caput_humanum-de:

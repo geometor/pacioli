@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XLI — Critical Notes
+:subtitle: On the Placement of the Cube in the Dodecahedron
 :breadcrumb_title: Chapter XLI
 
 .. _compendio-cap_41-notes:

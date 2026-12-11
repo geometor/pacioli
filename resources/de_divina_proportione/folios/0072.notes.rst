@@ -1,10 +1,12 @@
+
+
 Folio 0072 (f. 28v) — Transcription & Graphic Calibration Notes
 ===============================================================
 
 Summary & Folio Continuity
 --------------------------
 
-- **Preceding Folio** (``0071.rst``): Folio f. 28r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dieta colonna.
+- **Preceding Folio** (``0071.rst``): Folio f. 28r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. V, Cap. VI (f. 28r) — Sequita dir dela longhezzä e grosseza de dicta colonna.
 - **Current Folio** (``0072.rst``): Folio f. 28v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` [``02_architectura``] — Cap. VI (f. 28v) — Sequita lordine del :term:`stilobata <stilobata>` ouer :term:`pilastro <pilastro>` ouero basam
 - **Following Folio** (``0073.rst``): Folio f. 29r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. VII (f. 29r) — In quello sienno differenti le tre spetie de diete colo
 

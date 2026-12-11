@@ -432,8 +432,14 @@ def assemble_edition(
                 _sync_copied_file(src_svg, ch_dir / svg_name, check=check, diffs=diffs, rel_root=root)
                 synced_svgs += 1
 
-            # Prune superseded diagram PNGs (*.g*.png) and unreferenced initial PNGs (*.c*.png)
+            # Prune superseded diagram PNGs (*.g*.png) and stale unreferenced SVGs
             if ch_dir.is_dir():
+                for stale_svg in sorted(ch_dir.glob("*.svg")):
+                    if stale_svg.name not in svg_names:
+                        if check:
+                            diffs.append(f"stale_svg:{stale_svg.relative_to(root).as_posix()}")
+                        else:
+                            stale_svg.unlink()
                 for png_path in sorted(ch_dir.glob("*.png")):
                     pruned_pngs += 1
                     if check:
@@ -502,6 +508,19 @@ def assemble_edition(
                     tmp_dir=tmp_dir,
                 )
                 inverted_plates += 1
+
+                if category == "polyhedra":
+                    poly_svg_name = f"poly_{unit_dir.name.split('_')[1]}.svg"
+                    src_poly_svg = folios_dir.parent / "polyhedra" / poly_svg_name
+                    if src_poly_svg.is_file():
+                        _sync_copied_file(
+                            src_poly_svg,
+                            unit_dir / poly_svg_name,
+                            check=check,
+                            diffs=diffs,
+                            rel_root=root,
+                        )
+                        synced_svgs += 1
 
                 for track_key, dst_name in PLATE_TRACK_SPECS[category]:
                     src_track = track_roots[track_key] / f"{rel_unit}.rst"

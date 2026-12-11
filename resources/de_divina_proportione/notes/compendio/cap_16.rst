@@ -5,6 +5,7 @@
 :folio: 0028
 :folios: 0028
 :title: Chapter XVI — Critical Notes
+:subtitle: On Its Seventh Inestimable Effect
 :breadcrumb_title: Chapter XVI
 
 .. _compendio-cap_16-notes:

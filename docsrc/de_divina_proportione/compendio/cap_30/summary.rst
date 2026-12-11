@@ -5,6 +5,7 @@
 :folio: 0036
 :folios: 0036, 0037, 0038
 :title: Chapter XXX — Summary
+:subtitle: How to Make the Body of Twelve Equilateral and Equiangular Pentagonal Bases Exactly Circumscribed by a Given Sphere
 :breadcrumb_title: Chapter XXX
 
 .. _compendio-cap_30-summary:

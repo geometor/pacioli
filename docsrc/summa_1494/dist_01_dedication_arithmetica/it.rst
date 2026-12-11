@@ -4,6 +4,7 @@
 :folio: [prelim. fol. 1r]
 :folios: [prelim. fol. 1r], [prelim. fol. 1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
 :title: Distinctione Prima. Epistole, Continentia de tutta l'Opera et Arithmetica Speculativa
+:subtitle: Epistole, Continentia de tutta l'Opera et Arithmetica Speculativa
 :breadcrumb_title: Distinctione I
 
 .. _summa-unit-01-it:

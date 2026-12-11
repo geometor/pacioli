@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitolo XXXIX. Dela formatione del duodecedron nello ycocedron
+:subtitle: Dela formatione del duodecedron nello ycocedron
 :breadcrumb_title: Capitolo XXXIX
 
 .. _compendio-cap_39-it:

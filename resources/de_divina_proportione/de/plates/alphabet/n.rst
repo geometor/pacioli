@@ -3,6 +3,7 @@
 :folio: 0163
 :folios: 0163
 :title: Buchstabe N
+:subtitle: Konstruktive Proportionen des Buchstabens N
 :breadcrumb_title: Buchstabe N
 
 .. _plates-alphabet-n-de:

@@ -4,16 +4,17 @@
 :folio: 0073
 :folios: 0073, 0074
 :excerpt: Comparative distinctions among Doric, Ionic, and Corinthian shafts and capitals, quoting Vitruvius Book IV on the origins of the three orders and Callimachus's invention of the Corinthian acanthus basket.
-:card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
-:media_style: dark-plate
-:title: Chapter VII: Wherein the Three Species of the Said Columns Differ from One Another
+:title: Chapter VII
+:subtitle: Wherein the Three Species of the Said Columns Differ from One Another
 :breadcrumb_title: Chapter VII
 
 .. _architectura-cap_07:
 .. _architectura-cap_07-en:
 
-Chapter VII: Wherein the Three Species of the Said Columns Differ from One Another
-==================================================================================
+Chapter VII
+===========
+
+.. rubric:: *Capitolo VII. In quello sienno differenti le tre spetie de dicte colonne fra loro*
 
 You must further note that while the three species of columns—**Ionic**, **Doric**, and **Corinthian**—may share similar bases and stylobates, they differ fundamentally in the slenderness of their shafts and the form of their **capitals**:
 

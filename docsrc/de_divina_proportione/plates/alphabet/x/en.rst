@@ -4,7 +4,9 @@
 :folios: 0181
 :media_style: dark-plate
 :title: Letter X
+:subtitle: Constructive Proportions of Capital Letter X
 :breadcrumb_title: Letter X
+:excerpt: Composed of two diagonal legs crossing at the center of the square, one of one-ninth thickness and the counter-stroke half as thick.
 
 .. _plates-alphabet-x:
 .. _plates-alphabet-x-en:

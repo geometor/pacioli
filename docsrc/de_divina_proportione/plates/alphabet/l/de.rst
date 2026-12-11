@@ -3,6 +3,7 @@
 :folio: 0159
 :folios: 0159
 :title: Buchstabe L
+:subtitle: Konstruktive Proportionen des Buchstabens L
 :breadcrumb_title: Buchstabe L
 
 .. _plates-alphabet-l-de:

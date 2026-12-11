@@ -3,15 +3,16 @@
 :folio: Part I fol. 68v
 :folios: Part I fol. 68v, Part I fols. 70r–73r 83r, Part I fols. 73v–74r, Part I Dist. VI & Part II Dist. VIII
 :card_image: summa_1494/dist_03_proportioni/fig_04_three_means_semicircle.svg
-:title: Sixth Distinction: Treatise on Proportions and Proportionality
+:title: Sixth Distinction
+:subtitle: Treatise on Proportions and Proportionality
 :breadcrumb_title: Distinction VI
 :excerpt: Universal praise of proportion, the five Boethian genera of rational ratio, semicircle constructions of the arithmetic, geometric, and harmonic means, six Euclidean modes, and extreme-and-mean division.
 
 .. _summa-unit-03:
 .. _summa-unit-03-en:
 
-Sixth Distinction: Treatise on Proportions and Proportionality
-==============================================================
+Sixth Distinction
+=================
 
 .. rubric:: Part I, Sixth Distinction: Five Boethian Genera, Classical Means, Six Euclidean Modes, and Extreme-and-Mean Ratio
 

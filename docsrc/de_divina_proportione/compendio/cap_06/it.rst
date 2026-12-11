@@ -5,6 +5,7 @@
 :folio: 0023
 :folios: 0023
 :title: Capitolo VI. Dela sua degna commendatione
+:subtitle: Dela sua degna commendatione
 :breadcrumb_title: Capitolo VI
 
 .. _compendio-cap_06-it:

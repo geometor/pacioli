@@ -5,6 +5,7 @@
 :folio: 0080
 :folios: 0080, 0081
 :title: Capitel XIX. Wie sich der Architekt an engen Orten bei seiner Anordnung zu verhalten habe
+:subtitle: Wie sich der Architekt an engen Orten bei seiner Anordnung zu verhalten habe
 :breadcrumb_title: Capitel XIX
 
 .. _architectura-cap_19-de:

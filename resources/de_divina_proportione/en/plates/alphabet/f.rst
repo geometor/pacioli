@@ -4,7 +4,9 @@
 :folios: 0149
 :media_style: dark-plate
 :title: Letter F
+:subtitle: Constructive Proportions of Capital Letter F
 :breadcrumb_title: Letter F
+:excerpt: Formed in the exact proportion of the letter E within its square and circle, omitting only the lowest horizontal arm.
 
 .. _plates-alphabet-f:
 .. _plates-alphabet-f-en:

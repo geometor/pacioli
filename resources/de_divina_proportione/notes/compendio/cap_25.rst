@@ -5,6 +5,7 @@
 :folio: 0031
 :folios: 0031, 0032
 :title: Chapter XXV — Critical Notes
+:subtitle: How There Cannot Be More Than Five Regular Bodies
 :breadcrumb_title: Chapter XXV
 
 .. _compendio-cap_25-notes:

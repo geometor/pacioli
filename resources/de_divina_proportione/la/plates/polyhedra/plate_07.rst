@@ -5,6 +5,7 @@
 :excerpt: Tabula VII (1509): Exahedron sive cubus planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula VII — Exahedron sive Cubus Planum Solidum
+:subtitle: Exahedron sive Cubus Planum Solidum
 :breadcrumb_title: Tabula VII
 
 .. _plates-polyhedra-plate_07-la:
@@ -19,3 +20,5 @@ Tabula VII — Exahedron sive Cubus Planum Solidum
    :class: archival-plate
 
    :term:`*Exahedron sive Cubus Planum Solidum* <exahedron>` (:term:`Ἑξάεδρον <exahedron>` ἢ κύβος :term:`ἐπίπεδον <planum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Hexaedron. Vel Cubos Epipedon stereon*

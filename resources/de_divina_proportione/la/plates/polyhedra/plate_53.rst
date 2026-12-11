@@ -5,6 +5,7 @@
 :excerpt: Tabula LII (1509): Pyramis laterata penthagona vacua a Leonardo Vincio delineata.
 :media_style: dark-plate
 :title: Tabula LII — Pyramis Laterata Penthagona Vacua
+:subtitle: Pyramis Laterata Penthagona Vacua
 :breadcrumb_title: Tabula LII
 
 .. _plates-polyhedra-plate_53-la:
@@ -19,3 +20,5 @@ Tabula LII — Pyramis Laterata Penthagona Vacua
    :class: archival-plate
 
    *Pyramis Laterata Penthagona Vacua* (:term:`Πυραμὶς πλευρώδης πεντάγωνος <pyramide-pentagona>` κενή)
+
+- **Inscriptio Marginalis (1509)**: *Pyramis Pleurodis pentagonos Ceni*

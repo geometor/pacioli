@@ -5,6 +5,7 @@
 :folio: 0053
 :folios: 0053
 :title: Chapter LXI — Summary
+:subtitle: On Five-Sided Lateral Columns
 :breadcrumb_title: Chapter LXI
 
 .. _compendio-cap_61-summary:

@@ -3,6 +3,7 @@
 :folio: 0215
 :folios: 0215
 :title: Epistilio, Zophoro e Cornicione
+:subtitle: Modanature e Proporzioni della Trabeazione Classica (Architectura Cap. XIV–XVI)
 :breadcrumb_title: Epistilio e Cornicione
 
 .. _plates-architectural-epistilio_cornice-it:
@@ -29,3 +30,5 @@ Tutto el composto dal :term:`Zophoro <zophoro>` in giù da li Antichi fia detto 
 - o = Li antichi a questo dicano Acrotherio, li moderni Regolo de la cornice.
 
 Quel che qui e posto de Colonna, :term:`Architrave <epistilio>` e :term:`Cornicione <cornicione>` solo acenno de lo intero exemplo fia facto perche apieno di loro non si po in breve dirne maxime per la gran varietà de proportioni e proportionalita che in sue debite dispositioni se ricercano. Il che tutto el rende chiaro el sublime volume del nostro degno Anticho Architecto :person:`Vitruvio <vitruvius>` Pollione. Dove ben monito de :term:`Arithmetica <arithmetica>`, :term:`Geometria <geometria>` e Quinto del perspicacissimo nostro Platonico e Megarense Phylosopho :person:`Euclide <euclid>`. Tal tutto Lectore te remetto senza la cui doctrina non e possibile :term:`in agibilibus <in-agibilibus>` Prathice e Theorice alcuna cosa bene exercitarse: cum :cite:`omnia in numero, pondere et mensura <biblia:sapientia:11.21>` disposuerit Altissimus et cetera.
+
+**Iscrizione destra (v)**: In la sequente figura dela Porta detta Speciosa le doi parti qui aducte cioè dela Colonna rotonda con suo capitello, Basa, :term:`Stilobata <stilobata>` et :term:`Steriobata <steriobata>`, :term:`Epistilio <epistilio>` cum suo :term:`Zophoro <zophoro>` e :term:`Cornicione <cornicione>`, mi rendo certo Lectore che al intellecto debitamente lochio del tuo peregrino ingegno lo representa con li recordi che di sotto per la tavola troverai etc.

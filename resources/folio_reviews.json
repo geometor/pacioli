@@ -1,1595 +1,974 @@
 {
-  "edition": "de_divina_proportione",
-  "folios": {
-    "de_divina_proportione/folios/0001": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0002": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0003": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0004": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0005": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0006": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0007": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0008": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0009": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0010": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0011": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0012": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0013": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0014": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0015": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0016": {
-      "status": "reviewed",
-      "kind": "front_matter",
-      "unit": "front_matter"
-    },
-    "de_divina_proportione/folios/0017": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_01"
-    },
-    "de_divina_proportione/folios/0018": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_01"
-    },
-    "de_divina_proportione/folios/0019": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_02"
-    },
-    "de_divina_proportione/folios/0020": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_02"
-    },
-    "de_divina_proportione/folios/0021": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_02"
-    },
-    "de_divina_proportione/folios/0022": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_03"
-    },
-    "de_divina_proportione/folios/0023": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_05"
-    },
-    "de_divina_proportione/folios/0024": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_07"
-    },
-    "de_divina_proportione/folios/0025": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_07"
-    },
-    "de_divina_proportione/folios/0026": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_09"
-    },
-    "de_divina_proportione/folios/0027": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_12"
-    },
-    "de_divina_proportione/folios/0028": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_16"
-    },
-    "de_divina_proportione/folios/0029": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_19"
-    },
-    "de_divina_proportione/folios/0030": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_21"
-    },
-    "de_divina_proportione/folios/0031": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_23"
-    },
-    "de_divina_proportione/folios/0032": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_25"
-    },
-    "de_divina_proportione/folios/0033": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_27"
-    },
-    "de_divina_proportione/folios/0034": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_28"
-    },
-    "de_divina_proportione/folios/0035": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_29"
-    },
-    "de_divina_proportione/folios/0036": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_29"
-    },
-    "de_divina_proportione/folios/0037": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_30"
-    },
-    "de_divina_proportione/folios/0038": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_30"
-    },
-    "de_divina_proportione/folios/0039": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_31"
-    },
-    "de_divina_proportione/folios/0040": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_31"
-    },
-    "de_divina_proportione/folios/0041": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_33"
-    },
-    "de_divina_proportione/folios/0042": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_38"
-    },
-    "de_divina_proportione/folios/0043": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_45"
-    },
-    "de_divina_proportione/folios/0044": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_48"
-    },
-    "de_divina_proportione/folios/0045": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_50"
-    },
-    "de_divina_proportione/folios/0046": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_52"
-    },
-    "de_divina_proportione/folios/0047": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_53"
-    },
-    "de_divina_proportione/folios/0048": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_54"
-    },
-    "de_divina_proportione/folios/0049": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_55"
-    },
-    "de_divina_proportione/folios/0050": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_56"
-    },
-    "de_divina_proportione/folios/0051": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_57"
-    },
-    "de_divina_proportione/folios/0052": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_58"
-    },
-    "de_divina_proportione/folios/0053": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_60"
-    },
-    "de_divina_proportione/folios/0054": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_62"
-    },
-    "de_divina_proportione/folios/0055": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_64"
-    },
-    "de_divina_proportione/folios/0056": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_65"
-    },
-    "de_divina_proportione/folios/0057": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_67"
-    },
-    "de_divina_proportione/folios/0058": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_68"
-    },
-    "de_divina_proportione/folios/0059": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_69"
-    },
-    "de_divina_proportione/folios/0060": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_71"
-    },
-    "de_divina_proportione/folios/0061": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "compendio/cap_71"
-    },
-    "de_divina_proportione/folios/0062": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/dedication"
-    },
-    "de_divina_proportione/folios/0063": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/dedication"
-    },
-    "de_divina_proportione/folios/0064": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/dedication"
-    },
-    "de_divina_proportione/folios/0065": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/dedication"
-    },
-    "de_divina_proportione/folios/0066": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_01"
-    },
-    "de_divina_proportione/folios/0067": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_01"
-    },
-    "de_divina_proportione/folios/0068": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_02"
-    },
-    "de_divina_proportione/folios/0069": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_03"
-    },
-    "de_divina_proportione/folios/0070": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_04"
-    },
-    "de_divina_proportione/folios/0071": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_05"
-    },
-    "de_divina_proportione/folios/0072": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_06"
-    },
-    "de_divina_proportione/folios/0073": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_07"
-    },
-    "de_divina_proportione/folios/0074": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_07"
-    },
-    "de_divina_proportione/folios/0075": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_08"
-    },
-    "de_divina_proportione/folios/0076": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_09"
-    },
-    "de_divina_proportione/folios/0077": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_12"
-    },
-    "de_divina_proportione/folios/0078": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_13"
-    },
-    "de_divina_proportione/folios/0079": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_15"
-    },
-    "de_divina_proportione/folios/0080": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_18"
-    },
-    "de_divina_proportione/folios/0081": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_19"
-    },
-    "de_divina_proportione/folios/0082": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura/cap_20"
-    },
-    "de_divina_proportione/folios/0083": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura"
-    },
-    "de_divina_proportione/folios/0084": {
-      "status": "reviewed",
-      "kind": "body",
-      "unit": "architectura"
-    },
-    "de_divina_proportione/folios/0085": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0086": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0087": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0088": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0089": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0090": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0091": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0092": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0093": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0094": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0095": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0096": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0097": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0098": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0099": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0100": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0101": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0102": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0103": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0104": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0105": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0106": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0107": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0108": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0109": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0110": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0111": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0112": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0113": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0114": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0115": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0116": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0117": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0118": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0119": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0120": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0121": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0122": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0123": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0124": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0125": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0126": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0127": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0128": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0129": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0130": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0131": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0132": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0133": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0134": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0135": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0136": {
-      "status": "reviewed",
-      "kind": "bound_with",
-      "unit": "libellus_piero"
-    },
-    "de_divina_proportione/folios/0137": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/architectural/caput_humanum"
-    },
-    "de_divina_proportione/folios/0138": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0139": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/a"
-    },
-    "de_divina_proportione/folios/0140": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0141": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/b"
-    },
-    "de_divina_proportione/folios/0142": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0143": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/c"
-    },
-    "de_divina_proportione/folios/0144": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0145": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/d"
-    },
-    "de_divina_proportione/folios/0146": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0147": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/e"
-    },
-    "de_divina_proportione/folios/0148": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0149": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/f"
-    },
-    "de_divina_proportione/folios/0150": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0151": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/g"
-    },
-    "de_divina_proportione/folios/0152": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0153": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/h"
-    },
-    "de_divina_proportione/folios/0154": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0155": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/i"
-    },
-    "de_divina_proportione/folios/0156": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0157": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/k"
-    },
-    "de_divina_proportione/folios/0158": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0159": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/l"
-    },
-    "de_divina_proportione/folios/0160": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0161": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/m"
-    },
-    "de_divina_proportione/folios/0162": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0163": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/n"
-    },
-    "de_divina_proportione/folios/0164": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0165": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/o_1"
-    },
-    "de_divina_proportione/folios/0166": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0167": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/o_2"
-    },
-    "de_divina_proportione/folios/0168": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0169": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/p"
-    },
-    "de_divina_proportione/folios/0170": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0171": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/q"
-    },
-    "de_divina_proportione/folios/0172": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0173": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/r"
-    },
-    "de_divina_proportione/folios/0174": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0175": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/s"
-    },
-    "de_divina_proportione/folios/0176": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0177": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/t"
-    },
-    "de_divina_proportione/folios/0178": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0179": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/v"
-    },
-    "de_divina_proportione/folios/0180": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0181": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/x"
-    },
-    "de_divina_proportione/folios/0182": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0183": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/alphabet/y"
-    },
-    "de_divina_proportione/folios/0184": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0185": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/architectural/porta_speciosa"
-    },
-    "de_divina_proportione/folios/0186": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0187": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_01"
-    },
-    "de_divina_proportione/folios/0188": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0189": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_02"
-    },
-    "de_divina_proportione/folios/0190": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0191": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_03"
-    },
-    "de_divina_proportione/folios/0192": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0193": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_04"
-    },
-    "de_divina_proportione/folios/0194": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0195": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_05"
-    },
-    "de_divina_proportione/folios/0196": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0197": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_06"
-    },
-    "de_divina_proportione/folios/0198": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0199": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_07"
-    },
-    "de_divina_proportione/folios/0200": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0201": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_08"
-    },
-    "de_divina_proportione/folios/0202": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0203": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_09"
-    },
-    "de_divina_proportione/folios/0204": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0205": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_10"
-    },
-    "de_divina_proportione/folios/0206": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0207": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_11"
-    },
-    "de_divina_proportione/folios/0208": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0209": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_12"
-    },
-    "de_divina_proportione/folios/0210": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0211": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_13"
-    },
-    "de_divina_proportione/folios/0212": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0213": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/architectural/colonna_corinta"
-    },
-    "de_divina_proportione/folios/0214": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0215": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/architectural/epistilio_cornice"
-    },
-    "de_divina_proportione/folios/0216": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0217": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_14"
-    },
-    "de_divina_proportione/folios/0218": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0219": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_15"
-    },
-    "de_divina_proportione/folios/0220": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0221": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_16"
-    },
-    "de_divina_proportione/folios/0222": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0223": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_17"
-    },
-    "de_divina_proportione/folios/0224": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0225": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_18"
-    },
-    "de_divina_proportione/folios/0226": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0227": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_19"
-    },
-    "de_divina_proportione/folios/0228": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0229": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_20"
-    },
-    "de_divina_proportione/folios/0230": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0231": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_21"
-    },
-    "de_divina_proportione/folios/0232": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0233": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_22"
-    },
-    "de_divina_proportione/folios/0234": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0235": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_23"
-    },
-    "de_divina_proportione/folios/0236": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0237": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_24"
-    },
-    "de_divina_proportione/folios/0238": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0239": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_25"
-    },
-    "de_divina_proportione/folios/0240": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0241": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_26"
-    },
-    "de_divina_proportione/folios/0242": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0243": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_27"
-    },
-    "de_divina_proportione/folios/0244": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0245": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_28"
-    },
-    "de_divina_proportione/folios/0246": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0247": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_29"
-    },
-    "de_divina_proportione/folios/0248": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0249": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_30"
-    },
-    "de_divina_proportione/folios/0250": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0251": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_31"
-    },
-    "de_divina_proportione/folios/0252": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0253": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_32"
-    },
-    "de_divina_proportione/folios/0254": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0255": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_33"
-    },
-    "de_divina_proportione/folios/0256": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0257": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_34"
-    },
-    "de_divina_proportione/folios/0258": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0259": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_35"
-    },
-    "de_divina_proportione/folios/0260": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0261": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_36"
-    },
-    "de_divina_proportione/folios/0262": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0263": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_37"
-    },
-    "de_divina_proportione/folios/0264": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0265": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_38"
-    },
-    "de_divina_proportione/folios/0266": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0267": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_39"
-    },
-    "de_divina_proportione/folios/0268": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0269": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_40"
-    },
-    "de_divina_proportione/folios/0270": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0271": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_41"
-    },
-    "de_divina_proportione/folios/0272": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0273": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_42"
-    },
-    "de_divina_proportione/folios/0274": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0275": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_43"
-    },
-    "de_divina_proportione/folios/0276": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0277": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_44"
-    },
-    "de_divina_proportione/folios/0278": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0279": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_45"
-    },
-    "de_divina_proportione/folios/0280": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0281": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_46"
-    },
-    "de_divina_proportione/folios/0282": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0283": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_47"
-    },
-    "de_divina_proportione/folios/0284": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0285": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_48"
-    },
-    "de_divina_proportione/folios/0286": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0287": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_49"
-    },
-    "de_divina_proportione/folios/0288": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0289": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_50"
-    },
-    "de_divina_proportione/folios/0290": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0291": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_51"
-    },
-    "de_divina_proportione/folios/0292": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0293": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_52"
-    },
-    "de_divina_proportione/folios/0294": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0295": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_53"
-    },
-    "de_divina_proportione/folios/0296": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0297": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_54"
-    },
-    "de_divina_proportione/folios/0298": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0299": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_55"
-    },
-    "de_divina_proportione/folios/0300": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0301": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_56"
-    },
-    "de_divina_proportione/folios/0302": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0303": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_57"
-    },
-    "de_divina_proportione/folios/0304": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0305": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_58"
-    },
-    "de_divina_proportione/folios/0306": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0307": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_59"
-    },
-    "de_divina_proportione/folios/0308": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0309": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/polyhedra/plate_60"
-    },
-    "de_divina_proportione/folios/0310": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "plates/blank_verso"
-    },
-    "de_divina_proportione/folios/0311": {
-      "status": "reviewed",
-      "kind": "plate",
-      "unit": "plates/architectural/arbor_proportionis"
-    },
-    "de_divina_proportione/folios/0312": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "end_matter"
-    },
-    "de_divina_proportione/folios/0313": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "end_matter"
-    },
-    "de_divina_proportione/folios/0314": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "end_matter"
-    },
-    "de_divina_proportione/folios/0315": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "end_matter"
-    },
-    "de_divina_proportione/folios/0316": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "end_matter"
-    },
-    "de_divina_proportione/folios/0317": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "end_matter"
-    },
-    "de_divina_proportione/folios/0318": {
-      "status": "reviewed",
-      "kind": "blank",
-      "unit": "end_matter"
-    }
+  "de_divina_proportione:0028": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0029": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0032": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0033": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0034": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0035": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0036": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0049": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0052": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0053": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0054": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0055": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0056": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0057": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0066": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0069": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Calibrated .euclid-graphic SVG (>= 93% F1, 0% aspect delta) and folio-first :g:/:eq:/:just: wiring verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0137": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Archival fine-art plate inscriptions and translations verified via 300 DPI vision.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0185": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Archival fine-art plate inscriptions and translations verified via 300 DPI vision.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0187": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0189": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0191": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0193": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0195": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0197": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0199": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0201": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0203": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0205": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0207": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0209": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0211": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0213": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Archival fine-art plate inscriptions and translations verified via 300 DPI vision.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0215": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Archival fine-art plate inscriptions and translations verified via 300 DPI vision.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0217": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0219": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0221": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0223": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0225": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0227": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0229": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0231": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0233": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0235": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0237": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0239": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0241": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0243": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0245": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0247": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0249": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0251": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0253": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0255": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0257": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0259": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0261": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0263": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0265": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0267": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0269": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0271": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0273": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0275": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0277": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0279": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0281": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0283": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0285": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0287": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0289": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0291": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0293": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0295": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0297": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0299": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0301": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0303": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0305": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0307": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0309": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Leonardo da Vinci polyhedron plate + right-margin Greek transliteration + 3D projection verified.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
+  },
+  "de_divina_proportione:0311": {
+    "checklist": {
+      "graphics_verified": true,
+      "math_verified": true,
+      "notes_verified": true,
+      "transcription_verified": true
+    },
+    "notes": "Archival fine-art plate inscriptions and translations verified via 300 DPI vision.",
+    "reviewer": "pacioli-codex-specialist",
+    "status": "verified",
+    "updated_at": "2026-12-10T22:08:52.474994+00:00"
   }
 }

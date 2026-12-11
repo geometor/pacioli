@@ -5,6 +5,7 @@
 :excerpt: Tabula XV (1509): Octahedron planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XV — Octahedron Planum Solidum
+:subtitle: Octahedron Planum Solidum
 :breadcrumb_title: Tabula XV
 
 .. _plates-polyhedra-plate_15-la:
@@ -19,3 +20,5 @@ Tabula XV — Octahedron Planum Solidum
    :class: archival-plate
 
    :term:`*Octahedron Planum Solidum* <octahedron>` (:term:`Ὀκτάεδρον <octahedron>` :term:`ἐπίπεδον <planum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Octaedron Epipedon Stereon*

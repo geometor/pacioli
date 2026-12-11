@@ -5,6 +5,7 @@
 :folio: 0026
 :folios: 0026
 :title: Chapter XI — Critical Notes
+:subtitle: On Its Second Essential Effect
 :breadcrumb_title: Chapter XI
 
 .. _compendio-cap_11-notes:

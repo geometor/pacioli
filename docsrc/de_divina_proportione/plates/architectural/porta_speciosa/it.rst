@@ -3,6 +3,7 @@
 :folio: 0185
 :folios: 0185
 :title: Porta Templi Domini Dicta Speciosa
+:subtitle: The Gate of the Lord's Temple Called Beautiful (Architectura Chapter XVII)
 :breadcrumb_title: Porta Speciosa
 
 .. _plates-architectural-porta_speciosa-it:

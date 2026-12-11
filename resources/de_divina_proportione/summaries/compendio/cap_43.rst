@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XLIII — Summary
+:subtitle: On the Inclusion of the Tetrahedron in the Said Dodecahedron
 :breadcrumb_title: Chapter XLIII
 
 .. _compendio-cap_43-summary:

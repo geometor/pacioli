@@ -10,25 +10,25 @@
 Folio 0057 (f. 21r) — Cap. LXVII, Cap. LXVIII (f. 21r) — Commo dele laterate aperto se mostra ciascuna essere su
 ================================================================================================================
 
-.. picture:: 0057.g1.png
-   :alt: Folio 0057 Figura g1
-
-.. picture:: 0057.g2.png
-   :alt: Folio 0057 Figura g2
-
 .. picture:: 0057.c1.png
    :alt: Folio 0057 Capolettera c1
 
 Cap. LXVII: Commo dele laterate aperto se mostra ciascuna essere subtripla ala sua colonna. (continuatio)
 ---------------------------------------------------------------------------------------------------------
 
+.. picture:: 0057.g1.svg
+   :alt: Calibrated vector diagram 0057.g1.svg (Paganini 1509)
+
+.. picture:: 0057.g2.svg
+   :alt: Calibrated vector diagram 0057.g2.svg (Paganini 1509)
+
 E con questa euidentia se mostra ogni pyramide esser subtripla al suo chelindro ouer colonna. E de qua nasci la regola sopra data che dela quantità de tutta la colonna se prenda el Y3 la qual cosa nelle colonne rectilinee chiaro appare, peroche tutte quelle sonno resolubili in tanti :term:`corpi seratili <corpo-seratile>` in quanti trianguli se possino le lor basi distinguere, e de tanti sempre quelle tali sonno diete esser composte commo in la 8 del 12 fia prouato. Onde la colonna quadrilatera, dela quale la basa per esser quadrilatera, se resolue indoi triangoli protrahendo in quella la linea dyagonale. cioedavnangolo oppositoalaltro.
 
-E sopra questi tali triangoli se ymaginano e anco actualmente se fa doi :term:`corpi seratili <corpo-seratile>`. E perche ognuno fia triplo ala sua pyramide sequita ambedoi quelli esser tripli ad ambedue le suoi pyramidi. Ma ambedoi li seratili sonno tutta la colonna quadrilatera, adonca le doi pyramidi deli doi seratili sonno el 73 de tutta dieta colonna. E queste doi pyramidi sonno vna totale aponto de tutta la colonna, per esser quelli le doi parti equali e integrali de dieta colonna. Si che la regola data non pò fallire per tutte le ragioni adductc.
+E sopra questi tali triangoli se ymaginano e anco actualmente se fa doi :term:`corpi seratili <corpo-seratile>`. E perche ognuno fia triplo ala sua pyramide sequita ambedoi quelli esser tripli ad ambedue le suoi pyramidi. Ma ambedoi li seratili sonno tutta la colonna quadrilatera, adonca le doi pyramidi deli doi seratili sonno el 73 de tutta dicta colonna. E queste doi pyramidi sonno vna totale aponto de tutta la colonna, per esser quelli le doi parti equali e integrali de dicta colonna. Si che la regola data non pò fallire per tutte le ragioni adductc.
 
 E similmente el medesimo effecto se manifesta in cadaunaltra colonna laterata commo anco dela 3. lor specie detta pentagona de laquale la basa fia resolubile in 3. triangoli, e per quello se dicto tutta la colonna in 3 :term:`corpi seratili <corpo-seratile>`. deli quali ognuno e triplo ala sua pyramidi. e per questo tutti 3 son tripli a tutte 3. lor pyramidi. e queste insiemi voglian dire vna de tutta la colonna, si commo li lor 3 seratili refanno tutta la colonna. E cosi el medesimo in tutte laltre discorrendo.
 
-E la dieta resolutione de basi in triangoli in la 32. del primo se demostra.
+E la dicta resolutione de basi in triangoli in la 32. del primo se demostra.
 
 Doue se conclude ogni figura poligonia cioè de più angoli e lati essere sempre resolubile in tanti triangoli quanti sonno li suoi angoli ouer lati men doi. verbi gratia. la quadrilatera ha 4 angoli e per consequente 4 lati, epsa fia resolubile in doi triangoli almanco cioè ala menore sua resolutione che apare se in quella se tiri vna linea recta da vno deli suoi angoli oppositi a laltro. commo qui in la figura se vede del :term:`tetragono <tetragono>` abcd. el qual fia diuiso in li doi triangoli abd. e bcd. dala linea bd. laquale in larte fia detta dyagonale e anco :term:`dyametro <dyametro>`.
 
@@ -41,4 +41,4 @@ E dele pyramidi integre quanto al proposito aspecti qui sia fine.
 Cap. LXVIII: Commo se mesurino le pyramidi corte.
 -------------------------------------------------
 
-Per le :term:`pyramidi corte <pyramide-corta>` ouer scapezze la lor mesura se troua mediante le lor integre, ale quali commo lo imperfecto al suo perfecto se reducano in questo modo. Prima la dieta corta la reduremo alintera fin al suo cono col muodo dato in la nostra opera publica. E quella tale intera mesuraremo per li modi denanze detti, e aremo chiaro tutta sua capacita qual saluaremo. Dapoi prenderemo la mesura de quella pyramidella che fo agionta ala scapezza per farla intera pur con li modi dati, eia quantità de questa pyramidella cauarema dela quantità de tutta la grande che serbammo.
+Per le :term:`pyramidi corte <pyramide-corta>` ouer scapezze la lor mesura se troua mediante le lor integre, ale quali commo lo imperfecto al suo perfecto se reducano in questo modo. Prima la dicta corta la reduremo alintera fin al suo cono col muodo dato in la nostra opera publica. E quella tale intera mesuraremo per li modi denanze detti, e aremo chiaro tutta sua capacita qual saluaremo. Dapoi prenderemo la mesura de quella pyramidella che fo agionta ala scapezza per farla intera pur con li modi dati, eia quantità de questa pyramidella cauarema dela quantità de tutta la grande che serbammo.

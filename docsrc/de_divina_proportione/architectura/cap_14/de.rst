@@ -5,6 +5,7 @@
 :folio: 0078
 :folios: 0078
 :title: Capitel XIV. Vom Epistyl oder Architrav nach den Modernen und seinem Zophoros, und Krönung oder Karnies nach den Modernen
+:subtitle: Vom Epistyl oder Architrav nach den Modernen und seinem Zophoros, und Krönung oder Karnies nach den Modernen
 :breadcrumb_title: Capitel XIV
 
 .. _architectura-cap_14-de:

@@ -5,6 +5,7 @@
 :folio: 0059
 :folios: 0059
 :title: Capitolo LXX. Commo se habino a retrouare tutti li dicti corpi ordinatamente
+:subtitle: Commo se habino a retrouare tutti li dicti corpi ordinatamente
 :breadcrumb_title: Capitolo LXX
 
 .. _compendio-cap_70-it:

@@ -4,16 +4,17 @@
 :folio: 0030
 :folios: 0030, 0031
 :excerpt: Closing meditation halting the enumeration at thirteen effects in reverence for Christ and the Twelve Apostles, while bridging from plane polygons to the stereometric construction of the five regular solids.
-:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
-:media_style: dark-plate
-:title: Chapter XXIII: How, Out of Reverence for Our Salvation, the Said Effects Conclude
+:title: Chapter XXIII
+:subtitle: How, Out of Reverence for Our Salvation, the Said Effects Conclude
 :breadcrumb_title: Chapter XXIII
 
 .. _compendio-cap_23:
 .. _compendio-cap_23-en:
 
-Chapter XXIII: How, Out of Reverence for Our Salvation, the Said Effects Conclude
-=================================================================================
+Chapter XXIII
+=============
+
+.. rubric:: *Capitolo XXIII. Commo per reuerentia de nostra salute terminano dicti effecti*
 
 It does not seem fitting to me, Most Exalted Duke, to extend my discourse at present to any more of its infinite effects—for paper would not suffice for the ink needed to express them all! Rather, we have chosen **only these thirteen** from among the rest out of reverence for the **Twelvefold Company** (*la turba duodena*, the Twelve Apostles) and its Most Holy Head, our Redeemer **Christ Jesus**.
 

@@ -6,7 +6,7 @@
 :breadcrumb_title: Divine Proportion
 :title: On the Divine Proportion
 :book_title: On the Divine Proportion
-:book_subtitle: De Divina Proportione — Fra Luca Pacioli & Leonardo da Vinci (Venice, 1509)
+:book_subtitle: De Divina Proportione
 :author: Fra Luca Pacioli
 :publisher: Paganinus de Paganinis de Brixia (Venice, 1509)
 :year: 1509
@@ -45,6 +45,10 @@ Table of Contents
    :doc: compendio/index
    :doc: architectura/index
    :doc: plates/index
+
+.. note:: **Scope of the 1509 Paganini Volume**
+
+   This codex presents Pacioli's complete *Compendio de Divina Proportione*, *Tractato de l'Architectura*, and all 88 woodcut plates with Winterberg's critical apparatus. The third treatise bound in the 1509 Venice print—Pacioli's Italian translation of :person:`Piero della Francesca's <piero-della-francesca>` *Libellus de quinque corporibus regularibus* (Folios 0085–0136)—is curated separately in companion repository ``geometor/piero``.
 
 ----
 

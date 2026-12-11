@@ -5,6 +5,7 @@
 :folio: 0040
 :folios: 0040
 :title: Capitel XXXII. Von dem Verhältnisse genannter Körper unter einander und zu den von ihnen abhängigen
+:subtitle: Von dem Verhältnisse genannter Körper unter einander und zu den von ihnen abhängigen
 :breadcrumb_title: Capitel XXXII
 
 .. _compendio-cap_32-de:

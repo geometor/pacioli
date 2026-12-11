@@ -1,3 +1,5 @@
+
+
 Folio 0067 (f. 26r) — Transcription & Graphic Calibration Notes
 ===============================================================
 
@@ -6,7 +8,7 @@ Summary & Folio Continuity
 
 - **Preceding Folio** (``0066.rst``): Folio f. 25v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. I (f. 25v) — Dela mesura e proportioni del corpo humano. della testa
 - **Current Folio** (``0067.rst``): Folio f. 26r (recto), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` [``02_architectura``] — Cap. I, Cap. II (f. 26r) — Dela mesura e proportioni del corpo humano. della testa
-- **Following Folio** (``0068.rst``): Folio f. 26v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. II, Cap. III (f. 26v) — Dela distantia del profilo al :term:`cotozzo <cotozzo>` de dieta testa ci
+- **Following Folio** (``0068.rst``): Folio f. 26v (verso), Part II: :cite:`Tractato de l'Architectura <pacioli:architectura>` — Cap. II, Cap. III (f. 26v) — Dela distantia del profilo al :term:`cotozzo <cotozzo>` de dicta testa ci
 
 Graphic Extraction & Calibration
 --------------------------------
@@ -45,4 +47,4 @@ Cap. II — On the Distance from the Profile to the Nape (*Cotozzo*) of the Said
 Historical & Mathematical Commentary
 ------------------------------------
 
-- *:person:`*Alberti's * <alberti>`Velo*, Leonardo's *Pariete*, and Dürer's *Drahtgitter* (*La Rete*)**: Pacioli's detailed description on Folio 0067 (``f. 26r``) of the painter's **perspective net** (*rete*)—a wooden frame strung with lute-strings, silk threads, or sinews fixed between the artist's eye and the subject and matched to a squared drawing surface—links Leon Battista Alberti's *velo* (*De pictura*, II.31, 1435), Piero della Francesca's coordinate projections in *:cite:`De Prospectiva Pingendi <piero:prospectiva>`*, Leonardo da Vinci's *pariete di vetro* / net, and Albrecht Dürer's famous woodcuts of the draftsman's net in the *Underweysung der Messung* (1525, composed after Dürer's 1506–1507 visit to Venice and Bologna where he met :person:`Pacioli's <pacioli>` circle!).
+- :person:`Alberti's <alberti>` ***Velo*, Leonardo's *Pariete*, and Dürer's *Drahtgitter* (*La Rete*)**: Pacioli's detailed description on Folio 0067 (``f. 26r``) of the painter's **perspective net** (*rete*)—a wooden frame strung with lute-strings, silk threads, or sinews fixed between the artist's eye and the subject and matched to a squared drawing surface—links Leon Battista Alberti's *velo* (*De pictura*, II.31, 1435), Piero della Francesca's coordinate projections in :cite:`De Prospectiva Pingendi <piero:prospectiva>`, Leonardo da Vinci's *pariete di vetro* / net, and Albrecht Dürer's famous woodcuts of the draftsman's net in the *Underweysung der Messung* (1525, composed after Dürer's 1506–1507 visit to Venice and Bologna where he met :person:`Pacioli's <pacioli>` circle!).

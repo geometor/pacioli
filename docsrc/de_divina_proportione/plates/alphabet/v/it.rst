@@ -3,6 +3,7 @@
 :folio: 0179
 :folios: 0179
 :title: Lettera V
+:subtitle: Proporzioni costruttive della lettera v
 :breadcrumb_title: Lettera V
 
 .. _plates-alphabet-v-it:

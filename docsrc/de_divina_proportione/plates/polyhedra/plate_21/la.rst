@@ -5,6 +5,7 @@
 :excerpt: Tabula XXI (1509): Icosahedron planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXI — Icosahedron Planum Solidum
+:subtitle: Icosahedron Planum Solidum
 :breadcrumb_title: Tabula XXI
 
 .. _plates-polyhedra-plate_21-la:
@@ -19,3 +20,5 @@ Tabula XXI — Icosahedron Planum Solidum
    :class: archival-plate
 
    :term:`*Icosahedron Planum Solidum* <icosahedron>` (:term:`Εἰκοσάεδρον <icosahedron>` :term:`ἐπίπεδον <planum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Icosaedron Epipedon Stereon*

@@ -3,6 +3,7 @@
 :folio: 0167
 :folios: 0167
 :title: Lettera O (Secondo Modo)
+:subtitle: Proporzioni costruttive della lettera o (secondo modo)
 :breadcrumb_title: Lettera O (Secondo Modo)
 
 .. _plates-alphabet-o_2-it:

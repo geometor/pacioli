@@ -5,6 +5,7 @@
 :folio: 0076
 :folios: 0076
 :title: Capitolo XI. De lorigine dele letere de ogni natione
+:subtitle: De lorigine dele letere de ogni natione
 :breadcrumb_title: Capitolo XI
 
 .. _architectura-cap_11-it:

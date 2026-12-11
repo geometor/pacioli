@@ -3,6 +3,7 @@
 :folio: 0171
 :folios: 0171
 :title: Buchstabe Q
+:subtitle: Konstruktive Proportionen des Buchstabens Q
 :breadcrumb_title: Buchstabe Q
 
 .. _plates-alphabet-q-de:

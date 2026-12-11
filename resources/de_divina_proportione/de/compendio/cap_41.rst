@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitel XLI. Von der Einstellung des Kubus ins Dodekaeder
+:subtitle: Von der Einstellung des Kubus ins Dodekaeder
 :breadcrumb_title: Capitel XLI
 
 .. _compendio-cap_41-de:

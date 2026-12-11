@@ -3,6 +3,7 @@
 :folio: 0141
 :folios: 0141
 :title: Buchstabe B
+:subtitle: Konstruktive Proportionen des Buchstabens B
 :breadcrumb_title: Buchstabe B
 
 .. _plates-alphabet-b-de:

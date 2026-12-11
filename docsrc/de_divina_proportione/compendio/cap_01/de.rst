@@ -5,6 +5,7 @@
 :folio: 0017
 :folios: 0017, 0018
 :title: Capitel I. Epistel an den ausgezeichnetsten Fürsten Ludwig Maria Sforza Anglo, Herzog von Mailand
+:subtitle: Epistel an den ausgezeichnetsten Fürsten Ludwig Maria Sforza Anglo, Herzog von Mailand
 :breadcrumb_title: Capitel I
 
 .. _compendio-cap_01-de:

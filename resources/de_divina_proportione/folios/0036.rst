@@ -10,18 +10,18 @@
 Folio 0036 (f. 10v) — Cap. XXIX, Cap. XXX (f. 10v) — De la fabrica e formatione del corpo detto ycocedron.
 ==========================================================================================================
 
-.. picture:: 0036.g1.png
-   :alt: Folio 0036 Figura g1
-
 Cap. XXIX: De la fabrica e formatione del corpo detto ycocedron. (continuatio)
 ------------------------------------------------------------------------------
 
-Fia adunca questo dal corpo inscriptibile in la :term:`spera <spera>` de la quale el diametro fia pn. E pero ancora ala :term:`spera <spera>` dela quale el diametro fia ab. Elo lato de questa solida figura dico essere la linea menore. Pero che glie manifesto che la linea bd fia rationale in potenza conciosia chel suo quadrato sia el quinto del quadrato de la linea ab. la qual fo posta rationaie o in longhezza o vero solo in potenza. Onde el semidiametro eli semidiametri del cerchio efg. fia ancora rationale in potenza. Perochel suo semidiametro fia equale al bd.
+Fia adunca questo dal corpo inscriptibile in la :term:`spera <spera>` de la quale el diametro fia pn. E pero ancora ala :term:`spera <spera>` dela quale el diametro fia ab. Elo lato de questa solida figura dico essere la linea menore. Pero che glie manifesto che la linea bd fia rationale in potenza conciosia chel suo quadrato sia el quinto del quadrato de la linea ab. la qual fo posta rationale o in longhezza o vero solo in potenza. Onde el semidiametro eli semidiametri del cerchio efg. fia ancora rationale in potenza. Perochel suo semidiametro fia equale al bd.
 
 Adonca :cite:`per la duodecima del decimotertio <euclid:elements:XIII.12>` ellato del :term:`pentagono <pentagono>` :term:`equilatero <equilatero>` a questo cerchio inscripto fia la linea menore. E ancora si commo nel processo de questa demonstratione fo mostro ellato de questa figura e quanto ellato del :term:`pentagono <pentagono>`. Adoncha ellato de questa figura de 20 basi triangulari equilatere fia la linea menore si commo se presupone.
 
 Cap. XXX: Saper fare el corpo de 12 basi pentagonali equilatere et equiangule che de ponto la spera proposta lo circondi.
 -------------------------------------------------------------------------------------------------------------------------
+
+.. picture:: 0036.g1.svg
+   :alt: Calibrated vector diagram 0036.g1.svg (Paganini 1509)
 
 E sira ellato del ditto corpo manifestamente :term:`irrationale <irrationale>` quello che fia dicto :term:`residuo <residuo>` Faciasse "vn cubo secondo che insegna el modo dato che la :term:`spera <spera>` asegnata lo circondiaponto. E sienno de questo cubo le doi superficie ad. e ac. Eymaginamo adesso che ab. sia la superficie suprema de questo. E la superficie ac. sia vna de le laterali. E sia la linea ad. comuna a queste doi superficie. Diuidinse adonca in la superficie ab. li doi lati oppositi per equali cioè db. elo lato alui opposito. E liponti de la diuisione se continuino per la linea ef.
 

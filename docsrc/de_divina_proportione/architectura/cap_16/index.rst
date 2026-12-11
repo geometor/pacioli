@@ -4,16 +4,17 @@
 :folio: 0079
 :folios: 0079
 :excerpt: Ascending tectonic sequence of mouldings composing the classical cornice (cornicione) and Vitruvius's rule equating vertical cornice height with horizontal projection (ecphora).
-:card_image: de_divina_proportione/plates/architectural/epistilio_cornice/0215.g1.png
-:media_style: dark-plate
-:title: Chapter XVI: On the Composition of the Cornice
+:title: Chapter XVI
+:subtitle: On the Composition of the Cornice
 :breadcrumb_title: Chapter XVI
 
 .. _architectura-cap_16:
 .. _architectura-cap_16-en:
 
-Chapter XVI: On the Composition of the Cornice
-==============================================
+Chapter XVI
+===========
+
+.. rubric:: *Capitolo XVI. Dela compositione del cornicione*
 
 Above the frieze (:term:`*zophoro* <zophoro>`, :math:`V`) is assembled the crowning upper block called the **cornice** (*cornice* by the Ancients, :term:`*cornicione* <cornicione>` by the Moderns, depicted with its letters :math:`k, l, m, o` in :ref:`Plate 0215 <plates-architectural-en>`).
 

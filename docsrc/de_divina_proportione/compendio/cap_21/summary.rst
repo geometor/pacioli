@@ -5,6 +5,7 @@
 :folio: 0029
 :folios: 0029, 0030
 :title: Chapter XXI — Summary
+:subtitle: On Its Twelfth Almost Incomprehensible Effect
 :breadcrumb_title: Chapter XXI
 
 .. _compendio-cap_21-summary:

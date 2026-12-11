@@ -5,6 +5,7 @@
 :excerpt: Tabula XX (1509): Octahedron elevatum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XX — Octahedron Elevatum Vacuum
+:subtitle: Octahedron Elevatum Vacuum
 :breadcrumb_title: Tabula XX
 
 .. _plates-polyhedra-plate_20-la:
@@ -19,3 +20,5 @@ Tabula XX — Octahedron Elevatum Vacuum
    :class: archival-plate
 
    :term:`*Octahedron Elevatum Vacuum* <octahedron-elevatum>` (:term:`Ὀκτάεδρον ἐπηρμένον <octahedron-elevatum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Octaedron Epirmenon Cenon*

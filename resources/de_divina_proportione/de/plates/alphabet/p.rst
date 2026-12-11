@@ -3,6 +3,7 @@
 :folio: 0169
 :folios: 0169
 :title: Buchstabe P
+:subtitle: Konstruktive Proportionen des Buchstabens P
 :breadcrumb_title: Buchstabe P
 
 .. _plates-alphabet-p-de:

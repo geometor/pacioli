@@ -5,6 +5,7 @@
 :folio: 0078
 :folios: 0078
 :title: Capitolo XIII. De linterualli fra lun tigrafo e laltro
+:subtitle: De linterualli fra lun tigrafo e laltro
 :breadcrumb_title: Capitolo XIII
 
 .. _architectura-cap_13-it:

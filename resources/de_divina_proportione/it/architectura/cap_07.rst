@@ -5,6 +5,7 @@
 :folio: 0073
 :folios: 0073, 0074
 :title: Capitolo VII. In quello sienno differenti le tre spetie de dicte colonne fra loro
+:subtitle: In quello sienno differenti le tre spetie de dicte colonne fra loro
 :breadcrumb_title: Capitolo VII
 
 .. _architectura-cap_07-it:

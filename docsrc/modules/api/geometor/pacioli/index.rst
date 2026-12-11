@@ -43,6 +43,7 @@ Submodules
    /modules/api/geometor/pacioli/pacioli/index
    /modules/api/geometor/pacioli/parse_winterberg/index
    /modules/api/geometor/pacioli/parser/index
+   /modules/api/geometor/pacioli/polyhedra_3d/index
    /modules/api/geometor/pacioli/proportions/index
    /modules/api/geometor/pacioli/run_parse/index
    /modules/api/geometor/pacioli/run_winterberg_parse/index

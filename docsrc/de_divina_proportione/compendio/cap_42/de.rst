@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitel XLII. Wie das Oktaeder im Dodekaeder gebildet werde
+:subtitle: Wie das Oktaeder im Dodekaeder gebildet werde
 :breadcrumb_title: Capitel XLII
 
 .. _compendio-cap_42-de:

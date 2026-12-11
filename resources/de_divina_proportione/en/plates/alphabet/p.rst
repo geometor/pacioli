@@ -4,7 +4,9 @@
 :folios: 0169
 :media_style: dark-plate
 :title: Letter P
+:subtitle: Constructive Proportions of Capital Letter P
 :breadcrumb_title: Letter P
+:excerpt: Drawn from the vertical stem of one-ninth thickness joined to an upper circular bowl tangent to the horizontal midline.
 
 .. _plates-alphabet-p:
 .. _plates-alphabet-p-en:

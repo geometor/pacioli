@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022, 0023
 :title: Capitolo V. Del condecente titulo del presente tractato
+:subtitle: Del condecente titulo del presente tractato
 :breadcrumb_title: Capitolo V
 
 .. _compendio-cap_05-it:

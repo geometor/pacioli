@@ -5,6 +5,7 @@
 :folio: 0055
 :folios: 0055, 0056
 :title: Chapter LXV — Critical Notes
+:subtitle: On Lateral Pyramids and Their Varieties
 :breadcrumb_title: Chapter LXV
 
 .. _compendio-cap_65-notes:

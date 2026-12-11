@@ -5,6 +5,7 @@
 :folio: 0071
 :folios: 0071
 :title: Chapter V — Critical Notes
+:subtitle: On the Length and Thickness of the Said Column
 :breadcrumb_title: Chapter V
 
 .. _architectura-cap_05-notes:

@@ -5,6 +5,7 @@
 :folio: 0044
 :folios: 0044, 0045
 :title: Capitel L. Vom ebenen vollen oder hohlen, und abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Oktaeder
+:subtitle: Vom ebenen vollen oder hohlen, und abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Oktaeder
 :breadcrumb_title: Capitel L
 
 .. _compendio-cap_50-de:

@@ -3,6 +3,7 @@
 :layout: book
 :canonical_id: Appendix II
 :folio: 0137, 0185, 0213, 0215, 0311
+:subtitle: Overview of the Five Full-Page Architectural and Proportional Woodcuts (Folios 0137, 0185, 0213, 0215, and 0311)
 
 .. _plates-architectural-summary:
 

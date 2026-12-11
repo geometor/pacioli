@@ -10,11 +10,11 @@
 Folio 0066 (f. 25v) — Cap. I (f. 25v) — Dela mesura e proportioni del corpo humano. della testa
 ===============================================================================================
 
-.. picture:: 0066.g1.png
-   :alt: Folio 0066 Figura g1
-
 Cap. I: Dela mesura e proportioni del corpo humano. della testa e altri suoi membri simulacro delarchitectura. (continuatio)
 ----------------------------------------------------------------------------------------------------------------------------
+
+.. picture:: 0066.g1.svg
+   :alt: Calibrated vector diagram 0066.g1.svg (Paganini 1509)
 
 E per questo li antichi considerata la debita dispositione del corpo humano tutte le loro opere maxime li templi sacri ala sua proportione le disponiuano. Peroche in quello trouauano le doi principalissime figure senza le quali non e possibile alcuna cosa operare cioè la circular perfectissima edi tutte laltre ysoperimetrarum capacissima comme dici :person:`Dionisio <dionysius>` in quel de speris. Laltra laquadrata equilatera. E queste sonno quelle che sonno causate dale doi linee principali cioè. Curua e recta.
 
@@ -26,7 +26,7 @@ Quando dixe triangulum equilaterum supra datam lineam rectam collocare. La qual 
 
 E da diete nare al k. piano del mento che cadauna fia la terza parte del mk. Onde da linfimo dela fronte cauo del naso 1, al ceglio fin ale radici de capelli, m. cioè fin alacima dela fronte fia el terzo de dicto lato mk. siche lasua fronte fia aponto alta la terza parte de tutta la testa el naso similmente ne fia laltro terzo. E da diete nare fin al pian del mento houer k. ne fia vnaltro terzo.
 
-E questo vltimo terzo ancora se diuide in tre altre parti equali che luna ne fia dale nare ala bocca laltra dala bocca al cauo del mento la terza da dicto cauo al pian dei mento k. In modo che cadauna fia el nono de tutta mk. cioè el terzo de vn terzo benchel mento alquanto deuii del profilo dela facia mk. comme vedi desegnato in dieta figura la cui quantità a noi non e nota precise ma solo quella li egregii pictori lano dala natura reseruata ala gratia e albitrio de lochio.
+E questo vltimo terzo ancora se diuide in tre altre parti equali che luna ne fia dale nare ala bocca laltra dala bocca al cauo del mento la terza da dicto cauo al pian dei mento k. In modo che cadauna fia el nono de tutta mk. cioè el terzo de vn terzo benchel mento alquanto deuii del profilo dela facia mk. comme vedi desegnato in dicta figura la cui quantità a noi non e nota precise ma solo quella li egregii pictori lano dala natura reseruata ala gratia e albitrio de lochio.
 
 E questa fia vna specie dele proportionì :term:`irrationali <irrationale>` qual per numero non e possibile anominare. El simile se dici dela distantia dala radici deli capelli ala fine de langalo m. quale ancora al quanto da quello se discosta comme vedi che altramente non hauerebe gratia alochio. Eia :term:`perpendiculare <catheto>` a. ouer :term:`catheto <catheto>` aponto fia directa ala tomba del naso e taglia el profilo mk. nel mezzo precise neli ben proportionati edebitamente disposti e non monstruosi. E queste parti narrate finora al suo profilo tutte vengano a essere rationali e a noi note.
 

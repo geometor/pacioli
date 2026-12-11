@@ -3,16 +3,18 @@
 :canonical_id: Cap. XV
 :folio: 0027
 :folios: 0027
-:card_image: summa_1494/dist_02_algebra_cosa/fig_03_book_x_binomial_apotome.svg
-:title: Chapter XV: On Its Sixth Inexpressible Effect
+:title: Chapter XV
+:subtitle: On Its Sixth Inexpressible Effect
 :breadcrumb_title: Chapter XV
 :excerpt: Necessary irrationality of both golden segments of any rational line as Euclidean apotomes (residui), following Euclid XIII.6 and Book X.
 
 .. _compendio-cap_15:
 .. _compendio-cap_15-en:
 
-Chapter XV: On Its Sixth Inexpressible Effect
-=============================================
+Chapter XV
+==========
+
+.. rubric:: *Capitolo XV. Del suo sexto innominabile effecto*
 
 .. enunciation::
 

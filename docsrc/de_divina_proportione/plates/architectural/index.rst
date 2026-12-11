@@ -1,11 +1,11 @@
 :layout: book
+:canonical_id: Appendix II
 :title: Appendix II: Architectural Plates & Arbor Proportionis
 :tracks: Overview: index | Summary: summary
 :folio: 0137, 0185, 0213, 0215, 0311
 :excerpt: Five full-page 1509 architectural and diagrammatic woodcuts depicting the human head profile, the Porta Speciosa temple portal, classical column and entablature canons, and the Boethian Tree of Proportions.
 :card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
 :media_style: dark-plate
-:canonical_id: Appendix II
 
 .. _plates-architectural-index:
 .. _plates-architectural:

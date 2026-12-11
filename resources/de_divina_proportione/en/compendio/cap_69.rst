@@ -4,26 +4,27 @@
 :folio: 0058
 :folios: 0058, 0059
 :excerpt: Measurement of regular and dependent polyhedra by decomposition into central pyramids, closing with a panegyric to Duke Ludovico Maria Sforza and the 1498 Franciscan General Chapter in Milan.
-:card_image: de_divina_proportione/plates/polyhedra/plate_35/0259.g1.png
-:media_style: dark-plate
-:title: Chapter LXIX: On the Measure of All the Other Regular and Dependent Bodies
+:title: Chapter LXIX
+:subtitle: On the Measure of All the Other Regular and Dependent Bodies
 :breadcrumb_title: Chapter LXIX
 
 .. _compendio-cap_69:
 .. _compendio-cap_69-en:
 
-Chapter LXIX: On the Measure of All the Other Regular and Dependent Bodies
-==========================================================================
+Chapter LXIX
+============
+
+.. rubric:: *Capitolo LXIX. Dela mesura de tutti li altri corpi regulari e dependenti*
 
 It now follows to speak of the mensuration (*dimensione*) of the **five regular bodies** and of **all their dependent bodies** (:term:`*abscisi* <abscisum>` and *elevati*).
 
 .. rubric:: 1. Measuring the Five Regular Solids and Their Truncated (*Abscisi*) and Elevated (*Elevati*) Dependents
 
 - **The Five Regular Bodies**: Concerning the five regular bodies themselves, I need not expand further here, because I already composed a dedicated treatise on their exact surface and solid measures for Your Ducal Highness's most illustrious kinsman, **Guidobaldo da Montefeltro, Duke of Urbino** (*Guido Ubaldo Duca de Urbino*), included in our printed great work (:cite:`*Summa de Arithmetica* <pacioli:summa>`, 1494) dedicated to His Lordship—of which many copies are found here in your renowned city of Milan. Truly their mensuration is as speculative and sublime as those bodies are more excellent and perfect than all others: a matter for the tragic buskin (*materia certamente da coturno e non da sciocco*), not for a fool!
-- **The Truncated Dependent Bodies (*Corpi :term:`Abscisi <abscisum>`*)**: The method for measuring all the **truncated** dependent bodies is identical to that just given in :ref:`Chapter LXVIII <compendio-cap_68-en>` for truncated pyramids:
+- **The Truncated Dependent Bodies** (*Corpi* :term:`Abscisi <abscisum>`): The method for measuring all the **truncated** dependent bodies is identical to that just given in :ref:`Chapter LXVIII <compendio-cap_68-en>` for truncated pyramids:
 
   1. First **restore the truncated body to its complete, perfect regular parent body** (*redurli ali suoi totali perfecti*), and measure the volume of that complete regular body by the rules given in our treatise.
-  2. Next, **measure the corner pyramids (*pyramidelle*)** that were sliced off from the vertices of the regular parent body to produce the truncated body. Because all the vertices of a regular body are equal and uniform, all these sliced-off *pyramidelle* are equal to one another: thus, as soon as **one** corner *pyramidella* is measured by the rules of pyramids (:ref:`Chapter LXVI <compendio-cap_66-en>`), multiplying it by the number of vertices of the regular parent body (4 in the *:term:`tetracedron <tetrahedron>` absciso*, 8 in the *cubo absciso*, 6 in the *:term:`octocedron <octahedron>` absciso*, 12 in the *:term:`ycocedron <icosahedron>` absciso*, 20 in the *:term:`duodecedron <dodecahedron>` absciso*) gives the total volume of all the missing corner pyramids.
+  2. Next, **measure the corner pyramids (*pyramidelle*)** that were sliced off from the vertices of the regular parent body to produce the truncated body. Because all the vertices of a regular body are equal and uniform, all these sliced-off *pyramidelle* are equal to one another: thus, as soon as **one** corner *pyramidella* is measured by the rules of pyramids (:ref:`Chapter LXVI <compendio-cap_66-en>`), multiplying it by the number of vertices of the regular parent body (4 in the :term:`tetracedron <tetrahedron>` *absciso*, 8 in the *cubo absciso*, 6 in the :term:`octocedron <octahedron>` *absciso*, 12 in the :term:`ycocedron <icosahedron>` *absciso*, 20 in the :term:`duodecedron <dodecahedron>` *absciso*) gives the total volume of all the missing corner pyramids.
   3. **Subtract** the sum of those corner *pyramidelle* from the volume of the complete regular parent body; the remainder is the **exact solid volume of the truncated body** (*absciso*):
 
      .. math::
@@ -33,7 +34,7 @@ It now follows to speak of the mensuration (*dimensione*) of the **five regular 
 - **The Elevated Dependent Bodies (*Corpi Elevati*)**: Conversely, if the dependent body belongs to the class of the **elevated** (*elevati*) bodies (formed by erecting pyramids upon the faces of a core body):
 
   1. First measure the **core perfect body** (*el suo perfecto*).
-  2. Next measure **one** of the equal **elevated pyramids (*pyramidelle*)** standing upon its bases, and multiply by the number of bases of the core body (4 on the *:term:`tetracedron <tetrahedron>` elevato*, 6 on the *cubo elevato*, 8 on the *:term:`octocedron <octahedron>` elevato*, 20 on the *:term:`ycocedron <icosahedron>` elevato*, 12 on the *:term:`duodecedron <dodecahedron>` elevato*, and similarly for the 14, 26, and 32 bases of the *:term:`abscisi <abscisum>` elevati*).
+  2. Next measure **one** of the equal **elevated pyramids (*pyramidelle*)** standing upon its bases, and multiply by the number of bases of the core body (4 on the :term:`tetracedron <tetrahedron>` *elevato*, 6 on the *cubo elevato*, 8 on the :term:`octocedron <octahedron>` *elevato*, 20 on the :term:`ycocedron <icosahedron>` *elevato*, 12 on the :term:`duodecedron <dodecahedron>` *elevato*, and similarly for the 14, 26, and 32 bases of the :term:`abscisi <abscisum>` *elevati*).
   3. **Add** the total volume of those outer *pyramidelle* to the volume of the core body:
 
      .. math::

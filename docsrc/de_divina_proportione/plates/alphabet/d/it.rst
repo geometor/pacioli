@@ -3,6 +3,7 @@
 :folio: 0145
 :folios: 0145
 :title: Lettera D
+:subtitle: Proporzioni costruttive della lettera d
 :breadcrumb_title: Lettera D
 
 .. _plates-alphabet-d-it:

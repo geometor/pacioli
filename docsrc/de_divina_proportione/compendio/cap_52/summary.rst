@@ -5,6 +5,7 @@
 :folio: 0045
 :folios: 0045, 0046
 :title: Chapter LII — Summary
+:subtitle: On the Plane, Truncated, Elevated, and Elevated Truncated Dodecahedron, Solid or Hollow, and Its Origin
 :breadcrumb_title: Chapter LII
 
 .. _compendio-cap_52-summary:

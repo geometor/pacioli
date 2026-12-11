@@ -4,14 +4,21 @@
 :folio: 0048
 :folios: 0048, 0049
 :excerpt: Demonstration that truncated and elevated polyhedral forms proceed to infinity, paired with Plato's Timaeus correspondence assigning the five regular solids to Earth, Fire, Air, Water, and the Heavens.
-:title: Chapter LV: On the Way to Form Still More Bodies Beyond Those Mentioned, and How Their Forms Proceed to Infinity
+:title: Chapter LV
+:subtitle: On the Way to Form Still More Bodies Beyond Those Mentioned, and How Their Forms Proceed to Infinity
 :breadcrumb_title: Chapter LV
+:card_image: de_divina_proportione/compendio/cap_55/0049.g1.svg
 
 .. _compendio-cap_55:
 .. _compendio-cap_55-en:
 
-Chapter LV: On the Way to Form Still More Bodies Beyond Those Mentioned, and How Their Forms Proceed to Infinity
-================================================================================================================
+Chapter LV
+==========
+
+.. rubric:: *Capitolo LV. Del modo a saperne oltra li dicti più formare e commo loro forme in infinito procedano*
+
+.. picture:: 0049.g1.svg
+   :alt: Twenty-rayed polyhedral elevation profile in a regular pentagon (Paganini 1509, f. 17r)
 
 From what has been shown in the preceding chapters, most lofty Duke, any speculative intellect can readily understand how **infinitely many more dependent bodies** (*in infinito*) can be formed beyond those already described, and why the divine philosopher :person:`**Plato** <plato>` in his :cite:`*Timaeus* <plato:timaeus:53c-56c>` assigned the five regular bodies alone to the five simple bodies of the universe.
 
@@ -32,7 +39,7 @@ Because there are in the entire created universe **five simple bodies**—namely
    **Air** is next to fire in subtlety, mobility, and lightness. The :term:`**octocedron** <octahedron>`, having 8 equilateral triangular faces and 6 four-triangle vertices (totaling :math:`2\frac{2}{3}` right angles), is intermediate in mobility and acuteness between the sharp :term:`tetracedron <tetrahedron>` of Fire and the rounder :term:`ycocedron <icosahedron>` of Water.
 4. **The Ycocedron (20 Triangular Faces, 12 Solid Angles) — Assigned to Water (*Acqua*)**:
    **Water** is heavier and more fluid, flowing downward and spreading across the earth rather than ascending like flame. Accordingly, :person:`Plato <plato>` assigned to Water the :term:`**ycocedron** <icosahedron>`, which has the greatest number of faces (20 triangles) and the most obtuse, rounded :term:`solid angles <angulo-solido>` (each formed by 5 triangles totaling :math:`3\frac{1}{3}` right angles) among the bodies bounded by triangles, so that it is closest to a rolling drop that flows and descends.
-5. **The Duodecedron (12 Pentagonal Faces, 20 Solid Angles) — Assigned to the Heaven (*Il Cielo / :term:`Quinta Essentia <quinta-essentia>`*)**:
+5. **The Duodecedron (12 Pentagonal Faces, 20 Solid Angles) — Assigned to the Heaven** (*Il Cielo* / :term:`Quinta Essentia <quinta-essentia>`):
    Finally, :person:`Plato <plato>` assigned the :term:`**duodecedron** <dodecahedron>` of 12 regular pentagonal bases to the **Universal Heaven**:
 
    - First, because just as the Heaven is the **receptacle and lodging** (*receptaculo e albergo*) of all created things in the universe, so the :term:`duodecedron <dodecahedron>` alone (as we proved in :ref:`Chapter XLVI <compendio-cap_46-en>`) is the receptacle of **all four** of the other regular bodies inscribed within it!
@@ -45,9 +52,3 @@ Because there are in the entire created universe **five simple bodies**—namely
      matching the **360 degrees of the Zodiac**!
 
 And if a sixth simple element could have existed in nature without a corresponding sixth regular solid, the Supreme Artificer (*el summo Opefice*) would have seemed lacking in foresight—which is impossible. Nor is the **sphere** excluded from perfection because only these five are called regular polyhedra: rather, the sphere is **most regular above all** (*sopra tutti regularissima*), having no diversity of faces or angles at all, but absolute uniformity everywhere, being the sublime cause and container from which all the other bodies derive!
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0049.g1.svg
-   :alt: Calibrated vector diagram for 0049.g1.png

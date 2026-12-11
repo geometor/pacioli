@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022, 0023
 :title: Chapter V — Critical Notes
+:subtitle: On the Fitting Title of the Present Treatise
 :breadcrumb_title: Chapter V
 
 .. _compendio-cap_05-notes:
@@ -23,7 +24,7 @@ Historical and Philological Commentary
    2. **Trinitarian Structure**: :term:`Continuous proportion <proportione-continua>` requires a minimum of three terms (:math:`a+b : a :: a : b`), mirroring the *una substantia in tribus personis* of Trinitarian theology.
    3. **Apophatic Ineffability**: The incommensurability of :math:`\phi` (:cite:`Euclid XIII.6 <euclid:elements:XIII.6>`) is compared to negative (apophatic) theology: just as God transcends finite verbal definition, :math:`\phi` transcends rational numerical expression (*occulta e secreta*).
    4. **Self-Similarity and Invariance**: Echoing the Neoplatonic and Augustinian maxim that God is *totus in toto et totus in qualibet parte*, :math:`\phi` remains invariant across all scales and self-replicates upon subdivision or addition (:cite:`Euclid XIII.4 <euclid:elements:XIII.4>`, :cite:`Euclid XIV.2 <euclid:elements:XIV.2>`).
-   5. **Cosmological Formative Principle (Plato's *:cite:`Timaeus <plato:timaeus:53c-56c>`*)**: Combining Aristotle's *:cite:`De Caelo <aristotle:de-caelo:III.8>`* (the celestial *:term:`quinta essentia <quinta-essentia>`*) with Plato's *:cite:`Timaeus <plato:timaeus:53c-56c>`* 53c–56c (:term:`Tetrahedron <tetrahedron>` = Fire, Cube = Earth, :term:`Octahedron <octahedron>` = Air, :term:`Icosahedron <icosahedron>` = Water, :term:`Dodecahedron <dodecahedron>` = the Cosmos/Heaven), :person:`Pacioli <pacioli>` argues that because the regular pentagon and :term:`dodecahedron <dodecahedron>`—and the mutual proportions of all five Platonic solids inscribed in a single sphere (:cite:`Euclid XIII.13 <euclid:elements:XIII.13>`–:cite:`Euclid XIII.18 <euclid:elements:XIII.18>`)—depend essentially on :math:`\phi`, the :term:`Divine Proportion <divina-proportione>` is the formal geometric principle of cosmic order.
+   5. **Cosmological Formative Principle** (Plato's :cite:`Timaeus <plato:timaeus:53c-56c>`): Combining Aristotle's :cite:`De Caelo <aristotle:de-caelo:III.8>` (the celestial :term:`quinta essentia <quinta-essentia>`) with Plato's :cite:`Timaeus <plato:timaeus:53c-56c>` 53c–56c (:term:`Tetrahedron <tetrahedron>` = Fire, Cube = Earth, :term:`Octahedron <octahedron>` = Air, :term:`Icosahedron <icosahedron>` = Water, :term:`Dodecahedron <dodecahedron>` = the Cosmos/Heaven), :person:`Pacioli <pacioli>` argues that because the regular pentagon and :term:`dodecahedron <dodecahedron>`—and the mutual proportions of all five Platonic solids inscribed in a single sphere (:cite:`Euclid XIII.13 <euclid:elements:XIII.13>`–:cite:`Euclid XIII.18 <euclid:elements:XIII.18>`)—depend essentially on :math:`\phi`, the :term:`Divine Proportion <divina-proportione>` is the formal geometric principle of cosmic order.
 
 Constantin Winterberg's Commentary (1889 Edition)
 -------------------------------------------------

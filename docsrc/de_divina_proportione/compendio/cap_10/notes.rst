@@ -5,6 +5,7 @@
 :folio: 0026
 :folios: 0026
 :title: Chapter X — Critical Notes
+:subtitle: Sequel to the First Proposed Effect
 :breadcrumb_title: Chapter X
 
 .. _compendio-cap_10-notes:

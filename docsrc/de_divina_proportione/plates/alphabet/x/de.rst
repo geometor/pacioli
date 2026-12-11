@@ -3,6 +3,7 @@
 :folio: 0181
 :folios: 0181
 :title: Buchstabe X
+:subtitle: Konstruktive Proportionen des Buchstabens X
 :breadcrumb_title: Buchstabe X
 
 .. _plates-alphabet-x-de:

@@ -5,6 +5,7 @@
 :folio: 0046
 :folios: 0046, 0047
 :title: Chapter LIII — Critical Notes
+:subtitle: On the Body of Twenty-Six Bases and Its Origin, Plane and Elevated, Solid or Hollow
 :breadcrumb_title: Chapter LIII
 
 .. _compendio-cap_53-notes:

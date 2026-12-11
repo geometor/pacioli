@@ -5,6 +5,7 @@
 :folio: 0050
 :folios: 0050, 0051
 :title: Chapter LVII — Critical Notes
+:subtitle: How All Five Regular Bodies Are Placed in the Sphere
 :breadcrumb_title: Chapter LVII
 
 .. _compendio-cap_57-notes:

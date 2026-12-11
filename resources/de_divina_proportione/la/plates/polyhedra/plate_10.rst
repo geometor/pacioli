@@ -5,6 +5,7 @@
 :excerpt: Tabula X (1509): Exahedron abscisum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula X — Exahedron Abscisum Vacuum
+:subtitle: Exahedron Abscisum Vacuum
 :breadcrumb_title: Tabula X
 
 .. _plates-polyhedra-plate_10-la:
@@ -19,3 +20,5 @@ Tabula X — Exahedron Abscisum Vacuum
    :class: archival-plate
 
    :term:`*Exahedron Abscisum Vacuum* <exahedron-abscisum>` (:term:`Ἑξάεδρον ἀποτετμημένον <exahedron-abscisum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Hexaedron apotetmimenon. Cenon*

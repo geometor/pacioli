@@ -5,6 +5,7 @@
 :folio: 0044
 :folios: 0044
 :title: Capitel XLIX. Vom ebenen vollen und leeren, abgeschnittenen vollen und leeren, erhabenen ebenen und erhabenen abgeschnittenen Hexaeder
+:subtitle: Vom ebenen vollen und leeren, abgeschnittenen vollen und leeren, erhabenen ebenen und erhabenen abgeschnittenen Hexaeder
 :breadcrumb_title: Capitel XLIX
 
 .. _compendio-cap_49-de:

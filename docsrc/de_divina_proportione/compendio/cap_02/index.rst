@@ -4,16 +4,17 @@
 :folio: 0018
 :folios: 0018, 0019, 0020, 0021
 :excerpt: Author's preface rooting philosophy in wonder and sight, defending mathematical certainty across theology, law, and the arts, and recounting Pacioli's public mathematical lectures in Milan.
-:card_image: de_divina_proportione/plates/polyhedra/plate_36/0261.g1.png
-:media_style: dark-plate
-:title: Chapter II: Preface to the Compendium on the Divine Proportion
+:title: Chapter II
+:subtitle: Preface to the Compendium on the Divine Proportion
 :breadcrumb_title: Chapter II
 
 .. _compendio-cap_02:
 .. _compendio-cap_02-en:
 
-Chapter II: Preface to the Compendium on the Divine Proportion
-==============================================================
+Chapter II
+==========
+
+.. rubric:: *Capitolo II. Prohemio del presente tractato ouer compendio dela diuina proportione*
 
 .. rubric:: Preface of the Reverend Father Magister Luca Pacioli of Borgo Sansepolcro, of the Order of Minorites and Professor of Sacred Theology, to the Compendium on the Divine Proportion Drawn from the Mathematical Disciplines.
 

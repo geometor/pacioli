@@ -5,6 +5,7 @@
 :folio: 0030
 :folios: 0030, 0031
 :title: Capitolo XXIII. Commo per reuerentia de nostra salute terminano dicti effecti
+:subtitle: Commo per reuerentia de nostra salute terminano dicti effecti
 :breadcrumb_title: Capitolo XXIII
 
 .. _compendio-cap_23-it:

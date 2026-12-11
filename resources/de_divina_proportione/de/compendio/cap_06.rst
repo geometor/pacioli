@@ -5,6 +5,7 @@
 :folio: 0023
 :folios: 0023
 :title: Capitel VI. Von seiner würdigen Empfehlung
+:subtitle: Von seiner würdigen Empfehlung
 :breadcrumb_title: Capitel VI
 
 .. _compendio-cap_06-de:

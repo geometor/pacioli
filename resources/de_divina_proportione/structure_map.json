@@ -2509,7 +2509,7 @@
         "breadcrumb_title": "Divine Proportion",
         "layout": "book",
         "book_title": "On the Divine Proportion",
-        "book_subtitle": "De Divina Proportione — Fra Luca Pacioli & Leonardo da Vinci (Venice, 1509)",
+        "book_subtitle": "De Divina Proportione",
         "author": "Fra Luca Pacioli",
         "publisher": "Paganinus de Paganinis de Brixia (Venice, 1509)",
         "year": "1509",
@@ -2535,7 +2535,7 @@
       "separator_before_collection": false,
       "collection": false,
       "extra_blocks": [
-        "----\n\n.. _table-of-contents:\n\nTable of Contents\n-----------------\n\n.. collection::\n\n   :doc: intro/index\n   :doc: compendio/index\n   :doc: architectura/index\n   :doc: plates/index\n\n----\n\n.. rubric:: Scholarly Apparatus\n\n:doc:`Bibliography & Cited Works </bibliography/index>` · :doc:`Index of Persons </people/index>` · :doc:`Technical Glossary <glossary>`\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   glossary\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Companion Tracks\n\n   title-it\n   summary"
+        "----\n\n.. _table-of-contents:\n\nTable of Contents\n-----------------\n\n.. collection::\n\n   :doc: intro/index\n   :doc: compendio/index\n   :doc: architectura/index\n   :doc: plates/index\n\n.. note:: **Scope of the 1509 Paganini Volume**\n\n   This codex presents Pacioli's complete *Compendio de Divina Proportione*, *Tractato de l'Architectura*, and all 88 woodcut plates with Winterberg's critical apparatus. The third treatise bound in the 1509 Venice print—Pacioli's Italian translation of :person:`Piero della Francesca's <piero-della-francesca>` *Libellus de quinque corporibus regularibus* (Folios 0085–0136)—is curated separately in companion repository ``geometor/piero``.\n\n----\n\n.. rubric:: Scholarly Apparatus\n\n:doc:`Bibliography & Cited Works </bibliography/index>` · :doc:`Index of Persons </people/index>` · :doc:`Technical Glossary <glossary>`\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   glossary\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Companion Tracks\n\n   title-it\n   summary"
       ]
     },
     {

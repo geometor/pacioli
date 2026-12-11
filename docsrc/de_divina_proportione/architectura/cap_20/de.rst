@@ -5,6 +5,7 @@
 :folio: 0081
 :folios: 0081, 0082
 :title: Capitel XX. Von den über andern Säulen befindlichen Säulen an den Gebäuden
+:subtitle: Von den über andern Säulen befindlichen Säulen an den Gebäuden
 :breadcrumb_title: Capitel XX
 
 .. _architectura-cap_20-de:

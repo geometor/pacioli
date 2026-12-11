@@ -5,6 +5,7 @@
 :folio: 0059
 :folios: 0059
 :title: Chapter LXX — Critical Notes
+:subtitle: How to Find All the Said Bodies in Order
 :breadcrumb_title: Chapter LXX
 
 .. _compendio-cap_70-notes:

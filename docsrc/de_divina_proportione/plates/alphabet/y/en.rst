@@ -4,7 +4,9 @@
 :folios: 0183
 :media_style: dark-plate
 :title: Letter Y
+:subtitle: Constructive Proportions of Capital Letter Y
 :breadcrumb_title: Letter Y
+:excerpt: Formed from upper branches proportioned like the V meeting at the center of the diameters, descending as a vertical stem of one-ninth thickness to the base.
 
 .. _plates-alphabet-y:
 .. _plates-alphabet-y-en:

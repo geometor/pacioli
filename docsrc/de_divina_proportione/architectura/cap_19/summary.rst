@@ -5,6 +5,7 @@
 :folio: 0080
 :folios: 0080, 0081
 :title: Chapter XIX — Summary
+:subtitle: How the Architect Must Govern Himself in Narrow Sites
 :breadcrumb_title: Chapter XIX
 
 .. _architectura-cap_19-summary:

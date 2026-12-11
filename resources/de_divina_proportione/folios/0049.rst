@@ -10,17 +10,14 @@
 Folio 0049 (f. 17r) — Cap. LV, Cap. LVI (f. 17r) — Del modo asaperne oltra li dicti più formare e commo lo
 ==========================================================================================================
 
-.. picture:: 0049.g1.png
-   :alt: Folio 0049 Figura g1
-
-.. picture:: 0049.g2.png
-   :alt: Folio 0049 Figura g2
-
 .. picture:: 0049.c1.png
    :alt: Folio 0049 Capolettera c1
 
 Cap. LV: Del modo asaperne oltra li dicti più formare e commo lor forme in infinito procedano. (continuatio)
 ------------------------------------------------------------------------------------------------------------
+
+.. picture:: 0049.g1.svg
+   :alt: Calibrated vector diagram 0049.g1.svg (Paganini 1509)
 
 Peroche si commo Uiierc a vn piccol mouimento se quiu. el fuoco cosi la forma pyramidale i) sequita per la habilita al moto la forma de la Pyramide. Eia figura del 20 basi cioè delo :term:`ycocedron <icosahedron>` ladeputo alaqua. Perochó conciosia che lasia circundata de più basi che alcuna de laltre: li parse che la conuenisse in la :term:`spera <spera>` più presto al moto dela cosa che spargendo scende: che de quella che ascende.
 
@@ -36,5 +33,8 @@ E auenga che questi 5 sienno soli chiamati regulari non pero se exclude la :term
 
 Cap. LVI: Del corpo sperico la sua formatione.
 ----------------------------------------------
+
+.. picture:: 0049.g2.svg
+   :alt: Calibrated vector diagram 0049.g2.svg (Paganini 1509)
 
 XL. Per molti la :term:`spera <spera>` e stata diffinita che cosa la sia. maxime da :person:`Dionysio <dionysius>` degno mathematico. Pure el nostro authore con summa breuita in lo suo 1 1. la descriue: e quella tal descriptione da tutti posteriori se aduci: doue lui dici cosi: :term:`Spera <spera>` fia quel che contene el vestigio delarco dela circumferentia del mezzo circhio ogni volta: e in qualunche modo se prenda el semicìrculo fermando la linea del :term:`dyametro <dyametro>` se volti atorno el dicto arco, fin tanto che retorni al luogo donde se comenzo. a mouere.

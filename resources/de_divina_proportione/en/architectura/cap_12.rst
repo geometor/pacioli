@@ -4,16 +4,17 @@
 :folio: 0077
 :folios: 0077
 :excerpt: Classical column spacing (intercolumniations and tetrants) and Vitruvius Book V's principle for tempering ideal symmetry to practical site conditions and structural loads.
-:card_image: de_divina_proportione/plates/architectural/porta_speciosa/0185.g1.png
-:media_style: dark-plate
-:title: Chapter XII: On the Order of Round Columns and How They Should Be Set with Their Bases in Buildings
+:title: Chapter XII
+:subtitle: On the Order of Round Columns and How They Should Be Set with Their Bases in Buildings
 :breadcrumb_title: Chapter XII
 
 .. _architectura-cap_12:
 .. _architectura-cap_12-en:
 
-Chapter XII: On the Order of Round Columns and How They Should Be Set with Their Bases in Buildings
-===================================================================================================
+Chapter XII
+===========
+
+.. rubric:: *Capitolo XII. De lordine dele colonne rotonde comme le se debino nelli hedifitii fermare con lor basi*
 
 Having shown how round columns are carved and proportioned in themselves, we now explain for those who must erect them in buildings the ancient and modern rules for their **spacing or intercolumniation** (*intercolumnium*, which we also call *tetrante*).
 
@@ -27,7 +28,7 @@ Having shown how round columns are carved and proportioned in themselves, we now
    2. **Two column thicknesses** (:math:`2\,D`, Systyle): Commended by :person:`Vitruvius <vitruvius>` for combining strength with dignity.
    3. **Two and a quarter or two and a half column thicknesses** (:math:`2\frac{1}{4}\,D` to :math:`2\frac{1}{2}\,D`, Eustyle): **Commended above all others by our Vitruvius** (*più commenda... a vaghezza*) both for visual beauty (*venustà*) and for convenient passage, provided the load of the epistyle (:term:`architrave <epistilio>`), frieze, and cornice overhead is not excessive!
 
-   *(Note on the term **Tetrante**: By *tetrante* is understood any rectangular space or interval bounded by parallel lines that tends toward a square—thus we used *tetrante* in :ref:`Chapter IV <architectura-cap_04-en>` for the space between two corner horns of the capital's abacus, here for the **intercolumniation** between two standing columns, and in :ref:`Chapter XIII <architectura-cap_13-en>` for the metope interval between two *:term:`*triglyphs* <tygraphi>`*!)*
+   *(Note on the term* **Tetrante**: *By tetrante is understood any rectangular space or interval bounded by parallel lines that tends toward a square—thus we used tetrante in* :ref:`Chapter IV <architectura-cap_04-en>` *for the space between two corner horns of the capital's abacus, here for the* **intercolumniation** *between two standing columns, and in* :ref:`Chapter XIII <architectura-cap_13-en>` *for the metope interval between two* :term:`triglyphs <tygraphi>`\ *!)*
 
 .. rubric:: Verbatim Authority of Vitruvius (Book V, Chapter 6) on the Architect's Practical Judgment in Adapting Symmetry to the Site and Materials
 

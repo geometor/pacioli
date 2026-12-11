@@ -4,7 +4,9 @@
 :folios: 0159
 :media_style: dark-plate
 :title: Letter L
+:subtitle: Constructive Proportions of Capital Letter L
 :breadcrumb_title: Letter L
+:excerpt: Constructed from the vertical stem of one-ninth thickness resting upon a horizontal foot extending across the square and tapered with circular serifs.
 
 .. _plates-alphabet-l:
 .. _plates-alphabet-l-en:

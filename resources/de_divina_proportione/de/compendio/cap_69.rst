@@ -5,6 +5,7 @@
 :folio: 0058
 :folios: 0058, 0059
 :title: Capitel LXIX. Von der Messung aller andern regelmässigen und davon abhängigen Körper
+:subtitle: Von der Messung aller andern regelmässigen und davon abhängigen Körper
 :breadcrumb_title: Capitel LXIX
 
 .. _compendio-cap_69-de:

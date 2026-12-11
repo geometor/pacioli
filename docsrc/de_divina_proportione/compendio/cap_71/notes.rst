@@ -5,6 +5,7 @@
 :folio: 0059
 :folios: 0059, 0060, 0061
 :title: Chapter LXXI — Critical Notes
+:subtitle: What Is Understood by These Terms Used Among Mathematicians
 :breadcrumb_title: Chapter LXXI
 
 .. _compendio-cap_71-notes:

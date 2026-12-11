@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Chapter XLVII — Summary
+:subtitle: How the Sphere Is Formed in Each of the Said Regular Bodies
 :breadcrumb_title: Chapter XLVII
 
 .. _compendio-cap_47-summary:

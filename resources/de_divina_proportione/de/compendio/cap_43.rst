@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitel XLIII. Vom Einschluss des Tetraeders in besagtes Dodekaeder
+:subtitle: Vom Einschluss des Tetraeders in besagtes Dodekaeder
 :breadcrumb_title: Capitel XLIII
 
 .. _compendio-cap_43-de:

@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Chapter XXXIX — Critical Notes
+:subtitle: On the Formation of the Dodecahedron in the Icosahedron
 :breadcrumb_title: Chapter XXXIX
 
 .. _compendio-cap_39-notes:

@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Capitolo XXXVII. La fabrica de lo exacedron nel octocedron
+:subtitle: La fabrica de lo exacedron nel octocedron
 :breadcrumb_title: Capitolo XXXVII
 
 .. _compendio-cap_37-it:

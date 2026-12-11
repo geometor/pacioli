@@ -5,6 +5,7 @@
 :excerpt: Tabula XXXV (1509): Vigintisex basium planum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXXV — Vigintisex Basium Planum Solidum
+:subtitle: Vigintisex Basium Planum Solidum
 :breadcrumb_title: Tabula XXXV
 
 .. _plates-polyhedra-plate_35-la:
@@ -19,3 +20,5 @@ Tabula XXXV — Vigintisex Basium Planum Solidum
    :class: archival-plate
 
    :term:`*Vigintisex Basium Planum Solidum* <vigintisex-basium>` (:term:`Εἰκοσιεξάεδρον <vigintisex-basium>` :term:`ἐπίπεδον <planum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Icosiexaedron Epipedon stereon*

@@ -4,16 +4,17 @@
 :folio: 0071
 :folios: 0071, 0072
 :excerpt: Construction of the column stylobate and stereobate, the 1:1 square rule linking pedestal to plinth, the Roman capital alphabet, and Pacioli's three sets of sixty polyhedra models made alongside Leonardo da Vinci.
-:card_image: de_divina_proportione/plates/architectural/colonna_corinta/0213.g1.png
-:media_style: dark-plate
-:title: Chapter VI: On the Order of the Stylobate, Pillar, or Pedestal of the Column and How It Is Made
+:title: Chapter VI
+:subtitle: On the Order of the Stylobate, Pillar, or Pedestal of the Column and How It Is Made
 :breadcrumb_title: Chapter VI
 
 .. _architectura-cap_06:
 .. _architectura-cap_06-en:
 
-Chapter VI: On the Order of the Stylobate, Pillar, or Pedestal of the Column and How It Is Made
-===============================================================================================
+Chapter VI
+==========
+
+.. rubric:: *Capitolo VI. Sequita lordine del stilobata ouero pilastro ouero basamento dela colonna comme si facia*
 
 The :term:`**stylobate** <stilobata>` (:term:`*stilobata* <stilobata>`, which we call the :term:`*pilastrello* <stilobata>` or :term:`*basamento* <stilobata>` of the column, marked :math:`cdef` in :ref:`Plate 0213 <plates-architectural-en>`) is the rectangular pedestal that supports the column and its base.
 
@@ -32,7 +33,7 @@ The :term:`**stylobate** <stilobata>` (:term:`*stilobata* <stilobata>`, which we
       - In all these mouldings—and likewise in the :term:`architrave <epistilio>` and cornice above the column—observe this universal rule: **every projecting moulding (*sportafore / proiectura*) on the right and left must project outward by the exact amount of its own vertical height**, so that its profile forms a **square** (*respondino quadrate*) even if there were 10,000 mouldings!
       - And the projection of the :term:`stylobate <stilobata>`'s base (:math:`abcd`) must be at least equal to (or slightly wider than, **never** narrower than) the projection of its upper cornice (:math:`efmn`).
 
-   3. **The Subterranean Foundation (*:term:`Steriobata <steriobata>`*)**:
+   3. **The Subterranean Foundation** (:term:`Steriobata <steriobata>`):
 
       - Beneath the :term:`stylobate <stilobata>` base :math:`ab` must be laid a solid masonry foundation carried down underground to firm, level ground (*fin al vivo piano a livello de bon muraro*), equal in width at least to the full spread of the :term:`stylobate <stilobata>` base :math:`ab`; this foundation is called the :term:`**stereobate** <steriobata>` (:term:`*steriobata* <steriobata>`) by the Ancients.
 
@@ -50,7 +51,7 @@ The :term:`**stylobate** <stilobata>` (:term:`*stilobata* <stilobata>`, which we
 
 .. rubric:: Inscriptions in the Ancient Roman Alphabet, Leonardo da Vinci in Milan (1496–1499), and the Three Sets of Sixty Material Polyhedra
 
-Upon the flat die of the :term:`stylobate <stilobata>`—as well as on friezes, pediments, and sepulchral monuments—it is customary to carve inscriptions and epitaphs in **ancient Roman capital letters** (*lettere belle antiche con tutta proportione*), which lend supreme beauty to the work. For this very reason I have placed in this volume (:ref:`Appendix I: The Roman Geometric Alphabet, Folios 0139–0183 <plates-alphabet-en>`) the exact geometric construction of the entire **Ancient Alphabet** with all its proportions, so that scribes and illuminators (*scriptori e miniatori*)—who are often so stingy in sharing their secrets—may see clearly that even without their pen and brush, **the two mathematical lines, curved and straight (*:term:`circino <circino>` e libella*), bring all letters and all other things to perfection**!
+Upon the flat die of the :term:`stylobate <stilobata>`—as well as on friezes, pediments, and sepulchral monuments—it is customary to carve inscriptions and epitaphs in **ancient Roman capital letters** (*lettere belle antiche con tutta proportione*), which lend supreme beauty to the work. For this very reason I have placed in this volume (:ref:`Appendix I: The Roman Geometric Alphabet, Folios 0139–0183 <plates-alphabet-en>`) the exact geometric construction of the entire **Ancient Alphabet** with all its proportions, so that scribes and illuminators (*scriptori e miniatori*)—who are often so stingy in sharing their secrets—may see clearly that even without their pen and brush, **the two mathematical lines, curved and straight** (:term:`circino <circino>` *e libella*), **bring all letters and all other things to perfection**!
 
 And this same truth shines forth in the perspective figures of all the regular and dependent bodies above in this book (:ref:`Appendix II: Plates I–LIX <plates-polyhedra-en>`), which were drawn by that most worthy painter, perspectivist, architect, and musician, endowed with every virtue, **Leonardo da Vinci of Florence** (:person:`*Lionardo da Vinci Fiorentino* <leonardo>`), in the city of **Milan** when we were both in the service and stipend of the Most Excellent Duke :person:`**Ludovico Maria Sforza Anglo** <ludovico-sforza>` in the years of our salvation **1496 to 1499**—whence afterward, on account of diverse events in those parts [the French invasion of October 1499], **we departed together and took up our dwelling together in Florence** (*donde poi da siemi per diversi successi in quelle parti ci partemmo e a Firenze pur insiemi trahemmo domicilio*)!
 

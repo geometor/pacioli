@@ -1,11 +1,11 @@
 :layout: book
+:canonical_id: Appendix I
 :title: Appendix I: The Roman Geometric Alphabet
 :tracks: Overview: index | Summary: summary
 :folio: 0139–0183
 :excerpt: Twenty-three full-page 1509 woodcut constructions of the classical Roman capital alphabet (A through Y) built solely with straightedge and compass inside a nine-part subdivided square and inscribed circle.
 :card_image: de_divina_proportione/plates/alphabet/a/0139.g1.png
 :media_style: dark-plate
-:canonical_id: Appendix I
 
 .. _plates-alphabet-index:
 .. _plates-alphabet:

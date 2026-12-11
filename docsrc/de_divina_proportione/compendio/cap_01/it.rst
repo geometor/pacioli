@@ -5,6 +5,7 @@
 :folio: 0017
 :folios: 0017, 0018
 :title: Capitolo I. Epistola a lo excellentissimo principe Ludouico Maria Sforza Anglo Duca de Milano
+:subtitle: Epistola a lo excellentissimo principe Ludouico Maria Sforza Anglo Duca de Milano
 :breadcrumb_title: Capitolo I
 
 .. _compendio-cap_01-it:

@@ -3,6 +3,7 @@
 :folio: 0179
 :folios: 0179
 :title: Buchstabe V
+:subtitle: Konstruktive Proportionen des Buchstabens V
 :breadcrumb_title: Buchstabe V
 
 .. _plates-alphabet-v-de:

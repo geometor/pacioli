@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Capitolo XLV. Del modo a formare el tetracedron nello ycocedron
+:subtitle: Del modo a formare el tetracedron nello ycocedron
 :breadcrumb_title: Capitolo XLV
 
 .. _compendio-cap_45-it:

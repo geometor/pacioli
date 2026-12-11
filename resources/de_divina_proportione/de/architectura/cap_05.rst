@@ -5,6 +5,7 @@
 :folio: 0071
 :folios: 0071
 :title: Capitel V. Es folgt, von der Länge und Dicke besagter Säulen zu sprechen
+:subtitle: Es folgt, von der Länge und Dicke besagter Säulen zu sprechen
 :breadcrumb_title: Capitel V
 
 .. _architectura-cap_05-de:

@@ -5,6 +5,7 @@
 :excerpt: Tabula LIII (1509): Columna laterata exagona solida a Leonardo Vincio delineata.
 :media_style: dark-plate
 :title: Tabula LIII — Columna Laterata Exagona Solida
+:subtitle: Columna Laterata Exagona Solida
 :breadcrumb_title: Tabula LIII
 
 .. _plates-polyhedra-plate_54-la:
@@ -19,3 +20,5 @@ Tabula LIII — Columna Laterata Exagona Solida
    :class: archival-plate
 
    :term:`*Columna Laterata Exagona Solida* <colonna-exagona>` (:term:`Κίων πλευρώδης ἑξάγωνος <colonna-exagona>` στερεός)
+
+- **Inscriptio Marginalis (1509)**: *Cion Pleurodis Hexagonos Stereos*

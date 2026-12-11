@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitel XXXVIII. Von der Einschreibung des Tetraeders ins Oktaeder
+:subtitle: Von der Einschreibung des Tetraeders ins Oktaeder
 :breadcrumb_title: Capitel XXXVIII
 
 .. _compendio-cap_38-de:

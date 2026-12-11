@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043, 0044
 :title: Capitel XLVIII. Von der Gestalt und Anordnung des ebenen, vollen und hohlen und des abgestumpften vollen, ebenen oder hohlen, und des erhöhten vollen oder hohlen Tetraeders
+:subtitle: Von der Gestalt und Anordnung des ebenen, vollen und hohlen und des abgestumpften vollen, ebenen oder hohlen, und des erhöhten vollen oder hohlen Tetraeders
 :breadcrumb_title: Capitel XLVIII
 
 .. _compendio-cap_48-de:

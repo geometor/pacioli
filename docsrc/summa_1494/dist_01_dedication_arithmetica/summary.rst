@@ -4,6 +4,7 @@
 :folio: [prelim. fol. 1r–1v]
 :folios: [prelim. fol. 1r–1v], [prelim. fols. 2r–3r], Part I fols. 1r–1v, Part I fol. 8r
 :title: First Distinction — Summary
+:subtitle: Summary
 :breadcrumb_title: Distinction I
 
 .. _summa-unit-01-summary:
@@ -59,7 +60,7 @@ First Distinction — Summary
 
      P(s, k) = \frac{(s - 2)k^2 - (s - 4)k}{2}, \qquad T_k = P(3, k) = \frac{k(k+1)}{2}
 
-- **Euclid's Even Perfect Number Formula (:just:`IX.36`, `fol. 8r`)**:
+- **Euclid's Even Perfect Number Formula** (:just:`IX.36`, `fol. 8r`):
 
   .. math::
 

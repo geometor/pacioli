@@ -3,6 +3,7 @@
 :folio: 0183
 :folios: 0183
 :title: Buchstabe Y
+:subtitle: Konstruktive Proportionen des Buchstabens Y
 :breadcrumb_title: Buchstabe Y
 
 .. _plates-alphabet-y-de:

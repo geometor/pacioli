@@ -5,6 +5,7 @@
 :folio: 0030
 :folios: 0030
 :title: Capitel XXII. Von ihrer dreizehnten werthesten Wirkung
+:subtitle: Von ihrer dreizehnten werthesten Wirkung
 :breadcrumb_title: Capitel XXII
 
 .. _compendio-cap_22-de:

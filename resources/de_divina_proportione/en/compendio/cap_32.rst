@@ -3,17 +3,18 @@
 :canonical_id: Cap. XXXII
 :folio: 0040
 :folios: 0040
-:card_image: de_divina_proportione/plates/polyhedra/plate_22/0233.g1.png
-:media_style: dark-plate
-:title: Chapter XXXII: On the Proportion of the Said Regular Bodies to One Another and to Their Dependents
+:title: Chapter XXXII
+:subtitle: On the Proportion of the Said Regular Bodies to One Another and to Their Dependents
 :breadcrumb_title: Chapter XXXII
 :excerpt: Volume ratios among the five regular solids in a common sphere (Hypsicles/Campanus Book XIV), highlighting the shared ratio of volumes and surfaces between dodecahedron and icosahedron.
 
 .. _compendio-cap_32:
 .. _compendio-cap_32-en:
 
-Chapter XXXII: On the Proportion of the Said Regular Bodies to One Another and to Their Dependents
-==================================================================================================
+Chapter XXXII
+=============
+
+.. rubric:: *Capitolo XXXII. Dela proportione de dicti regulari fra loro e lor dependenti*
 
 Having compared the sides of all five regular bodies inscribed in the same sphere according to the thirteenth book, we now proceed to the **fourteenth book** of our philosopher—composed by **Hypsicles of Alexandria** (*Ypsicle Alexandrino*) following the discoveries of **Aristaeus** (*Aristeo*) and **Apollonius** (*Apollonio*) and commented upon by :person:`**Campanus** <campanus>`—which investigates the admirable proportions of the surfaces and solid volumes of these bodies, above all the :term:`**ycocedron** <icosahedron>` and the :term:`**duodecedron** <dodecahedron>` inscribed in the same sphere (:just:`XIV.2`, :just:`XIV.6`, :just:`XIV.7`, :just:`XIV.8`).
 
@@ -23,22 +24,16 @@ Having compared the sides of all five regular bodies inscribed in the same spher
 
    1. **Same Circumcircle of Faces** (:just:`XIV.2` [:cite:`Campanus XIV.6 <campanus:euclid:XIV.6>`]): One and the same circle circumscribes both the pentagonal base of the :term:`duodecedron <dodecahedron>` and the triangular base of the :term:`ycocedron <icosahedron>`.
    2. **Equal Central Altitude**: Consequently, the perpendiculars drawn from the center of the sphere to the center of a pentagonal face of the :term:`duodecedron <dodecahedron>` and to the center of a triangular face of the :term:`ycocedron <icosahedron>` are **equal** to one another; hence a single sphere inscribed within them touches the faces of both bodies equally!
-   3. **Ratio of Total Surfaces and Ratio of Solid Volumes** (:just:`XIV.7`, :just:`XIV.8`): The total surface of the twelve pentagons of the :term:`duodecedron <dodecahedron>` has to the total surface of the twenty triangles of the :term:`ycocedron <icosahedron>`—and likewise the solid volume (*corporatura*) of the :term:`duodecedron <dodecahedron>` has to the solid volume of the :term:`ycocedron <icosahedron>`—the exact same proportion as the **side of the cube** has to the **side of the ycocedron**? Nay, the total surface (and solid volume) of the :term:`**ycocedron** <icosahedron>` has to the total surface (and solid volume) of the :term:`**duodecedron** <dodecahedron>` the ratio of the **side of the ycocedron** to the **side of the cube**? Let us state :person:`Campanus <campanus>`'s exact theorem (:just:`XIV.6`–:just:`XIV.8`):
+   3. **Ratio of Total Surfaces and Ratio of Solid Volumes** (:just:`XIV.7`, :just:`XIV.8`): The total surface of the twenty triangles of the :term:`ycocedron <icosahedron>` has to the total surface of the twelve pentagons of the :term:`duodecedron <dodecahedron>`—and likewise the solid volume (*corporatura*) of the :term:`ycocedron <icosahedron>` has to the solid volume of the :term:`duodecedron <dodecahedron>`—the exact same proportion as the **side of the cube** (:math:`s_{\text{cube}}`) has to the **side of the ycocedron** (:math:`s_{20}`):
 
-      - Because the perpendiculars from the center of the sphere to the faces of both solids are equal (:math:`r_{\text{in}}`), each solid is resolved into pyramids having the sphere's center as common apex and height :math:`r_{\text{in}}` (12 pentagonal pyramids for the :term:`duodecedron <dodecahedron>`, 20 triangular pyramids for the :term:`ycocedron <icosahedron>`). Therefore, **the solid volume of the duodecedron is to the solid volume of the ycocedron exactly as the total surface area of the duodecedron is to the total surface area of the ycocedron**!
-      - And by the :just:`seventh and eighth of the fourteenth <XIV.7>`, the surface (and volume) of the :term:`duodecedron <dodecahedron>` has to the surface (and volume) of the :term:`ycocedron <icosahedron>` the ratio of the **side of the cube** (:math:`s_{\text{cube}}`) to the **side of the ycocedron** (:math:`s_{20}`):
-
-      .. math::
-
-         \frac{\text{Vol}(\text{:term:`Dodecahedron <dodecahedron>`})}{\text{Vol}(\text{:term:`Icosahedron <icosahedron>`})} = \frac{\text{Area}(\text{:term:`Dodecahedron <dodecahedron>`})}{\text{Area}(\text{:term:`Icosahedron <icosahedron>`})} = \frac{s_{\text{cube}}}{s_{\text{icosa}}} = \sqrt{\frac{5 + \sqrt{5}}{6}}?
-
-      Wait: in a sphere of radius :math:`R`, the circumradius :math:`\rho` of both the triangle of the :term:`icosahedron <icosahedron>` and the pentagon of the :term:`dodecahedron <dodecahedron>` is :math:`\rho = R\sqrt{\frac{3-\sqrt{5}}{2}}`? No, :math:`r_{\text{in}}^{2} + \rho^{2} = R^{2}`: since both faces have the **same circumradius** :math:`\rho`, the :term:`**icosahedron** <icosahedron>` has a larger edge (:math:`s_{20} = \rho\sqrt{3}`) than the :term:`dodecahedron <dodecahedron>` (:math:`s_{12} = \rho\sqrt{\frac{5-\sqrt{5}}{2}}`), and the :term:`**icosahedron** <icosahedron>` has a **larger surface area and larger volume** than the :term:`dodecahedron <dodecahedron>`! Specifically:
+      - Because the perpendiculars from the center of the sphere to the faces of both solids are equal (:math:`r_{\text{in}}`), each solid is resolved into pyramids having the sphere's center as common apex and height :math:`r_{\text{in}}` (12 pentagonal pyramids for the :term:`duodecedron <dodecahedron>`, 20 triangular pyramids for the :term:`ycocedron <icosahedron>`). Therefore, **the solid volume of the ycocedron is to the solid volume of the duodecedron exactly as the total surface area of the ycocedron is to the total surface area of the duodecedron**!
+      - And because both faces share the **same circumradius** :math:`\rho` satisfying :math:`r_{\text{in}}^{2} + \rho^{2} = R^{2}`, the :term:`**ycocedron** <icosahedron>` exceeds the :term:`duodecedron <dodecahedron>` in both surface area and volume, in the exact ratio of the cube edge to the icosahedron edge (:just:`XIV.7`–:just:`XIV.8`):
 
       .. math::
 
-         \frac{\text{Vol}(\text{:term:`Icosahedron <icosahedron>`})}{\text{Vol}(\text{:term:`Dodecahedron <dodecahedron>`})} = \frac{\text{Area}(\text{:term:`Icosahedron <icosahedron>`})}{\text{Area}(\text{:term:`Dodecahedron <dodecahedron>`})} = \frac{s_{\text{cube}}}{s_{\text{icosa}}}
+         \frac{\text{Vol}(\text{Icosahedron})}{\text{Vol}(\text{Dodecahedron})} = \frac{\text{Area}(\text{Icosahedron})}{\text{Area}(\text{Dodecahedron})} = \frac{s_{\text{cube}}}{s_{20}} = \sqrt{\frac{5 + \sqrt{5}}{6}} > 1
 
-      because :math:`s_{\text{cube}} > s_{\text{icosa}}` (as proved in :ref:`Chapter XXXI <compendio-cap_31-en>`), so the ratio :math:`s_{\text{cube}} : s_{\text{icosa}}` is a ratio of **greater inequality** (:math:`\sqrt{\frac{10}{3(5-\sqrt{5})}} = \sqrt{\frac{5+\sqrt{5}}{6}} > 1`)!
+      *(Note: In his Italian text, Pacioli momentarily reverses the order of terms in the verbal ratio while preserving the exact Euclidean theorem of Hypsicles and Campanus; compare Winterberg Note 8 in Appendix IV.)*
 
 .. rubric:: Proof Summary (:just:`XIV.2`, :just:`XIV.6`, :just:`XIV.7`, :just:`XIV.8`)
 

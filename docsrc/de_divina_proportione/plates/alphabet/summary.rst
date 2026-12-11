@@ -3,6 +3,7 @@
 :layout: book
 :canonical_id: Appendix I
 :folio: 0139–0183
+:subtitle: Overview of the Twenty-Three Constructive Capital Woodcuts Built from the Circle and Square (Folios 0139–0183)
 
 .. _plates-alphabet-summary:
 

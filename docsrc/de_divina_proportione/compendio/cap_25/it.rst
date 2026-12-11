@@ -5,6 +5,7 @@
 :folio: 0031
 :folios: 0031, 0032
 :title: Capitolo XXV. Commo non possino essere più 5 corpi regulari
+:subtitle: Commo non possino essere più 5 corpi regulari
 :breadcrumb_title: Capitolo XXV
 
 .. _compendio-cap_25-it:
@@ -20,14 +21,8 @@ Pero che se li 3 angoli de lo :term:`exagono <exagono>` :term:`equilatero <equil
 
 E pero solamente vn corpo de pentagoni equilateri e anco equianguli fia formato, el qual e dicto :term:`duodecedron <dodecahedron>` altramente corpo de 12 pentagoni, E pero solamente vn corpo de pentagoni equilateri e anco equiangoli fia formato el quale dicto :term:`duodecedron <dodecahedron>` altramente corpo de 12 pentagoni dali philosophi. Nel quale li anguli deli pentagoni a 3 a 3 formano e contengano tutti li anguli solidi de dicto corpo. La medesima ragione fia in le figure quadrilatere de lati e anguli equali: commo in li pentagoni se dicto. Peroche ogni figura quadrilatera se la sira equilatera e anco de angoli equali quella per la diffinitìone sira quadrata, perche tutti li suoi anguli siranno recti commo se mostra :cite:`per la 32 del primo <euclid:elements:I.32>`.
 
-Onde de 3 angoli adonca de tal figura superficiale fia possibile formare vnangol solido. Ma de 4 suoi e de più e impossibile. Per laqual cosa de tali figure superficiali lequali conciosiacosa che le sienno quadrilatere equilatere e de angoli equali sene pò formare vn solido el quale noi chiamamo cubo elquale e vn corpo contenuto da 6 superficie quadrate e ha 12 lati e 8 angoli solidi. E deli triangoli equilateri li 6 angofi sonno equali a 4 recti per dieta 32. del primo. Adonca manco de 6 sonno menori de 4 recti, e più de 6 sonno magiori de 4 recti.
+Onde de 3 angoli adonca de tal figura superficiale fia possibile formare vnangol solido. Ma de 4 suoi e de più e impossibile. Per laqual cosa de tali figure superficiali lequali conciosiacosa che le sienno quadrilatere equilatere e de angoli equali sene pò formare vn solido el quale noi chiamamo cubo elquale e vn corpo contenuto da 6 superficie quadrate e ha 12 lati e 8 angoli solidi. E deli triangoli equilateri li 6 angofi sonno equali a 4 recti per dicta 32. del primo. Adonca manco de 6 sonno menori de 4 recti, e più de 6 sonno magiori de 4 recti.
 
 E pero de 6 angoli e de più de simili triangoli non se pò formare vnangolo solido, ma de 5. e de 4. e de 3. se pò formare. E conciosia che 3 angoli del triangolo :term:`equilatero <equilatero>` contenghino vnangol solido pero de triangoli equilateri se forma el corpo de 4 basi triangulari de lati equali dicto :term:`tetracedron <tetrahedron>`, E quando concorgano 4 tali triangoli se forma el corpo de 8 basi detto :term:`octocedron <octahedron>`. E se 5 triangoli equilateri contengano vnangol solido alor se forma el corpo detto :term:`ycocedron <icosahedron>` de 20 basi triangulari e de lati equali.
 
 Onde perche sienno tanti e tali li :term:`corpi regulari <corpi-regulari>` e perche ancora non sienno più per quel che dicto habiamo a pieno fia manifesto etc.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0032.g1.svg
-   :alt: Calibrated vector diagram for 0032.g1.png

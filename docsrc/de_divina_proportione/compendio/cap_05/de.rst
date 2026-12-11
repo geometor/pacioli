@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022, 0023
 :title: Capitel V. Vom passenden Titel des vorliegenden Tractats
+:subtitle: Vom passenden Titel des vorliegenden Tractats
 :breadcrumb_title: Capitel V
 
 .. _compendio-cap_05-de:

@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043, 0044
 :title: Chapter XLVIII — Summary
+:subtitle: On the Form and Disposition of the Plane, Truncated, and Elevated Tetrahedron, Solid or Hollow
 :breadcrumb_title: Chapter XLVIII
 
 .. _compendio-cap_48-summary:

@@ -10,9 +10,6 @@
 Folio 0052 (f. 18v) — Cap. LVIII, Cap. LIX, Cap. LX (f. 18v) — De li corpi oblunghi cioè più longhi ouer alti che larg
 ======================================================================================================================
 
-.. picture:: 0052.g1.png
-   :alt: Folio 0052 Figura g1
-
 .. picture:: 0052.c1.png
    :alt: Folio 0052 Capolettera c1
 
@@ -28,14 +25,17 @@ E fermise el lato ab. el quale cosi fermato tutto el paralelogrammo se meni ator
 
 E se noi ymaginaremmo el paralelogrammo abcd. quando el prouenza col suo girare al sito abef. cosi congionga al sito donde comenzo a raouerse secondo la continuatione de la superficie piana: cioè che tutto sia vn paralelogramo. dcef. e che habiamo menato in epso el :term:`dyametro <dyametro>`. de. el quäl :term:`dyametro <dyametro>` ancora de. sira :term:`dyametro <dyametro>` dela colonna. Quello che si dici dela colonna e dela :term:`spera <spera>` e del cerchio essere vn medesimo centro: se deue intendere quando de questi sia vno medesimo diametro: verbi gratia: hauemo dicto che de. fia :term:`dyametro <dyametro>` de questa colonna.
 
-Adonca la :term:`spera <spera>` e lo cerchio deli quali el :term:`dyametro <dyametro>` e la linea de. fia necessario che habino vn medesimo centro con lo centro dela proposta colonna. Sia adonca che la linea de. diuida la linea ab. nel ponto g. e sira g. centro dela colonna. Pero chel diuide laxe dela colonna per equali e ancora el diametro dela colonna per equali che se proua per la 26. del primo, per che li angoli che sonno al g. sonno equali per la i5. del primo. Eli angoli che sonno al a. e al b. sonno recti perla :term:`ypothesi <ypothesi>`. Eia linea ad. fia ancora equale ala linea bc. Ondedg. fia equale al eg.
+Adonca la :term:`spera <spera>` e lo cerchio deli quali el :term:`dyametro <dyametro>` e la linea de. fia necessario che habino vn medesimo centro con lo centro dela proposta colonna. Sia adonca che la linea de. diuida la linea ab. nel ponto g. e sira g. centro dela colonna. Pero chel diuide laxe dela colonna per equali e ancora el diametro dela colonna per equali che se proua per la 26. del primo, per che li angoli che sonno al g. sonno equali per la 15. del primo. Eli angoli che sonno al a. e al b. sonno recti perla :term:`ypothesi <ypothesi>`. Eia linea ad. fia ancora equale ala linea bc. Ondedg. fia equale al eg.
 
 E cosi ag equali al gb. E conciosia che li angoli e. e f. sonno recti se sopra al ponto g. secondo el spacio dge. ancora sopra la linea de. se facia vn cerchio epso passara per la conuersa dela prima parte :cite:`dela trigesima del terzo <euclid:elements:III.30>` per li ponti e. e f. Onde el ponto g. fia centro del cerchio del quale el :term:`dyametro <dyametro>` e :term:`dyametro <dyametro>` dela colonna. E pero ancora e dela :term:`spera <spera>`. E per questo se manifesto' che a ogni paralelogrammo rectangolo el cerchio: e a ogni colonna la :term:`spera <spera>` se pò circumscriuere.
 
-E cosi fia chiaro quello che ha voluto proponere a noi questo theorema del nostro philosopho in dieta diffinitione dela colonna rotonda Dela quale fin qua sia sufficiente e sequendo diremo dele laterate commo fo promesso.
+E cosi fia chiaro quello che ha voluto proponere a noi questo theorema del nostro philosopho in dicta diffinitione dela colonna rotonda Dela quale fin qua sia sufficiente e sequendo diremo dele laterate commo fo promesso.
 
 Cap. LIX: Dele colonne laterate e prima dele trilatere.
 -------------------------------------------------------
+
+.. picture:: 0052.g1.svg
+   :alt: Calibrated vector diagram 0052.g1.svg (Paganini 1509)
 
 XLVI. XLVII. Vnaltra specie ouer sorte de colonne sonno dette laterate dele quali la prima e triangula dela quale le sue basi cioè suprema e inferiore: sonno doi trianguli equidistanti tra loro secondo laltezza dela colonna commo la qui figurata. Dela quale la basa suprema fia el triangulo abc. eia inferiore el triangulo def. E questa sirail figura dici el nostro auctore esser dieta :term:`corpo seratile <corpo-seratile>` e fia simile al colmo de vn tecto de vna casa che habia 4 facce ouer pareti che solo da doi canti el suo tecto pioua: commo lochio demonstra e possano essere le basi equilatere e non equilatere.
 

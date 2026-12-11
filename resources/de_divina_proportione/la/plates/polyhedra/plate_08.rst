@@ -5,6 +5,7 @@
 :excerpt: Tabula VIII (1509): Exahedron planum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula VIII — Exahedron Planum Vacuum
+:subtitle: Exahedron Planum Vacuum
 :breadcrumb_title: Tabula VIII
 
 .. _plates-polyhedra-plate_08-la:
@@ -19,3 +20,5 @@ Tabula VIII — Exahedron Planum Vacuum
    :class: archival-plate
 
    :term:`*Exahedron Planum Vacuum* <exahedron>` (:term:`Ἑξάεδρον <exahedron>` :term:`ἐπίπεδον <planum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Hexaedron Epipedon Cenon*

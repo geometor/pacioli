@@ -5,6 +5,7 @@
 :folio: 0053
 :folios: 0053, 0054
 :title: Chapter LXII — Summary
+:subtitle: On the Way to Measure All Kinds of Columns, and First the Round Ones
 :breadcrumb_title: Chapter LXII
 
 .. _compendio-cap_62-summary:

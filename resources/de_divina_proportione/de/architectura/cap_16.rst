@@ -5,6 +5,7 @@
 :folio: 0079
 :folios: 0079
 :title: Capitel XVI. Von der Composition des Gesimses
+:subtitle: Von der Composition des Gesimses
 :breadcrumb_title: Capitel XVI
 
 .. _architectura-cap_16-de:

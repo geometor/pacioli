@@ -5,6 +5,7 @@
 :folio: 0046
 :folios: 0046, 0047
 :title: Capitolo LIII. Del corpo de 26 basi e suo origine piano solido o ver vacuo e delo eleuato solido o ver vacuo
+:subtitle: Del corpo de 26 basi e suo origine piano solido o ver vacuo e delo eleuato solido o ver vacuo
 :breadcrumb_title: Capitolo LIII
 
 .. _compendio-cap_53-it:

@@ -5,6 +5,7 @@
 :folio: 0029
 :folios: 0029
 :title: Chapter XIX — Summary
+:subtitle: On Its Tenth Supreme Effect
 :breadcrumb_title: Chapter XIX
 
 .. _compendio-cap_19-summary:

@@ -4,24 +4,29 @@
 :folio: 0052
 :folios: 0052
 :excerpt: Introduction to faceted prismatic columns, beginning with the triangular prism or serratile body formed by sawing a parallelepiped diagonally in half (Plates XLI–XLII).
-:card_image: de_divina_proportione/plates/polyhedra/plate_42/0273.g1.png
-:media_style: dark-plate
-:title: Chapter LIX: On Lateral Columns, and First on the Three-Sided Columns
+:title: Chapter LIX
+:card_image: de_divina_proportione/compendio/cap_59/0052.g1.svg
+:subtitle: On Lateral Columns, and First on the Three-Sided Columns
 :breadcrumb_title: Chapter LIX
 
 .. _compendio-cap_59:
 .. _compendio-cap_59-en:
 
-Chapter LIX: On Lateral Columns, and First on the Three-Sided Columns
-=====================================================================
+Chapter LIX
+===========
+
+.. rubric:: *Capitolo LIX. Dele colonne laterate e prima dele trilatere*
 
 Another species of columns is called **lateral** or **faceted** (:term:`*colonne laterate* <colonna-laterata>`, prisms), of which the first is the **three-sided** or **triangular column** (*colonna laterata trilatera*, :ref:`Plates XLV–XLVI <plates-polyhedra-en>`):
 
 .. rubric:: Structure of the Triangular Column (*Corpo Seratile*)
 
+.. picture:: 0052.g1.svg
+   :alt: Three-sided lateral column (corpus seratile) with upper triangle abc and lower triangle def (Paganini 1509, f. 18v)
+
 .. assertion::
 
-   1. Its two opposite bases—the upper (*suprema*) :math:`abc` and the lower (*inferiore*) :math:`def`—are **two equal and parallel triangles** separated by the height (altitude) of the column.
+   1. Its two opposite bases—the upper (*suprema*) :g:`abc <0052.g1:/ A B />` and the lower (*inferiore*) :g:`def <0052.g1:/ D E />`—are **two equal and parallel triangles** separated by the height (altitude) of the column.
    2. Our author :person:`**Euclid** <euclid>` (in :person:`Campanus <campanus>` Book XI/XII) calls this triangular prism the **serratile body** (:term:`*corpo seratile* <corpo-seratile>`, from *serra*, a saw, because it is formed by sawing a parallelepiped diagonally in half!).
    3. Visually, when laid horizontally, it resembles the pitched ridge of a house roof (*el colmo de vn tecto de vna casa*) that slopes down on two sides with two triangular gables at the ends.
    4. Its two triangular bases may be either **equilateral** or **non-equilateral** (isosceles or scalene), while its **three lateral faces** joining the bases are always **right-angled parallelograms** (rectangles).

@@ -5,6 +5,7 @@
 :folio: 0044
 :folios: 0044
 :title: Capitolo XLIX. Delo exacedron piano solido o ver vacuo absciso solido o ver vacuo eleuato piano et eleuato absciso
+:subtitle: Delo exacedron piano solido o ver vacuo absciso solido o ver vacuo eleuato piano et eleuato absciso
 :breadcrumb_title: Capitolo XLIX
 
 .. _compendio-cap_49-it:

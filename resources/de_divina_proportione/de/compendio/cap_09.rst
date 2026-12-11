@@ -5,6 +5,7 @@
 :folio: 0026
 :folios: 0026
 :title: Capitel IX. Was die Wurzel einer Zahl und sonstigen Grösse sei
+:subtitle: Was die Wurzel einer Zahl und sonstigen Grösse sei
 :breadcrumb_title: Capitel IX
 
 .. _compendio-cap_09-de:

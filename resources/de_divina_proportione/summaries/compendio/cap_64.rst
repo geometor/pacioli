@@ -5,6 +5,7 @@
 :folio: 0055
 :folios: 0055
 :title: Chapter LXIV — Summary
+:subtitle: On Pyramids and All Their Differences
 :breadcrumb_title: Chapter LXIV
 
 .. _compendio-cap_64-summary:

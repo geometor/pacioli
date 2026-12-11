@@ -5,6 +5,7 @@
 :folio: 0040
 :folios: 0040, 0041
 :title: Capitel XXXIII. Von dem Verhältniss aller ihrer Oberflächen zu einander
+:subtitle: Von dem Verhältniss aller ihrer Oberflächen zu einander
 :breadcrumb_title: Capitel XXXIII
 
 .. _compendio-cap_33-de:

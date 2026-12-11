@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Capitel XLV. Von der Art und Weise, das Tetraeder im Ikosaeder zu bilden
+:subtitle: Von der Art und Weise, das Tetraeder im Ikosaeder zu bilden
 :breadcrumb_title: Capitel XLV
 
 .. _compendio-cap_45-de:

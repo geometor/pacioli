@@ -3,16 +3,18 @@
 :canonical_id: Cap. VII
 :folio: 0023
 :folios: 0023, 0024, 0025
-:card_image: summa_1494/dist_03_proportioni/fig_05_extreme_mean_10.svg
-:title: Chapter VII: On the First Effect of a Line Divided According to Our Proportion
+:title: Chapter VII
+:subtitle: On the First Effect of a Line Divided According to Our Proportion
 :breadcrumb_title: Chapter VII
 :excerpt: Enunciation of the First Effect (Euclid XIII.1), formal definition of extreme and mean ratio across three terms, and proof of its invariable irrationality.
 
 .. _compendio-cap_07:
 .. _compendio-cap_07-en:
 
-Chapter VII: On the First Effect of a Line Divided According to Our Proportion
-==============================================================================
+Chapter VII
+===========
+
+.. rubric:: *Capitolo VII. Del primo effecto de vna linea diuisa secondo la nostra proportione*
 
 .. enunciation::
 
@@ -33,11 +35,11 @@ To this end, one must know—as is set forth in the :ref:`Fifth Book <euclid:boo
 
 .. assertion::
 
-   For example, let there be three quantities of the same kind (for otherwise no ratio is understood to exist between them, :just:`V.def.3`): let the first be :g:`a` and equal to :math:`9` in number, the second :g:`b` and equal to :math:`6`, and the third :g:`c` and equal to :math:`4`. I say that between them there are two ratios: one from :g:`a` to :g:`b`, that is, from :math:`9` to :math:`6`, which among common ratios we call in our work [*Summa*] :term:`**sesquialtera** <sexquialtera>` (:math:`1\frac{1}{2} : 1`), which occurs whenever the greater term contains the lesser once and a half; for :math:`9` contains :math:`6` and also :math:`3`, which is half of :math:`6`, and for this reason it is called :term:`*sesquialtera* <sexquialtera>`.
+   For example, let there be three quantities of the same kind (for otherwise no ratio is understood to exist between them, :just:`V.def.3`): let the first be :math:`a` and equal to :math:`9` in number, the second :math:`b` and equal to :math:`6`, and the third :math:`c` and equal to :math:`4`. I say that between them there are two ratios: one from :math:`a` to :math:`b`, that is, from :math:`9` to :math:`6`, which among common ratios we call in our work [*Summa*] :term:`**sesquialtera** <sexquialtera>` (:math:`1\frac{1}{2} : 1`), which occurs whenever the greater term contains the lesser once and a half; for :math:`9` contains :math:`6` and also :math:`3`, which is half of :math:`6`, and for this reason it is called :term:`*sesquialtera* <sexquialtera>`.
 
    (Since we do not intend here to treat of ratios in general—having treated and explained them fully and at length, together with proportionalities, in our aforesaid work—I shall not trouble to expand upon them here; rather, let everything said of them in general, with their definitions and divisions, always be presupposed, and let our present discourse be devoted solely to this unique proportion, since no one has hitherto treated of it with so extensive and useful a development.)
 
-   Now returning to our undertaking concerning the three quantities: there is likewise from the second term :g:`b` to the third term :g:`c`—that is, from :math:`6` to :math:`4`—a second ratio, which is similarly :term:`*sesquialtera* <sexquialtera>` (:math:`6 : 4 = 3 : 2`). Whether such ratios in general be similar or dissimilar we do not care at present; our sole intent is to make clear that among three terms of the same kind two ratios are necessarily found.
+   Now returning to our undertaking concerning the three quantities: there is likewise from the second term :math:`b` to the third term :math:`c`—that is, from :math:`6` to :math:`4`—a second ratio, which is similarly :term:`*sesquialtera* <sexquialtera>` (:math:`6 : 4 = 3 : 2`). Whether such ratios in general be similar or dissimilar we do not care at present; our sole intent is to make clear that among three terms of the same kind two ratios are necessarily found.
 
 I say likewise that our :term:`**Divine Proportion** <divina-proportione>` observes the very same conditions: namely, between its three terms—the mean and the two extremes—it invariably contains two ratios that are always of one and the same denomination (:just:`V.def.5`). In other proportions, whether continuous or discontinuous, this can happen in infinitely many varied ways: for sometimes among their three terms the ratio will be *dupla* (:math:`2:1`), sometimes *tripla* (:math:`3:1`), and so on running through all the common species. Between the mean and the extremes of this our proportion, however, it is impossible for the ratio ever to vary, as will be told.
 

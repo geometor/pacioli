@@ -4,6 +4,7 @@
 :canonical_id: Appendix IV
 :folio: Winterberg S. 338–352
 :title: Anhang IV: Sachliche Anmerkungen
+:subtitle: Winterberg's Mathematical Commentary (Sachliche Anmerkungen 1–17, Vienna, 1889)
 :breadcrumb_title: Anhang IV
 
 .. _plates-anmerkungen-de:
@@ -379,7 +380,7 @@ Die sämmtlichen überhaupt möglichen **20 oder genauer 21 Fälle** dieser Art 
 
      - **16.** :term:`Ikosaeder <icosahedron>` im Kubus (*im Libellus behandelt*)
 
-   * - **17.** Oktaeder im Ikosaeder (*von :person:`Pacioli <pacioli>` geleugnet*)
+   * - **17.** Oktaeder im Ikosaeder (*von* :person:`Pacioli <pacioli>` *geleugnet*)
 
      - **18.** :term:`Dodekaeder <dodecahedron>` im Kubus
 

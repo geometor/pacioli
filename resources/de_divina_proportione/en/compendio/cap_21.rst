@@ -3,15 +3,19 @@
 :canonical_id: Cap. XXI
 :folio: 0029
 :folios: 0029, 0030
-:title: Chapter XXI: On Its Twelfth Almost Incomprehensible Effect
+:title: Chapter XXI
+:subtitle: On Its Twelfth Almost Incomprehensible Effect
 :breadcrumb_title: Chapter XXI
 :excerpt: Ratio of nested universal roots linking a golden-divided line directly to the edges of the cube and regular icosahedron inscribed in the same sphere (Campanus XIV.9).
+:card_image: de_divina_proportione/compendio/cap_21/0029.g2.svg
 
 .. _compendio-cap_21:
 .. _compendio-cap_21-en:
 
-Chapter XXI: On Its Twelfth Almost Incomprehensible Effect
-==========================================================
+Chapter XXI
+===========
+
+.. rubric:: *Capitolo XXI. Del suo 12. quasi incomprehensibile effecto*
 
 .. enunciation::
 
@@ -22,6 +26,9 @@ Chapter XXI: On Its Twelfth Almost Incomprehensible Effect
       \frac{\sqrt{(a + b)^2 + a^2}}{\sqrt{(a + b)^2 + b^2}} = \frac{s_{\text{cube}}}{s_{\text{icosahedron}}}
 
 .. rubric:: Numerical Demonstration with Universal Roots (*Radici Legate*)
+
+.. picture:: 0029.g2.svg
+   :alt: Proportional correspondence segment d-f-e (Paganini 1509, f. 7r)
 
 .. assertion::
 
@@ -51,9 +58,3 @@ Chapter XXI: On Its Twelfth Almost Incomprehensible Effect
 .. qed::
 
    And this entire speculative effect is demonstrated geometrically by the ninth proposition of the Fourteenth Book (:cite:`Campanus XIV.9 <campanus:euclid:XIV.9>`), together with several others adduced in that place by :person:`Campanus <campanus>`.
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0029.g2.svg
-   :alt: Calibrated vector diagram for 0029.g2.png

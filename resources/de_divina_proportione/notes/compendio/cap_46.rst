@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Chapter XLVI — Critical Notes
+:subtitle: Why the Said Inscriptions Cannot Be More
 :breadcrumb_title: Chapter XLVI
 
 .. _compendio-cap_46-notes:
@@ -122,7 +123,7 @@ By means of polar reciprocation, all **20 mutual inscriptions between distinct r
 
      - **16.** :term:`Icosahedron <icosahedron>` in Cube (*treated in Piero/Pacioli's Libellus!*)
 
-   * - **17.** Octahedron in Icosahedron (*denied by :person:`Pacioli <pacioli>` in Cap. XLVI; proved by :person:`Tartaglia <niccolo-tartaglia>` & Note 15*)
+   * - **17.** Octahedron in Icosahedron (*denied by* :person:`Pacioli <pacioli>` *in Cap. XLVI; proved by* :person:`Tartaglia <niccolo-tartaglia>` *& Note 15*)
 
      - **18.** :term:`Dodecahedron <dodecahedron>` in Cube (*omitted by Pacioli*)
 
@@ -232,7 +233,7 @@ Die sämmtlichen überhaupt möglichen **20 oder genauer 21 Fälle** dieser Art 
 
      - **16.** :term:`Ikosaeder <icosahedron>` im Kubus (*im Libellus behandelt*)
 
-   * - **17.** Oktaeder im Ikosaeder (*von :person:`Pacioli <pacioli>` geleugnet*)
+   * - **17.** Oktaeder im Ikosaeder (*von* :person:`Pacioli <pacioli>` *geleugnet*)
 
      - **18.** :term:`Dodekaeder <dodecahedron>` im Kubus
 

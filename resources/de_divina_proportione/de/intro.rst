@@ -4,6 +4,7 @@
 :canonical_id: Winterberg (1889)
 :folio: S. III–V, 1–15
 :title: Vorwort und Einleitung
+:subtitle: Preface and Historical-Mathematical Introduction by Constantin Winterberg (Vienna, 1889)
 :breadcrumb_title: Vorwort und Einleitung
 
 .. _winterberg-intro-de:

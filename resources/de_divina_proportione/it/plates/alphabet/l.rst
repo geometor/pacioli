@@ -3,6 +3,7 @@
 :folio: 0159
 :folios: 0159
 :title: Lettera L
+:subtitle: Proporzioni costruttive della lettera l
 :breadcrumb_title: Lettera L
 
 .. _plates-alphabet-l-it:

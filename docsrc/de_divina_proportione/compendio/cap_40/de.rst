@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitel XL. Von der Einstellung des Ikosaeders ins Dodekaeder
+:subtitle: Von der Einstellung des Ikosaeders ins Dodekaeder
 :breadcrumb_title: Capitel XL
 
 .. _compendio-cap_40-de:

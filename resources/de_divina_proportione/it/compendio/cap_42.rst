@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitolo XLII. Del octocedron nel duodecedron commo si formi
+:subtitle: Del octocedron nel duodecedron commo si formi
 :breadcrumb_title: Capitolo XLII
 
 .. _compendio-cap_42-it:

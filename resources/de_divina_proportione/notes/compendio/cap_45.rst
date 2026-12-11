@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :title: Chapter XLV — Critical Notes
+:subtitle: On the Manner of Forming the Tetrahedron in the Icosahedron
 :breadcrumb_title: Chapter XLV
 
 .. _compendio-cap_45-notes:

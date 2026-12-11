@@ -5,6 +5,7 @@
 :folio: 0045
 :folios: 0045
 :title: Capitel LI. Vom ebenen vollen oder hohlen und vom abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Ikosaeder
+:subtitle: Vom ebenen vollen oder hohlen und vom abgeschnittenen vollen oder hohlen, und erhabenen vollen oder hohlen Ikosaeder
 :breadcrumb_title: Capitel LI
 
 .. _compendio-cap_51-de:

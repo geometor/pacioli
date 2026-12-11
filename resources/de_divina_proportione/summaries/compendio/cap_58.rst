@@ -5,6 +5,7 @@
 :folio: 0051
 :folios: 0051, 0052
 :title: Chapter LVIII — Summary
+:subtitle: On Oblong Bodies, That Is, Longer or Higher Than They Are Wide
 :breadcrumb_title: Chapter LVIII
 
 .. _compendio-cap_58-summary:

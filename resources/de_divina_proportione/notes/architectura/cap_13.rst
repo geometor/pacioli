@@ -5,6 +5,7 @@
 :folio: 0078
 :folios: 0078
 :title: Chapter XIII — Critical Notes
+:subtitle: On the Intervals Between One Triglyph and Another
 :breadcrumb_title: Chapter XIII
 
 .. _architectura-cap_13-notes:

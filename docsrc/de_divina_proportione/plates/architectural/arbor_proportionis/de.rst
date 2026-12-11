@@ -3,6 +3,7 @@
 :folio: 0311
 :folios: 0311
 :title: Baum der Proportion und Proportionalität
+:subtitle: Dichotomous Taxonomy of Rational and Irrational Ratios (Venice, 1509)
 :breadcrumb_title: Baum der Proportion
 
 .. _plates-architectural-arbor_proportionis-de:

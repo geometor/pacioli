@@ -4,6 +4,7 @@
 :folio: Part I fols. 197r–197v
 :folios: Part I fols. 197r–197v, Part I fol. 198v, Part I fols. 201r–201v, Part I fol. 202r
 :title: Distinctione Nona. Tractato de Computis et Scripturis e del Giuoco dela Balla
+:subtitle: Tractato de Computis et Scripturis e del Giuoco dela Balla
 :breadcrumb_title: Distinctione IX
 
 .. _summa-unit-04-it:

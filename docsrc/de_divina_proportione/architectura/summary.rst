@@ -1,6 +1,7 @@
 :type: summary
 :tracks: Overview: index | Summary: summary
 :layout: book
+:subtitle: Overview of the *Tractato de l'Architectura* — Prohemio & Chapters I–XX (Venice, 1509)
 
 .. _architectura-summary:
 

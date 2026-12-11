@@ -5,6 +5,7 @@
 :excerpt: Tabula XXX (1509): Dodecahedron abscisum vacuum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula XXX — Dodecahedron Abscisum Vacuum
+:subtitle: Dodecahedron Abscisum Vacuum
 :breadcrumb_title: Tabula XXX
 
 .. _plates-polyhedra-plate_30-la:
@@ -19,3 +20,5 @@ Tabula XXX — Dodecahedron Abscisum Vacuum
    :class: archival-plate
 
    :term:`*Dodecahedron Abscisum Vacuum* <dodecahedron-abscisum>` (:term:`Δωδεκάεδρον ἀποτετμημένον <dodecahedron-abscisum>` :term:`κενόν <vacuum>`)
+
+- **Inscriptio Marginalis (1509)**: *Dodecaedron Apotetmimenon Cenon*

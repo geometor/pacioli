@@ -5,6 +5,7 @@
 :folio: 0046
 :folios: 0046, 0047
 :title: Capitel LIII. Vom ebenen vollen oder hohlen und dem erhabenen vollen oder hohlen 26flächigen Körper und seinem Ursprung
+:subtitle: Vom ebenen vollen oder hohlen und dem erhabenen vollen oder hohlen 26flächigen Körper und seinem Ursprung
 :breadcrumb_title: Capitel LIII
 
 .. _compendio-cap_53-de:

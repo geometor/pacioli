@@ -3,6 +3,7 @@
 :folio: 0171
 :folios: 0171
 :title: Lettera Q
+:subtitle: Proporzioni costruttive della lettera q
 :breadcrumb_title: Lettera Q
 
 .. _plates-alphabet-q-it:

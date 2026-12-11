@@ -5,6 +5,7 @@
 :folio: 0021
 :folios: 0021, 0022
 :title: Capitolo III. Finito el prohemio sequita chiarire quello che per questo nome Mathematico sabia intendere
+:subtitle: Finito el prohemio sequita chiarire quello che per questo nome Mathematico sabia intendere
 :breadcrumb_title: Capitolo III
 
 .. _compendio-cap_03-it:

@@ -5,6 +5,7 @@
 :folio: 0074
 :folios: 0074, 0075
 :title: Capitel VIII. Wo sich jetzt normalmässiger construirte Säulen befinden, die in Italien von den Alten und auch den Modernen angefertigt
+:subtitle: Wo sich jetzt normalmässiger construirte Säulen befinden, die in Italien von den Alten und auch den Modernen angefertigt
 :breadcrumb_title: Capitel VIII
 
 .. _architectura-cap_08-de:

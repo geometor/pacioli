@@ -4,7 +4,9 @@
 :folios: 0155
 :media_style: dark-plate
 :title: Letter I / J
+:subtitle: Constructive Proportions of Capital Letter I / J
 :breadcrumb_title: Letter I / J
+:excerpt: The simplest straight capital, consisting of a vertical stem one-ninth of the square in thickness centered upon the vertical axis and finished with circular serifs.
 
 .. _plates-alphabet-i:
 .. _plates-alphabet-i-en:

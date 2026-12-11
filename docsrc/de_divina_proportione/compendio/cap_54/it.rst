@@ -5,6 +5,7 @@
 :folio: 0047
 :folios: 0047, 0048
 :title: Capitolo LIV. Del corpo de 72 basi piano solido e vacuo
+:subtitle: Del corpo de 72 basi piano solido e vacuo
 :breadcrumb_title: Capitolo LIV
 
 .. _compendio-cap_54-it:

@@ -3,6 +3,7 @@
 :folio: 0175
 :folios: 0175
 :title: Lettera S
+:subtitle: Proporzioni costruttive della lettera s
 :breadcrumb_title: Lettera S
 
 .. _plates-alphabet-s-it:

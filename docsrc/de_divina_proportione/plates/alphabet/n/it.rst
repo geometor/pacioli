@@ -3,6 +3,7 @@
 :folio: 0163
 :folios: 0163
 :title: Lettera N
+:subtitle: Proporzioni costruttive della lettera n
 :breadcrumb_title: Lettera N
 
 .. _plates-alphabet-n-it:

@@ -5,6 +5,7 @@
 :folio: 0073
 :folios: 0073, 0074
 :title: Capitel VII. Worin sich die drei Arten besagter Säulen von einander unterscheiden
+:subtitle: Worin sich die drei Arten besagter Säulen von einander unterscheiden
 :breadcrumb_title: Capitel VII
 
 .. _architectura-cap_07-de:

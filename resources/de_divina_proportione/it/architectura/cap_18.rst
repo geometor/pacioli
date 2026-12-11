@@ -5,6 +5,7 @@
 :folio: 0080
 :folios: 0080
 :title: Capitolo XVIII. Comme lapicidi e altri scultori in dicti corpi sieno commendati
+:subtitle: Comme lapicidi e altri scultori in dicti corpi sieno commendati
 :breadcrumb_title: Capitolo XVIII
 
 .. _architectura-cap_18-it:

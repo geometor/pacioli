@@ -5,6 +5,7 @@
 :folio: 0052
 :folios: 0052, 0053
 :title: Chapter LX — Critical Notes
+:subtitle: On Four-Sided Lateral Columns
 :breadcrumb_title: Chapter LX
 
 .. _compendio-cap_60-notes:

@@ -3,17 +3,24 @@
 :canonical_id: Cap. LXVI
 :folio: 0056
 :folios: 0056
-:title: Chapter LXVI: On the Way and Method to Measure Every Pyramid
+:title: Chapter LXVI
+:subtitle: On the Way and Method to Measure Every Pyramid
 :breadcrumb_title: Chapter LXVI
 :excerpt: Universal one-third volume rule for every complete round or lateral pyramid (Euclid XII.7 and XII.10), worked numerically on a cone of diameter 7 and altitude 10.
+:card_image: de_divina_proportione/compendio/cap_66/0056.g7.svg
 
 .. _compendio-cap_66:
 .. _compendio-cap_66-en:
 
-Chapter LXVI: On the Way and Method to Measure Every Pyramid
-============================================================
+Chapter LXVI
+============
+
+.. rubric:: *Capitolo LXVI. Del modo e via a saper mesurare ogni pyramide*
 
 The true and exact measure of every complete pyramid (*pyramide integra*), whether **round** (cone) or **lateral** (polygonal pyramid), is obtained from the volume of its corresponding column in the following universal manner (:just:`XII.7` Corollary, :just:`XII.10`):
+
+.. picture:: 0056.g7.svg
+   :alt: Round pyramid (cone) a-b-d-c of base diameter 7 and altitude 10 (Paganini 1509, f. 20v)
 
 .. enunciation:: Universal Rule for the Volume of Any Complete Pyramid or Cone (:just:`XII.7`, :just:`XII.10`)
 
@@ -25,9 +32,18 @@ The true and exact measure of every complete pyramid (*pyramide integra*), wheth
 
 .. rubric:: Worked Example and Euclidean Justification (:just:`XII.10` [Campanus XII.9], :just:`XII.7` [Campanus XII.8])
 
+.. picture:: 0056.g4.svg
+   :alt: Inverted pyramidal cross-section figure b (Paganini 1509, f. 20v)
+
+.. picture:: 0056.g5.svg
+   :alt: Truncated quadrangular pyramid c (pyramide curta) (Paganini 1509, f. 20v)
+
+.. picture:: 0056.g6.svg
+   :alt: Truncated round cone frustum a (Paganini 1509, f. 20v)
+
 .. assertion::
 
-   1. Let :math:`abc` be a round pyramid (cone) whose circular base :math:`bc` has diameter :math:`7` and whose perpendicular altitude (axis) :math:`ad` is :math:`10` (see the marginal diagram ``0057.g1.png``).
+   1. Let :g:`abc <0056.g7:/ A B />` be a round pyramid (cone) whose circular base :g:`bc <0056.g7:/ B C />` has diameter :math:`7` and whose perpendicular altitude (axis) :g:`ad <0056.g7:/ A D />` is :math:`10` (see the marginal diagram ``0057.g1.png``).
    2. As we found in :ref:`Chapter LXII <compendio-cap_62-en>` for the round column of diameter :math:`7` and altitude :math:`10`, the area of the circular base is :math:`\frac{11}{14} \times 49 = 38\frac{1}{2}`, and multiplying by the altitude :math:`10` gives :math:`385` for the volume of the entire round column.
    3. Taking **one-third** (:math:`\frac{1}{3}`) of :math:`385` gives:
 
@@ -42,18 +58,3 @@ The true and exact measure of every complete pyramid (*pyramide integra*), wheth
    5. And in all **lateral pyramids**, because their bases are rectilinear polygons whose areas can be expressed without circular quadrature, both the base area and the volume are exact, and by the :just:`seventh of the twelfth <XII.7>` (and the eighth of the twelfth in :person:`Campanus <campanus>`), **every lateral column is exactly triple** (:math:`3 : 1`) **its lateral pyramid**.
 
 .. qed::
-
-Marginal Woodcut Diagrams (Paganini 1509)
------------------------------------------
-
-.. picture:: 0056.g4.svg
-   :alt: Calibrated vector diagram for 0056.g4.png
-
-.. picture:: 0056.g5.svg
-   :alt: Calibrated vector diagram for 0056.g5.png
-
-.. picture:: 0056.g6.svg
-   :alt: Calibrated vector diagram for 0056.g6.png
-
-.. picture:: 0056.g7.svg
-   :alt: Calibrated vector diagram for 0056.g7.png

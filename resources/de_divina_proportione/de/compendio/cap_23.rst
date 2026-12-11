@@ -5,6 +5,7 @@
 :folio: 0030
 :folios: 0030, 0031
 :title: Capitel XXIII. Wie aus Ehrfurcht vor unserem Heile die genannten Wirkungen endigen
+:subtitle: Wie aus Ehrfurcht vor unserem Heile die genannten Wirkungen endigen
 :breadcrumb_title: Capitel XXIII
 
 .. _compendio-cap_23-de:

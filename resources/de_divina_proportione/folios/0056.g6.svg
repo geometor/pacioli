@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" class="euclid-graphic" data-graphic-id="0056.g6" data-folio="0056" data-graphic="g6">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 149" width="150" height="149" class="euclid-graphic" data-graphic-id="0056.g6" data-folio="0056" data-graphic="g6" data-coord-space="pixel">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -168,25 +168,25 @@
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
     </marker>
   </defs>
-  <g id="elements">
-    <ellipse id="el-top" data-ref="( O A )" data-type="ellipse" class="geom-circle" cx="80" cy="28" rx="42" ry="12" />
+  <g id="graphics" data-layer="graphics">
+    <path id="el-tline" data-ref="/ T1 T2 /" data-type="segment" class="geom-line" d="M 32.91 24.47 L 74.5 24.47 L 116.09 24.47" />
+    <path id="el-l" data-ref="/ L /" data-type="segment" class="geom-bold" d="M 32.91 24.47 L 23 78.94 L 13.1 133.41" />
+    <path id="el-r" data-ref="/ R /" data-type="segment" class="geom-bold" d="M 116.09 24.47 L 126 78.94 L 135.9 133.41" />
+    <path id="el-bot" data-ref="/ B /" data-type="segment" class="geom-bold" d="M 13.1 133.41 L 74.5 133.41 L 135.9 133.41" />
   </g>
-  <g id="graphics">
-    <path id="el-tline" data-ref="/ T1 T2 /" data-type="segment" class="geom-line" d="M 38 28 L 80 28 L 122 28" />
-    <path id="el-l" data-ref="/ L /" data-type="segment" class="geom-bold" d="M 38 28 L 28 83 L 18 138" />
-    <path id="el-r" data-ref="/ R /" data-type="segment" class="geom-bold" d="M 122 28 L 132 83 L 142 138" />
-    <path id="el-bot" data-ref="/ B /" data-type="segment" class="geom-bold" d="M 18 138 L 80 138 L 142 138" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <ellipse id="hl-top" data-ref="( O A )" class="geom-circle geom-overlay" cx="74.5" cy="24.47" rx="41.59" ry="11.88" />
+    <path id="hl-tline" data-ref="/ T1 T2 /" class="geom-line geom-overlay" d="M 32.91 24.47 L 74.5 24.47 L 116.09 24.47" />
+    <path id="hl-l" data-ref="/ L /" class="geom-bold geom-overlay" d="M 32.91 24.47 L 23 78.94 L 13.1 133.41" />
+    <path id="hl-r" data-ref="/ R /" class="geom-bold geom-overlay" d="M 116.09 24.47 L 126 78.94 L 135.9 133.41" />
+    <path id="hl-bot" data-ref="/ B /" class="geom-bold geom-overlay" d="M 13.1 133.41 L 74.5 133.41 L 135.9 133.41" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <ellipse id="hl-top" data-ref="( O A )" class="geom-circle geom-overlay" cx="80" cy="28" rx="42" ry="12" />
-    <path id="hl-tline" data-ref="/ T1 T2 /" class="geom-line geom-overlay" d="M 38 28 L 80 28 L 122 28" />
-    <path id="hl-l" data-ref="/ L /" class="geom-bold geom-overlay" d="M 38 28 L 28 83 L 18 138" />
-    <path id="hl-r" data-ref="/ R /" class="geom-bold geom-overlay" d="M 122 28 L 132 83 L 142 138" />
-    <path id="hl-bot" data-ref="/ B /" class="geom-bold geom-overlay" d="M 18 138 L 80 138 L 142 138" />
+  <g id="elements" data-layer="elements">
+    <ellipse id="el-top" data-ref="( O A )" data-type="ellipse" class="geom-circle" cx="74.5" cy="24.47" rx="41.59" ry="11.88" />
   </g>
-  <g id="points">
+  <g id="points" data-layer="points">
   </g>
-  <g id="labels">
-    <text id="lbl-a" data-ref="A" x="82" y="112" text-anchor="middle" class="geom-label">a</text>
+  <g id="labels" data-layer="labels">
+    <text id="lbl-a" data-ref="A" x="76.48" y="107.66" text-anchor="middle" class="geom-label">a</text>
   </g>
 </svg>

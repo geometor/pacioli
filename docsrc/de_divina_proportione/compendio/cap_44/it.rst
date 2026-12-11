@@ -5,6 +5,7 @@
 :folio: 0042
 :folios: 0042
 :title: Capitolo XLIV. Dela fabrica del cubo in lo ycocedron
+:subtitle: Dela fabrica del cubo in lo ycocedron
 :breadcrumb_title: Capitolo XLIV
 
 .. _compendio-cap_44-it:

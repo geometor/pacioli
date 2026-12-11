@@ -3,6 +3,7 @@
 :folio: 0165
 :folios: 0165
 :title: Buchstabe O (Erste Weise)
+:subtitle: Konstruktive Proportionen des Buchstabens Modo)
 :breadcrumb_title: Buchstabe O (Erste Weise)
 
 .. _plates-alphabet-o_1-de:

@@ -5,6 +5,7 @@
 :folio: 0056
 :folios: 0056
 :title: Chapter LXVI — Critical Notes
+:subtitle: On the Way and Method to Measure Every Pyramid
 :breadcrumb_title: Chapter LXVI
 
 .. _compendio-cap_66-notes:

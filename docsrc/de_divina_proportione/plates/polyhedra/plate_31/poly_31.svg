@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 360" width="380" height="360" class="euclid-graphic" data-graphic-id="poly_31" data-coord-space="pixel">
+  <style>
+    :root { --geom-bg: #ffffff; --geom-fg: #18181b; }
+    @media (prefers-color-scheme: dark) { :root { --geom-bg: #1e1e20; --geom-fg: #d6cfc5; } }
+    .euclid-graphic { background-color: var(--geom-bg); }
+
+    .euclid-graphic {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+    }
+    .poly-stroke {
+      stroke: #2b2116;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+    .poly-hidden {
+      stroke: #94a3b8;
+      stroke-dasharray: 3 3;
+      stroke-width: 1.0;
+      opacity: 0.5;
+      fill: none;
+    }
+    .poly-gold {
+      fill: #f59e0b;
+      fill-opacity: 0.30;
+      stroke: #b45309;
+      stroke-width: 2.5;
+      stroke-linejoin: round;
+    }
+    @media (prefers-color-scheme: dark) {
+      .poly-stroke {
+        stroke: #e8dec8;
+      }
+      .poly-hidden {
+        stroke: #64748b;
+        opacity: 0.6;
+      }
+    }
+    html[data-theme="dark"] .poly-stroke {
+      stroke: #e8dec8;
+    }
+    html[data-theme="dark"] .poly-hidden {
+      stroke: #64748b;
+      opacity: 0.6;
+    }
+  </style>
+  <g id="graphics" data-layer="graphics">
+    <line x1="288.82" y1="106.36" x2="280.04" y2="155.96" class="poly-hidden" id="el-hid-0" />
+    <line x1="280.04" y1="155.96" x2="249.55" y2="81.19" class="poly-hidden" id="el-hid-1" />
+    <line x1="280.04" y1="155.96" x2="210.54" y2="142.02" class="poly-hidden" id="el-hid-2" />
+    <line x1="210.54" y1="142.02" x2="249.55" y2="81.19" class="poly-hidden" id="el-hid-3" />
+    <line x1="168.99" y1="86.75" x2="210.54" y2="142.02" class="poly-hidden" id="el-hid-4" />
+    <line x1="168.99" y1="86.75" x2="249.55" y2="81.19" class="poly-hidden" id="el-hid-5" />
+    <line x1="168.99" y1="86.75" x2="213.48" y2="59.19" class="poly-hidden" id="el-hid-6" />
+    <line x1="282.21" y1="235.64" x2="293.19" y2="248.83" class="poly-hidden" id="el-hid-7" />
+    <line x1="282.21" y1="235.64" x2="334.40" y2="181.76" class="poly-hidden" id="el-hid-8" />
+    <line x1="282.21" y1="235.64" x2="280.04" y2="155.96" class="poly-hidden" id="el-hid-9" />
+    <line x1="280.04" y1="155.96" x2="334.40" y2="181.76" class="poly-hidden" id="el-hid-10" />
+    <line x1="282.21" y1="235.64" x2="211.02" y2="265.69" class="poly-hidden" id="el-hid-11" />
+    <line x1="211.02" y1="265.69" x2="245.67" y2="208.39" class="poly-hidden" id="el-hid-12" />
+    <line x1="282.21" y1="235.64" x2="245.67" y2="208.39" class="poly-hidden" id="el-hid-13" />
+    <line x1="170.27" y1="206.82" x2="211.02" y2="265.69" class="poly-hidden" id="el-hid-14" />
+    <line x1="170.27" y1="206.82" x2="245.67" y2="208.39" class="poly-hidden" id="el-hid-15" />
+    <line x1="170.27" y1="206.82" x2="210.54" y2="142.02" class="poly-hidden" id="el-hid-16" />
+    <line x1="210.54" y1="142.02" x2="245.67" y2="208.39" class="poly-hidden" id="el-hid-17" />
+    <line x1="280.04" y1="155.96" x2="245.67" y2="208.39" class="poly-hidden" id="el-hid-18" />
+    <line x1="282.21" y1="235.64" x2="253.52" y2="308.98" class="poly-hidden" id="el-hid-19" />
+    <line x1="211.02" y1="265.69" x2="166.80" y2="301.04" class="poly-hidden" id="el-hid-20" />
+    <line x1="211.02" y1="265.69" x2="253.52" y2="308.98" class="poly-hidden" id="el-hid-21" />
+    <line x1="92.41" y1="255.51" x2="166.80" y2="301.04" class="poly-hidden" id="el-hid-22" />
+    <line x1="168.99" y1="86.75" x2="97.05" y2="121.00" class="poly-hidden" id="el-hid-23" />
+    <line x1="97.05" y1="121.00" x2="124.74" y2="51.02" class="poly-hidden" id="el-hid-24" />
+    <line x1="168.99" y1="86.75" x2="124.74" y2="51.02" class="poly-hidden" id="el-hid-25" />
+    <line x1="85.01" y1="120.01" x2="97.05" y2="121.00" class="poly-hidden" id="el-hid-26" />
+    <line x1="210.54" y1="142.02" x2="134.75" y2="139.68" class="poly-hidden" id="el-hid-27" />
+    <line x1="168.99" y1="86.75" x2="134.75" y2="139.68" class="poly-hidden" id="el-hid-28" />
+    <line x1="170.27" y1="206.82" x2="134.75" y2="139.68" class="poly-hidden" id="el-hid-29" />
+    <line x1="170.27" y1="206.82" x2="100.76" y2="197.85" class="poly-hidden" id="el-hid-30" />
+    <line x1="100.76" y1="197.85" x2="134.75" y2="139.68" class="poly-hidden" id="el-hid-31" />
+    <line x1="97.05" y1="121.00" x2="100.76" y2="197.85" class="poly-hidden" id="el-hid-32" />
+    <line x1="97.05" y1="121.00" x2="134.75" y2="139.68" class="poly-hidden" id="el-hid-33" />
+    <line x1="211.02" y1="265.69" x2="131.92" y2="270.45" class="poly-hidden" id="el-hid-34" />
+    <line x1="170.27" y1="206.82" x2="131.92" y2="270.45" class="poly-hidden" id="el-hid-35" />
+    <line x1="166.80" y1="301.04" x2="131.92" y2="270.45" class="poly-hidden" id="el-hid-36" />
+    <line x1="92.41" y1="255.51" x2="131.92" y2="270.45" class="poly-hidden" id="el-hid-37" />
+    <line x1="92.41" y1="255.51" x2="100.76" y2="197.85" class="poly-hidden" id="el-hid-38" />
+    <line x1="100.76" y1="197.85" x2="131.92" y2="270.45" class="poly-hidden" id="el-hid-39" />
+    <line x1="97.05" y1="121.00" x2="45.60" y2="181.23" class="poly-hidden" id="el-hid-40" />
+    <line x1="100.76" y1="197.85" x2="45.60" y2="181.23" class="poly-hidden" id="el-hid-41" />
+  </g>
+  <g id="highlights" data-layer="highlights" style="pointer-events: none;" />
+  <g id="elements" data-layer="elements">
+    <polygon points="213.48,59.19 288.82,106.36 249.55,81.19" fill="#a79d8c" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="4" id="el-face-0" />
+    <polygon points="214.67,294.00 166.80,301.04 253.52,308.98" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="22" id="el-face-1" />
+    <polygon points="92.41,255.51 81.45,212.21 45.60,181.23" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="58" id="el-face-2" />
+    <polygon points="288.82,106.36 298.22,161.61 334.40,181.76" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="10" id="el-face-3" />
+    <polygon points="163.83,77.83 213.48,59.19 124.74,51.02" fill="#aba08f" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="43" id="el-face-4" />
+    <polygon points="293.19,248.83 214.67,294.00 253.52,308.98" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="21" id="el-face-5" />
+    <polygon points="298.22,161.61 293.19,248.83 334.40,181.76" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="11" id="el-face-6" />
+    <polygon points="81.45,212.21 85.01,120.01 45.60,181.23" fill="#a19787" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="59" id="el-face-7" />
+    <polygon points="166.80,301.04 214.67,294.00 118.28,301.83" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="39" id="el-face-8" />
+    <polygon points="81.45,212.21 92.41,255.51 118.28,301.83" fill="#a29788" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="37" id="el-face-9" />
+    <polygon points="85.01,120.01 163.83,77.83 124.74,51.02" fill="#a89e8d" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="42" id="el-face-10" />
+    <polygon points="298.22,161.61 288.82,106.36 262.29,70.34" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="9" id="el-face-11" />
+    <polygon points="213.48,59.19 163.83,77.83 262.29,70.34" fill="#b8ac9a" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="6" id="el-face-12" />
+    <polygon points="214.67,294.00 293.19,248.83 265.98,239.23" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="32" id="el-face-13" />
+    <polygon points="293.19,248.83 298.22,161.61 265.98,239.23" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="33" id="el-face-14" />
+    <polygon points="85.01,120.01 81.45,212.21 111.78,143.87" fill="#aca190" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="27" id="el-face-15" />
+    <polygon points="214.67,294.00 161.94,234.85 118.28,301.83" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="35" id="el-face-16" />
+    <polygon points="161.94,234.85 81.45,212.21 118.28,301.83" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="36" id="el-face-17" />
+    <polygon points="163.83,77.83 85.01,120.01 111.78,143.87" fill="#b6aa98" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="26" id="el-face-18" />
+    <polygon points="216.76,146.76 298.22,161.61 262.29,70.34" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="8" id="el-face-19" />
+    <polygon points="163.83,77.83 216.76,146.76 262.29,70.34" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="7" id="el-face-20" />
+    <polygon points="161.94,234.85 214.67,294.00 265.98,239.23" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="31" id="el-face-21" />
+    <polygon points="81.45,212.21 161.94,234.85 111.78,143.87" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="28" id="el-face-22" />
+    <polygon points="298.22,161.61 216.76,146.76 265.98,239.23" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="34" id="el-face-23" />
+    <polygon points="216.76,146.76 163.83,77.83 111.78,143.87" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="25" id="el-face-24" />
+    <polygon points="216.76,146.76 161.94,234.85 265.98,239.23" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="30" id="el-face-25" />
+    <polygon points="161.94,234.85 216.76,146.76 111.78,143.87" fill="#9f9585" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="pyramid" data-face-idx="29" id="el-face-26" />
+  </g>
+  <g id="points" data-layer="points" />
+  <g id="labels" data-layer="labels" />
+</svg>

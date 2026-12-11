@@ -5,6 +5,7 @@
 :folio: 0081
 :folios: 0081, 0082
 :title: Chapter XX — Summary
+:subtitle: On Columns Placed Above Other Columns in Buildings
 :breadcrumb_title: Chapter XX
 
 .. _architectura-cap_20-summary:

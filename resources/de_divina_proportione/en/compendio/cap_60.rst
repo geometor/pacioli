@@ -4,22 +4,36 @@
 :folio: 0052
 :folios: 0052, 0053
 :excerpt: Classification of quadrilateral prisms alongside the five Euclidean species of quadrilaterals in Campanus's Arabic-Latin terminology: square, oblong, rhombus (elmuaym), rhomboid, and trapezium (elmuariffe).
-:card_image: de_divina_proportione/plates/polyhedra/plate_46/0281.g1.png
-:media_style: dark-plate
-:title: Chapter LX: On Four-Sided Lateral Columns
+:title: Chapter LX
+:card_image: de_divina_proportione/compendio/cap_60/0054.g1.svg
+:subtitle: On Four-Sided Lateral Columns
 :breadcrumb_title: Chapter LX
 
 .. _compendio-cap_60:
 .. _compendio-cap_60-en:
 
-Chapter LX: On Four-Sided Lateral Columns
-=========================================
+Chapter LX
+==========
+
+.. rubric:: *Capitolo LX. Dele colonne laterate quadrilatere*
 
 The second species of lateral columns comprises the **four-sided** or **quadrilateral columns** (*colonne laterate quadrilatere*, :ref:`Plates XLVII–XLVIII <plates-polyhedra-en>`), which have two parallel quadrangular bases (upper and lower) surrounded by four rectangular or parallelogrammic lateral faces.
 
 Because these columns vary according to the shape of their quadrangular bases, Your Highness must recall from the beginning of the :just:`first book of Euclid <I.Def.22>` (as preserved in the Arabic-Latin tradition of :person:`Campanus <campanus>`) that all rectilinear four-sided plane figures are divided into **four regular/parallelogrammic species** and a **fifth irregular class** (illustrated by the five marginal diagrams ``0053.g2.png`` and ``0054.g1.png``–``0054.g5.png``):
 
 .. rubric:: The Five Species of Rectilinear Quadrilaterals (:just:`I.Def.22`)
+
+.. picture:: 0054.g1.svg
+   :alt: Square base figure a (quadrato) of equal sides and right angles (Paganini 1509, f. 19v)
+
+.. picture:: 0054.g2.svg
+   :alt: Oblong rectangle base figure b (parte altera longiore) (Paganini 1509, f. 19v)
+
+.. picture:: 0054.g3.svg
+   :alt: Parallelogram / rhomboid base figure d (elmuariffe) (Paganini 1509, f. 19v)
+
+.. picture:: 0054.g4.svg
+   :alt: Trapezoidal quadrilateral base figure e (trapezia) (Paganini 1509, f. 19v)
 
 .. assertion::
 

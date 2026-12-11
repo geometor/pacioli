@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="340" height="80" class="euclid-graphic" data-graphic-id="0032.g2" data-folio="0032" data-graphic="g2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 337 72" width="337" height="72" class="euclid-graphic" data-graphic-id="0032.g2" data-folio="0032" data-graphic="g2" data-coord-space="pixel">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -168,32 +168,32 @@
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
     </marker>
   </defs>
-  <g id="elements">
+  <g id="graphics" data-layer="graphics">
+    <path id="el-s0" data-ref="/ A C /" data-type="segment" class="geom-bold" d="M 19.17 15.39 L 61.57 16.89 L 103.97 18.39" />
+    <path id="el-s1" data-ref="/ C D /" data-type="segment" class="geom-bold" d="M 136.98 19.89 L 172.62 21.39 L 208.27 22.89" />
+    <path id="el-s2" data-ref="/ C B /" data-type="segment" class="geom-bold" d="M 239.78 24.39 L 281.06 26.64 L 322.33 28.89" />
   </g>
-  <g id="graphics">
-    <path id="el-s0" data-ref="/ A C /" data-type="segment" class="geom-bold" d="M 25 32 L 67.5 32 L 110 32" />
-    <path id="el-s1" data-ref="/ C D /" data-type="segment" class="geom-bold" d="M 130 32 L 172.5 32 L 215 32" />
-    <path id="el-s2" data-ref="/ C B /" data-type="segment" class="geom-bold" d="M 235 32 L 275 32 L 315 32" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <path id="hl-s0" data-ref="/ A C /" class="geom-bold geom-overlay" d="M 19.17 15.39 L 61.57 16.89 L 103.97 18.39" />
+    <path id="hl-s1" data-ref="/ C D /" class="geom-bold geom-overlay" d="M 136.98 19.89 L 172.62 21.39 L 208.27 22.89" />
+    <path id="hl-s2" data-ref="/ C B /" class="geom-bold geom-overlay" d="M 239.78 24.39 L 281.06 26.64 L 322.33 28.89" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path id="hl-s0" data-ref="/ A C /" class="geom-bold geom-overlay" d="M 25 32 L 67.5 32 L 110 32" />
-    <path id="hl-s1" data-ref="/ C D /" class="geom-bold geom-overlay" d="M 130 32 L 172.5 32 L 215 32" />
-    <path id="hl-s2" data-ref="/ C B /" class="geom-bold geom-overlay" d="M 235 32 L 275 32 L 315 32" />
+  <g id="elements" data-layer="elements">
   </g>
-  <g id="points">
-    <circle id="el-pt-A0" data-ref="A" data-type="point" cx="25" cy="32" r="3.2" class="geom-point" />
-    <circle id="el-pt-C0" data-ref="C" data-type="point" cx="110" cy="32" r="3.2" class="geom-point" />
-    <circle id="el-pt-C1" data-ref="C" data-type="point" cx="130" cy="32" r="3.2" class="geom-point" />
-    <circle id="el-pt-D1" data-ref="D" data-type="point" cx="215" cy="32" r="3.2" class="geom-point" />
-    <circle id="el-pt-C2" data-ref="C" data-type="point" cx="235" cy="32" r="3.2" class="geom-point" />
-    <circle id="el-pt-B2" data-ref="B" data-type="point" cx="315" cy="32" r="3.2" class="geom-point" />
+  <g id="points" data-layer="points">
+    <circle id="el-pt-A0" data-ref="A" data-type="point" cx="19.17" cy="15.39" r="3.2" class="geom-point" />
+    <circle id="el-pt-C0" data-ref="C" data-type="point" cx="103.97" cy="18.39" r="3.2" class="geom-point" />
+    <circle id="el-pt-C1" data-ref="C" data-type="point" cx="136.98" cy="19.89" r="3.2" class="geom-point" />
+    <circle id="el-pt-D1" data-ref="D" data-type="point" cx="208.27" cy="22.89" r="3.2" class="geom-point" />
+    <circle id="el-pt-C2" data-ref="C" data-type="point" cx="239.78" cy="24.39" r="3.2" class="geom-point" />
+    <circle id="el-pt-B2" data-ref="B" data-type="point" cx="322.33" cy="28.89" r="3.2" class="geom-point" />
   </g>
-  <g id="labels">
-    <text id="lbl-A0" data-ref="A" x="25" y="54" text-anchor="middle" class="geom-label">a</text>
-    <text id="lbl-C0" data-ref="C" x="110" y="54" text-anchor="middle" class="geom-label">c</text>
-    <text id="lbl-C1" data-ref="C" x="130" y="54" text-anchor="middle" class="geom-label">c</text>
-    <text id="lbl-D1" data-ref="D" x="215" y="54" text-anchor="middle" class="geom-label">d</text>
-    <text id="lbl-C2" data-ref="C" x="235" y="54" text-anchor="middle" class="geom-label">c</text>
-    <text id="lbl-B2" data-ref="B" x="315" y="54" text-anchor="middle" class="geom-label">b</text>
+  <g id="labels" data-layer="labels">
+    <text id="lbl-A0" data-ref="A" x="15.67" y="53.51" text-anchor="middle" class="geom-label">a</text>
+    <text id="lbl-C0" data-ref="C" x="90.47" y="49.01" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-C1" data-ref="C" x="120.48" y="54.51" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-D1" data-ref="D" x="205.77" y="48.51" text-anchor="middle" class="geom-label">d</text>
+    <text id="lbl-C2" data-ref="C" x="228.78" y="57.51" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-B2" data-ref="B" x="319.33" y="54.01" text-anchor="middle" class="geom-label">b</text>
   </g>
 </svg>

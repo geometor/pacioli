@@ -5,6 +5,7 @@
 :folio: 0029
 :folios: 0029
 :title: Chapter XIX — Critical Notes
+:subtitle: On Its Tenth Supreme Effect
 :breadcrumb_title: Chapter XIX
 
 .. _compendio-cap_19-notes:

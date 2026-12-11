@@ -5,6 +5,7 @@
 :excerpt: Tabula V (1509): Tetrahedron elevatum solidum a Leonardo Vincio delineatum.
 :media_style: dark-plate
 :title: Tabula V — Tetrahedron Elevatum Solidum
+:subtitle: Tetrahedron Elevatum Solidum
 :breadcrumb_title: Tabula V
 
 .. _plates-polyhedra-plate_05-la:
@@ -19,3 +20,5 @@ Tabula V — Tetrahedron Elevatum Solidum
    :class: archival-plate
 
    :term:`*Tetrahedron Elevatum Solidum* <tetrahedron-elevatum>` (:term:`Τετράεδρον ἐπηρμένον <tetrahedron-elevatum>` :term:`στερεόν <solidum>`)
+
+- **Inscriptio Marginalis (1509)**: *Tetraedron Epirmenon Stereon*

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210" class="euclid-graphic" data-graphic-id="0033.g2" data-folio="0033" data-graphic="g2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 317 209" width="317" height="209" class="euclid-graphic" data-graphic-id="0033.g2" data-folio="0033" data-graphic="g2" data-coord-space="pixel">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -168,45 +168,45 @@
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
     </marker>
   </defs>
-  <g id="elements">
-    <path id="el-semi" data-ref="( O A )" data-type="arc" class="geom-circle" d="M 295 175 A 135 135 0 0 0 25 175" />
-    <path id="el-inner" data-ref="( O2 A )" data-type="arc" class="geom-arc" d="M 295 175 A 216 216 0 0 0 25 175" />
+  <g id="graphics" data-layer="graphics">
+    <path id="el-CA" data-ref="/ C A /" data-type="segment" class="geom-bold" d="M 13.12 167.29 L 155 167.29 L 296.88 167.29" />
+    <path id="el-DF" data-ref="/ D F /" data-type="segment" class="geom-line" d="M 102.34 162.79 L 101.97 99.34 L 101.59 35.89" />
+    <path id="el-CF" data-ref="/ C F /" data-type="segment" class="geom-line" d="M 13.12 167.29 L 57.36 101.59 L 101.59 35.89" />
+    <path id="el-FA" data-ref="/ F A /" data-type="segment" class="geom-line" d="M 101.59 35.89 L 199.24 101.59 L 296.88 167.29" />
+    <path id="el-CB" data-ref="/ C B /" data-type="segment" class="geom-line" d="M 13.12 167.29 L 57.36 124.5 L 101.59 81.72" />
+    <path id="el-BA" data-ref="/ B A /" data-type="segment" class="geom-line" d="M 101.59 81.72 L 199.24 124.5 L 296.88 167.29" />
+    <path id="el-CE" data-ref="/ C E /" data-type="segment" class="geom-line" d="M 13.12 167.29 L 58.11 142.52 L 103.09 117.75" />
+    <path id="el-EA" data-ref="/ E A /" data-type="segment" class="geom-line" d="M 103.09 117.75 L 199.99 142.52 L 296.88 167.29" />
   </g>
-  <g id="graphics">
-    <path id="el-CA" data-ref="/ C A /" data-type="segment" class="geom-bold" d="M 25 175 L 160 175 L 295 175" />
-    <path id="el-DF" data-ref="/ D F /" data-type="segment" class="geom-line" d="M 112.75 175 L 112.75 111.77 L 112.75 48.54" />
-    <path id="el-CF" data-ref="/ C F /" data-type="segment" class="geom-line" d="M 25 175 L 68.88 111.77 L 112.75 48.54" />
-    <path id="el-FA" data-ref="/ F A /" data-type="segment" class="geom-line" d="M 112.75 48.54 L 203.88 111.77 L 295 175" />
-    <path id="el-CB" data-ref="/ C B /" data-type="segment" class="geom-line" d="M 25 175 L 68.88 137.5 L 112.75 100" />
-    <path id="el-BA" data-ref="/ B A /" data-type="segment" class="geom-line" d="M 112.75 100 L 203.88 137.5 L 295 175" />
-    <path id="el-CE" data-ref="/ C E /" data-type="segment" class="geom-line" d="M 25 175 L 68.88 152.5 L 112.75 130" />
-    <path id="el-EA" data-ref="/ E A /" data-type="segment" class="geom-line" d="M 112.75 130 L 203.88 152.5 L 295 175" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <path id="hl-semi" data-ref="( O A )" class="geom-circle geom-overlay" d="M 296.88 167.29 A 141.88 140.88 0 0 0 13.12 167.29" />
+    <path id="hl-inner" data-ref="( O2 A )" class="geom-arc geom-overlay" d="M 296.88 167.29 A 140.5 133 0 0 0 13.12 167.29" />
+    <path id="hl-CA" data-ref="/ C A /" class="geom-bold geom-overlay" d="M 13.12 167.29 L 155 167.29 L 296.88 167.29" />
+    <path id="hl-DF" data-ref="/ D F /" class="geom-line geom-overlay" d="M 102.34 162.79 L 101.97 99.34 L 101.59 35.89" />
+    <path id="hl-CF" data-ref="/ C F /" class="geom-line geom-overlay" d="M 13.12 167.29 L 57.36 101.59 L 101.59 35.89" />
+    <path id="hl-FA" data-ref="/ F A /" class="geom-line geom-overlay" d="M 101.59 35.89 L 199.24 101.59 L 296.88 167.29" />
+    <path id="hl-CB" data-ref="/ C B /" class="geom-line geom-overlay" d="M 13.12 167.29 L 57.36 124.5 L 101.59 81.72" />
+    <path id="hl-BA" data-ref="/ B A /" class="geom-line geom-overlay" d="M 101.59 81.72 L 199.24 124.5 L 296.88 167.29" />
+    <path id="hl-CE" data-ref="/ C E /" class="geom-line geom-overlay" d="M 13.12 167.29 L 58.11 142.52 L 103.09 117.75" />
+    <path id="hl-EA" data-ref="/ E A /" class="geom-line geom-overlay" d="M 103.09 117.75 L 199.99 142.52 L 296.88 167.29" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path id="hl-semi" data-ref="( O A )" class="geom-circle geom-overlay" d="M 295 175 A 135 135 0 0 0 25 175" />
-    <path id="hl-inner" data-ref="( O2 A )" class="geom-arc geom-overlay" d="M 295 175 A 216 216 0 0 0 25 175" />
-    <path id="hl-CA" data-ref="/ C A /" class="geom-bold geom-overlay" d="M 25 175 L 160 175 L 295 175" />
-    <path id="hl-DF" data-ref="/ D F /" class="geom-line geom-overlay" d="M 112.75 175 L 112.75 111.77 L 112.75 48.54" />
-    <path id="hl-CF" data-ref="/ C F /" class="geom-line geom-overlay" d="M 25 175 L 68.88 111.77 L 112.75 48.54" />
-    <path id="hl-FA" data-ref="/ F A /" class="geom-line geom-overlay" d="M 112.75 48.54 L 203.88 111.77 L 295 175" />
-    <path id="hl-CB" data-ref="/ C B /" class="geom-line geom-overlay" d="M 25 175 L 68.88 137.5 L 112.75 100" />
-    <path id="hl-BA" data-ref="/ B A /" class="geom-line geom-overlay" d="M 112.75 100 L 203.88 137.5 L 295 175" />
-    <path id="hl-CE" data-ref="/ C E /" class="geom-line geom-overlay" d="M 25 175 L 68.88 152.5 L 112.75 130" />
-    <path id="hl-EA" data-ref="/ E A /" class="geom-line geom-overlay" d="M 112.75 130 L 203.88 152.5 L 295 175" />
+  <g id="elements" data-layer="elements">
+    <path id="el-semi" data-ref="( O A )" data-type="arc" class="geom-circle" d="M 296.88 167.29 A 141.88 140.88 0 0 0 13.12 167.29" />
+    <path id="el-inner" data-ref="( O2 A )" data-type="arc" class="geom-arc" d="M 296.88 167.29 A 140.5 133 0 0 0 13.12 167.29" />
   </g>
-  <g id="points">
-    <circle id="el-pt-C" data-ref="C" data-type="point" cx="25" cy="175" r="3.2" class="geom-point" />
-    <circle id="el-pt-D" data-ref="D" data-type="point" cx="112.75" cy="175" r="3.2" class="geom-point" />
-    <circle id="el-pt-A" data-ref="A" data-type="point" cx="295" cy="175" r="3.2" class="geom-point" />
-    <circle id="el-pt-F" data-ref="F" data-type="point" cx="112.75" cy="48.54" r="3.2" class="geom-point" />
+  <g id="points" data-layer="points">
+    <circle id="el-pt-C" data-ref="C" data-type="point" cx="13.12" cy="167.29" r="3.2" class="geom-point" />
+    <circle id="el-pt-D" data-ref="D" data-type="point" cx="102.34" cy="162.79" r="3.2" class="geom-point" />
+    <circle id="el-pt-A" data-ref="A" data-type="point" cx="296.88" cy="167.29" r="3.2" class="geom-point" />
+    <circle id="el-pt-F" data-ref="F" data-type="point" cx="101.59" cy="35.89" r="3.2" class="geom-point" />
   </g>
-  <g id="labels">
-    <text id="lbl-c" data-ref="C" x="19" y="193" text-anchor="middle" class="geom-label">c</text>
-    <text id="lbl-d" data-ref="D" x="112.75" y="193" text-anchor="middle" class="geom-label">d</text>
-    <text id="lbl-a" data-ref="A" x="301" y="193" text-anchor="middle" class="geom-label">a</text>
-    <text id="lbl-f" data-ref="F" x="112.75" y="38.54" text-anchor="middle" class="geom-label">f</text>
-    <text id="lbl-b" data-ref="B" x="124.75" y="96" text-anchor="middle" class="geom-label">b</text>
-    <text id="lbl-e" data-ref="E" x="124.75" y="126" text-anchor="middle" class="geom-label">e</text>
-    <text id="lbl-num13" x="208" y="107" text-anchor="middle" class="geom-label-sm">13</text>
+  <g id="labels" data-layer="labels">
+    <text id="lbl-c" data-ref="C" x="14.32" y="188.71" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-d" data-ref="D" x="97.34" y="192.71" text-anchor="middle" class="geom-label">d</text>
+    <text id="lbl-a" data-ref="A" x="300.68" y="196.21" text-anchor="middle" class="geom-label">a</text>
+    <text id="lbl-f" data-ref="F" x="97.59" y="20.38" text-anchor="middle" class="geom-label">f</text>
+    <text id="lbl-b" data-ref="B" x="122.7" y="75.02" text-anchor="middle" class="geom-label">b</text>
+    <text id="lbl-e" data-ref="E" x="118.2" y="107.54" text-anchor="middle" class="geom-label">e</text>
+    <text id="lbl-num13" x="227.94" y="85.83" text-anchor="middle" class="geom-label-sm">13</text>
   </g>
 </svg>

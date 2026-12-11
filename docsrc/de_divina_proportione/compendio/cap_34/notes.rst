@@ -5,6 +5,7 @@
 :folio: 0041
 :folios: 0041
 :title: Chapter XXXIV — Critical Notes
+:subtitle: On the Inscriptions of the Five Regular Bodies One in Another, How Many There Are in All, and Why
 :breadcrumb_title: Chapter XXXIV
 
 .. _compendio-cap_34-notes:

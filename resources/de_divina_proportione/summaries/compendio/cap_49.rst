@@ -5,6 +5,7 @@
 :folio: 0044
 :folios: 0044
 :title: Chapter XLIX — Summary
+:subtitle: On the Plane, Truncated, Elevated, and Elevated Truncated Hexahedron, Solid or Hollow
 :breadcrumb_title: Chapter XLIX
 
 .. _compendio-cap_49-summary:
