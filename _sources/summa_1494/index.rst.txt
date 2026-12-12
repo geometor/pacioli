@@ -48,13 +48,16 @@ Table of Contents
 
 .. rubric:: Scholarly Apparatus
 
-:ref:`Bibliography & Cited Works <summa-bibliography>` · :ref:`Index of Persons <summa-persons>` · :ref:`Technical Glossary <summa-glossary>`
+:doc:`People <people/index>` · :doc:`Bibliography <bibliography/index>` · :doc:`Concordance <concordance/index>` · :doc:`Glossary <glossary>`
 
 .. toctree::
    :maxdepth: 1
    :hidden:
    :caption: Scholarly Apparatus
 
+   people/index
+   bibliography/index
+   concordance/index
    glossary
 
 .. toctree::

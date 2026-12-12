@@ -1,14 +1,18 @@
 :type: person
-:lifespan: Mario Melini
+:assembled: true
+:death_label: fl. late 15th century
+:lifespan: fl. late 15th century
 :excerpt: Roman Patrician and Antiquarian
 
 .. _person-mario-mellini:
 
-Mellini, Mario
-==============
+Mellini, Mario (Mario Melini)
+=============================
 
 *Roman Patrician and Antiquarian*
 
 Roman baron in whose home on Monte Mario Pacioli read ancient Roman annals recording Phidias's placement of an icosahedron in the Temple of Ceres (Architectura Cap. XVIII).
 
-**Occurrences:** :doc:`Arch. Cap. 18 (DE) </de_divina_proportione/architectura/cap_18/de>`, :doc:`Arch. Cap. 18 (Notes) </de_divina_proportione/architectura/cap_18/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/mario-mellini>`
+
+.. backlinks::

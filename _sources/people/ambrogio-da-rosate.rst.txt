@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1522
 :death_label: 1522
 :lifespan: c. 1437 – 1522
@@ -13,4 +14,6 @@ Ambrogio Varese da Rosate
 
 Professor at Pavia and chief physician and astrologer at the Sforza court; participant in the 1498 scientific duel in the Castello Sforzesco.
 
-**Occurrences:** :doc:`Comp. Cap. 1 (EN) </de_divina_proportione/compendio/cap_01/index>`, :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>`, :doc:`Comp. Cap. 1 (Notes) </de_divina_proportione/compendio/cap_01/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/ambrogio-da-rosate>`
+
+.. backlinks::

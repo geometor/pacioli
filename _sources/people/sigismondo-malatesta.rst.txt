@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1468
 :death_label: 1468
 :lifespan: 1417 – 1468
@@ -13,4 +14,6 @@ Malatesta, Sigismondo Pandolfo
 
 Patron of Leon Battista Alberti (Tempio Malatestiano) and Piero della Francesca, and dedicatee of Roberto Valturio's military treatise De Re Militari cited by Pacioli in Compendio Chapter II.
 
-**Occurrences:** :doc:`Comp. Cap. 2 (Notes) </de_divina_proportione/compendio/cap_02/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/sigismondo-malatesta>`
+
+.. backlinks::

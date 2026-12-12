@@ -1,9 +1,10 @@
 :type: person
+:assembled: true
 :death_year: 350
-:death_label: 350
+:death_label: c. 350 AD
 :lifespan: c. 290 – c. 350 AD
+:card_ref: pappus:synagoge/index
 :site_url: https://geometor.github.io/pappus/
-:github_url: https://github.com/geometor/pappus
 :excerpt: Late Antique Greek Geometer
 
 .. _person-pappus:
@@ -15,9 +16,8 @@ Pappus of Alexandria
 
 Author of the Synagoge (Mathematical Collection), Book V of which preserves the classical account of the thirteen Archimedean semi-regular solids.
 
-**Principal Works:** *Synagoge (Mathematical Collection)*
-
-**Occurrences:** :doc:`Comp. Cap. 46 (Notes) </de_divina_proportione/compendio/cap_46/notes>`, :doc:`Winterberg Anmerkungen (EN) </de_divina_proportione/plates/anmerkungen/index>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/pappus>`
 
 * **GEOMETOR Website**: `Pappus of Alexandria <https://geometor.github.io/pappus/>`_
-* **GitHub Repository**: `https://github.com/geometor/pappus <https://github.com/geometor/pappus>`_
+
+.. backlinks::

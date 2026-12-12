@@ -1,16 +1,21 @@
 :type: reference
+:assembled: true
+:year: 1355
+:year_label: 1355
+:author: Bartolus of Sassoferrato (1313 – 1357)
+:kinds: Authorial Reference
 :citation_key: bartolus_tyberiadis
-:description: Tractatus de Fluminibus seu Tyberiadis (La Teberina) (bartolus:tyberiadis) - General reference (bartolus:tyberiadis) — Cited in Comp. Cap. 2 (EN), Comp. Cap. 2 (Notes)
+:description: Bartolus of Sassoferrato (1313 – 1357) (1355) — Tractatus de Fluminibus seu Tyberiadis (La Teberina).
 
-.. _work-bartolus-tyberiadis:
 .. _cite-bartolus-tyberiadis:
 
-Tractatus de Fluminibus seu Tyberiadis (La Teberina)
-====================================================
+Bartolus of Sassoferrato (1313 – 1357) (1355) — Tractatus de Fluminibus seu Tyberiadis (La Teberina)
+====================================================================================================
 
-**Tractatus de Fluminibus seu Tyberiadis (La Teberina)** (``bartolus:tyberiadis``)
+**Author:** Bartolus of Sassoferrato (1313 – 1357)  
+**Citation Key:** ``bartolus_tyberiadis``  
 
-- ``General reference`` (``bartolus:tyberiadis``) — Cited in :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`, :doc:`Comp. Cap. 2 (Notes) </de_divina_proportione/compendio/cap_02/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/bibliography/bartolus-tyberiadis>`
 
 .. citation-formats::
 

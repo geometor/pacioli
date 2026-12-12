@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1475
 :death_label: 1475
 :lifespan: 1405 – 1475
@@ -13,6 +14,6 @@ Valturio, Roberto
 
 Author of De Re Militari (printed in Verona, 1472), praised by Pacioli in Compendio Chapter II as 'peritissimo Ariminese' for his treatise on ancient and modern military machines dedicated to Sigismondo Pandolfo Malatesta.
 
-**Principal Works:** *De Re Militari (1472)*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/roberto-valturio>`
 
-**Occurrences:** :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`, :doc:`Comp. Cap. 2 (Notes) </de_divina_proportione/compendio/cap_02/notes>`
+.. backlinks::

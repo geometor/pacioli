@@ -1,20 +1,17 @@
+:assembled: true
 :navigation: header
 :order: 14
 :nav_title: Concordance
 :breadcrumb_title: Concordance
-:description: Cross-corpus geometric concordances and subsequent mathematical lineage following pacioli.
 
-.. _pacioli-concordance:
+.. _concordance:
 
 Concordance
 ===========
 
-.. rubric:: Cross-Corpus Lineages & Subsequent Mathematical Developments
+.. rubric:: Contemporary & Subsequent Cross-Corpus Dialogue
 
-Subsequent Scholarship & Mathematical Lineage
----------------------------------------------
-
-Later studies, commentaries, and mathematical developments written after the original author's lifetime—each record provides standardized citations (*Chicago · MLA · APA · BibTeX*) and automated section backlinks into the English text.
+Contemporary treatises and subsequent commentaries, proofs, and extensions engaging with this work across the GEOMETOR Library—explaining who wrote about this book, where the text resides, and why.
 
 .. reference-directory::
    :sort: year

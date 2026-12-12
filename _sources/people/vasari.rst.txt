@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1574
 :death_label: 1574
 :lifespan: 1511 – 1574
@@ -13,6 +14,6 @@ Vasari, Giorgio
 
 Author of Le Vite de' più eccellenti pittori, scultori, e architettori (1550/1568); cited critically by Winterberg in the Einleitung for accusing Pacioli of plagiarizing Piero della Francesca's geometrical treatises.
 
-**Principal Works:** *Le Vite de' più eccellenti pittori, scultori, e architettori*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/vasari>`
 
-**Occurrences:** :doc:`Winterberg Intro (DE) </de_divina_proportione/intro/de>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>`
+.. backlinks::

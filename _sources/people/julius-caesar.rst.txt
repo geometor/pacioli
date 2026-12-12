@@ -1,6 +1,7 @@
 :type: person
-:death_year: -100
-:death_label: 100 BC
+:assembled: true
+:death_year: 100
+:death_label: 44 BC
 :lifespan: 100 – 44 BC
 :excerpt: Roman General, Statesman, and Author
 
@@ -13,6 +14,6 @@ Caesar, Gaius Julius
 
 Cited in Compendio Chapter II for his geometric timber bridge across the Rhine (Pacioli writes Rhone) described in Commentarii de Bello Gallico IV.17.
 
-**Principal Works:** *Commentarii de Bello Gallico*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/julius-caesar>`
 
-**Occurrences:** :doc:`Comp. Cap. 2 (DE) </de_divina_proportione/compendio/cap_02/de>`, :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`
+.. backlinks::

@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 636
-:death_label: 636
+:death_label: 636 AD
 :lifespan: c. 560 – 636 AD
 :excerpt: Archbishop of Seville and Encyclopedist
 
@@ -13,6 +14,6 @@ Isidore of Seville, St.
 
 Author of the Etymologiae (Book III, De Mathematica); cited by Pacioli in Compendio Chapter III alongside Plato, Aristotle, and Boethius on the fourfold division of the mathematical sciences.
 
-**Principal Works:** *Etymologiae (Origines)*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/isidore>`
 
-**Occurrences:** :doc:`Comp. Cap. 3 (EN) </de_divina_proportione/compendio/cap_03/index>`, :doc:`Comp. Cap. 34 (Notes) </de_divina_proportione/compendio/cap_34/notes>`
+.. backlinks::

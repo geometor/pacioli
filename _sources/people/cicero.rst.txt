@@ -1,6 +1,7 @@
 :type: person
-:death_year: -106
-:death_label: 106 BC
+:assembled: true
+:death_year: 106
+:death_label: 43 BC
 :lifespan: 106 – 43 BC
 :excerpt: Roman Orator, Statesman, and Philosopher
 
@@ -13,6 +14,6 @@ Cicero, Marcus Tullius
 
 Author of De Natura Deorum, cited by Pacioli in Compendio Chapter LVII for the anecdote of Hiero and Simonides.
 
-**Principal Works:** *De Natura Deorum*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/cicero>`
 
-**Occurrences:** :doc:`Comp. Cap. 57 (DE) </de_divina_proportione/compendio/cap_57/de>`, :doc:`Comp. Cap. 57 (EN) </de_divina_proportione/compendio/cap_57/index>`, :doc:`Comp. Cap. 57 (IT) </de_divina_proportione/compendio/cap_57/it>`, :doc:`Comp. Cap. 57 (Notes) </de_divina_proportione/compendio/cap_57/notes>`, :doc:`Comp. Cap. 69 (DE) </de_divina_proportione/compendio/cap_69/de>`, :doc:`Comp. Cap. 69 (EN) </de_divina_proportione/compendio/cap_69/index>`, :doc:`Comp. Cap. 69 (IT) </de_divina_proportione/compendio/cap_69/it>`
+.. backlinks::

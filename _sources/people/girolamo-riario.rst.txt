@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1488
 :death_label: 1488
 :lifespan: 1443 – 1488
@@ -13,4 +14,6 @@ Riario, Count Girolamo, Lord of Imola and Forlì
 
 Host of the architectural gathering at his palace construction in Rome (now Palazzo Altemps) with Melozzo da Forlì and Luca Pacioli recounted in Compendio Cap. LVII.
 
-**Occurrences:** :doc:`Comp. Cap. 57 (Notes) </de_divina_proportione/compendio/cap_57/notes>`, :doc:`Comp. index </de_divina_proportione/compendio/index>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/girolamo-riario>`
+
+.. backlinks::

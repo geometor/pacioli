@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 400
-:death_label: 400
+:death_label: fl. c. 400 AD
 :lifespan: fl. c. 400 AD
 :excerpt: Late Roman Neoplatonic Writer
 
@@ -13,6 +14,6 @@ Macrobius, Ambrosius Theodosius
 
 Author of Commentarii in Somnium Scipionis, cited with Chalcidius and Apuleius in Compendio Chapter LV on Platonic cosmology and numerical harmony.
 
-**Principal Works:** *Commentarii in Somnium Scipionis*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/macrobius>`
 
-**Occurrences:** :doc:`Comp. Cap. 55 (DE) </de_divina_proportione/compendio/cap_55/de>`, :doc:`Comp. Cap. 55 (EN) </de_divina_proportione/compendio/cap_55/index>`, :doc:`Comp. Cap. 55 (IT) </de_divina_proportione/compendio/cap_55/it>`, :doc:`Comp. Cap. 55 (Notes) </de_divina_proportione/compendio/cap_55/notes>`
+.. backlinks::

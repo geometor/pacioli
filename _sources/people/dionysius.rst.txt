@@ -1,16 +1,18 @@
 :type: person
-:lifespan: Historian and Geometer
+:assembled: true
+:death_label: fl. 1st century BC
+:lifespan: fl. 1st century BC
 :excerpt: Greek Historian and Geometer
 
 .. _person-dionysius:
 
-Dionysius
-=========
+Dionysius (Historian and Geometer)
+==================================
 
 *Greek Historian and Geometer*
 
 Cited in Compendio Chapter II (Dionysius of Halicarnassus, Roman Antiquities) and Chapter LVI (Dionysius the Geometer / Dionysodorus on the definition of the sphere).
 
-**Principal Works:** *Antiquitates Romanae*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/dionysius>`
 
-**Occurrences:** :doc:`Arch. Cap. 1 (DE) </de_divina_proportione/architectura/cap_01/de>`, :doc:`Arch. Cap. 1 (EN) </de_divina_proportione/architectura/cap_01/index>`, :doc:`Arch. Cap. 1 (IT) </de_divina_proportione/architectura/cap_01/it>`, :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`, :doc:`Comp. Cap. 2 (IT) </de_divina_proportione/compendio/cap_02/it>`, :doc:`Comp. Cap. 56 (DE) </de_divina_proportione/compendio/cap_56/de>`, :doc:`Comp. Cap. 56 (EN) </de_divina_proportione/compendio/cap_56/index>`, :doc:`Comp. Cap. 56 (IT) </de_divina_proportione/compendio/cap_56/it>`, :doc:`Comp. Cap. 56 (Notes) </de_divina_proportione/compendio/cap_56/notes>`
+.. backlinks::

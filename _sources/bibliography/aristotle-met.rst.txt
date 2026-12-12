@@ -1,16 +1,23 @@
 :type: reference
-:year: -350
-:year_label: ca. 350 BCE
+:assembled: true
+:year: -330
+:year_label: c. 330 BCE
+:author: Aristotle of Stagira (384 – 322 BC)
+:card_ref: aristotle:loci_geometrici/index
+:kinds: Authorial Reference
 :citation_key: aristotle_met
-:description: Metaphysica (aristotle:met)
+:description: Aristotle of Stagira (384 – 322 BC) (c. 330 BCE) — Metaphysica.
 
-.. _work-aristotle-met:
 .. _cite-aristotle-met:
 
-Metaphysica
-===========
+Aristotle of Stagira (384 – 322 BC) (c. 330 BCE) — Metaphysica
+==============================================================
 
-**Metaphysica** (``aristotle:met``)
+**Author:** Aristotle of Stagira (384 – 322 BC)  
+**Citation Key:** ``aristotle_met``  
+**Publication / Locus:** II
+
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/bibliography/aristotle-met>`
 
 .. citation-formats::
 

@@ -1,24 +1,19 @@
 :type: person
+:assembled: true
 :death_year: 1889
 :death_label: 1889
 :lifespan: fl. 1887 – 1889
-:excerpt: German Classical Art Historian, Mathematician & Critical Translator
+:excerpt: German Art Historian, Editor and Translator of De Divina Proportione
 
 .. _person-winterberg:
 
-Constantin Winterberg
-=====================
+Winterberg, Constantin
+======================
 
-*German Classical Art Historian, Mathematician & Critical Translator*
+*German Art Historian, Editor and Translator of De Divina Proportione*
 
-Scholar of Renaissance perspective and geometry who produced the landmark 1889 Vienna critical edition and German translation of Pacioli's work: *Fra Luca Pacioli: Divina Proportione — Die Lehre vom Goldenen Schnitt* (published as Volume II of Rudolf Eitelberger von Edelberg's prestigious *Quellenschriften für Kunstgeschichte und Kunsttechnik des Mittelalters und der Neuzeit*, Vienna: Carl Graeser, 1889).
+Prepared the 1889 Vienna critical edition and German translation (Fra Luca Pacioli: Divina Proportione — Die Lehre vom Goldenen Schnitt, Quellenschriften für Kunstgeschichte, N. F. Band II), including the Vorwort, Einleitung, chapter footnotes, and 17 Sachliche Anmerkungen on the polyhedra plates; also authored 'Das Malerbuch Lionardo da Vinci's' in the Jahrbücher der königlich preussischen Kunstsammlungen (1887).
 
-Winterberg provided an extensive scholarly introduction (*Einleitung*), detailed chapter-by-chapter philological annotations, collation with the 1498 Milan manuscript (Codex Ambrosianus), and seventeen rigorous substantive mathematical commentaries (*Sachliche Anmerkungen*) analyzing Leonardo's polyhedra constructions and Pacioli's proportion theorems. His 1889 text and notes provide the primary German critical track throughout the GEOMETOR edition.
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/winterberg>`
 
-* **Primary Contribution**: Critical German translation, introduction, and mathematical *Sachliche Anmerkungen* in :doc:`De Divina Proportione <../de_divina_proportione/index>`
-* **Directory**: :doc:`Index of Persons <index>`
-
-Book Codex Registers
---------------------
-
-Detailed prosopographical entries, historical citations, and locus occurrences across both treatises are unified in the :doc:`Index of Persons <index>` and :doc:`Bibliography </bibliography/index>` apparatus pages.
+.. backlinks::

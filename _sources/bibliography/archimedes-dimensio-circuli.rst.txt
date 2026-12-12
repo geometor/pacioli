@@ -1,19 +1,26 @@
 :type: reference
+:assembled: true
 :year: -240
-:year_label: ca. 240 BCE
-:edition_year: 1509
+:year_label: c. 240 BCE
+:author: Archimedes of Syracuse (c. 287 – 212 BC)
+:card_ref: archimedes:works/index
+:kinds: Authorial Reference
 :citation_key: archimedes_dimensio_circuli
-:description: Dimensio Circuli (On the Measurement of the Circle) (archimedes:dimensio-circuli) - General reference (archimedes:dimensio-circuli) — Cited in Comp. Cap. 62 (Notes) [1509 Folios: 0053, 0054]
+:description: Archimedes of Syracuse (c. 287 – 212 BC) (c. 240 BCE) — Dimensio Circuli (On the Measurement of the Circle).
 
-.. _work-archimedes-dimensio-circuli:
 .. _cite-archimedes-dimensio-circuli:
 
-Dimensio Circuli (On the Measurement of the Circle)
-===================================================
+Archimedes of Syracuse (c. 287 – 212 BC) (c. 240 BCE) — Dimensio Circuli (On the Measurement of the Circle)
+===========================================================================================================
 
-**Dimensio Circuli (On the Measurement of the Circle)** (``archimedes:dimensio-circuli``)
+**Author:** Archimedes of Syracuse (c. 287 – 212 BC)  
+**Citation Key:** ``archimedes_dimensio_circuli``  
 
-- ``General reference`` (``archimedes:dimensio-circuli``) — Cited in :doc:`Comp. Cap. 62 (Notes) </de_divina_proportione/compendio/cap_62/notes>` [1509 Folios: 0053, 0054]
+**Cross-Corpus Loci:**
+
+* :external+archimedes:doc:`GEOMETOR Archimedes Edition <index>` — Polygonal bounds for pi (3 10/71 < pi < 3 1/7) cited by Pacioli.
+
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/bibliography/archimedes-dimensio-circuli>`, :doc:`Summary of Arithmetic, Geometry, Proportions and Proportionality </summa_1494/bibliography/archimedes-dimensio-circuli>`
 
 .. citation-formats::
 

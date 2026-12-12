@@ -1,16 +1,20 @@
 :type: person
+:assembled: true
 :death_year: 1557
 :death_label: 1557
-:lifespan: 1499 – 1557
-:excerpt: Venetian Mathematician and Translator of Euclid and Archimedes
+:lifespan: 1499/1500 – 1557
+:excerpt: Venetian Mathematician and Engineer
 
 .. _person-tartaglia:
+.. _person-niccolo-tartaglia:
 
-Tartaglia, Niccolò Fontana
-==========================
+Tartaglia, Niccolò (Niccolò Fontana)
+====================================
 
-*Venetian Mathematician and Translator of Euclid and Archimedes*
+*Venetian Mathematician and Engineer*
 
-Rediscovered the cubic solution in Venice (1535), criticized Pacioli's Problem of Points rule in his General Trattato (1556), and published the first Italian translation of Euclid (1543).
+Author of the General Trattato di Numeri et Misure (Venice, 1556–1560) and translator of the first Italian vernacular edition of Euclid (1543); cited by Winterberg in the Einleitung (fn. 7) on errors in Pacioli's Latin Euclid of 1509.
 
-**Principal Works:** *Quesiti et inventioni diverse (1546)*, *General Trattato di numeri et misure (1556)*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/tartaglia>`, :doc:`Summary of Arithmetic, Geometry, Proportions and Proportionality </summa_1494/people/tartaglia>`
+
+.. backlinks::

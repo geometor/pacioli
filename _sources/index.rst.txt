@@ -58,7 +58,8 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Pacioli, Leonardo da Vinci, Piero della Francesca, Euclid, Boethius, and Winterberg
-      * :doc:`Bibliography </bibliography/index>` — 1494 and 1509 Venetian prints and modern critical editions
+      * :doc:`Bibliography </bibliography/index>` — 1494 and 1509 Venetian prints and authorial authorities cited by Pacioli
+      * :doc:`Concordance <concordance/index>` — Contemporary dialogue and cross-corpus lineage across Dürer, Kepler, Pascal, Wildberger, and PHOTON Orders
       * :doc:`Divine Proportion Glossary <de_divina_proportione/glossary>` & :doc:`Summa Glossary <summa_1494/glossary>` — Renaissance Italian, Latin, and Greek terms
 
    .. container:: home-col

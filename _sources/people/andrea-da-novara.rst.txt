@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 1498
-:death_label: 1498
+:death_label: fl. 1498
 :lifespan: fl. 1498
 :excerpt: Physician and Astronomer at the Sforza Court
 
@@ -13,4 +14,6 @@ Andrea da Novara
 
 Participant in the February 9, 1498 scientific disputation at the Castello Sforzesco in Milan.
 
-**Occurrences:** :doc:`Comp. Cap. 1 (EN) </de_divina_proportione/compendio/cap_01/index>`, :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>`, :doc:`Comp. Cap. 1 (Notes) </de_divina_proportione/compendio/cap_01/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/andrea-da-novara>`
+
+.. backlinks::

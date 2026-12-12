@@ -1,16 +1,19 @@
 :type: person
-:lifespan: Aurelius Augustinus
+:assembled: true
+:death_year: 430
+:death_label: 430 AD
+:lifespan: 354 – 430 AD
 :excerpt: Bishop of Hippo and Doctor of the Church
 
 .. _person-augustine:
 
-Augustine of Hippo, St.
-=======================
+Augustine of Hippo, St. (Aurelius Augustinus)
+=============================================
 
 *Bishop of Hippo and Doctor of the Church*
 
 Author of De Civitate Dei, cited by Pacioli in Compendio Chapter II on the supreme Artisan who created all things in number, weight, and measure.
 
-**Principal Works:** *De Civitate Dei*, *De Genesi ad Litteram*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/augustine>`
 
-**Occurrences:** :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`
+.. backlinks::
