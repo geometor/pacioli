@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1226
 :death_label: 1226
 :lifespan: 1181/1182 – 1226
@@ -13,4 +14,6 @@ Francis of Assisi, St.
 
 Founder of Pacioli's Franciscan ('Minorite' / 'Seraphic') Order.
 
-**Occurrences:** :doc:`Arch. Prohemio (IT) </de_divina_proportione/architectura/dedication/it>`, :doc:`Comp. Cap. 1 (Notes) </de_divina_proportione/compendio/cap_01/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/francis-of-assisi>`
+
+.. backlinks::

@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 170
-:death_label: 170
+:death_label: after 170 AD
 :lifespan: c. 124 – after 170 AD
 :excerpt: Middle Platonic Philosopher and Rhetorician
 
@@ -13,6 +14,6 @@ Apuleius of Madaura
 
 Author of De Platone et eius Dogmate, cited with Chalcidius and Macrobius in Compendio Chapter LV on Platonic natural philosophy.
 
-**Principal Works:** *De Platone et eius Dogmate*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/apuleius>`
 
-**Occurrences:** :doc:`Comp. Cap. 55 (EN) </de_divina_proportione/compendio/cap_55/index>`, :doc:`Comp. Cap. 55 (IT) </de_divina_proportione/compendio/cap_55/it>`, :doc:`Comp. Cap. 55 (Notes) </de_divina_proportione/compendio/cap_55/notes>`
+.. backlinks::

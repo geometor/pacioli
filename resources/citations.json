@@ -1,0 +1,573 @@
+{
+  "al-khwarizmi-algebra": {
+    "slug": "al-khwarizmi-algebra",
+    "citation_key": "al_khwarizmi_algebra",
+    "author": "al-Khwārizmī, Muḥammad ibn Mūsā (c. 780 – c. 850)",
+    "year": 820,
+    "year_label": "c. 820 CE",
+    "title": "Al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa'l-muqābala",
+    "work": "Al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa'l-muqābala",
+    "locus": "Latin translation of Robert of Chester / Gerard of Cremona",
+    "register": "bibliography",
+    "aliases": [
+      "al-khwarizmi:algebra"
+    ]
+  },
+  "alberti-de-re-aedificatoria": {
+    "slug": "alberti-de-re-aedificatoria",
+    "citation_key": "alberti_de_re_aedificatoria",
+    "author": "Alberti, Leon Battista (1404 – 1472)",
+    "year": 1485,
+    "year_label": "1452 / pr. 1485",
+    "title": "De Re Aedificatoria Libri Decem",
+    "work": "De Re Aedificatoria Libri Decem",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "alberti:de-re-aedificatoria"
+    ]
+  },
+  "archimedes-de-sphaera-et-cylindro": {
+    "slug": "archimedes-de-sphaera-et-cylindro",
+    "citation_key": "archimedes_de_sphaera_et_cylindro",
+    "author": "Archimedes of Syracuse (c. 287 – 212 BC)",
+    "year": -225,
+    "year_label": "c. 225 BCE",
+    "title": "De Sphaera et Cylindro",
+    "work": "De Sphaera et Cylindro",
+    "locus": "Book I",
+    "register": "bibliography",
+    "aliases": [
+      "archimedes:de-sphaera-et-cylindro"
+    ],
+    "sister_repo": "archimedes",
+    "target_loci": [
+      {
+        "repo": "archimedes",
+        "doc": "index",
+        "label": "GEOMETOR Archimedes Edition",
+        "note": "Surface and volume ratios of the sphere and circumscribed cylinder."
+      }
+    ]
+  },
+  "archimedes-dimensio-circuli": {
+    "slug": "archimedes-dimensio-circuli",
+    "citation_key": "archimedes_dimensio_circuli",
+    "author": "Archimedes of Syracuse (c. 287 – 212 BC)",
+    "year": -240,
+    "year_label": "c. 240 BCE",
+    "title": "Dimensio Circuli (On the Measurement of the Circle)",
+    "work": "Dimensio Circuli (On the Measurement of the Circle)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "archimedes:dimensio-circuli"
+    ],
+    "sister_repo": "archimedes",
+    "target_loci": [
+      {
+        "repo": "archimedes",
+        "doc": "index",
+        "label": "GEOMETOR Archimedes Edition",
+        "note": "Polygonal bounds for pi (3 10/71 < pi < 3 1/7) cited by Pacioli."
+      }
+    ]
+  },
+  "aristotle-anal-post": {
+    "slug": "aristotle-anal-post",
+    "citation_key": "aristotle_anal_post",
+    "author": "Aristotle of Stagira (384 – 322 BC)",
+    "year": -340,
+    "year_label": "c. 340 BCE",
+    "title": "Analytica Posteriora",
+    "work": "Analytica Posteriora",
+    "locus": "I.7",
+    "register": "bibliography",
+    "aliases": [
+      "aristotle:anal-post"
+    ],
+    "sister_repo": "aristotle",
+    "target_loci": [
+      {
+        "repo": "aristotle",
+        "doc": "analytica_posteriora/book_1/ch_01/index",
+        "label": "Posterior Analytics I.1",
+        "note": "Foundations of demonstrative scientific knowledge (episteme)."
+      }
+    ]
+  },
+  "aristotle-de-caelo": {
+    "slug": "aristotle-de-caelo",
+    "citation_key": "aristotle_de_caelo",
+    "author": "Aristotle of Stagira (384 – 322 BC)",
+    "year": -350,
+    "year_label": "c. 350 BCE",
+    "title": "De Caelo et Mundo",
+    "work": "De Caelo et Mundo",
+    "locus": "III.8",
+    "register": "bibliography",
+    "aliases": [
+      "aristotle:de-caelo"
+    ],
+    "sister_repo": "aristotle"
+  },
+  "aristotle-met": {
+    "slug": "aristotle-met",
+    "citation_key": "aristotle_met",
+    "author": "Aristotle of Stagira (384 – 322 BC)",
+    "year": -330,
+    "year_label": "c. 330 BCE",
+    "title": "Metaphysica",
+    "work": "Metaphysica",
+    "locus": "II",
+    "register": "bibliography",
+    "aliases": [
+      "aristotle:met"
+    ],
+    "sister_repo": "aristotle"
+  },
+  "augustine-de-civitate-dei": {
+    "slug": "augustine-de-civitate-dei",
+    "citation_key": "augustine_de_civitate_dei",
+    "author": "Augustine of Hippo, St. (354 – 430 AD)",
+    "year": 426,
+    "year_label": "426 CE",
+    "title": "De Civitate Dei",
+    "work": "De Civitate Dei",
+    "locus": "XVI.23",
+    "register": "bibliography",
+    "aliases": [
+      "augustine:de-civitate-dei"
+    ]
+  },
+  "averroes-met": {
+    "slug": "averroes-met",
+    "citation_key": "averroes_met",
+    "author": "Averroes (Ibn Rushd, 1126 – 1198)",
+    "year": 1190,
+    "year_label": "c. 1190",
+    "title": "Commentarium Magnum in Aristotelis Metaphysicam (II, comm. 16)",
+    "work": "Commentarium Magnum in Aristotelis Metaphysicam (II, comm. 16)",
+    "locus": "II.16",
+    "register": "bibliography",
+    "aliases": [
+      "averroes:met"
+    ]
+  },
+  "bartolus-tyberiadis": {
+    "slug": "bartolus-tyberiadis",
+    "citation_key": "bartolus_tyberiadis",
+    "author": "Bartolus of Sassoferrato (1313 – 1357)",
+    "year": 1355,
+    "year_label": "1355",
+    "title": "Tractatus de Fluminibus seu Tyberiadis (La Teberina)",
+    "work": "Tractatus de Fluminibus seu Tyberiadis (La Teberina)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "bartolus:tyberiadis"
+    ]
+  },
+  "biblia-sapientia": {
+    "slug": "biblia-sapientia",
+    "citation_key": "biblia_sapientia",
+    "author": "Sacra Scriptura (Biblia Vulgata)",
+    "year": -50,
+    "year_label": "Septuagint / Vulgate",
+    "title": "Liber Sapientiae (7:13; 11:21)",
+    "work": "Liber Sapientiae (7:13; 11:21)",
+    "locus": "11.21",
+    "register": "bibliography",
+    "aliases": [
+      "biblia:sapientia"
+    ]
+  },
+  "boethius-de-institutione-arithmetica": {
+    "slug": "boethius-de-institutione-arithmetica",
+    "citation_key": "boethius_de_institutione_arithmetica",
+    "author": "Boethius, Anicius Manlius Severinus (c. 480 – 524 AD)",
+    "year": 500,
+    "year_label": "c. 500 CE",
+    "title": "De Institutione Arithmetica",
+    "work": "De Institutione Arithmetica",
+    "locus": "Books I–II",
+    "register": "bibliography",
+    "aliases": [
+      "boethius:de-institutione-arithmetica"
+    ]
+  },
+  "boethius-de-institutione-musica": {
+    "slug": "boethius-de-institutione-musica",
+    "citation_key": "boethius_de_institutione_musica",
+    "author": "Boethius, Anicius Manlius Severinus (c. 480 – 524 AD)",
+    "year": 500,
+    "year_label": "c. 500 CE",
+    "title": "De Institutione Musica",
+    "work": "De Institutione Musica",
+    "locus": "Books I–V",
+    "register": "bibliography",
+    "aliases": [
+      "boethius:de-institutione-musica"
+    ]
+  },
+  "campanus-elements": {
+    "slug": "campanus-elements",
+    "citation_key": "campanus_elements",
+    "author": "Campanus of Novara (c. 1220 – 1296)",
+    "year": 1482,
+    "year_label": "c. 1255 / pr. 1482",
+    "title": "Preclarissimus liber elementorum Euclidis perspicacissimi in artem Geometrie",
+    "work": "Preclarissimus liber elementorum Euclidis perspicacissimi in artem Geometrie",
+    "locus": "Venice: Erhard Ratdolt, May 25, 1482",
+    "register": "bibliography",
+    "aliases": [
+      "campanus:elements",
+      "campanus:euclid"
+    ],
+    "sister_repo": "euclid"
+  },
+  "euclid-elements": {
+    "slug": "euclid-elements",
+    "citation_key": "euclid_elements",
+    "author": "Euclid of Alexandria (fl. c. 300 BC)",
+    "year": -300,
+    "year_label": "c. 300 BCE",
+    "title": "Elements (Elementa Geometriae)",
+    "work": "Elements (Elementa Geometriae)",
+    "locus": "Books I–XIII (with Campanus Books XIV–XV)",
+    "register": "bibliography",
+    "aliases": [
+      "euclid:elements"
+    ],
+    "sister_repo": "euclid",
+    "target_loci": [
+      {
+        "repo": "euclid",
+        "doc": "index",
+        "label": "GEOMETOR Euclid Elements",
+        "note": "Primary deductive foundation across Books I-XIII (proportions, incommensurables, regular solids)."
+      }
+    ]
+  },
+  "hypsicles-liber-xiv": {
+    "slug": "hypsicles-liber-xiv",
+    "citation_key": "hypsicles_liber_xiv",
+    "author": "Hypsicles of Alexandria (c. 190 – c. 120 BC)",
+    "year": -150,
+    "year_label": "c. 150 BCE",
+    "title": "Elementa Liber XIV (On the Regular Icosahedron and Dodecahedron)",
+    "work": "Elementa Liber XIV (On the Regular Icosahedron and Dodecahedron)",
+    "locus": "2",
+    "register": "bibliography",
+    "aliases": [
+      "hypsicles:liber-xiv"
+    ]
+  },
+  "jordanus-arithmetica": {
+    "slug": "jordanus-arithmetica",
+    "citation_key": "jordanus_arithmetica",
+    "author": "Jordanus Nemorarius (fl. early 13th century)",
+    "year": 1220,
+    "year_label": "c. 1220",
+    "title": "De elementis arismetice artis",
+    "work": "De elementis arismetice artis",
+    "locus": "Books I–X",
+    "register": "bibliography",
+    "aliases": [
+      "jordanus:arithmetica"
+    ]
+  },
+  "fibonacci-liber-abaci": {
+    "slug": "fibonacci-liber-abaci",
+    "citation_key": "fibonacci_liber_abaci",
+    "author": "Leonardo Pisano (Fibonacci, c. 1170 – c. 1250)",
+    "year": 1202,
+    "year_label": "1202 / 1228",
+    "title": "Liber Abaci",
+    "work": "Liber Abaci",
+    "locus": "Pisa, 1202 / rev. 1228",
+    "register": "bibliography",
+    "aliases": [
+      "leonardo-pisano:liber-abaci"
+    ],
+    "sister_repo": "fibonacci",
+    "target_loci": [
+      {
+        "repo": "fibonacci",
+        "doc": "liber_abbaci/index",
+        "label": "Fibonacci Liber Abaci",
+        "note": "Acknowledged by Pacioli on Summa fol. 1v as his primary medieval source."
+      }
+    ]
+  },
+  "fibonacci-practica-geometriae": {
+    "slug": "fibonacci-practica-geometriae",
+    "citation_key": "fibonacci_practica_geometriae",
+    "author": "Leonardo Pisano (Fibonacci, c. 1170 – c. 1250)",
+    "year": 1220,
+    "year_label": "1220",
+    "title": "Practica Geometriae",
+    "work": "Practica Geometriae",
+    "locus": "Pisa, 1220",
+    "register": "bibliography",
+    "aliases": [
+      "leonardo-pisano:practica-geometriae"
+    ],
+    "sister_repo": "fibonacci",
+    "target_loci": [
+      {
+        "repo": "fibonacci",
+        "doc": "practica_geometriae/index",
+        "label": "Fibonacci Practica Geometriae",
+        "note": "Medieval practical mensuration and Euclidean stereometry source."
+      }
+    ]
+  },
+  "leonardo-moto-locale": {
+    "slug": "leonardo-moto-locale",
+    "citation_key": "leonardo_moto_locale",
+    "author": "Leonardo da Vinci (1452 – 1519)",
+    "year": 1498,
+    "year_label": "c. 1498 (Milan MSS)",
+    "title": "De Moto Locale, delle Percussioni e Pesi",
+    "work": "De Moto Locale, delle Percussioni e Pesi",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "leonardo:moto-locale"
+    ]
+  },
+  "leonardo-pittura": {
+    "slug": "leonardo-pittura",
+    "citation_key": "leonardo_pittura",
+    "author": "Leonardo da Vinci (1452 – 1519)",
+    "year": 1498,
+    "year_label": "c. 1498 (Milan MSS)",
+    "title": "Libro di Pittura e Movimenti Humani (Trattato della Pittura / Malerbuch)",
+    "work": "Libro di Pittura e Movimenti Humani (Trattato della Pittura / Malerbuch)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "leonardo:pittura"
+    ]
+  },
+  "pacioli-architectura": {
+    "slug": "pacioli-architectura",
+    "citation_key": "pacioli_architectura",
+    "author": "Pacioli, Fra Luca, O.F.M. (c. 1447 – 1517)",
+    "year": 1509,
+    "year_label": "1509",
+    "title": "Tractato de l'Architectura (1509)",
+    "work": "Tractato de l'Architectura (1509)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "pacioli:architectura"
+    ]
+  },
+  "pacioli-divina-proportione": {
+    "slug": "pacioli-divina-proportione",
+    "citation_key": "pacioli_divina_proportione",
+    "author": "Pacioli, Fra Luca, O.F.M. (c. 1447 – 1517)",
+    "year": 1509,
+    "year_label": "1498 / 1509",
+    "title": "Compendio de Divina Proportione (1498 / 1509)",
+    "work": "Compendio de Divina Proportione (1498 / 1509)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "pacioli:divina-proportione"
+    ],
+    "sister_repo": "fibonacci",
+    "target_loci": [
+      {
+        "repo": "fibonacci",
+        "doc": "concordance/pacioli-divina",
+        "label": "Fibonacci Concordance: Divina Proportione",
+        "note": "Traces Fibonacci's pentagonal geometry into Pacioli's De Divina Proportione."
+      }
+    ]
+  },
+  "pacioli-summa": {
+    "slug": "pacioli-summa",
+    "citation_key": "pacioli_summa",
+    "author": "Pacioli, Fra Luca, O.F.M. (c. 1447 – 1517)",
+    "year": 1494,
+    "year_label": "1494",
+    "title": "Summa de Arithmetica, Geometria, Proportioni et Proportionalita (Venice, 1494)",
+    "work": "Summa de Arithmetica, Geometria, Proportioni et Proportionalita (Venice, 1494)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "pacioli:summa"
+    ]
+  },
+  "piero-trattato-dabaco": {
+    "slug": "piero-trattato-dabaco",
+    "citation_key": "piero_trattato_dabaco",
+    "author": "Francesca, Piero della (c. 1412 – 1492)",
+    "year": 1470,
+    "year_label": "c. 1470 MS",
+    "title": "Trattato d'abaco",
+    "work": "Trattato d'abaco",
+    "locus": "Borgo Sansepolcro MS, c. 1470",
+    "register": "bibliography",
+    "aliases": [
+      "piero-della-francesca:trattato-dabaco"
+    ],
+    "sister_repo": "piero"
+  },
+  "piero-cod-vat-lat-3129": {
+    "slug": "piero-cod-vat-lat-3129",
+    "citation_key": "piero_cod_vat_lat_3129",
+    "author": "Piero della Francesca (c. 1415 – 1492)",
+    "year": 1485,
+    "year_label": "c. 1485 MS",
+    "title": "Vatican Library Manuscript (Cod. Vat. Lat. 3129 cited by Winterberg)",
+    "work": "Vatican Library Manuscript (Cod. Vat. Lat. 3129 cited by Winterberg)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "piero:cod-vat-lat-3129"
+    ],
+    "sister_repo": "piero",
+    "target_loci": [
+      {
+        "repo": "piero",
+        "doc": "quinque_corporibus/index",
+        "label": "Piero: De Quinque Corporibus",
+        "note": "Vatican manuscript source of Pacioli's Italian stereometry appendix."
+      }
+    ]
+  },
+  "piero-de-quinque-corporibus": {
+    "slug": "piero-de-quinque-corporibus",
+    "citation_key": "piero_de_quinque_corporibus",
+    "author": "Piero della Francesca (c. 1415 – 1492)",
+    "year": 1485,
+    "year_label": "c. 1485 MS",
+    "title": "Libellus de Quinque Corporibus Regularibus (Vat. Urb. lat. 632)",
+    "work": "Libellus de Quinque Corporibus Regularibus (Vat. Urb. lat. 632)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "piero:libellus",
+      "piero-della-francesca:de-quinque-corporibus"
+    ],
+    "sister_repo": "piero",
+    "target_loci": [
+      {
+        "repo": "piero",
+        "doc": "quinque_corporibus/index",
+        "label": "Piero: Libellus de Quinque Corporibus Regularibus",
+        "note": "Companion Latin treatise curated in geometor/piero."
+      }
+    ]
+  },
+  "piero-de-prospectiva-pingendi": {
+    "slug": "piero-de-prospectiva-pingendi",
+    "citation_key": "piero_de_prospectiva_pingendi",
+    "author": "Piero della Francesca (c. 1415 – 1492)",
+    "year": 1475,
+    "year_label": "c. 1475 MS",
+    "title": "De Prospectiva Pingendi",
+    "work": "De Prospectiva Pingendi",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "piero:prospectiva",
+      "piero-della-francesca:de-prospectiva-pingendi"
+    ],
+    "sister_repo": "piero"
+  },
+  "plato-timaeus": {
+    "slug": "plato-timaeus",
+    "citation_key": "plato_timaeus",
+    "author": "Plato of Athens (428/427 – 348/347 BC)",
+    "year": -360,
+    "year_label": "c. 360 BCE",
+    "title": "Timaeus (53c–56c, On the Five Cosmic Solids)",
+    "work": "Timaeus (53c–56c, On the Five Cosmic Solids)",
+    "locus": "53c-56c",
+    "register": "bibliography",
+    "aliases": [
+      "plato:timaeus"
+    ],
+    "sister_repo": "plato",
+    "target_loci": [
+      {
+        "repo": "plato",
+        "doc": "index",
+        "label": "GEOMETOR Plato Edition",
+        "note": "Cosmic assignment of the five regular Platonic solids in Timaeus 53c-56c."
+      }
+    ]
+  },
+  "ptolemy-almagest": {
+    "slug": "ptolemy-almagest",
+    "citation_key": "ptolemy_almagest",
+    "author": "Ptolemy, Claudius (c. 100 – c. 170 AD)",
+    "year": 150,
+    "year_label": "c. 150 CE",
+    "title": "Almagest (Syntaxis Mathematica)",
+    "work": "Almagest (Syntaxis Mathematica)",
+    "locus": "I.9",
+    "register": "bibliography",
+    "aliases": [
+      "ptolemy:almagest"
+    ],
+    "sister_repo": "ptolemy",
+    "target_loci": [
+      {
+        "repo": "ptolemy",
+        "doc": "almagest_geometry/ch_01/index",
+        "label": "Almagest Chord Geometry",
+        "note": "Chord tables and cyclic quadrilateral theorem (Almagest Book I)."
+      }
+    ]
+  },
+  "ptolemy-cosmographia": {
+    "slug": "ptolemy-cosmographia",
+    "citation_key": "ptolemy_cosmographia",
+    "author": "Ptolemy, Claudius (c. 100 – c. 170 AD)",
+    "year": 150,
+    "year_label": "c. 150 CE",
+    "title": "Cosmographia (Geographia)",
+    "work": "Cosmographia (Geographia)",
+    "locus": "",
+    "register": "bibliography",
+    "aliases": [
+      "ptolemy:cosmographia"
+    ],
+    "sister_repo": "ptolemy"
+  },
+  "sacrobosco-algorismus": {
+    "slug": "sacrobosco-algorismus",
+    "citation_key": "sacrobosco_algorismus",
+    "author": "Sacrobosco, Johannes de (c. 1195 – c. 1256)",
+    "year": 1230,
+    "year_label": "c. 1230",
+    "title": "Algorismus Vulgaris",
+    "work": "Algorismus Vulgaris",
+    "locus": "Paris, c. 1230",
+    "register": "bibliography",
+    "aliases": [
+      "sacrobosco:algorismus"
+    ]
+  },
+  "vitruvius-de-architectura": {
+    "slug": "vitruvius-de-architectura",
+    "citation_key": "vitruvius_de_architectura",
+    "author": "Vitruvius Pollio, Marcus (1st century BC)",
+    "year": -15,
+    "year_label": "c. 15 BCE",
+    "title": "De Architectura Libri Decem",
+    "work": "De Architectura Libri Decem",
+    "locus": "Book III, Cap. 1",
+    "register": "bibliography",
+    "aliases": [
+      "vitruvius:de-architectura",
+      "vitruvius:de-arch"
+    ]
+  }
+}

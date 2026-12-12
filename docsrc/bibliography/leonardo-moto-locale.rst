@@ -1,17 +1,21 @@
 :type: reference
-:year: 1509
+:assembled: true
+:year: 1498
+:year_label: c. 1498 (Milan MSS)
+:author: Leonardo da Vinci (1452 – 1519)
+:kinds: Authorial Reference
 :citation_key: leonardo_moto_locale
-:description: De Moto Locale, delle Percussioni e Pesi (leonardo:moto-locale) - General reference (leonardo:moto-locale) — Cited in Comp. Cap. 1 (IT) [1509 Folios: 0017]
+:description: Leonardo da Vinci (1452 – 1519) (c. 1498 (Milan MSS)) — De Moto Locale, delle Percussioni e Pesi.
 
-.. _work-leonardo-moto-locale:
 .. _cite-leonardo-moto-locale:
 
-De Moto Locale, delle Percussioni e Pesi
-========================================
+Leonardo da Vinci (1452 – 1519) (c. 1498 (Milan MSS)) — De Moto Locale, delle Percussioni e Pesi
+================================================================================================
 
-**De Moto Locale, delle Percussioni e Pesi** (``leonardo:moto-locale``)
+**Author:** Leonardo da Vinci (1452 – 1519)  
+**Citation Key:** ``leonardo_moto_locale``  
 
-- ``General reference`` (``leonardo:moto-locale``) — Cited in :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>` [1509 Folios: 0017]
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/bibliography/leonardo-moto-locale>`
 
 .. citation-formats::
 

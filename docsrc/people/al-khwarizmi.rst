@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 850
-:death_label: 850
+:death_label: c. 850
 :lifespan: c. 780 – c. 850
 :excerpt: Founder of Hisāb al-jabr wa'l-muqābala in Baghdad
 
@@ -13,4 +14,6 @@ al-Khwārizmī, Muḥammad ibn Mūsā
 
 Established the six canonical positive-coefficient linear and quadratic equations and their geometric gnomon demonstrations inherited by Leonardo Pisano and expounded in Summa Part I, Dist. VIII (fols. 145r–146r).
 
-**Principal Works:** *Al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa'l-muqābala*
+* **In This Edition**: :doc:`Summary of Arithmetic, Geometry, Proportions and Proportionality </summa_1494/people/al-khwarizmi>`
+
+.. backlinks::

@@ -1,14 +1,22 @@
 :type: reference
+:assembled: true
+:year: 1190
+:year_label: c. 1190
+:author: Averroes (Ibn Rushd, 1126 – 1198)
+:kinds: Authorial Reference
 :citation_key: averroes_met
-:description: Commentarium Magnum in Aristotelis Metaphysicam (II, comm. 16) (averroes:met)
+:description: Averroes (Ibn Rushd, 1126 – 1198) (c. 1190) — Commentarium Magnum in Aristotelis Metaphysicam (II, comm. 16).
 
-.. _work-averroes-met:
 .. _cite-averroes-met:
 
-Commentarium Magnum in Aristotelis Metaphysicam (II, comm. 16)
-==============================================================
+Averroes (Ibn Rushd, 1126 – 1198) (c. 1190) — Commentarium Magnum in Aristotelis Metaphysicam (II, comm. 16)
+============================================================================================================
 
-**Commentarium Magnum in Aristotelis Metaphysicam (II, comm. 16)** (``averroes:met``)
+**Author:** Averroes (Ibn Rushd, 1126 – 1198)  
+**Citation Key:** ``averroes_met``  
+**Publication / Locus:** II.16
+
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/bibliography/averroes-met>`
 
 .. citation-formats::
 

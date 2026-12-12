@@ -1,14 +1,22 @@
 :type: reference
+:assembled: true
+:year: 426
+:year_label: 426 CE
+:author: Augustine of Hippo, St. (354 – 430 AD)
+:kinds: Authorial Reference
 :citation_key: augustine_de_civitate_dei
-:description: De Civitate Dei (augustine:de-civitate-dei)
+:description: Augustine of Hippo, St. (354 – 430 AD) (426 CE) — De Civitate Dei.
 
-.. _work-augustine-de-civitate-dei:
 .. _cite-augustine-de-civitate-dei:
 
-De Civitate Dei
-===============
+Augustine of Hippo, St. (354 – 430 AD) (426 CE) — De Civitate Dei
+=================================================================
 
-**De Civitate Dei** (``augustine:de-civitate-dei``)
+**Author:** Augustine of Hippo, St. (354 – 430 AD)  
+**Citation Key:** ``augustine_de_civitate_dei``  
+**Publication / Locus:** XVI.23
+
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/bibliography/augustine-de-civitate-dei>`
 
 .. citation-formats::
 

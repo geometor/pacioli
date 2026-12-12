@@ -1,11 +1,11 @@
 :type: person
+:assembled: true
 :death_year: 1472
 :death_label: 1472
 :lifespan: 1404 – 1472
 :excerpt: Florentine Humanist, Architect, and Theorist
 
 .. _person-alberti:
-.. _summa_1494-person-alberti:
 
 Alberti, Leon Battista
 ======================
@@ -14,6 +14,6 @@ Alberti, Leon Battista
 
 Hosted young Luca Pacioli for several months in his own home in Rome during the pontificate of Pope Paul II (Pietro Barbo); author of De Re Aedificatoria, De Pictura, and De Statua.
 
-**Principal Works:** *De Re Aedificatoria*, *De Pictura*, *Ludi Rerum Mathematicarum*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/alberti>`, :doc:`Summary of Arithmetic, Geometry, Proportions and Proportionality </summa_1494/people/alberti>`
 
-**Occurrences:** :doc:`Arch. Cap. 2 (Notes) </de_divina_proportione/architectura/cap_02/notes>`, :doc:`Arch. Cap. 8 (DE) </de_divina_proportione/architectura/cap_08/de>`, :doc:`Arch. Cap. 8 (EN) </de_divina_proportione/architectura/cap_08/index>`, :doc:`Arch. Cap. 8 (Notes) </de_divina_proportione/architectura/cap_08/notes>`, :doc:`Arch. index </de_divina_proportione/architectura/index>`, :doc:`Comp. Cap. 3 (Notes) </de_divina_proportione/compendio/cap_03/notes>`, :doc:`Winterberg Intro (DE) </de_divina_proportione/intro/de>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>`
+.. backlinks::

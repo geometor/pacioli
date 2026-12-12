@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 1500
-:death_label: 1500
+:death_label: d. 1500
 :lifespan: d. 1500
 :excerpt: Architect, Military Engineer, and Commentator on Vitruvius
 
@@ -13,4 +14,6 @@ Giacomo Andrea da Ferrara
 
 Close friend of Leonardo da Vinci ('suo quarto fratello') and Luca Pacioli at the Sforza court in Milan; celebrated as the most accurate follower of the works of Vitruvius.
 
-**Occurrences:** :doc:`Comp. Cap. 1 (EN) </de_divina_proportione/compendio/cap_01/index>`, :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>`, :doc:`Comp. Cap. 1 (Notes) </de_divina_proportione/compendio/cap_01/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/giacomo-andrea>`
+
+.. backlinks::

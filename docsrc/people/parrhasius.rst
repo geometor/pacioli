@@ -1,4 +1,6 @@
 :type: person
+:assembled: true
+:death_label: fl. late 5th century BC
 :lifespan: fl. late 5th century BC
 :excerpt: Classical Greek Painter
 
@@ -11,4 +13,6 @@ Parrhasius of Ephesus
 
 Celebrated in Compendio Chapter III for painting an illusionistic curtain that deceived Zeuxis himself, proving that perspective painting deceives both irrational and rational animals.
 
-**Occurrences:** :doc:`Comp. Cap. 3 (EN) </de_divina_proportione/compendio/cap_03/index>`, :doc:`Comp. Cap. 3 (IT) </de_divina_proportione/compendio/cap_03/it>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/parrhasius>`
+
+.. backlinks::

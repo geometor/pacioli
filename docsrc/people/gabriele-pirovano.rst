@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 1512
-:death_label: 1512
+:death_label: d. 1512
 :lifespan: d. 1512
 :excerpt: Milanese Physician and Astrologer
 
@@ -13,6 +14,6 @@ Pirovano, Gabriele
 
 Ducal physician at the Sforza court and author of De Astronomiae Veritate; participant in the February 9, 1498 disputation.
 
-**Principal Works:** *Defensio Astronomiae (1507)*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/gabriele-pirovano>`
 
-**Occurrences:** :doc:`Comp. Cap. 1 (DE) </de_divina_proportione/compendio/cap_01/de>`, :doc:`Comp. Cap. 1 (EN) </de_divina_proportione/compendio/cap_01/index>`, :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>`, :doc:`Comp. Cap. 1 (Notes) </de_divina_proportione/compendio/cap_01/notes>`
+.. backlinks::

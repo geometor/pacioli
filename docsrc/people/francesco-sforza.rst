@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1466
 :death_label: 1466
 :lifespan: 1401 – 1466
@@ -13,4 +14,6 @@ Sforza, Francesco I, Duke of Milan
 
 Father of Ludovico Sforza; honored by Leonardo da Vinci's bronze equestrian colossus and remembered by Pacioli for the massive bridge cables hung as votive trophies in San Fortunato at Todi.
 
-**Occurrences:** :doc:`Comp. Cap. 1 (Notes) </de_divina_proportione/compendio/cap_01/notes>`, :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`, :doc:`Winterberg Intro (DE) </de_divina_proportione/intro/de>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/francesco-sforza>`
+
+.. backlinks::

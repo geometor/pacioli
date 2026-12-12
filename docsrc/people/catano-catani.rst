@@ -1,14 +1,18 @@
 :type: person
-:lifespan: da Borgo Sansepolcro
+:assembled: true
+:death_label: fl. late 15th century
+:lifespan: fl. late 15th century
 :excerpt: Merchant of Borgo Sansepolcro in Florence
 
 .. _person-catano-catani:
 
-Catani, Catano
-==============
+Catani, Catano (da Borgo Sansepolcro)
+=====================================
 
 *Merchant of Borgo Sansepolcro in Florence*
 
 Compatriot of Luca Pacioli with whom Pacioli visited the Villa del Tovaglia outside Florence (Architectura Cap. VIII).
 
-**Occurrences:** :doc:`Arch. Cap. 8 (DE) </de_divina_proportione/architectura/cap_08/de>`, :doc:`Arch. Cap. 8 (EN) </de_divina_proportione/architectura/cap_08/index>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/catano-catani>`
+
+.. backlinks::

@@ -1,3 +1,8 @@
+0.6.0 (2026-12-12)
+------------------
+
+- **Apparatus & Concordance v2 Separation Across Two Codices**: Upgraded ``resources/`` registries to ``geometor.concordance.v2`` with strict authorial Bibliography vs. contemporary/subsequent Concordance separation across both *De Divina Proportione* (1509) and *Summa de Arithmetica* (1494), assembled independent per-book Back Matter registers and top-level website union rollups, achieved 100% ``:person:`` / ``:cite:`` accountability (``0`` issues on ``publish audit-book --strict``), and stamped commit-verified provenance across EPUB 3 and Print PDF releases.
+
 0.5.5 (2026-12-08)
 ------------------
 

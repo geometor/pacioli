@@ -1,16 +1,18 @@
 :type: person
-:lifespan: Yahya ibn Sarafyun / Ibn Sarabi
+:assembled: true
+:death_label: fl. 9th / 12th century
+:lifespan: fl. 9th / 12th century
 :excerpt: Medical Authority
 
 .. _person-serapion:
 
-Serapion
-========
+Serapion (Yahya ibn Sarafyun / Ibn Sarabi)
+==========================================
 
 *Medical Authority*
 
 Medical authority paired with Avicenna in Compendio Chapter I in Pacioli's praise of the court physician Ambrogio da Rosate.
 
-**Principal Works:** *Practica / Liber Aggregatus in Medicinis Simplicibus*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/serapion>`
 
-**Occurrences:** :doc:`Comp. Cap. 1 (DE) </de_divina_proportione/compendio/cap_01/de>`, :doc:`Comp. Cap. 1 (EN) </de_divina_proportione/compendio/cap_01/index>`, :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>`
+.. backlinks::

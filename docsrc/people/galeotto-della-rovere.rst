@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1507
 :death_label: 1507
 :lifespan: 1471 – 1507
@@ -13,4 +14,6 @@ Rovere, Cardinal Galeotto Franciotti della
 
 Nephew of Pope Julius II and patron of Luca Pacioli (Architectura Cap. XI), whose premature death in 1507 Pacioli laments.
 
-**Occurrences:** :doc:`Arch. Cap. 18 (Notes) </de_divina_proportione/architectura/cap_18/notes>`, :doc:`Arch. index </de_divina_proportione/architectura/index>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/galeotto-della-rovere>`
+
+.. backlinks::

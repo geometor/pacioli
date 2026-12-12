@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1496
 :death_label: 1496
 :lifespan: c. 1459 – 1496
@@ -13,4 +14,6 @@ Vitelli, Camillo
 
 Military commander to whom Pacioli expounded Euclid's Elements for three years across campaigns in Naples and Rome (Architectura Prohemio).
 
-**Occurrences:** :doc:`Arch. Prohemio (DE) </de_divina_proportione/architectura/dedication/de>`, :doc:`Arch. Prohemio (Notes) </de_divina_proportione/architectura/dedication/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/camillo-vitelli>`
+
+.. backlinks::

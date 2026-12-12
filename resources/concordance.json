@@ -1,0 +1,502 @@
+{
+  "schema_version": "geometor.concordance.v2",
+  "edition_scope": "pacioli",
+  "works": [
+    {
+      "slug": "durer-1525",
+      "citation_key": "durer_1525",
+      "author": "Albrecht Dürer",
+      "year": 1525,
+      "year_label": "1525",
+      "title": "Underweysung der Messung (Instruction in Measurement)",
+      "place": "Nuremberg",
+      "relation_era": "contemporary",
+      "sister_repo": "durer",
+      "books": [
+        "de_divina_proportione"
+      ],
+      "why": "Dürer traveled to Italy (Venice/Bologna, 1506-1507) during Pacioli's Venetian and Bolognese milieu and published the first folding polyhedral nets in Book IV of the Underweysung (1525), extending Pacioli and Leonardo's perspective polyhedra into constructive planar templates.",
+      "target_loci": [
+        {
+          "repo": "durer",
+          "doc": "underweysung/buch_04/index",
+          "label": "Underweysung Book IV (Solids & Folding Nets)",
+          "note": "Unfolds the regular and semi-regular polyhedra modeled by Pacioli and Leonardo."
+        },
+        {
+          "repo": "durer",
+          "doc": "bibliography/pacioli-1509",
+          "label": "Dürer Bibliography: Pacioli (1509)",
+          "note": "Cross-corpus bibliographic link inside GEOMETOR Dürer."
+        }
+      ]
+    },
+    {
+      "slug": "serlio-architettura",
+      "citation_key": "serlio_architettura",
+      "author": "Serlio, Sebastiano (1475 – c. 1554)",
+      "year": 1537,
+      "year_label": "1537",
+      "title": "I Sette Libri dell'Architettura",
+      "locus": "",
+      "relation_era": "contemporary",
+      "aliases": [
+        "serlio:architettura"
+      ],
+      "why": "RENAISSANCE ARCHITECTURAL ORDERS: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "cardano-ars-magna",
+      "citation_key": "cardano_ars_magna",
+      "author": "Cardano, Gerolamo (1501 – 1576)",
+      "year": 1545,
+      "year_label": "1545",
+      "title": "Artis Magnae, sive de Regulis Algebraicis Liber Unus",
+      "locus": "Nuremberg: Johannes Petreius, 1545, Cap. I",
+      "relation_era": "subsequent",
+      "aliases": [
+        "cardano:ars-magna"
+      ],
+      "why": "Chapter I of Cardano's Ars Magna (1545) explicitly answers Pacioli's 1494 Summa declaration on cubic equations, opening Renaissance radical algebra."
+    },
+    {
+      "slug": "vasari-vite",
+      "citation_key": "vasari_vite",
+      "author": "Vasari, Giorgio (1511 – 1574)",
+      "year": 1550,
+      "year_label": "1550",
+      "title": "Le Vite de' più eccellenti pittori, scultori, e architettori",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "vasari:vite"
+      ],
+      "why": "RENAISSANCE BIOGRAPHY & LEONARDO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "tartaglia-general-trattato",
+      "citation_key": "tartaglia_general_trattato",
+      "author": "Tartaglia, Niccolò (1499/1500 – 1557)",
+      "year": 1556,
+      "year_label": "1556",
+      "title": "General Trattato di Numeri et Misure (Venice, 1556–1560)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "tartaglia:general-trattato"
+      ],
+      "why": "VENETIAN ALGEBRA & EUCLID LINEAGE: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "caro-apologia",
+      "citation_key": "caro_apologia",
+      "author": "Caro, Annibale (1507 – 1566)",
+      "year": 1558,
+      "year_label": "1558",
+      "title": "Apologia degli Accademici di Banchi di Roma ('Ceneraccio', 1558)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "caro:apologia"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "kepler-harmonices-mundi",
+      "citation_key": "kepler_harmonices_mundi",
+      "author": "Kepler, Johannes (1571 – 1630)",
+      "year": 1619,
+      "year_label": "1619",
+      "title": "Harmonices Mundi (1619)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "kepler:harmonices-mundi"
+      ],
+      "why": "KEPLER COSMIC POLYHEDRA: Cited in critical commentary and historical lineage surrounding Pacioli's treatise.",
+      "sister_repo": "kepler",
+      "target_loci": [
+        {
+          "repo": "kepler",
+          "doc": "harmonices_mundi/index",
+          "label": "Harmonices Mundi Libri V (1619)",
+          "note": "Builds directly on Pacioli's regular and semi-regular solid congruence and cosmic polyhedral cosmology."
+        },
+        {
+          "repo": "kepler",
+          "doc": "bibliography/pacioli-1509",
+          "label": "Kepler Bibliography: Pacioli (1509)",
+          "note": "Cross-corpus bibliographic record linking Kepler back to De Divina Proportione."
+        }
+      ]
+    },
+    {
+      "slug": "pascal-fermat-correspondence-1654",
+      "citation_key": "pascal_fermat_correspondence_1654",
+      "author": "Pascal, Blaise & Pierre de Fermat",
+      "year": 1654,
+      "year_label": "1654",
+      "title": "Correspondence on the Problem of Points (La règle des partis)",
+      "locus": "Paris & Toulouse, July – October 1654",
+      "relation_era": "subsequent",
+      "aliases": [
+        "pascal-fermat:correspondence-1654"
+      ],
+      "why": "The July-October 1654 Pascal-Fermat correspondence resolves the interrupted-game Problem of Points printed in Pacioli's 1494 Summa (fol. 197r-197v), founding mathematical probability.",
+      "sister_repo": "pascal",
+      "target_loci": [
+        {
+          "repo": "pascal",
+          "doc": "index",
+          "label": "GEOMETOR Pascal Edition",
+          "note": "Pascal and Fermat's 1654 correspondence resolves the interrupted-game Problem of Points printed in Summa (1494)."
+        }
+      ],
+      "books": [
+        "summa_1494"
+      ]
+    },
+    {
+      "slug": "montucla-histoire",
+      "citation_key": "montucla_histoire",
+      "author": "Montucla, Jean-Étienne (1725 – 1799)",
+      "year": 1758,
+      "year_label": "1758",
+      "title": "Histoire des mathématiques",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "montucla:histoire"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "libri-histoire",
+      "citation_key": "libri_histoire",
+      "author": "Libri, Guillaume (1803 – 1869)",
+      "year": 1840,
+      "year_label": "1840",
+      "title": "Histoire des sciences mathématiques en Italie (Vol. III, Paris, 1840)",
+      "locus": "III",
+      "relation_era": "subsequent",
+      "aliases": [
+        "libri:histoire"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "schmidt-proportionsschluessel",
+      "citation_key": "schmidt_proportionsschluessel",
+      "author": "Schmidt, Carl (fl. 1849)",
+      "year": 1849,
+      "year_label": "1849",
+      "title": "Proportionsschlüssel: Neues System der Verhältnisse des menschlichen Körpers (Stuttgart, 1849)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "schmidt:proportionsschluessel"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "carus-proportionslehre",
+      "citation_key": "carus_proportionslehre",
+      "author": "Carus, Carl Gustav (1789 – 1869)",
+      "year": 1854,
+      "year_label": "1854",
+      "title": "Die Proportionslehre der menschlichen Gestalt (Leipzig, 1854)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "carus:proportionslehre"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "trost-proportionslehre",
+      "citation_key": "trost_proportionslehre",
+      "author": "Trost, Johann Jacob (fl. 1854 – 1866)",
+      "year": 1854,
+      "year_label": "1854",
+      "title": "Die Proportionslehre Dürer's nach ihren wesentlichen Bestimmungen (Wien, 1859)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "trost:proportionslehre"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "zeising-proportionen",
+      "citation_key": "zeising_proportionen",
+      "author": "Zeising, Adolf (1810 – 1876)",
+      "year": 1854,
+      "year_label": "1854",
+      "title": "Neue Lehre von den Proportionen des menschlichen Körpers (Leipzig, 1854)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "zeising:proportionen"
+      ],
+      "why": "GOLDEN SECTION AESTHETICS: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "harless-anatomie",
+      "citation_key": "harless_anatomie",
+      "author": "Harless, Emil (1820 – 1862)",
+      "year": 1856,
+      "year_label": "1856",
+      "title": "Lehrbuch der plastischen Anatomie (Stuttgart, 1856–1858)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "harless:anatomie"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "brocheneck-normalgestalt",
+      "citation_key": "brocheneck_normalgestalt",
+      "author": "Brocheneck (fl. mid-19th century)",
+      "year": 1860,
+      "year_label": "1860",
+      "title": "Die männliche und weibliche Normalgestalt",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "brocheneck:normalgestalt"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "quetelet-anthropometrie",
+      "citation_key": "quetelet_anthropometrie",
+      "author": "Quetelet, Adolphe (1796 – 1874)",
+      "year": 1870,
+      "year_label": "1870",
+      "title": "Anthropométrie, ou Mesure des différentes facultés de l'homme (1870)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "quetelet:anthropometrie"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "winterberg-malerbuch-1887",
+      "citation_key": "winterberg_malerbuch_1887",
+      "author": "Winterberg, Constantin (fl. 1887 – 1889)",
+      "year": 1887,
+      "year_label": "1887",
+      "title": "Das Malerbuch Lionardo da Vinci's (Jahrbücher der königlich preussischen Kunstsammlungen, 1887)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "winterberg:malerbuch-1887"
+      ],
+      "why": "CITED IN WINTERBERG INTRO: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "eitelberger-quellenschriften",
+      "citation_key": "eitelberger_quellenschriften",
+      "author": "Eitelberger von Edelberg, Rudolf (1817 – 1885) & Ilg, Albert (1847 – 1896)",
+      "year": 1889,
+      "year_label": "1889",
+      "title": "Quellenschriften für Kunstgeschichte und Kunsttechnik des Mittelalters und der Neuzeit",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "eitelberger:quellenschriften"
+      ],
+      "why": "VIENNA CRITICAL SERIES: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "winterberg-divina-proportione-1889",
+      "citation_key": "winterberg_divina_proportione_1889",
+      "author": "Winterberg, Constantin (fl. 1887 – 1889)",
+      "year": 1889,
+      "year_label": "1889",
+      "title": "Fra Luca Pacioli: Divina Proportione — Die Lehre vom Goldenen Schnitt (Wien: Carl Graeser, 1889)",
+      "locus": "",
+      "relation_era": "subsequent",
+      "aliases": [
+        "winterberg:divina-proportione-1889"
+      ],
+      "why": "CRITICAL GERMAN TRANSLATION & NOTES: Cited in critical commentary and historical lineage surrounding Pacioli's treatise."
+    },
+    {
+      "slug": "kepes-visual-grammar",
+      "citation_key": "kepes_visual_grammar",
+      "author": "György Kepes",
+      "year": 1966,
+      "year_label": "1966",
+      "title": "Module, Proportion, Symmetry, Rhythm",
+      "relation_era": "subsequent",
+      "sister_repo": "kepes",
+      "books": [
+        "de_divina_proportione"
+      ],
+      "why": "Continues the Vitruvian-Paciolian program of architectural modularity, human bodily proportion, and geometric visual grammar into twentieth-century Bauhaus and MIT design theory.",
+      "target_loci": [
+        {
+          "repo": "kepes",
+          "doc": "catalog/02_modular_proportion/index",
+          "label": "Kepes Modular Proportion Catalog",
+          "note": "Constructive study of golden and musical modular proportion systems."
+        }
+      ]
+    },
+    {
+      "slug": "livio-2002",
+      "citation_key": "livio_2002",
+      "author": "Mario Livio",
+      "year": 2002,
+      "year_label": "2002",
+      "title": "The Golden Ratio: The Story of Phi, the World's Most Astonishing Number",
+      "relation_era": "subsequent",
+      "sister_repo": "livio",
+      "books": [
+        "de_divina_proportione"
+      ],
+      "why": "Traces the historical naming of the 'divine proportion' from Luca Pacioli and Leonardo da Vinci through Renaissance painting, architecture, and modern combinatorics.",
+      "target_loci": [
+        {
+          "repo": "livio",
+          "doc": "people/renaissance-polyhedra",
+          "label": "Livio: Renaissance Polyhedra & Pacioli",
+          "note": "Documents the Pacioli-Leonardo Milan collaboration on polyhedral models."
+        }
+      ]
+    },
+    {
+      "slug": "wildberger-2005",
+      "citation_key": "wildberger_2005",
+      "author": "Norman J. Wildberger",
+      "year": 2005,
+      "year_label": "2005",
+      "title": "Divine Proportions: Rational Trigonometry to Universal Geometry",
+      "relation_era": "subsequent",
+      "sister_repo": "wildberger",
+      "books": [
+        "de_divina_proportione",
+        "summa_1494"
+      ],
+      "why": "Adopts Pacioli's Renaissance title ('Divine Proportions') for rational trigonometry over general fields, replacing transcendental angle/distance operations with polynomial quadrance and spread invariants.",
+      "target_loci": [
+        {
+          "repo": "wildberger",
+          "doc": "bibliography/pacioli1509",
+          "label": "Wildberger Bibliography: Pacioli (1509)",
+          "note": "Direct titular homage and cross-corpus bibliographic link."
+        }
+      ]
+    },
+    {
+      "slug": "knott-golden",
+      "citation_key": "knott_golden",
+      "author": "Ron Knott (GEOMETOR Catalog)",
+      "year": 2025,
+      "year_label": "GEOMETOR",
+      "title": "Fibonacci, Golden Section & Five-Cubes Geometry",
+      "relation_era": "subsequent",
+      "sister_repo": "knott",
+      "books": [
+        "de_divina_proportione"
+      ],
+      "why": "Catalogs pentagonal radicals, golden triangles, orthogonal three-golden-rectangle solid skeletons, and five-cubes-in-dodecahedron symmetries grounded in Pacioli's 1509 treatise.",
+      "target_loci": [
+        {
+          "repo": "knott",
+          "doc": "bibliography/pacioli1509",
+          "label": "Knott Bibliography: Pacioli (1509)",
+          "note": "Cross-corpus bibliographic attribution to De Divina Proportione."
+        },
+        {
+          "repo": "knott",
+          "doc": "catalog/03-solid-geometry/02-five-cubes-in-dodecahedron/index",
+          "label": "Five Cubes in the Dodecahedron",
+          "note": "Solid symmetry of the golden dodecahedral compounds."
+        }
+      ]
+    },
+    {
+      "slug": "divine-constructions",
+      "citation_key": "divine_constructions",
+      "author": "GEOMETOR Divine Section",
+      "year": 2026,
+      "year_label": "GEOMETOR",
+      "title": "Constructive Divine Proportion & Minimal Compass Methods",
+      "relation_era": "subsequent",
+      "sister_repo": "divine",
+      "books": [
+        "de_divina_proportione"
+      ],
+      "why": "Provides modern exact compass-and-straightedge and minimal-step constructions of the extreme and mean ratio studied across Pacioli's thirteen marvelous effects (De Divina Proportione Cap. VII-XXIII).",
+      "target_loci": [
+        {
+          "repo": "divine",
+          "doc": "constructions/people/luca-pacioli",
+          "label": "GEOMETOR Divine: Fra Luca Pacioli",
+          "note": "Records Pacioli's role in the extreme-and-mean ratio tradition."
+        },
+        {
+          "repo": "divine",
+          "doc": "constructions/01-minimal-compass/01-euclid-ii-11/index",
+          "label": "Minimal Construction of Euclid II.11",
+          "note": "Exact symbolic compass-only and minimal-step golden cuts."
+        }
+      ]
+    },
+    {
+      "slug": "orders-classification",
+      "citation_key": "orders_classification",
+      "author": "PHOTON Orders Canon",
+      "year": 2026,
+      "year_label": "PHOTON",
+      "title": "Classic Classification Systems & Structured Knowledge Trees",
+      "relation_era": "subsequent",
+      "sister_repo": "orders",
+      "books": [
+        "summa_1494"
+      ],
+      "why": "Situates Pacioli's systematic Venetian double-entry bookkeeping (Distinctio IX, Tractatus de Computis et Scripturis) and Boethian proportion hierarchies within the historical canon of formal accounting and knowledge organization.",
+      "target_loci": [
+        {
+          "repo": "orders",
+          "doc": "canon/index",
+          "label": "Orders Canon of Formal Classifications",
+          "note": "Historical taxonomy from scholastic trees and double-entry ledgers to modern facets."
+        }
+      ]
+    },
+    {
+      "slug": "polyhedra-atlas",
+      "citation_key": "polyhedra_atlas",
+      "author": "GEOMETOR Polyhedra",
+      "year": 2026,
+      "year_label": "GEOMETOR",
+      "title": "Exact 3D Polyhedra & Leonardo Tabulae",
+      "relation_era": "subsequent",
+      "sister_repo": "polyhedra",
+      "books": [
+        "de_divina_proportione"
+      ],
+      "why": "Implements exact symbolic Q(phi) vertex coordinates, duals, truncations, stellations, and 3D interactive meshes for all sixty perspective woodcut plates drawn by Leonardo da Vinci for Pacioli's 1509 De Divina Proportione.",
+      "target_loci": [
+        {
+          "repo": "polyhedra",
+          "doc": "leonardo/index",
+          "label": "Leonardo Polyhedral Atlas (60 Tabulae)",
+          "note": "Symbolic reconstruction of every regular, abscisum, and elevatum plate."
+        },
+        {
+          "repo": "polyhedra",
+          "doc": "golden/index",
+          "label": "Golden-Section Polyhedral Geometry",
+          "note": "Orthogonal golden-rectangle embeddings of icosahedron and dodecahedron."
+        }
+      ]
+    }
+  ],
+  "propositions": []
+}

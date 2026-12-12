@@ -1,0 +1,957 @@
+{
+  "adolf-zeising": {
+    "name": "Zeising, Adolf",
+    "dates": "1810 – 1876",
+    "role": "German Aesthetic Theorist and Morphologist",
+    "bio": "Author of Neue Lehre von den Proportionen des menschlichen Körpers (Leipzig, 1854), which sought to establish the Golden Section as the universal morphological law of the human body, nature, and classical art; discussed by Winterberg in the Einleitung (fn. 4)."
+  },
+  "adolphe-quetelet": {
+    "name": "Quetelet, Adolphe",
+    "dates": "1796 – 1874",
+    "role": "Belgian Astronomer, Mathematician, and Founder of Anthropometry",
+    "bio": "Author of Sur l'homme (1835) and Anthropométrie, ou Mesure des différentes facultés de l'homme (1870); cited by Winterberg in the Einleitung for establishing statistical anthropometry."
+  },
+  "agostino-barbarigo": {
+    "name": "Barbarigo, Agostino",
+    "dates": "1419 – 1501",
+    "role": "Doge of the Republic of Venice (1486 – 1501)",
+    "bio": "Doge of Venice under whose signory Paganino de' Paganini and Fra Luca Pacioli were granted a ten-year printing privilege recorded in the colophon of Part II, fol. 76r."
+  },
+  "al-khwarizmi": {
+    "name": "al-Khwārizmī, Muḥammad ibn Mūsā",
+    "dates": "c. 780 – c. 850",
+    "role": "Founder of Hisāb al-jabr wa'l-muqābala in Baghdad",
+    "bio": "Established the six canonical positive-coefficient linear and quadratic equations and their geometric gnomon demonstrations inherited by Leonardo Pisano and expounded in Summa Part I, Dist. VIII (fols. 145r–146r)."
+  },
+  "albert-ilg": {
+    "name": "Ilg, Albert",
+    "dates": "1847 – 1896",
+    "role": "Austrian Art Historian and Editor of Quellenschriften (Neue Folge)",
+    "bio": "Director at the Kunsthistorisches Museum in Vienna who succeeded Rudolf von Eitelberger as general editor of the Neue Folge of Quellenschriften für Kunstgeschichte und Kunsttechnik, in which Winterberg's 1889 edition of Pacioli appeared as Band II."
+  },
+  "alberti": {
+    "name": "Alberti, Leon Battista",
+    "dates": "1404 – 1472",
+    "role": "Florentine Humanist, Architect, and Theorist",
+    "bio": "Hosted young Luca Pacioli for several months in his own home in Rome during the pontificate of Pope Paul II (Pietro Barbo); author of De Re Aedificatoria, De Pictura, and De Statua."
+  },
+  "albumasar": {
+    "name": "Albumasar (Abū Maʿshar al-Balkhī)",
+    "dates": "787 – 886 AD",
+    "role": "Persian Astronomer and Astrologer in Baghdad",
+    "bio": "Author of the Introductorium in Astronomiam, cited by Pacioli in Compendio Chapter II among the foremost authorities in astronomy."
+  },
+  "alexander-the-great": {
+    "name": "Alexander III of Macedon (Alexander the Great)",
+    "dates": "356 – 323 BC",
+    "role": "King of Macedon",
+    "bio": "Patron of the architect Dinocrates in the founding of Alexandria (Architectura Prohemio)."
+  },
+  "alfonso-x": {
+    "name": "Alfonso X of Castile ('El Sabio')",
+    "dates": "1221 – 1284",
+    "role": "King of Castile and León, Patron of the Alfonsine Tables",
+    "bio": "Royal patron of the Alfonsine Tables (Tabulae Alfonsinae), cited by Pacioli in Compendio Chapter II among the great astronomical authorities."
+  },
+  "alfraganus": {
+    "name": "Alfraganus (Aḥmad ibn Muḥammad ibn Kathīr al-Farghānī)",
+    "dates": "fl. 9th century AD",
+    "role": "Abbasid Astronomer",
+    "bio": "Author of the Elements of Astronomy (Liber de Aggregationibus Scientiae Stellarum), cited by Pacioli in Compendio Chapter II."
+  },
+  "aloisio-marliani": {
+    "name": "Marliani, Aloisio (Luigi Marliano)",
+    "dates": "c. 1460 – 1521",
+    "role": "Milanese Physician, Humanist, and Later Bishop of Tuy",
+    "bio": "Ducal physician to Ludovico Sforza (and later to Emperor Maximilian I and Charles V); participant in the 1498 Milan disputation."
+  },
+  "ambrogio-da-rosate": {
+    "name": "Ambrogio Varese da Rosate",
+    "dates": "c. 1437 – 1522",
+    "role": "Ducal Physician and Court Astrologer to Ludovico Sforza",
+    "bio": "Professor at Pavia and chief physician and astrologer at the Sforza court; participant in the 1498 scientific duel in the Castello Sforzesco."
+  },
+  "andrea-da-novara": {
+    "name": "Andrea da Novara",
+    "dates": "fl. 1498",
+    "role": "Physician and Astronomer at the Sforza Court",
+    "bio": "Participant in the February 9, 1498 scientific disputation at the Castello Sforzesco in Milan."
+  },
+  "andrea-mocenigo": {
+    "name": "Mocenigo, Andrea",
+    "dates": "1473 – 1542",
+    "role": "Venetian Patrician, Philosopher, and Historian",
+    "bio": "Doctor of philosophy from the University of Padua, Venetian senator, and dedicatee of Daniele Gaetani's 1509 prefatory epistle in De Divina Proportione."
+  },
+  "annibale-caro": {
+    "name": "Caro, Annibale",
+    "dates": "1507 – 1566",
+    "role": "Italian Humanist, Poet, and Translator of the Aeneid",
+    "bio": "Cited by Winterberg in the Einleitung for coining the famous satirical epithet 'Ceneraccio' ('bundle of ash-lye') to characterize Pacioli's hybrid Latin-Tuscan-Lombard prose style."
+  },
+  "antonio-capella": {
+    "name": "Capella, Marcantonio (M. Ant. Capella)",
+    "dates": "fl. 1509",
+    "role": "Franciscan Scholar and Editorial Reviewer of the 1509 Venice Edition",
+    "bio": "Credited on the 1509 title page ('M. Ant. Capella eruditiss. recensente') as editorial reviser of De Divina Proportione."
+  },
+  "apelles": {
+    "name": "Apelles of Kos",
+    "dates": "fl. 4th century BC",
+    "role": "Classical Greek Painter",
+    "bio": "Court painter to Alexander the Great; Pacioli declares in Chapters I and XXIII that Apelles, Myron, and Polykleitos must yield before Leonardo da Vinci's Last Supper."
+  },
+  "apuleius": {
+    "name": "Apuleius of Madaura",
+    "dates": "c. 124 – after 170 AD",
+    "role": "Middle Platonic Philosopher and Rhetorician",
+    "bio": "Author of De Platone et eius Dogmate, cited with Chalcidius and Macrobius in Compendio Chapter LV on Platonic natural philosophy."
+  },
+  "archimedes": {
+    "name": "Archimedes of Syracuse",
+    "dates": "c. 287 – 212 BC",
+    "role": "Greek Geometer, Physicist, and Military Engineer",
+    "bio": "Celebrated by Pacioli both for his defense of Syracuse against Marcus Claudius Marcellus using geometrical war machines and for his measurement of the circle (3 10/71 < π < 3 1/7), sphere, and cylinder, as well as the semi-regular (Archimedean) polyhedra.",
+    "site_url": "https://geometor.github.io/archimedes/",
+    "sister_repo": "archimedes"
+  },
+  "aristotle": {
+    "name": "Aristotle of Stagira",
+    "dates": "384 – 322 BC",
+    "role": "Greek Philosopher ('El Philosopho' / 'Il Maestro di color che sanno')",
+    "bio": "Cited throughout De Divina Proportione on the primacy of mathematical certainty ('in primo gradu certitudinis'), sense perception ('nihil est in intellectu quin prius fuerit in sensu'), philosophical wonder ('propter admirari'), and the rejection of the void (De Caelo).",
+    "site_url": "https://geometor.github.io/aristotle/",
+    "sister_repo": "aristotle"
+  },
+  "augustine": {
+    "name": "Augustine of Hippo, St. (Aurelius Augustinus)",
+    "dates": "354 – 430 AD",
+    "role": "Bishop of Hippo and Doctor of the Church",
+    "bio": "Author of De Civitate Dei, cited by Pacioli in Compendio Chapter II on the supreme Artisan who created all things in number, weight, and measure."
+  },
+  "augustus": {
+    "name": "Augustus, Caesar (Octavian)",
+    "dates": "63 BC – 14 AD",
+    "role": "First Roman Emperor",
+    "bio": "Cited in Compendio Chapter LXIX alongside the Temple of Universal Peace in Rome as a classical parallel to Ludovico Sforza's patronage of Santa Maria delle Grazie."
+  },
+  "averroes": {
+    "name": "Averroes (Ibn Rushd)",
+    "dates": "1126 – 1198",
+    "role": "Andalusian Philosopher and Commentator on Aristotle",
+    "bio": "Cited with Aristotle in Compendio Chapter I (from Metaphysics II comm. 16) for the maxim that the mathematical sciences stand in the first degree of certainty ('in primo gradu certitudinis')."
+  },
+  "avicenna": {
+    "name": "Avicenna (Ibn Sīnā)",
+    "dates": "980 – 1037",
+    "role": "Persian Physician, Astronomer, and Philosopher",
+    "bio": "Author of the Canon Medicinae; cited in Compendio Chapter I both among the authorities expounded by Ambrogio da Rosate and alongside Galen and Hippocrates on the seat of vital spirit."
+  },
+  "bartolus": {
+    "name": "Bartolus of Sassoferrato (Bartolo da Sassoferrato)",
+    "dates": "1313 – 1357",
+    "role": "Medieval Italian Jurist and Commentator on Roman Law",
+    "bio": "Cited by Pacioli in Compendio Chapter II for his geometric treatise De Fluminibus seu Tyberiadis ('la Teberina'), which used Euclidean compass-and-straightedge constructions to divide alluvial river deposits."
+  },
+  "biagio-pelacani": {
+    "name": "Pelacani da Parma, Biagio (Blasius of Parma)",
+    "dates": "c. 1347 – 1416",
+    "role": "Scholastic Natural Philosopher and Theorist of Proportions",
+    "bio": "Cited on Part I, fol. 1v and in Distinctio VI on kinematic and geometric proportions."
+  },
+  "boethius": {
+    "name": "Boethius, Anicius Manlius Severinus",
+    "dates": "c. 477 – 524 AD",
+    "role": "Roman Philosopher and Theorist of the Quadrivium",
+    "bio": "Author of De Institutione Arithmetica and De Institutione Musica; cited by Pacioli on the fourfold classification of the mathematical disciplines (Quadrivium) and on equality as the principle of all proportions (Musica II.15)."
+  },
+  "bramante": {
+    "name": "Bramante, Donato",
+    "dates": "1444 – 1514",
+    "role": "Renaissance Architect",
+    "bio": "Active alongside Leonardo da Vinci and Luca Pacioli at the Sforza court in Milan; designed the tribune of Santa Maria delle Grazie and the sacristy of Santa Maria presso San Satiro, whose perspective domes Pacioli relates to the 72-base body in Chapter LIV."
+  },
+  "brocheneck": {
+    "name": "Brocheneck",
+    "dates": "fl. mid-19th century",
+    "role": "German Writer on Human Proportions",
+    "bio": "Author of Die männliche und weibliche Normalgestalt, cited by Winterberg in the Einleitung (fn. 4) among the nineteenth-century followers of the Golden Section canon."
+  },
+  "callimachus": {
+    "name": "Callimachus (Catatechnos)",
+    "dates": "fl. late 5th century BC",
+    "role": "Athenian Sculptor and Architect",
+    "bio": "Recounted in Architectura Chapter VII (from Vitruvius IV.1.9–10) as the inventor of the Corinthian capital after seeing acanthus leaves growing around a basket on the grave of a maiden of Corinth."
+  },
+  "camillo-vitelli": {
+    "name": "Vitelli, Camillo",
+    "dates": "c. 1459 – 1496",
+    "role": "Umbrian Condottiere of Città di Castello",
+    "bio": "Military commander to whom Pacioli expounded Euclid's Elements for three years across campaigns in Naples and Rome (Architectura Prohemio)."
+  },
+  "campanus": {
+    "name": "Campanus of Novara (Giovanni Campano)",
+    "dates": "c. 1220 – 1296",
+    "role": "Medieval Mathematician, Astronomer, and Commentator on Euclid",
+    "bio": "Chaplain to Pope Urban IV and author of the standard medieval Latin redaction and commentary on Euclid's Fifteen Books (printed by Ratdolt in 1482 and revised by Pacioli in 1509), praised by Pacioli for his remarks on IX.16 and XIV.10."
+  },
+  "cardano": {
+    "name": "Cardano, Gerolamo",
+    "dates": "1501 – 1576",
+    "role": "Milanese Physician and Algebraist; Author of the Ars Magna (1545)",
+    "bio": "Opened Chapter I of his Ars Magna (1545) by recalling Fra Luca Pacioli's 1494 declaration that cubics were as impossible as squaring the circle before publishing the general cubic and quartic solutions of del Ferro, Tartaglia, and Ferrari."
+  },
+  "carl-fromme": {
+    "name": "Fromme, Carl (k. k. Hofbuchdruckerei Carl Fromme)",
+    "dates": "1828 – 1884 (Firm active 1889)",
+    "role": "Imperial-Royal Court Printer in Vienna",
+    "bio": "Viennese court printing house (k. k. Hofbuchdruckerei Carl Fromme) that printed Constantin Winterberg's 1889 edition of Pacioli's Divina Proportione."
+  },
+  "carl-graeser": {
+    "name": "Graeser, Carl",
+    "dates": "1849 – 1899",
+    "role": "Viennese Publisher (Verlagsbuchhändler)",
+    "bio": "Publisher of the Neue Folge of Quellenschriften für Kunstgeschichte in Vienna (Verlag von Carl Graeser, 1889)."
+  },
+  "carl-gustav-carus": {
+    "name": "Carus, Carl Gustav",
+    "dates": "1789 – 1869",
+    "role": "German Physician, Natural Philosopher, Anatomist, and Painter",
+    "bio": "Author of Die Proportionslehre der menschlichen Gestalt (1854) and Symbolik der menschlichen Gestalt (1853), proposing the vertebral column length (divided into thirds, the 'module') as the organic unit of bodily proportion; cited by Winterberg in the Einleitung."
+  },
+  "carl-schmidt": {
+    "name": "Schmidt, Carl",
+    "dates": "fl. 1849",
+    "role": "German Art Theorist and Anatomist",
+    "bio": "Author of Proportionsschlüssel: Neues System der Verhältnisse des menschlichen Körpers (Stuttgart, 1849), which modified Carus's vertebral module to include the cranial bones for measuring the extremities; cited by Winterberg in the Einleitung."
+  },
+  "catano-catani": {
+    "name": "Catani, Catano (da Borgo Sansepolcro)",
+    "dates": "fl. late 15th century",
+    "role": "Merchant of Borgo Sansepolcro in Florence",
+    "bio": "Compatriot of Luca Pacioli with whom Pacioli visited the Villa del Tovaglia outside Florence (Architectura Cap. VIII)."
+  },
+  "chalcidius": {
+    "name": "Chalcidius (Calcidio)",
+    "dates": "fl. 4th century AD",
+    "role": "Late Antique Translator and Commentator on Plato's Timaeus",
+    "bio": "Cited by Pacioli in Compendio Chapter LV alongside Apuleius and Macrobius as a principal Latin authority on Plato's Timaeus and the five cosmic solids."
+  },
+  "cicero": {
+    "name": "Cicero, Marcus Tullius",
+    "dates": "106 – 43 BC",
+    "role": "Roman Orator, Statesman, and Philosopher",
+    "bio": "Author of De Natura Deorum, cited by Pacioli in Compendio Chapter LVII for the anecdote of Hiero and Simonides."
+  },
+  "ciriaco-palamides": {
+    "name": "Palamides, Messer Ciriaco (da Borgo Sansepolcro)",
+    "dates": "fl. 1500",
+    "role": "Knight of the Golden Spur from Borgo Sansepolcro",
+    "bio": "Fellow townsman of Pacioli honored by Duke Guidobaldo da Montefeltro of Urbino, praised in the Dedication of the Tractato de l'Architectura."
+  },
+  "daniele-gaetani": {
+    "name": "Gaetani, Daniele (Danielis Caietanus Cremonensis)",
+    "dates": "c. 1465 – 1528",
+    "role": "Humanist of Cremona and Author of the 1509 Prefatory Epistle and Epigram",
+    "bio": "Cremonese philologist and lecturer in Padua and Venice; composed the Latin title-page epigram ('Natura omnipotens produxit corpora quinque') and the laudatory epistle to Andrea Mocenigo styling Pacioli 'a second Nicomachus of our age'."
+  },
+  "dinocrates": {
+    "name": "Dinocrates of Rhodes",
+    "dates": "fl. late 4th century BC",
+    "role": "Greek Architect and Urban Planner to Alexander the Great",
+    "bio": "Recounted in the Dedication of the Tractato de l'Architectura (from Vitruvius Book II Preface) for presenting himself before Alexander the Great and designing the city of Alexandria in Egypt."
+  },
+  "dionysius": {
+    "name": "Dionysius (Historian and Geometer)",
+    "dates": "fl. 1st century BC",
+    "role": "Greek Historian and Geometer",
+    "bio": "Cited in Compendio Chapter II (Dionysius of Halicarnassus, Roman Antiquities) and Chapter LVI (Dionysius the Geometer / Dionysodorus on the definition of the sphere)."
+  },
+  "domenico-ponzone": {
+    "name": "Ponzone, Fra Domenico, O.F.M.",
+    "dates": "fl. 1498",
+    "role": "Franciscan Preacher and Theologian",
+    "bio": "Celebrated Franciscan herald of Sacred Scripture present at the February 9, 1498 disputation in Milan."
+  },
+  "duns-scotus": {
+    "name": "Duns Scotus, John, O.F.M. ('Il Dottor Sottile')",
+    "dates": "c. 1266 – 1308",
+    "role": "Franciscan Scholastic Philosopher and Theologian",
+    "bio": "Praised by Pacioli in Compendio Chapter II for attaining the loftiest speculations of theology through his mastery of Euclid's Elements, particularly in Book II of his Commentary on the Sentences on the definitive location of angels and indivisibles."
+  },
+  "emil-harless": {
+    "name": "Harless, Emil",
+    "dates": "1820 – 1862",
+    "role": "German Physiologist and Professor of Plastic Anatomy in Munich",
+    "bio": "Author of Lehrbuch der plastischen Anatomie (Stuttgart, 1856–1858), cited by Winterberg in the Einleitung (fn. 5) for empirically refuting Zeising's Golden Section canon through anatomical measurement of the living body."
+  },
+  "euclid": {
+    "name": "Euclid of Alexandria (identified by Pacioli as Euclid of Megara)",
+    "dates": "fl. c. 300 BC",
+    "role": "Greek Geometer and Author of the Elements",
+    "bio": "Revered by Pacioli as 'nostra guida' and 'archimandrita' of the mathematical disciplines; Books II, V, VI, X–XIII (and Books XIV–XV of Hypsicles/Campanus) form the demonstrative backbone of De Divina Proportione.",
+    "site_url": "https://geometor.github.io/euclid/",
+    "sister_repo": "euclid",
+    "aliases": [
+      "euclid-of-alexandria"
+    ],
+    "book_notes": {
+      "summa_1494": "Revered throughout the Summa as the supreme deductive authority across arithmetic (Books VII–IX), proportion (Book V), irrational binomials and apotomes (Book X), plane geometry (Books I–VI), and the regular solids (Books XI–XIII)."
+    }
+  },
+  "euclid-of-megara": {
+    "name": "Euclid of Megara",
+    "dates": "c. 435 – c. 365 BC",
+    "role": "Greek Socratic Philosopher and Founder of the Megarian School",
+    "bio": "Disciple of Socrates from Megara whom medieval and Renaissance writers—including Campanus and Luca Pacioli ('Euclide Megarense')—habitually conflated with the Alexandrian geometer Euclid; glossed by Winterberg in Compendio Chapter II, fn. 2."
+  },
+  "federico-da-montefeltro": {
+    "name": "Montefeltro, Federico da, Duke of Urbino",
+    "dates": "1422 – 1482",
+    "role": "Duke of Urbino, Condottiero, and Humanist Patron",
+    "bio": "Builder of the Palazzo Ducale in Urbino, around whose base he commissioned the carved stone frieze of ancient and modern military machines and mathematical instruments praised by Pacioli in Chapter II.",
+    "book_notes": {
+      "summa_1494": "Father of Guidobaldo da Montefeltro; patron of Piero della Francesca, Francesco di Giorgio Martini, and Luciano Laurana, celebrated by Pacioli on prelim. fol. 2v for the architectural proportion of the Ducal Palace of Urbino."
+    }
+  },
+  "fermat": {
+    "name": "Fermat, Pierre de",
+    "dates": "1607 – 1665",
+    "role": "French Mathematician and Co-Founder of Probability and Number Theory",
+    "bio": "Resolved both two-player and multi-player cases of Pacioli's Problem of Points in 1654 via equiprobable completion sequences and discovered Fermat's Little Theorem governing Mersenne primes (cf. Summa fol. 8r)."
+  },
+  "ferrante-of-naples": {
+    "name": "Ferrante I (Ferdinand I of Naples)",
+    "dates": "1423 – 1494",
+    "role": "Aragonese King of Naples (r. 1458–1494)",
+    "bio": "Royal patron under whom Luca Pacioli taught mathematics and Euclid at the University of Naples; glossed by Winterberg in the Dedication of the Tractato de l'Architectura (fn. 2)."
+  },
+  "fibonacci": {
+    "name": "Fibonacci (Leonardo Pisano)",
+    "dates": "c. 1170 – c. 1240/50",
+    "role": "Italian Mathematician",
+    "bio": "Author of the Liber Abaci (1202) and Practica Geometriae (1220), primary medieval sources for Pacioli's Summa de Arithmetica and abacus algebra."
+  },
+  "fra-giocondo": {
+    "name": "Giocondo, Fra Giovanni (da Verona)",
+    "dates": "c. 1433 – 1515",
+    "role": "Franciscan Friar, Architect, Antiquarian, and Classical Scholar",
+    "bio": "Editor of the first illustrated printed edition of Vitruvius (M. Vitruvii per Iocundum solito castigatior factus, Venice, 1511), lectured on Vitruvius in Paris, and succeeded Bramante as co-architect of St. Peter's; cited by Winterberg in the Einleitung (fn. 8)."
+  },
+  "francesco-busti": {
+    "name": "Busti, Fra Francesco, O.F.M.",
+    "dates": "fl. 1498",
+    "role": "Franciscan Theologian and Regent of San Francesco Grande in Milan",
+    "bio": "Regent Master of the Franciscan Studium in Milan at the time of the February 9, 1498 disputation."
+  },
+  "francesco-pepi": {
+    "name": "Pepi, Francesco",
+    "dates": "1450 – 1513",
+    "role": "Florentine Ambassador to Milan and Statesman",
+    "bio": "Florentine orator and diplomat who served alongside Francesco Soderini in Milan and witnessed Pacioli's presentation of De Divina Proportione to Ludovico Sforza."
+  },
+  "francesco-sansone": {
+    "name": "Sansone, Fra Francesco (Nanni) da Brescia, O.F.M.",
+    "dates": "1414 – 1499",
+    "role": "Minister General of the Franciscan Order (1475–1499)",
+    "bio": "Presided over the General Chapter of the Franciscan Order celebrated in Milan in 1498 under the patronage of Ludovico Sforza."
+  },
+  "francesco-sforza": {
+    "name": "Sforza, Francesco I, Duke of Milan",
+    "dates": "1401 – 1466",
+    "role": "Founder of the Sforza Dynasty of Milan and Condottiero",
+    "bio": "Father of Ludovico Sforza; honored by Leonardo da Vinci's bronze equestrian colossus and remembered by Pacioli for the massive bridge cables hung as votive trophies in San Fortunato at Todi."
+  },
+  "francesco-soderini": {
+    "name": "Soderini, Cardinal Francesco, Bishop of Volterra",
+    "dates": "1453 – 1524",
+    "role": "Cardinal of Volterra, Florentine Ambassador, and Patron of Pacioli",
+    "bio": "Brother of Gonfaloniere Piero Soderini; served as Florentine ambassador to the court of Milan when Pacioli presented De Divina Proportione to Ludovico Sforza, and praised by Pacioli as 'my singular patron, to whom I owe my very life'."
+  },
+  "francis-of-assisi": {
+    "name": "Francis of Assisi, St.",
+    "dates": "1181/1182 – 1226",
+    "role": "Founder of the Order of Friars Minor (Seraphic Order)",
+    "bio": "Founder of Pacioli's Franciscan ('Minorite' / 'Seraphic') Order."
+  },
+  "frontinus": {
+    "name": "Frontinus, Sextus Julius",
+    "dates": "c. 40 – 103 AD",
+    "role": "Roman Senator, Engineer, and Military Writer",
+    "bio": "Author of Strategemata and De Aquaeductu, cited alongside Vegetius in Compendio Chapter II."
+  },
+  "gabriele-pirovano": {
+    "name": "Pirovano, Gabriele",
+    "dates": "d. 1512",
+    "role": "Milanese Physician and Astrologer",
+    "bio": "Ducal physician at the Sforza court and author of De Astronomiae Veritate; participant in the February 9, 1498 disputation."
+  },
+  "galeazzo-sanseverino": {
+    "name": "Sanseverino, Galeazzo da",
+    "dates": "c. 1458 – 1525",
+    "role": "Captain General of the Sforza Armies and Patron of Pacioli",
+    "bio": "Son-in-law of Ludovico Sforza, close friend of Leonardo da Vinci, and 'peculiar patrone' of Luca Pacioli in Milan; recipient of one of the three presentation manuscripts of De Divina Proportione (now in the Biblioteca Ambrosiana)."
+  },
+  "galen": {
+    "name": "Galen of Pergamon",
+    "dates": "129 – c. 216 AD",
+    "role": "Greek Physician and Medical Philosopher",
+    "bio": "Cited in Compendio Chapter I alongside Avicenna and Hippocrates to illustrate the contrasting opinions of physicians versus the demonstrative certainty of mathematicians."
+  },
+  "galeotto-della-rovere": {
+    "name": "Rovere, Cardinal Galeotto Franciotti della",
+    "dates": "1471 – 1507",
+    "role": "Cardinal of San Pietro in Vincoli and Vice-Chancellor of the Roman Church",
+    "bio": "Nephew of Pope Julius II and patron of Luca Pacioli (Architectura Cap. XI), whose premature death in 1507 Pacioli laments."
+  },
+  "geber": {
+    "name": "Geber (Jābir ibn Aflaḥ of Seville)",
+    "dates": "c. 1100 – c. 1150",
+    "role": "Andalusian Mathematician and Astronomer",
+    "bio": "Author of the Flores Almagesti (Correction of the Almagest), translated into Latin by Gerard of Cremona and cited by Pacioli in Compendio Chapter II."
+  },
+  "giacomo-andrea": {
+    "name": "Giacomo Andrea da Ferrara",
+    "dates": "d. 1500",
+    "role": "Architect, Military Engineer, and Commentator on Vitruvius",
+    "bio": "Close friend of Leonardo da Vinci ('suo quarto fratello') and Luca Pacioli at the Sforza court in Milan; celebrated as the most accurate follower of the works of Vitruvius."
+  },
+  "gian-giacomo-trivulzio": {
+    "name": "Trivulzio, Gian Giacomo",
+    "dates": "1440/1441 – 1518",
+    "role": "Milanese Condottiere and Marshal of France",
+    "bio": "Celebrated military commander praised by Pacioli in the Dedication of the Tractato de l'Architectura for his discourse on military and Vitruvian architecture in Naples."
+  },
+  "giorgio-sommaripa": {
+    "name": "Sommaripa, Giorgio",
+    "dates": "c. 1435 – 1504",
+    "role": "Veronese Patrician and Vernacular Poet",
+    "bio": "Author of the Italian caudate sonnet celebrating Pacioli's universal synthesis of arithmetic, geometry, and Venetian double-entry ledger craft on prelim. fol. 1v."
+  },
+  "giovan-battista-soderini": {
+    "name": "Soderini, Giovan Battista",
+    "dates": "fl. 1509",
+    "role": "Florentine Patrician",
+    "bio": "Nephew of Piero Soderini mentioned in Pacioli's 1509 dedicatory epistle."
+  },
+  "giovan-marco-canozi": {
+    "name": "Canozi, Giovan Marco (da Lendinara)",
+    "dates": "d. 1525",
+    "role": "Italian Architect and Perspective Master",
+    "bio": "Son of Lorenzo Canozi da Lendinara; praised by Pacioli in the Dedication of the Tractato de l'Architectura among the disciples with whom he discussed Vitruvian architecture."
+  },
+  "giovan-vittorio-soderini": {
+    "name": "Soderini, Giovan Vittorio",
+    "dates": "1460 – 1528",
+    "role": "Florentine Jurist (Doctor of Both Laws) and Statesman",
+    "bio": "Brother of Piero and Cardinal Francesco Soderini, praised in Pacioli's 1509 dedicatory epistle for his legal and mathematical learning."
+  },
+  "giovanni-bianchini": {
+    "name": "Bianchini, Giovanni",
+    "dates": "c. 1410 – after 1469",
+    "role": "Italian Mathematician and Astronomer at the Court of Ferrara",
+    "bio": "Professor at the University of Ferrara and author of astronomical and trigonometric tables (Tabulae astronomicae), cited by Pacioli in Compendio Chapter II."
+  },
+  "giovanni-pontano": {
+    "name": "Pontano, Giovanni Gioviano",
+    "dates": "1429 – 1503",
+    "role": "Neapolitan Humanist, Poet, and Royal Secretary",
+    "bio": "Head of the Accademia Pontaniana and chief minister to King Ferrante of Naples; cited by Pacioli in the Dedication of the Tractato de l'Architectura."
+  },
+  "girolamo-riario": {
+    "name": "Riario, Count Girolamo, Lord of Imola and Forlì",
+    "dates": "1443 – 1488",
+    "role": "Captain General of the Church and Nephew of Pope Sixtus IV",
+    "bio": "Host of the architectural gathering at his palace construction in Rome (now Palazzo Altemps) with Melozzo da Forlì and Luca Pacioli recounted in Compendio Cap. LVII."
+  },
+  "gometius": {
+    "name": "Gometius Hispanus (Frei Gomes de Lisboa), O.F.M.",
+    "dates": "c. 1440 – 1513",
+    "role": "Franciscan Scholastic Theologian and Vicar General",
+    "bio": "Portuguese-born Franciscan Regent Master at Pavia and Vicar General of the Conventual Franciscans; participant in the 1498 Milan disputation."
+  },
+  "guidobaldo-da-montefeltro": {
+    "name": "Montefeltro, Guidobaldo da, Duke of Urbino",
+    "dates": "1472 – 1508",
+    "role": "Duke of Urbino and Patron of Luca Pacioli",
+    "bio": "Son of Federico da Montefeltro and kinsman of Ludovico Sforza; dedicatee of Pacioli's Summa de Arithmetica, Geometria, Proportioni et Proportionalita (1494) and recipient of a complete set of wooden polyhedra models.",
+    "aliases": [
+      "guidobaldo"
+    ],
+    "book_notes": {
+      "summa_1494": "Son of Federico da Montefeltro and Battista Sforza; humanist prince of Urbino to whom Pacioli dedicated both the Italian and Latin dedicatory epistles of the 1494 Summa and fashioned wooden models of the regular and dependent polyhedra."
+    }
+  },
+  "guillaume-libri": {
+    "name": "Libri, Guillaume (Guglielmo Libri Carucci dalla Sommaja)",
+    "dates": "1803 – 1869",
+    "role": "Franco-Italian Mathematician and Historian of Science",
+    "bio": "Author of Histoire des sciences mathématiques en Italie (4 vols., Paris, 1838–1841), cited by Winterberg in the Einleitung (fn. 1 & 8) on the printing history of Pacioli's Summa and Divina Proportione and on Piero della Francesca's manuscripts."
+  },
+  "heinrich-ludwig": {
+    "name": "Ludwig, Heinrich",
+    "dates": "1829 – 1897",
+    "role": "German Painter and Leonardo da Vinci Scholar in Rome",
+    "bio": "Edited and translated Leonardo da Vinci's Trattato della Pittura (Das Buch von der Malerei, Quellenschriften Band XV–XVIII, 1882) and inspired Rudolf von Eitelberger and Constantin Winterberg in Rome to undertake the critical edition of Pacioli's Divina Proportione."
+  },
+  "heron": {
+    "name": "Heron of Alexandria",
+    "dates": "fl. 1st century AD",
+    "role": "Alexandrian Geometer and Engineer",
+    "bio": "Discoverer of the semiperimeter area formula sqrt(s(s-a)(s-b)(s-c)) transmitted via Arabic intermediaries and Leonardo Pisano into Summa Part II, Dist. I, Cap. 8 (fol. 9v).",
+    "site_url": "https://geometor.github.io/heron/",
+    "sister_repo": "heron"
+  },
+  "hiero": {
+    "name": "Hiero I of Syracuse",
+    "dates": "d. 467 BC",
+    "role": "Tyrant of Syracuse",
+    "bio": "Cited in Compendio Chapter LVII (from Cicero's De Natura Deorum I.60) for asking the poet Simonides to define the nature of God."
+  },
+  "hippocrates": {
+    "name": "Hippocrates of Kos",
+    "dates": "c. 460 – c. 370 BC",
+    "role": "Greek Physician",
+    "bio": "Cited in Compendio Chapter I alongside Galen and Avicenna."
+  },
+  "hypsicles": {
+    "name": "Hypsicles of Alexandria",
+    "dates": "c. 190 – c. 120 BC",
+    "role": "Greek Mathematician and Astronomer",
+    "bio": "Author of Book XIV of the Euclidean corpus on the comparison of the regular icosahedron and dodecahedron inscribed in the same sphere."
+  },
+  "ion": {
+    "name": "Ion (Mythical Founder of Ionia)",
+    "dates": "Mythological",
+    "role": "Athenian Leader of the Ionian Colonists",
+    "bio": "Son of Xuthus and Creusa; cited in Architectura Chapter VII (from Vitruvius IV.1) as the founder of Ionia and eponym of the Ionic order."
+  },
+  "ippolito-deste": {
+    "name": "Este, Cardinal Ippolito I d'",
+    "dates": "1479 – 1520",
+    "role": "Cardinal-Deacon of Santa Lucia in Selci and Archbishop of Milan",
+    "bio": "Brother-in-law of Ludovico Sforza (brother of Beatrice d'Este); witnessed the presentation of De Divina Proportione in Milan, attended the 1498 Franciscan General Chapter, and participated in the Vitruvian architectural discussion on Milan Cathedral."
+  },
+  "isidore": {
+    "name": "Isidore of Seville, St.",
+    "dates": "c. 560 – 636 AD",
+    "role": "Archbishop of Seville and Encyclopedist",
+    "bio": "Author of the Etymologiae (Book III, De Mathematica); cited by Pacioli in Compendio Chapter III alongside Plato, Aristotle, and Boethius on the fourfold division of the mathematical sciences."
+  },
+  "j-j-trost": {
+    "name": "Trost, Johann Jacob",
+    "dates": "fl. 1854 – 1866",
+    "role": "Austrian Art Theorist at the Vienna Academy of Fine Arts",
+    "bio": "Author of Die Proportionslehre Dürer's nach ihren wesentlichen Bestimmungen in übersichtlicher Darstellung (Vienna, 1859), cited by Winterberg in the Einleitung."
+  },
+  "jesus-christ": {
+    "name": "Jesus Christ",
+    "dates": "c. 4 BC – c. 30/33 AD",
+    "role": "Savior in Christian Theology",
+    "bio": "Invoked by Pacioli in Chapters I, V, and XXIII in connection with the sacred number thirteen (Christ and the twelve apostles in Leonardo da Vinci's Last Supper at Santa Maria delle Grazie) and the theological analogies of the Divine Proportion."
+  },
+  "johannes-kepler": {
+    "name": "Kepler, Johannes",
+    "dates": "1571 – 1630",
+    "role": "German Astronomer and Geometer",
+    "bio": "Author of Mysterium Cosmographicum (1596) and Harmonices Mundi (1619), who gave the name Stella Octangula to the elevated octahedron (Octahedron elevatum) first depicted by Leonardo da Vinci and Pacioli in Plates XIX–XX.",
+    "site_url": "https://geometor.github.io/kepler/",
+    "sister_repo": "kepler",
+    "aliases": [
+      "kepler"
+    ]
+  },
+  "jordanus-nemorarius": {
+    "name": "Jordanus de Nemore (Jordanus Nemorarius)",
+    "dates": "fl. early 13th century",
+    "role": "Medieval Mathematician and Statician",
+    "bio": "Cited by Pacioli on Part I, fol. 1v and throughout Distinctio VI for speculative arithmetic and proportion theory (De elementis arismetice artis, De numeris datis)."
+  },
+  "julius-caesar": {
+    "name": "Caesar, Gaius Julius",
+    "dates": "100 – 44 BC",
+    "role": "Roman General, Statesman, and Author",
+    "bio": "Cited in Compendio Chapter II for his geometric timber bridge across the Rhine (Pacioli writes Rhone) described in Commentarii de Bello Gallico IV.17."
+  },
+  "julius-ii": {
+    "name": "Julius II, Pope (Giuliano della Rovere)",
+    "dates": "1443 – 1513",
+    "role": "Pope (1503–1513) and Formerly Cardinal of San Pietro in Vincoli",
+    "bio": "Uncle of Cardinal Galeotto Franciotti della Rovere and reigning pontiff named in the 1509 colophon ('Pontificatus Iulii II. Anno VI')."
+  },
+  "leonardo": {
+    "name": "Leonardo da Vinci",
+    "dates": "1452 – 1519",
+    "role": "Florentine Painter, Sculptor, Architect, and Engineer",
+    "bio": "Compatriot and close collaborator of Luca Pacioli in Milan and Florence; drew the sixty perspective polyhedra templates ('schemata Vincii nostri Leonardi manibus scalpta') for De Divina Proportione, sculpted the Sforza Equestrian Monument, and painted The Last Supper at Santa Maria delle Grazie."
+  },
+  "leonardo-loredan": {
+    "name": "Loredan, Leonardo, Doge of Venice",
+    "dates": "1436 – 1521",
+    "role": "Doge of the Republic of Venice (1501–1521)",
+    "bio": "Named in the 1509 colophon of De Divina Proportione ('Leonardo Lauretano Ve. Rem. Pu. Gubernante')."
+  },
+  "leonardo-mocenigo": {
+    "name": "Mocenigo, Leonardo",
+    "dates": "fl. 1509",
+    "role": "Venetian Patrician and Senator",
+    "bio": "Father of Andrea Mocenigo and son of Doge Giovanni Mocenigo, mentioned in Gaetani's 1509 epistle."
+  },
+  "leonardo-pisano": {
+    "name": "Leonardo Pisano (Fibonacci)",
+    "dates": "c. 1170 – c. 1250",
+    "role": "Pisan Mathematician; Principal Medieval Source of the Summa",
+    "bio": "Explicitly acknowledged by Pacioli on Part I, fol. 1v as his foremost authority: wherever no other author is named in the Summa, the reader is to understand the doctrine derives from Leonardo Pisano's Liber Abaci (1202/1228) and Practica Geometriae (1220).",
+    "site_url": "https://geometor.github.io/fibonacci/",
+    "sister_repo": "fibonacci",
+    "aliases": [
+      "fibonacci"
+    ]
+  },
+  "livy": {
+    "name": "Livy (Titus Livius)",
+    "dates": "59 BC – 17 AD",
+    "role": "Roman Historian",
+    "bio": "Author of Ab Urbe Condita, cited in Compendio Chapter II on Roman military engineering and siegecraft."
+  },
+  "lorenzo-canozi": {
+    "name": "Canozi, Lorenzo (Lorenzo da Lendinara)",
+    "dates": "1425 – 1477",
+    "role": "Italian Master of Perspective, Intarsia, and Architecture",
+    "bio": "Intarsia master in Padua and Modena and close friend of Piero della Francesca; praised by Pacioli in the Dedication of the Tractato de l'Architectura."
+  },
+  "ludovico-sforza": {
+    "name": "Sforza, Ludovico Maria ('Il Moro'), Duke of Milan",
+    "dates": "1452 – 1508",
+    "role": "Duke of Milan and Patron of Pacioli and Leonardo da Vinci",
+    "bio": "Dedicatee of the 1498 Compendio de Divina Proportione; established the public chair of mathematics in Milan for Luca Pacioli (1496–1499) and hosted the scientific disputation of February 9, 1498 in the Castello Sforzesco."
+  },
+  "macrobius": {
+    "name": "Macrobius, Ambrosius Theodosius",
+    "dates": "fl. c. 400 AD",
+    "role": "Late Roman Neoplatonic Writer",
+    "bio": "Author of Commentarii in Somnium Scipionis, cited with Chalcidius and Apuleius in Compendio Chapter LV on Platonic cosmology and numerical harmony."
+  },
+  "marcellus": {
+    "name": "Marcellus, Marcus Claudius",
+    "dates": "c. 268 – 208 BC",
+    "role": "Roman Consul and General",
+    "bio": "Commander of the Roman siege of Syracuse (214–212 BC), whose assaults were long repelled by the geometrical engines of Archimedes (Compendio Cap. II)."
+  },
+  "marco-sanudo": {
+    "name": "Sanudo, Marco",
+    "dates": "fl. 1490 – 1505",
+    "role": "Venetian Patrician, Mathematician, and Financial Patron of the 1494 Summa",
+    "bio": "Learned Venetian nobleman praised by Pacioli on prelim. fol. 1v as 'astrologiae, geometriae, arithmeticaeque cultor exquisitissimus', whose financial patronage underwrote the printing of the 1494 Summa in Venice."
+  },
+  "marinus-of-tyre": {
+    "name": "Marinus of Tyre",
+    "dates": "fl. c. 100 – 130 AD",
+    "role": "Greek Geographer and Cartographer",
+    "bio": "Predecessor of Claudius Ptolemy in mathematical geography and map projections; cited by Pacioli alongside Ptolemy and Strabo among the masters of cosmography."
+  },
+  "mario-mellini": {
+    "name": "Mellini, Mario (Mario Melini)",
+    "dates": "fl. late 15th century",
+    "role": "Roman Patrician and Antiquarian",
+    "bio": "Roman baron in whose home on Monte Mario Pacioli read ancient Roman annals recording Phidias's placement of an icosahedron in the Temple of Ceres (Architectura Cap. XVIII)."
+  },
+  "melozzo-da-forli": {
+    "name": "Melozzo da Forlì (Melozzo degli Ambrosi)",
+    "dates": "1438 – 1494",
+    "role": "Renaissance Painter and Master of Foreshortening and Perspective",
+    "bio": "Friend of Luca Pacioli; present at Count Girolamo Riario's Roman palace when Pacioli challenged a boastful stonemason to carve the regular polyhedra (Compendio Cap. LVII)."
+  },
+  "montucla": {
+    "name": "Montucla, Jean-Étienne",
+    "dates": "1725 – 1799",
+    "role": "French Mathematician and Historian of Mathematics",
+    "bio": "Author of the monumental Histoire des mathématiques (1758; 2nd ed. 1799–1802), cited by Winterberg in the Einleitung (fn. 2) on Pacioli's biography and role as commercial tutor in Venice."
+  },
+  "myron": {
+    "name": "Myron of Eleutherae",
+    "dates": "fl. mid-5th century BC",
+    "role": "Classical Greek Bronze Sculptor",
+    "bio": "Classical master named alongside Apelles and Polykleitos in Chapters I and XXIII in praise of Leonardo da Vinci."
+  },
+  "nero": {
+    "name": "Nero Claudius Caesar",
+    "dates": "37 – 68 AD",
+    "role": "Roman Emperor",
+    "bio": "Cited in Architectura Chapter XIX for the ancient bronze-inlaid monumental inscriptions surviving in the ruins of the Palace of Nero (Domus Aurea) and on the Capitol in Rome."
+  },
+  "nicolo-cusano": {
+    "name": "Cusano, Nicolò (Milanese Physician)",
+    "dates": "fl. 1498",
+    "role": "Milanese Physician and Astronomer",
+    "bio": "Senior physician and natural philosopher at the court of Ludovico Sforza admired by Rosate, Marliani, and Pirovano at the 1498 disputation.",
+    "site_url": "https://geometor.github.io/cusa/",
+    "sister_repo": "cusa",
+    "aliases": [
+      "cusa",
+      "nicholas-of-cusa"
+    ]
+  },
+  "nicomachus": {
+    "name": "Nicomachus of Gerasa",
+    "dates": "c. 60 – c. 120 AD",
+    "role": "Neopythagorean Mathematician",
+    "bio": "Author of Introductio Arithmetica; Daniele Gaetani's 1509 prefatory epistle hails Luca Pacioli as 'alterum nostrae aetatis Nicomachum' ('a second Nicomachus of our age')."
+  },
+  "pacioli": {
+    "name": "Pacioli, Fra Luca, O.F.M.",
+    "dates": "c. 1447 – 1517",
+    "role": "Franciscan Mathematician and Professor of Sacred Theology",
+    "bio": "Born in Borgo Sansepolcro; disciple of Piero della Francesca, collaborator of Leonardo da Vinci at the Sforza court in Milan (1496–1499), and author of the Summa de Arithmetica (1494), De Divina Proportione (1509), and the 1509 Latin edition of Euclid's Elements.",
+    "book_notes": {
+      "summa_1494": "Born at Borgo Sansepolcro, educated in the workshop of Piero della Francesca and hosted in Rome by Leon Battista Alberti; lectured on Euclid and practical mathematics across Perugia, Zara, Naples, Rome, Milan (alongside Leonardo da Vinci), Florence, Pisa, Bologna, and Venice, seeing his encyclopedic Summa through Paganino de' Paganini's press in November 1494."
+    }
+  },
+  "paganino-de-paganini": {
+    "name": "Paganini, Paganino de' (de Brixia)",
+    "dates": "c. 1450 – 1538",
+    "role": "Venetian Master Printer from Brescia",
+    "bio": "Printer of Pacioli's Summa de Arithmetica (1494), Euclidis Opera (1509), and De Divina Proportione (June 1, 1509) in Venice under a fifteen-year Dogal privilege.",
+    "book_notes": {
+      "summa_1494": "Master typographer from Brescia operating in Venice who cut the marginal mathematical woodblocks and printed both Pacioli's Summa (Nov. 10–20, 1494) and De Divina Proportione plus Euclidis Opera (1509)."
+    }
+  },
+  "pappus": {
+    "name": "Pappus of Alexandria",
+    "dates": "c. 290 – c. 350 AD",
+    "role": "Late Antique Greek Geometer",
+    "bio": "Author of the Synagoge (Mathematical Collection), Book V of which preserves the classical account of the thirteen Archimedean semi-regular solids.",
+    "site_url": "https://geometor.github.io/pappus/",
+    "sister_repo": "pappus"
+  },
+  "parrhasius": {
+    "name": "Parrhasius of Ephesus",
+    "dates": "fl. late 5th century BC",
+    "role": "Classical Greek Painter",
+    "bio": "Celebrated in Compendio Chapter III for painting an illusionistic curtain that deceived Zeuxis himself, proving that perspective painting deceives both irrational and rational animals."
+  },
+  "pascal": {
+    "name": "Pascal, Blaise",
+    "dates": "1623 – 1662",
+    "role": "French Geometer and Co-Founder of Mathematical Probability",
+    "bio": "In his July–October 1654 correspondence with Pierre de Fermat, resolved the interrupted-game Problem of Points first printed in Pacioli's 1494 Summa (fol. 197r–197v) via backward expectation and the arithmetic triangle.",
+    "site_url": "https://geometor.github.io/pascal/",
+    "sister_repo": "pascal",
+    "aliases": [
+      "blaise-pascal"
+    ]
+  },
+  "paul-ii": {
+    "name": "Paul II, Pope (Pietro Barbo)",
+    "dates": "1417 – 1471",
+    "role": "Venetian Pope (1464–1471)",
+    "bio": "Reigning pontiff when Luca Pacioli resided for several months in Rome in the household of Leon Battista Alberti (Architectura Cap. VIII)."
+  },
+  "phidias": {
+    "name": "Phidias of Athens",
+    "dates": "c. 480 – c. 430 BC",
+    "role": "Classical Greek Sculptor",
+    "bio": "Cited by Pacioli both for the colossal Horse Tamers on the Quirinal Hill (Monte Cavallo) in Rome and for placing a bronze icosahedron (figure of water) in the Temple of Ceres near Rome (Architectura Cap. XVIII)."
+  },
+  "pier-vettori": {
+    "name": "Vettori, Pier (the Elder)",
+    "dates": "fl. late 15th century",
+    "role": "Florentine Statesman and Ambassador in Naples",
+    "bio": "Florentine ambassador at the Aragonese court in Naples and father of Francesco Vettori; cited by Pacioli in the Dedication of the Tractato de l'Architectura."
+  },
+  "piero-del-tovaglia": {
+    "name": "Tovaglia, Piero del",
+    "dates": "fl. late 15th century",
+    "role": "Florentine Patrician and Patron of Architecture",
+    "bio": "Owner of the suburban villa near Florence (Villa del Tovaglia) whose stone columns Pacioli praises as models of proportion in Architectura Chapter VIII."
+  },
+  "piero-della-francesca": {
+    "name": "Piero della Francesca (Maestro Pietro de li Franceschi)",
+    "dates": "c. 1415 – 1492",
+    "role": "Painter and Mathematician of Borgo Sansepolcro",
+    "bio": "Pacioli's fellow townsman and teacher in Borgo Sansepolcro ('monarca a li tempi nostri de la pictura e architectura'); author of De Prospectiva Pingendi and the Latin Libellus de Quinque Corporibus Regularibus translated into the vernacular in Part III.",
+    "site_url": "https://geometor.github.io/piero/",
+    "sister_repo": "piero",
+    "aliases": [
+      "piero"
+    ]
+  },
+  "piero-soderini": {
+    "name": "Soderini, Piero",
+    "dates": "1452 – 1522",
+    "role": "Gonfaloniere a Vita (Perpetual Prince) of the Florentine Republic",
+    "bio": "Dedicatee of the 1509 printed Venice edition of De Divina Proportione and of Part III (Libellus); recovered Pacioli's manuscript after the fall of Ludovico Sforza and housed Pacioli's hand-built polyhedra models in Florence."
+  },
+  "plato": {
+    "name": "Plato of Athens",
+    "dates": "428/427 – 348/347 BC",
+    "role": "Greek Philosopher and Founder of the Academy",
+    "bio": "Placed the inscription 'Let no one ignorant of geometry enter here' over the portal of the Academy; in the Timaeus (53c–56c), assigned the five regular polyhedra to the four elements (fire, earth, air, water) and the cosmos (fifth essence).",
+    "site_url": "https://geometor.github.io/plato/",
+    "sister_repo": "plato"
+  },
+  "pliny": {
+    "name": "Pliny the Elder (Gaius Plinius Secundus)",
+    "dates": "23/24 – 79 AD",
+    "role": "Roman Natural Philosopher and Encyclopedist",
+    "bio": "Author of the Naturalis Historia; cited by Pacioli in Chapter II and source of the Zeuxis and Parrhasius account in Chapter III."
+  },
+  "polykleitos": {
+    "name": "Polykleitos of Argos",
+    "dates": "fl. 5th century BC",
+    "role": "Classical Greek Sculptor and Author of the Canon",
+    "bio": "Author of the classical Canon of human proportions and sculptor named alongside Apelles and Myron in Chapters I and XXIII."
+  },
+  "pompilio": {
+    "name": "Pompilio, Paolo",
+    "dates": "c. 1455 – 1491",
+    "role": "Roman Humanist Poet",
+    "bio": "Author of the Latin elegiac epigram in praise of Fra Luca Pacioli printed on prelim. fol. 1v of the 1494 Summa."
+  },
+  "praxiteles": {
+    "name": "Praxiteles of Athens",
+    "dates": "fl. 4th century BC",
+    "role": "Classical Greek Sculptor",
+    "bio": "Paired with Phidias on the Quirinal Horse Tamers (Monte Cavallo) in Rome, which Pacioli declares surpassed by Leonardo da Vinci's Sforza equestrian colossus."
+  },
+  "prosdocimo-de-beldomandi": {
+    "name": "Beldomandi, Prosdocimo de'",
+    "dates": "c. 1380 – 1428",
+    "role": "Paduan Mathematician, Astronomer, and Music Theorist",
+    "bio": "Professor of Astrology and Mathematics at the University of Padua, cited by Pacioli ('Prodocimo') in Compendio Chapter II alongside Ptolemy, Albumasar, and Bianchini.",
+    "aliases": [
+      "prosdocimo-beldomandi"
+    ]
+  },
+  "ptolemy": {
+    "name": "Ptolemy, Claudius",
+    "dates": "c. 100 – c. 170 AD",
+    "role": "Greco-Roman Astronomer, Mathematician, and Geographer",
+    "bio": "Author of the Almagest and Cosmographia (Geography); cited by Pacioli on the chord of the pentagon and hexadecagon, spherical astronomy, and cartographic scaling.",
+    "site_url": "https://geometor.github.io/ptolemy/",
+    "sister_repo": "ptolemy"
+  },
+  "pythagoras": {
+    "name": "Pythagoras of Samos",
+    "dates": "c. 570 – c. 495 BC",
+    "role": "Greek Philosopher and Mathematician",
+    "bio": "Cited by Pacioli (via Vitruvius Book IX) for sacrificing a hecatomb of one hundred oxen to the gods upon discovering the theorem of the right-angled triangle ('angolo dela iustitia', Euclid I.47)."
+  },
+  "roberto-valturio": {
+    "name": "Valturio, Roberto",
+    "dates": "1405 – 1475",
+    "role": "Humanist and Military Engineer of Rimini",
+    "bio": "Author of De Re Militari (printed in Verona, 1472), praised by Pacioli in Compendio Chapter II as 'peritissimo Ariminese' for his treatise on ancient and modern military machines dedicated to Sigismondo Pandolfo Malatesta."
+  },
+  "rudolf-von-eitelberger": {
+    "name": "Eitelberger von Edelberg, Rudolf",
+    "dates": "1817 – 1885",
+    "role": "Austrian Art Historian and Founder of Quellenschriften für Kunstgeschichte",
+    "bio": "First Professor of Art History at the University of Vienna and founding Director of the k. k. Österreichisches Museum für Kunst und Industrie; founded the Quellenschriften für Kunstgeschichte und Kunsttechnik des Mittelalters und der Neuzeit series and personally commissioned Constantin Winterberg's edition of Pacioli's Divina Proportione."
+  },
+  "sacrobosco": {
+    "name": "Sacrobosco, Johannes de (John of Hollywood)",
+    "dates": "c. 1195 – c. 1256",
+    "role": "Scholastic Astronomer and Algorist at Paris",
+    "bio": "Acknowledged on Part I, fol. 1v as a standard authority on Hindu-Arabic algorism and spherical astronomy."
+  },
+  "san-rocco": {
+    "name": "Roch, St. (San Rocco)",
+    "dates": "c. 1348 – 1376/1379",
+    "role": "Christian Confessor and Patron Saint against the Plague",
+    "bio": "Venerated in Venice at the Church and Scuola Grande di San Rocco; glossed by Winterberg in the Dedication of the Tractato de l'Architectura (fn. 1)."
+  },
+  "scipione-del-ferro": {
+    "name": "Ferro, Scipione del",
+    "dates": "1465 – 1526",
+    "role": "Bolognese Mathematician; Discoverer of the Depressed Cubic Formula",
+    "bio": "Colleague of Pacioli at the University of Bologna (1501–1502) who, inspired directly by Pacioli's 1494 challenge on fol. 150r, discovered the radical solution to x^3 + px = q around 1515."
+  },
+  "serapion": {
+    "name": "Serapion (Yahya ibn Sarafyun / Ibn Sarabi)",
+    "dates": "fl. 9th / 12th century",
+    "role": "Medical Authority",
+    "bio": "Medical authority paired with Avicenna in Compendio Chapter I in Pacioli's praise of the court physician Ambrogio da Rosate."
+  },
+  "serlio": {
+    "name": "Serlio, Sebastiano",
+    "dates": "1475 – c. 1554",
+    "role": "Italian Mannerist Architect and Architectural Theorist",
+    "bio": "Author of I Sette Libri dell'Architettura (1537–1551), cited by Winterberg in the Einleitung alongside Vitruvius and Alberti on Renaissance architectural proportion."
+  },
+  "sigismondo-malatesta": {
+    "name": "Malatesta, Sigismondo Pandolfo",
+    "dates": "1417 – 1468",
+    "role": "Lord of Rimini and Condottiere",
+    "bio": "Patron of Leon Battista Alberti (Tempio Malatestiano) and Piero della Francesca, and dedicatee of Roberto Valturio's military treatise De Re Militari cited by Pacioli in Compendio Chapter II."
+  },
+  "simonides": {
+    "name": "Simonides of Ceos",
+    "dates": "c. 556 – 468 BC",
+    "role": "Greek Lyric Poet",
+    "bio": "Cited in Compendio Chapter LVII for repeatedly doubling the time requested of Hiero of Syracuse to define God, illustrating the folly of rash boasters."
+  },
+  "solomon": {
+    "name": "Solomon, King",
+    "dates": "fl. 10th century BC",
+    "role": "King of Israel and Builder of the Temple of Jerusalem",
+    "bio": "Builder of the Temple in Jerusalem whose Gate Called Beautiful ('Porta Templi Domini dicta Speciosa') Pacioli reconstructs geometrically in Architectura Chapter VI and Folio 0185."
+  },
+  "tartaglia": {
+    "name": "Tartaglia, Niccolò (Niccolò Fontana)",
+    "dates": "1499/1500 – 1557",
+    "role": "Venetian Mathematician and Engineer",
+    "bio": "Author of the General Trattato di Numeri et Misure (Venice, 1556–1560) and translator of the first Italian vernacular edition of Euclid (1543); cited by Winterberg in the Einleitung (fn. 7) on errors in Pacioli's Latin Euclid of 1509.",
+    "aliases": [
+      "niccolo-tartaglia"
+    ]
+  },
+  "theaetetus": {
+    "name": "Theaetetus of Athens",
+    "dates": "c. 417 – c. 369 BC",
+    "role": "Greek Geometer of the Platonic Academy",
+    "bio": "Originated the classical theory of quadratic irrationals (Euclid Book X) and the constructions of the octahedron and icosahedron (Euclid Book XIII)."
+  },
+  "thomas-aquinas": {
+    "name": "Thomas Aquinas, St., O.P.",
+    "dates": "1225 – 1274",
+    "role": "Dominican Scholastic Philosopher and Theologian",
+    "bio": "Scholastic authority on Aristotelian natural philosophy and epistemology."
+  },
+  "tommaso-soderini": {
+    "name": "Soderini, Tommaso",
+    "dates": "fl. 1509",
+    "role": "Florentine Patrician",
+    "bio": "Nephew of Piero Soderini mentioned in Pacioli's 1509 dedicatory epistle."
+  },
+  "vasari": {
+    "name": "Vasari, Giorgio",
+    "dates": "1511 – 1574",
+    "role": "Renaissance Painter, Architect, and Biographer of Artists",
+    "bio": "Author of Le Vite de' più eccellenti pittori, scultori, e architettori (1550/1568); cited critically by Winterberg in the Einleitung for accusing Pacioli of plagiarizing Piero della Francesca's geometrical treatises."
+  },
+  "vegetius": {
+    "name": "Vegetius Renatus, Publius Flavius",
+    "dates": "fl. late 4th century AD",
+    "role": "Roman Military Theorist",
+    "bio": "Author of Epitoma Rei Militaris, cited in Compendio Chapter II on the mathematical foundations of Roman military engineering."
+  },
+  "vitruvius": {
+    "name": "Vitruvius Pollio, Marcus",
+    "dates": "c. 80–70 BC – after c. 15 BC",
+    "role": "Roman Architect and Military Engineer",
+    "bio": "Author of De Architectura Libri X, the primary classical authority for Pacioli's Tractato de l'Architectura on human proportion (Homo ad circulum et quadratum), the Doric, Ionic, and Corinthian orders, and entablatures."
+  },
+  "winterberg": {
+    "name": "Winterberg, Constantin",
+    "dates": "fl. 1887 – 1889",
+    "role": "German Art Historian, Editor and Translator of De Divina Proportione",
+    "bio": "Prepared the 1889 Vienna critical edition and German translation (Fra Luca Pacioli: Divina Proportione — Die Lehre vom Goldenen Schnitt, Quellenschriften für Kunstgeschichte, N. F. Band II), including the Vorwort, Einleitung, chapter footnotes, and 17 Sachliche Anmerkungen on the polyhedra plates; also authored 'Das Malerbuch Lionardo da Vinci's' in the Jahrbücher der königlich preussischen Kunstsammlungen (1887)."
+  },
+  "zeuxis": {
+    "name": "Zeuxis of Heraclea",
+    "dates": "fl. late 5th century BC",
+    "role": "Classical Greek Painter",
+    "bio": "Celebrated with his rival Parrhasius in Compendio Chapter III (from Pliny's Naturalis Historia XXXV.65) for painting grapes so lifelike that birds flew down to peck at them."
+  }
+}

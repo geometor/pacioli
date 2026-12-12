@@ -84,7 +84,11 @@ def _is_all_caps_title(text: str) -> bool:
 def _book_rst_files() -> list[Path]:
     files: list[Path] = []
     for book_dir in BOOK_DIRS:
-        files.extend(sorted(book_dir.rglob("*.rst")))
+        for p in sorted(book_dir.rglob("*.rst")):
+            rel_parts = p.relative_to(book_dir).parts
+            if any(part in ("people", "bibliography", "concordance", "sources") for part in rel_parts):
+                continue
+            files.append(p)
     return files
 
 

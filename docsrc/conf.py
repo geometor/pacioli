@@ -1,6 +1,7 @@
 """Sphinx configuration for GEOMETOR Pacioli."""
 from __future__ import annotations
 
+import os
 from pathlib import Path
 import sys
 
@@ -40,6 +41,42 @@ for _key in list(intersphinx_mapping.keys()):  # noqa: F405
     _local_file = _target[0] if isinstance(_target, tuple) and _target else _target
     if not (isinstance(_local_file, str) and Path(_local_file).is_file()):
         intersphinx_mapping.pop(_key, None)  # noqa: F405
+
+for _sister in (
+    "euclid",
+    "aristotle",
+    "archimedes",
+    "plato",
+    "ptolemy",
+    "heron",
+    "pappus",
+    "fibonacci",
+    "piero",
+    "durer",
+    "kepler",
+    "cusa",
+    "pascal",
+    "polyhedra",
+    "divine",
+    "knott",
+    "livio",
+    "kepes",
+    "wildberger",
+):
+    if _sister == repo:
+        continue
+    _inv = _WORKSPACE_ROOT / _sister / "docs" / "objects.inv"
+    intersphinx_mapping[_sister] = (  # noqa: F405
+        f"https://geometor.github.io/{_sister}",
+        (os.fspath(_inv), None) if _inv.is_file() else None,
+    )
+
+_orders_inv = _WORKSPACE_ROOT.parent / "photon-platform" / "orders" / "docs" / "objects.inv"
+if _orders_inv.is_file():
+    intersphinx_mapping["orders"] = (  # noqa: F405
+        "https://photon-platform.github.io/orders",
+        (os.fspath(_orders_inv), None),
+    )
 
 if "intro.rst" not in exclude_patterns:  # noqa: F405
     exclude_patterns.append("intro.rst")  # noqa: F405

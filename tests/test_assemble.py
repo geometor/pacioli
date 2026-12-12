@@ -159,10 +159,14 @@ def test_source_first_cold_rebuild_and_idempotence(tmp_path: Path) -> None:
     assert post_check["ok"] is True
     assert post_check["diffs"] == []
 
-    # Every single compiled file matches committed docsrc/de_divina_proportione/ byte-for-byte
+    # Every single compiled edition file matches committed docsrc/de_divina_proportione/ byte-for-byte
+    # (excluding book-scoped people/, bibliography/, concordance/ registers compiled by assemble_repo_apparatus)
     rebuilt_book = tmp_repo / "docsrc" / EDITION_SLUG
+    _apparatus_dirs = {"people", "bibliography", "concordance", "sources"}
     expected_rel = sorted(
-        p.relative_to(BOOK_DIR).as_posix() for p in BOOK_DIR.rglob("*") if p.is_file()
+        p.relative_to(BOOK_DIR).as_posix()
+        for p in BOOK_DIR.rglob("*")
+        if p.is_file() and p.relative_to(BOOK_DIR).parts[0] not in _apparatus_dirs
     )
     rebuilt_rel = sorted(
         p.relative_to(rebuilt_book).as_posix() for p in rebuilt_book.rglob("*") if p.is_file()

@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: -370
-:death_label: 370 BC
+:death_label: c. 370 BC
 :lifespan: c. 460 – c. 370 BC
 :excerpt: Greek Physician
 
@@ -13,6 +14,6 @@ Hippocrates of Kos
 
 Cited in Compendio Chapter I alongside Galen and Avicenna.
 
-**Principal Works:** *Corpus Hippocraticum*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/hippocrates>`
 
-**Occurrences:** :doc:`Comp. Cap. 1 (DE) </de_divina_proportione/compendio/cap_01/de>`, :doc:`Comp. Cap. 1 (EN) </de_divina_proportione/compendio/cap_01/index>`, :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>`
+.. backlinks::

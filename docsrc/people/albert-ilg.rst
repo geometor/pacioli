@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1896
 :death_label: 1896
 :lifespan: 1847 – 1896
@@ -13,6 +14,6 @@ Ilg, Albert
 
 Director at the Kunsthistorisches Museum in Vienna who succeeded Rudolf von Eitelberger as general editor of the Neue Folge of Quellenschriften für Kunstgeschichte und Kunsttechnik, in which Winterberg's 1889 edition of Pacioli appeared as Band II.
 
-**Principal Works:** *Quellenschriften für Kunstgeschichte und Kunsttechnik (Neue Folge)*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/albert-ilg>`
 
-**Occurrences:** :doc:`DE DIVINA PROPORTIONE </de_divina_proportione/index>`, :doc:`Winterberg Intro (DE) </de_divina_proportione/intro/de>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>`
+.. backlinks::

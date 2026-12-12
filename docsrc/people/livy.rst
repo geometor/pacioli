@@ -1,16 +1,18 @@
 :type: person
-:lifespan: Titus Livius
+:assembled: true
+:death_label: 17 AD
+:lifespan: 59 BC – 17 AD
 :excerpt: Roman Historian
 
 .. _person-livy:
 
-Livy
-====
+Livy (Titus Livius)
+===================
 
 *Roman Historian*
 
 Author of Ab Urbe Condita, cited in Compendio Chapter II on Roman military engineering and siegecraft.
 
-**Principal Works:** *Ab Urbe Condita*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/livy>`
 
-**Occurrences:** :doc:`Comp. Cap. 2 (DE) </de_divina_proportione/compendio/cap_02/de>`, :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`
+.. backlinks::

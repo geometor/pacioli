@@ -1,17 +1,21 @@
 :type: reference
-:year: 1509
+:assembled: true
+:year: 1498
+:year_label: c. 1498 (Milan MSS)
+:author: Leonardo da Vinci (1452 – 1519)
+:kinds: Authorial Reference
 :citation_key: leonardo_pittura
-:description: Libro di Pittura e Movimenti Humani (Trattato della Pittura / Malerbuch) (leonardo:pittura) - General reference (leonardo:pittura) — Cited in Comp. Cap. 1 (IT), Comp. Cap. 1 (Notes), Winterberg Intro (DE)…
+:description: Leonardo da Vinci (1452 – 1519) (c. 1498 (Milan MSS)) — Libro di Pittura e Movimenti Humani (Trattato della Pittura / Malerbuch).
 
-.. _work-leonardo-pittura:
 .. _cite-leonardo-pittura:
 
-Libro di Pittura e Movimenti Humani (Trattato della Pittura / Malerbuch)
-========================================================================
+Leonardo da Vinci (1452 – 1519) (c. 1498 (Milan MSS)) — Libro di Pittura e Movimenti Humani (Trattato della Pittura / Malerbuch)
+================================================================================================================================
 
-**Libro di Pittura e Movimenti Humani (Trattato della Pittura / Malerbuch)** (``leonardo:pittura``)
+**Author:** Leonardo da Vinci (1452 – 1519)  
+**Citation Key:** ``leonardo_pittura``  
 
-- ``General reference`` (``leonardo:pittura``) — Cited in :doc:`Comp. Cap. 1 (IT) </de_divina_proportione/compendio/cap_01/it>`, :doc:`Comp. Cap. 1 (Notes) </de_divina_proportione/compendio/cap_01/notes>`, :doc:`Winterberg Intro (DE) </de_divina_proportione/intro/de>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>` [1509 Folios: 0017, 0018]
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/bibliography/leonardo-pittura>`
 
 .. citation-formats::
 

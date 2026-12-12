@@ -1,16 +1,19 @@
 :type: person
-:lifespan: Abū Maʿshar al-Balkhī
+:assembled: true
+:death_year: 886
+:death_label: 886 AD
+:lifespan: 787 – 886 AD
 :excerpt: Persian Astronomer and Astrologer in Baghdad
 
 .. _person-albumasar:
 
-Albumasar
-=========
+Albumasar (Abū Maʿshar al-Balkhī)
+=================================
 
 *Persian Astronomer and Astrologer in Baghdad*
 
 Author of the Introductorium in Astronomiam, cited by Pacioli in Compendio Chapter II among the foremost authorities in astronomy.
 
-**Principal Works:** *Introductorium in Astronomiam*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/albumasar>`
 
-**Occurrences:** :doc:`Comp. Cap. 2 (EN) </de_divina_proportione/compendio/cap_02/index>`, :doc:`Comp. Cap. 2 (IT) </de_divina_proportione/compendio/cap_02/it>`
+.. backlinks::

@@ -1,4 +1,5 @@
 :type: person
+:assembled: true
 :death_year: 1520
 :death_label: 1520
 :lifespan: 1479 – 1520
@@ -13,4 +14,6 @@ Este, Cardinal Ippolito I d'
 
 Brother-in-law of Ludovico Sforza (brother of Beatrice d'Este); witnessed the presentation of De Divina Proportione in Milan, attended the 1498 Franciscan General Chapter, and participated in the Vitruvian architectural discussion on Milan Cathedral.
 
-**Occurrences:** :doc:`Comp. Cap. 69 (Notes) </de_divina_proportione/compendio/cap_69/notes>`
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/ippolito-deste>`
+
+.. backlinks::

@@ -31,10 +31,14 @@ Tree of Proportion and Proportionality
 .. rubric:: Branching Ribbon Hierarchy
 
 - **Root**: *Arbor Proportio et Proportionalitas*
+
   - *Communiter dicta* / *Arithmetica* (*Continua*, *Discontinua*) / *Proprie dicta* / *Armonica*
   - *Proprie dicta* → *Geometrica* → *Continua* & *Discontinua*
+
     - *Continua* → *Irrationalis* & *Rationalis*
     - *Discontinua* → *Irrationalis* & *Rationalis*
+
   - *Rationalis* → *Equalitatis* & *Inequalitatis* (*Majoris inequalitatis*, *Minoris inequalitatis*)
+
     - *Simplex*: *Multiplex* (*Dupla*, *Tripla*, *Quadrupla*), *Superparticularis* (*Sesquialtera*, *Sesquitertia*, *Sesquiquarta*), *Superpartiens* (*Superbipartiens tertias*, *Supertripartiens quartas*, *Superquadripartiens quintas*)
     - *Composita*: *Multiplex superparticularis* (*Dupla sesquialtera*, *Tripla sesquiquarta*), *Multiplex superpartiens* (*Quadrupla superbipartiens quintas*, *Dupla superbipartiens tertias*, *Tripla supertripartiens quartas*, *Quadrupla superquadripartiens quintas*)

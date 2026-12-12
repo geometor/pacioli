@@ -1,6 +1,7 @@
 :type: person
+:assembled: true
 :death_year: 1849
-:death_label: 1849
+:death_label: fl. 1849
 :lifespan: fl. 1849
 :excerpt: German Art Theorist and Anatomist
 
@@ -13,6 +14,6 @@ Schmidt, Carl
 
 Author of Proportionsschlüssel: Neues System der Verhältnisse des menschlichen Körpers (Stuttgart, 1849), which modified Carus's vertebral module to include the cranial bones for measuring the extremities; cited by Winterberg in the Einleitung.
 
-**Principal Works:** *Proportionsschlüssel: Neues System der Verhältnisse des menschlichen Körpers (1849)*
+* **In This Edition**: :doc:`On the Divine Proportion </de_divina_proportione/people/carl-schmidt>`
 
-**Occurrences:** :doc:`Winterberg Intro (DE) </de_divina_proportione/intro/de>`, :doc:`Winterberg Intro (EN) </de_divina_proportione/intro/index>`
+.. backlinks::
