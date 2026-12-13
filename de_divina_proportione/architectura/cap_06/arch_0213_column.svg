@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="arch_0213_column" class="euclid-graphic" viewBox="0 0 936 1402" data-coord-space="pixel" width="100%">
+  <style>
+    .geom-line { stroke: currentColor; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .geom-guide { stroke: currentColor; stroke-width: 1.4; stroke-dasharray: 8 6; fill: none; opacity: 0.55; }
+    .geom-highlight { fill: #d4a64a; fill-opacity: 0.16; stroke: #d4a64a; stroke-width: 2.2; }
+    .geom-point { fill: currentColor; stroke: #121215; stroke-width: 1.5; }
+    .geom-label { fill: currentColor; }
+  </style>
+  <g data-layer="graphics">
+    <polygon id="ped-inner-panel" class="geom-guide" points="668,708 814,708 814,1062 668,1062" />
+  </g>
+  <g data-layer="highlights">
+    <polygon id="hl-cdef" class="geom-highlight" points="646,686 836,686 836,1084 646,1084" />
+    <polygon id="hl-efmn" class="geom-highlight" points="571,608 905,608 836,686 646,686" />
+    <polygon id="hl-abcd" class="geom-highlight" points="646,1084 836,1084 908,1196 576,1196" />
+  </g>
+  <g data-layer="elements">
+    <polygon id="col-abacus" class="geom-line" points="48,38 306,38 280,90 66,90" />
+    <polygon id="col-capital-bell" class="geom-line" points="66,90 280,90 255,224 116,224" />
+    <line id="seg-ln" class="geom-line" x1="48" y1="38" x2="66" y2="90" />
+    <line id="seg-mo" class="geom-line" x1="280" y1="90" x2="306" y2="38" />
+    <line id="seg-gh" class="geom-line" x1="116" y1="224" x2="255" y2="224" />
+    <line id="seg-kp" class="geom-line" x1="118" y1="240" x2="253" y2="240" />
+    <polygon id="col-shaft" class="geom-line" points="118,240 253,240 264,1317 111,1317" />
+    <line id="seg-ef-col" class="geom-line" x1="111" y1="1317" x2="264" y2="1317" />
+    <polygon id="col-plinth" class="geom-line" points="83,1344 292,1344 292,1365 83,1365" />
+    <line id="seg-ab-col" class="geom-line" x1="83" y1="1365" x2="292" y2="1365" />
+    <line id="seg-cd-col" class="geom-line" x1="85" y1="1344" x2="290" y2="1344" />
+    <polygon id="broken-shaft" class="geom-line" points="675,148 798,74 794,505 675,505" />
+    <line id="seg-kl-ped" class="geom-line" x1="675" y1="505" x2="794" y2="505" />
+    <polygon id="ped-base-plinth" class="geom-line" points="646,560 836,560 836,581 646,581" />
+    <polygon id="rect-efmn" class="geom-line" points="571,608 905,608 836,686 646,686" />
+    <polygon id="rect-cdef" class="geom-line" points="646,686 836,686 836,1084 646,1084" />
+    <polygon id="rect-abcd" class="geom-line" points="646,1084 836,1084 908,1196 576,1196" />
+    <line id="seg-axis-ped" class="geom-guide" x1="741" y1="505" x2="741" y2="1196" />
+  </g>
+  <g data-layer="points">
+    <circle id="pt-n" class="geom-point" cx="48.0" cy="38.0" r="5.5" />
+    <circle id="pt-l" class="geom-point" cx="66.0" cy="90.0" r="5.5" />
+    <circle id="pt-o" class="geom-point" cx="306.0" cy="38.0" r="5.5" />
+    <circle id="pt-m" class="geom-point" cx="280.0" cy="90.0" r="5.5" />
+    <circle id="pt-g" class="geom-point" cx="116.0" cy="224.0" r="5.5" />
+    <circle id="pt-h" class="geom-point" cx="255.0" cy="224.0" r="5.5" />
+    <circle id="pt-k" class="geom-point" cx="118.0" cy="240.0" r="5.5" />
+    <circle id="pt-p" class="geom-point" cx="253.0" cy="240.0" r="5.5" />
+    <circle id="pt-m'" class="geom-point" cx="571.0" cy="608.0" r="5.5" />
+    <circle id="pt-n'" class="geom-point" cx="905.0" cy="608.0" r="5.5" />
+    <circle id="pt-e" class="geom-point" cx="646.0" cy="686.0" r="5.5" />
+    <circle id="pt-f" class="geom-point" cx="836.0" cy="686.0" r="5.5" />
+    <circle id="pt-c" class="geom-point" cx="646.0" cy="1084.0" r="5.5" />
+    <circle id="pt-d" class="geom-point" cx="836.0" cy="1084.0" r="5.5" />
+    <circle id="pt-a" class="geom-point" cx="576.0" cy="1196.0" r="5.5" />
+    <circle id="pt-b" class="geom-point" cx="908.0" cy="1196.0" r="5.5" />
+  </g>
+  <g data-layer="labels">
+    <text class="geom-label" x="30.0" y="44.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">n</text>
+    <text class="geom-label" x="48.0" y="94.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">l</text>
+    <text class="geom-label" x="324.0" y="44.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">o</text>
+    <text class="geom-label" x="298.0" y="94.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">m</text>
+    <text class="geom-label" x="98.0" y="222.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">g</text>
+    <text class="geom-label" x="273.0" y="222.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">h</text>
+    <text class="geom-label" x="100.0" y="254.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">k</text>
+    <text class="geom-label" x="271.0" y="254.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">p</text>
+    <text class="geom-label" x="551.0" y="604.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">m'</text>
+    <text class="geom-label" x="925.0" y="604.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">n'</text>
+    <text class="geom-label" x="628.0" y="692.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">e</text>
+    <text class="geom-label" x="854.0" y="692.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">f</text>
+    <text class="geom-label" x="628.0" y="1088.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">c</text>
+    <text class="geom-label" x="854.0" y="1088.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">d</text>
+    <text class="geom-label" x="558.0" y="1204.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">a</text>
+    <text class="geom-label" x="926.0" y="1204.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">b</text>
+  </g>
+</svg>

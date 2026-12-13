@@ -3,7 +3,7 @@
 :folio: 0295
 :folios: 0295
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the pentagonal pyramid, showing its open pentagonal base and five converging edge beams.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate LII
 :subtitle: Hollow Pentagonal Pyramid
 :breadcrumb_title: Plate LII
@@ -14,11 +14,17 @@
 Plate LII
 =========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p53.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CXVIIIr, Plate LVI)** — *PYRAMIS LATERATA PENTAGONA VACVA*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0295.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Pentagonal Pyramid** — *Pyramis Laterata Penthagona Vacua* (:term:`Πυραμὶς πλευρώδης πεντάγωνος <pyramide-pentagona>` κενή)
 

@@ -3,7 +3,7 @@
 :folio: 0217
 :folios: 0217
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated cuboctahedron, exposing forty-eight outer triangular slopes around its hollow core.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XIIII
 :subtitle: Hollow Elevated Truncated Hexahedron
 :breadcrumb_title: Plate XIIII
@@ -14,11 +14,17 @@
 Plate XIIII
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p14.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CVr, Plate XIIII)** — *EXACEDRON ABSCISVS ELEVATVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0217.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Elevated Truncated Hexahedron** — :term:`*Exahedron Abscisum Elevatum Vacuum* <exahedron-abscisum-elevatum>` (:term:`Ἑξάεδρον ἀποτετμημένον ἐπηρμένον <exahedron-abscisum-elevatum>` :term:`κενόν <vacuum>`)
 

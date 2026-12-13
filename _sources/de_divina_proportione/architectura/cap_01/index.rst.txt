@@ -44,24 +44,32 @@ Therefore Nature, minister of the Divinity, in forming man disposed his head and
 
 .. rubric:: Construction of the Human Head in the Equilateral Triangle and Thirds (:just:`I.1`)
 
+.. figure:: 0137.g1.png
+   :align: center
+
+   **Full-Page Architectural Plate — Caput Humanum** (*Divina Proportio*, Venice 1509, BSB Munich witness; see :ref:`Caput Humanum Plate <plates-architectural-caput_humanum-en>`)
+
+.. picture:: arch_0137_head.svg
+   :alt: Interactive proportional callout diagram of Caput Humanum showing equilateral triangle AMK, rectangle KMSB, facial thirds at L, and altitude AE
+
 .. assertion::
 
-   Furthermore, if we examine man's noblest exterior member—the **head**—we find its profile formed upon the **very first rectilinear figure** placed by our :person:`**Euclid** <euclid>` as the foundation and first proposition of his first book (:just:`I.1`: *Triangulum aequilaterum supra datam lineam rectam collocare*, "To construct an equilateral triangle upon a given finite straight line"), as your eye clearly sees in the marginal diagrams and in the full-page plate :ref:`Caput Humanum (Divina Proportio) <plates-architectural-en>`:
+   Furthermore, if we examine man's noblest exterior member—the **head**—we find its profile formed upon the **very first rectilinear figure** placed by our :person:`**Euclid** <euclid>` as the foundation and first proposition of his first book (:just:`I.1`: *Triangulum aequilaterum supra datam lineam rectam collocare*, "To construct an equilateral triangle upon a given finite straight line"), as your eye clearly sees in the marginal diagram above and in the full-page plate :ref:`Caput Humanum (Divina Proportio) <plates-architectural-caput_humanum-en>`:
 
-   1. Let :g:`amk <0066.g1:/ A M />` be an **equilateral triangle** (:g:`isopleuron`), upon whose vertical side :math:`mk` (representing the front profile of the face from the hairline :math:`m` to the bottom of the chin :math:`k`) is constructed the oblong rectangle (:term:`*tetragono longo* <tetragono-longo>`) :math:`kmsb`, whose width :math:`ms = kb` equals the perpendicular altitude (:term:`*catheto* <catheto>`) drawn from the back vertex :math:`a` (at the nape of the neck, *el cotozzo*) to the front profile line :math:`mk`.
-   2. The vertical profile line :math:`mk` is divided into **three equal parts** (thirds):
+   1. Let :g:`amk <arch_0137_head:tri-AMK, A, M, K>` be an **equilateral triangle** (:g:`isopleuron <0066.g1:/ A M />`), upon whose vertical side :g:`mk <arch_0137_head:seg-MK, M, K>` (representing the front profile of the face from the hairline :g:`m <arch_0137_head:M>` to the bottom of the chin :g:`k <arch_0137_head:K>`) is constructed the oblong rectangle (:term:`*tetragono longo* <tetragono-longo>`) :g:`kmsb <arch_0137_head:rect-KMSB, K, M, S, B>`, whose width :math:`ms = kb` equals the :g:`perpendicular altitude <arch_0137_head:seg-AE, A>` (:term:`*catheto* <catheto>`) drawn from the back vertex :g:`a <arch_0137_head:A>` (at the nape of the neck, *el cotozzo*) to the front profile line :g:`mk <arch_0137_head:seg-MK>`.
+   2. The vertical profile line :g:`mk <arch_0137_head:seg-MK>` is divided into **three equal parts** (thirds):
 
-      - **First Third (Forehead)**: From the hairline at the top of the forehead (:math:`m`) down to the brow and root of the nose equals **one-third** (:math:`\frac{1}{3}mk`).
-      - **Second Third (Nose)**: From the root of the nose down to the bottom of the nostrils (:math:`l`) equals the **second third** (:math:`\frac{1}{3}mk`).
-      - **Third Third (Lower Face)**: From the bottom of the nostrils (:math:`l`) down to the bottom plane of the chin (:math:`k`) equals the **final third** (:math:`\frac{1}{3}mk`).
+      - **First Third (Forehead)**: From the hairline at the top of the forehead (:g:`m <arch_0137_head:M>`) down to the brow and root of the nose equals **one-third** (:math:`\frac{1}{3}mk`).
+      - **Second Third (Nose)**: From the root of the nose down to the bottom of the nostrils (:g:`l <arch_0137_head:L>`) equals the **second third** (:math:`\frac{1}{3}mk`).
+      - **Third Third (Lower Face)**: From the bottom of the nostrils (:g:`l <arch_0137_head:L>`) down to the bottom plane of the chin (:g:`k <arch_0137_head:K>`) equals the **final third** (:math:`\frac{1}{3}mk`).
 
    3. This lowest third (:math:`lk`) is again subdivided into **three equal parts** (each equal to **one-ninth**, :math:`\frac{1}{9}mk`, of the whole facial profile):
 
-      - From the nostrils (:math:`l`) to the slit of the mouth: :math:`\frac{1}{9}mk`;
+      - From the nostrils (:g:`l <arch_0137_head:L>`) to the slit of the mouth: :math:`\frac{1}{9}mk`;
       - From the mouth to the hollow crease of the chin: :math:`\frac{1}{9}mk`;
-      - From the hollow of the chin to the bottom tip of the chin (:math:`k`): :math:`\frac{1}{9}mk`.
+      - From the hollow of the chin to the bottom tip of the chin (:g:`k <arch_0137_head:K>`): :math:`\frac{1}{9}mk`.
 
-   4. Meanwhile, the perpendicular altitude (:term:`*catheto* <catheto>`) from the nape :math:`a` bisects the facial profile :math:`mk` at its exact midpoint and passes straight through the **bridge/prominence of the nose** (*la tomba del naso*).
+   4. Meanwhile, the :g:`perpendicular altitude <arch_0137_head:seg-AE, A>` (:term:`*catheto* <catheto>`) from the nape :g:`a <arch_0137_head:A>` bisects the facial profile :g:`mk <arch_0137_head:seg-MK>` at its exact midpoint and passes straight through the **bridge/prominence of the nose** (*la tomba del naso*).
 
 .. rubric:: 2. Rational vs. Irrational Proportions, Visual Grace (*Gratia*), and the Abstractness of Mathematical Entities
 

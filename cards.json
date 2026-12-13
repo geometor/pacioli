@@ -1944,7 +1944,8 @@
       "description": "Nachdem vom Profil des menschlichen Kopfes und seinen vornehmlich erforderlichen Theilungen gesprochen, so werden wir in Folgendem sprechen von den Verhältnissen des Auges und Ohres. Damit man dieserhalb verstehe, was wir sagen, so werden…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel II. Vom Abstand des Profils zum Hinterhauptbein besagten Kopfes und von den Theilen, welche dazwischen liegen, Auge und Ohr",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_02/arch_0137_head.svg",
+      "image_alt": "Interactive proportional callout diagram of Caput Humanum showing AMK triangle and KMSB grid",
       "facets": {
         "languages": [
           "English",
@@ -1967,7 +1968,8 @@
       "description": "Horizontal profile-to-nape subdivisions of the human head, modular ratios of the eye and ear, and the painter’s perspective grid (rete) used to transfer proportions faithfully.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter II",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_02/arch_0137_head.svg",
+      "image_alt": "Interactive proportional callout diagram of Caput Humanum showing AMK triangle and KMSB grid",
       "facets": {
         "languages": [
           "English",
@@ -1991,7 +1993,8 @@
       "description": "Detto del profilo dela testa humana e sue diuisioni in maiesta requisite. Ora sequente diremo dele proportioni delochio de loregia. Onde acio se intenda nostro dire prima diuidaremo la larghezza del proposto tetragono sk. similmente in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo II. Dela distantia del profilo al cotozzo de dicta testa e dele parti che in quella se interpongano, ochio e oregia",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_02/arch_0137_head.svg",
+      "image_alt": "Interactive proportional callout diagram of Caput Humanum showing AMK triangle and KMSB grid",
       "facets": {
         "languages": [
           "English",
@@ -2014,7 +2017,8 @@
       "description": "Alberti’s Velo, Leonardo’s Pariete, and Dürer’s Drahtgitter (La Rete): Pacioli’s detailed description on Folio 0067 (f. 26r) of the painter’s perspective net (rete)—a wooden frame strung with lute-strings, silk threads, or sinews fixed…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter II — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_02/arch_0137_head.svg",
+      "image_alt": "Interactive proportional callout diagram of Caput Humanum showing AMK triangle and KMSB grid",
       "facets": {
         "languages": [
           "English",
@@ -2037,7 +2041,8 @@
       "description": "Extending the facial rectangle kmsb of Chapter I into a two-dimensional coordinate grid, Pacioli subdivides its horizontal breadth from profile to nape into thirds (\\frac{1}{3}ms), sixths (\\frac{1}{6}ms), twelfths (\\frac{1}{12}ms), and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter II — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_02/arch_0137_head.svg",
+      "image_alt": "Interactive proportional callout diagram of Caput Humanum showing AMK triangle and KMSB grid",
       "facets": {
         "languages": [
           "English",
@@ -2181,7 +2186,8 @@
       "description": "Da ich euch in Kurzem das Nöthige über die runden Säulen angeben will, so werde ich diesen Abschnitt in zwei Haupttheile zerlegen, im ersten werde ich von der Säule und ihrer Grundfläche und Capitell, im zweiten von ihren Stilobaten oder…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel IV. Es folgt von den runden Säulen mit ihren Basen und Capitellen und Pilastern oder Stilobaten",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_04/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 mapping column capital abacus, shaft, and stylobate",
       "facets": {
         "languages": [
           "English",
@@ -2204,7 +2210,8 @@
       "description": "Introduction to classical round columns, clarifying the Ionic, Doric, and Corinthian orders and detailing the geometric construction of the Corinthian capital and its four tetrants.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter IV",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_04/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 showing the Corinthian capital abacus (ln, mo), bell (lg, mh), shaft (ef, kp), and stylobate (abcd, cdef, efmn)",
       "facets": {
         "languages": [
           "English",
@@ -2228,7 +2235,8 @@
       "description": "Volendone combreuita darue el bisogno dele colonne tonde questa parte diuidero in doi principali in la primu diro dela colonna e sua basa e capitello in laseconda del suo stilobata o vero pilastrello o ver basamento dopo alcuni. Dico…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo IV. Sequita dele colonne rotonde con sue basi e capitelli e pilastrelli o vero stilobate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_04/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 mapping column capital abacus, shaft, and stylobate",
       "facets": {
         "languages": [
           "English",
@@ -2251,7 +2259,8 @@
       "description": "Paganini 1509 Plate Referenced: Folio 0213 (0213.rst, 0213.g1.png) shows the complete Corinthian/Ionic column on its stylobate and stereobate with all the reference letters (a, b, c, d, e, f, g, h, k, l, m, n, o, p) cited in Cap. IV–Cap.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter IV — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_04/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 showing the Corinthian capital abacus (ln, mo), bell (lg, mh), shaft (ef, kp), and stylobate (abcd, cdef, efmn)",
       "facets": {
         "languages": [
           "English",
@@ -2274,7 +2283,8 @@
       "description": "Introducing the architectural doctrine of round columns (illustrated on Plate 0213), Pacioli clarifies Vitruvius’s Greek terminology by tracing the Ionic, Doric, and Corinthian orders to their geographic origins and functional decorum.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter IV — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_04/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 showing the Corinthian capital abacus (ln, mo), bell (lg, mh), shaft (ef, kp), and stylobate (abcd, cdef, efmn)",
       "facets": {
         "languages": [
           "English",
@@ -2297,7 +2307,8 @@
       "description": "Besagte runde Säulen werden beliebig hoch gemacht: ihre Höhe theilt sich in sechs gleiche Theile, und bisweilen in acht und sieben, wie ihr weiter unten verstehen werdet, und der eine ist Durchmesser ihrer untern Verjüngung, nämlich ef…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel V. Es folgt, von der Länge und Dicke besagter Säulen zu sprechen",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_05/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the shaft contractions ef and kp and plinth ab",
       "facets": {
         "languages": [
           "English",
@@ -2320,7 +2331,8 @@
       "description": "Proportional rules for column height-to-diameter ratios (6:1, 7:1, 8:1), shaft diminution and entasis, and the step-by-step arithmetic of the Vitruvian Attic base (spira).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter V",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_05/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the shaft contractions ef and kp and plinth ab",
       "facets": {
         "languages": [
           "English",
@@ -2344,7 +2356,8 @@
       "description": "Fanse dicte colonne rutonde alte alibito lacui altezza se diuidi in 6 equali parti e aleuolte in 8 e 7. corame de sotto intenderete eluna fia diametro dela sua contractura inferiore cioè ef. la qual contractura inferiore deuesser tanto…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo V. Sequita dir dela longhezza e grossezza de dicta colonna",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_05/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the shaft contractions ef and kp and plinth ab",
       "facets": {
         "languages": [
           "English",
@@ -2367,7 +2380,8 @@
       "description": "Vitruvius’s Attic Base (Vitruvius III.5.2): Pacioli’s step-by-step arithmetic for the Attic column base (Plate 0213) follows Vitruvius III.5.2–3: total base height = \\frac{1}{2}D; plinth width = 1\\frac{1}{2}D; plinth height = \\frac{1}{3}…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter V — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_05/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the shaft contractions ef and kp and plinth ab",
       "facets": {
         "languages": [
           "English",
@@ -2390,7 +2404,8 @@
       "description": "Pacioli specifies the proportional geometry of the round column shaft and its Vitruvian base (spira, Plate 0213). Depending on the classical order, total column height is divided into 6, 7, or 8 parts to define the lower necking diameter…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter V — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_05/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the shaft contractions ef and kp and plinth ab",
       "facets": {
         "languages": [
           "English",
@@ -2413,7 +2428,8 @@
       "description": "Der Stilobat ist die Stütze der Säule, den wir Pilaster oder Basament der Säule nennen, wie ihr in der vierseitigen Figur C(ie/ seht/) welcher ebenfalls seine Basis abcd und sein Gapitell oder Gesims efnm, mit ihren Abstufungen, Plinthe…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel VI. Es folgt, wie die Anordnung des Stilobaten oder Pilaster oder Basament der Säule getroffen werde",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_06/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the stylobate die cdef and foundation abcd",
       "facets": {
         "languages": [
           "English",
@@ -2436,7 +2452,8 @@
       "description": "Construction of the column stylobate and stereobate, the 1:1 square rule linking pedestal to plinth, the Roman capital alphabet, and Pacioli’s three sets of sixty polyhedra models made alongside Leonardo da Vinci.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter VI",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_06/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the stylobate die cdef, cornice efmn, and pedestal base abcd",
       "facets": {
         "languages": [
           "English",
@@ -2460,7 +2477,8 @@
       "description": "Lo stilobata fia sustentamento dela colonna qual noichiamamo pilastrello ouer basamento dela colonna comme vedete in la figura edef. quadrilatera quale ha similmente sua basa abed. e suo capitello ouer cimasa efran. facte e adornate de…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo VI. Sequita lordine del stilobata ouero pilastro ouero basamento dela colonna comme si facia",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_06/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the stylobate die cdef and foundation abcd",
       "facets": {
         "languages": [
           "English",
@@ -2483,7 +2501,8 @@
       "description": "Pacioli and Leonardo da Vinci Living Together in Milan (1496–1499) and Florence (1500+): This famous passage on Folio 0072 (f. 28v) is one of the cornerstone documents of Leonardo da Vinci’s biography:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter VI — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_06/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the stylobate die cdef, cornice efmn, and pedestal base abcd",
       "facets": {
         "languages": [
           "English",
@@ -2506,7 +2525,8 @@
       "description": "Turning to the rectangular pedestal (stilobata or pilastrello) supporting the column and its base, Pacioli prescribes that the vertical die match the column plinth’s width (1\\frac{1}{2} column diameters) strictly plumb, while rising to…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter VI — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_06/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 highlighting the stylobate die cdef, cornice efmn, and pedestal base abcd",
       "facets": {
         "languages": [
           "English",
@@ -2529,7 +2549,8 @@
       "description": "Ihr müsst noch bemerken, dass besagte Sorten von Säulen, nämlich dorische, jonische und korinthische alle soweit es ihre Basis und Stilobat betrifft, auf ein und dieselbe Art gemacht werden. Aber ihre Gapitelle sind verschieden. Das der…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel VII. Worin sich die drei Arten besagter Säulen von einander unterscheiden",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_07/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 illustrating the Corinthian capital, shaft entasis, and pedestal stylobate",
       "facets": {
         "languages": [
           "English",
@@ -2552,7 +2573,8 @@
       "description": "Comparative distinctions among Doric, Ionic, and Corinthian shafts and capitals, quoting Vitruvius Book IV on the origins of the three orders and Callimachus’s invention of the Corinthian acanthus basket.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter VII",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_07/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 illustrating the Corinthian capital, shaft entasis, and pedestal stylobate",
       "facets": {
         "languages": [
           "English",
@@ -2576,7 +2598,8 @@
       "description": "Ancora douete notare che dicte sorti de colonne cioè Jonica Dorica e corinta. tutte quanto olor basi, e stilobata se fanno a vn medesimo modo. Ma li lor capitelli sonno diuersi.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo VII. In quello sienno differenti le tre spetie de dicte colonne fra loro",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_07/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 illustrating the Corinthian capital, shaft entasis, and pedestal stylobate",
       "facets": {
         "languages": [
           "English",
@@ -2599,7 +2622,8 @@
       "description": "Vitruvius De architectura IV.1.1–10: Pacioli quotes the entire famous Latin passage of Vitruvius IV.1 on the anthropometric origins of the Doric (1:6 then 1:7), Ionic (1:8 then 1:9), and Corinthian orders, including the story of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter VII — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_07/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 illustrating the Corinthian capital, shaft entasis, and pedestal stylobate",
       "facets": {
         "languages": [
           "English",
@@ -2622,7 +2646,8 @@
       "description": "Pacioli distinguishes the three classical column orders by their shaft slenderness, capital elevation, and structural suitability. The sturdy Doric column, modeled on male vigor and the 1:6 ratio of the human foot to stature (later…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter VII — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_07/arch_0213_column.svg",
+      "image_alt": "Interactive callout overlay of Plate 0213 illustrating the Corinthian capital, shaft entasis, and pedestal stylobate",
       "facets": {
         "languages": [
           "English",
@@ -3341,7 +3366,8 @@
       "description": "Wenn die Säulen nach dem Richtloth auf ihre Stilobaten oder Pilaster, nach den Unsrigen, mit ihren Basen und Capitellen mittelst ihrer sehr festen Eisen wie erforderlich gut senkrecht gestellt, so stellt man auf ihre Gapitells unserm…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel XIV. Vom Epistyl oder Architrav nach den Modernen und seinem Zophoros, und Krönung oder Karnies nach den Modernen",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_14/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 mapping epistyle bands a-h, zophorus V, and cornice k-o",
       "facets": {
         "languages": [
           "English",
@@ -3364,7 +3390,8 @@
       "description": "Modular proportions and doweling of the epistyle (architrave), citing Vitruvius Book III to explain why excessive intercolumniations cause stone lintels to fracture under load.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XIV",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_14/arch_0215_entablature.svg",
+      "image_alt": "Interactive proportional callout overlay of Plate 0215 mapping mouldings a through o and frieze V",
       "facets": {
         "languages": [
           "English",
@@ -3388,7 +3415,8 @@
       "description": "Leuate che siranno le colonne aliuello in su li loro stilobati o vero pilastri dopo li nostri con loro basi e capitelli ben piombati comme se rechiede con loro ferri ben saldi. Sopra li lor capitelli se pone lo epistiho dopo el nostro…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo XIV. Delo epistilio ouero architraue secondo li moderni e suo zophoro, e corona ouero cornicione per li moderni",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_14/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 mapping epistyle bands a-h, zophorus V, and cornice k-o",
       "facets": {
         "languages": [
           "English",
@@ -3411,7 +3439,8 @@
       "description": "Paganini 1509 Plate Referenced: Folio 0215 (0215.rst, 0215.g1.png) displays the complete detailed profile and elevation of the Epistyle, Zophorus (Frieze), and Cornice with every single letter (a, b, c, d, e, f, g, h, V, k, l, m, o)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XIV — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_14/arch_0215_entablature.svg",
+      "image_alt": "Interactive proportional callout overlay of Plate 0215 mapping mouldings a through o and frieze V",
       "facets": {
         "languages": [
           "English",
@@ -3434,7 +3463,8 @@
       "description": "Once columns stand plumb on their stylobates and are secured with leaded iron dowels, they are chained together structurally by the epistyle or architrave (depicted on Plate 0215). Pacioli details its classical modular subdivision: total…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XIV — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_14/arch_0215_entablature.svg",
+      "image_alt": "Interactive proportional callout overlay of Plate 0215 mapping mouldings a through o and frieze V",
       "facets": {
         "languages": [
           "English",
@@ -3457,7 +3487,8 @@
       "description": "Sein Zophoros, V, der von den Unsrigen Fries genannt wird, muss ein Viertel seines Epistyls breit sein, wenn er rein ohne Ornament gemacht wird. Und wenn er mit Ornament gemacht wird, wird er um ein Viertel breiter als sein Epistyl…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel XV. Vom Zophoros (Bilderfries) am Epistyl",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_15/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting the zophorus frieze zone V and epistyle taenia h",
       "facets": {
         "languages": [
           "English",
@@ -3480,7 +3511,8 @@
       "description": "Proportions and sculptural ornament of the zophorus (frieze) crowning the epistyle, balancing visual height between plain bands and carved animal or foliate reliefs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XV",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_15/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting the zophorus frieze zone V and epistyle taenia h",
       "facets": {
         "languages": [
           "English",
@@ -3504,7 +3536,8 @@
       "description": "Il suo zophoro V. quale dali nostri fia dicto fregio deuesser largo el quarto del suo epistilio facendosi schietto senza ornamenti. E facendosi con adornamenti se fa el 1/4 più largo del suo epistilio acio ben responda sua venusta e che…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo XV. Del zophoro nel epistilio",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_15/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting the zophorus frieze zone V and epistyle taenia h",
       "facets": {
         "languages": [
           "English",
@@ -3527,7 +3560,8 @@
       "description": "Vitruvius III.5.10 on the Zophorus: Vitruvius specifies that if the zophorus (frieze) is left plain, it should be \\frac{1}{4} less than the epistyle (3:4), whereas if it is carved with reliefs (si scalpantur), it should be \\frac{1}{4}…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XV — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_15/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting the zophorus frieze zone V and epistyle taenia h",
       "facets": {
         "languages": [
           "English",
@@ -3550,7 +3584,8 @@
       "description": "Resting directly upon the crowning taenia of the epistyle stands the frieze—termed zophoro (“animal-bearing”) by Vitruvius and fregio by Renaissance masons (marked V on Plate 0215 and synthesized in Plate 0185). Following Vitruvius (Book…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XV — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_15/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting the zophorus frieze zone V and epistyle taenia h",
       "facets": {
         "languages": [
           "English",
@@ -3573,7 +3608,8 @@
       "description": "Ueber den besagten Zophores wird ein anderer Zierrath componirt, von den Alten Karnies und den Modernen Gesimse genannt, und mitunter nannten die Alten, welche die ganze besagte Zusammensetzung vom Fries bis zum letztgenannten Kymation…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel XVI. Von der Composition des Gesimses",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_16/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting cornice mouldings k, l, m, n, and o",
       "facets": {
         "languages": [
           "English",
@@ -3596,7 +3632,8 @@
       "description": "Ascending tectonic sequence of mouldings composing the classical cornice (cornicione) and Vitruvius’s rule equating vertical cornice height with horizontal projection (ecphora).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XVI",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_16/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting cornice mouldings k, l, m, n, and o",
       "facets": {
         "languages": [
           "English",
@@ -3620,7 +3657,8 @@
       "description": "Sopra dicto zophoro se compone vnaltro concio dali antichi dicto Gornice eda moderni Gornitione e aleuolte li antichi chiamauano tutto dicto composto dal zophoro fin a lultimo dicto cimatio dela cornice edali antichi Acrotherio eda nostri…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo XVI. Dela compositione del cornicione",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_16/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting cornice mouldings k, l, m, n, and o",
       "facets": {
         "languages": [
           "English",
@@ -3643,7 +3681,8 @@
       "description": "Vitruvius’s Rule of Equal Height and Projection (Ecphora, Vitruvius III.5.11): Pacioli repeatedly emphasizes Vitruvius’s fundamental rule of classical profile geometry: uti proiecturae earundem sint quantae altitudines (“that the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XVI — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_16/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting cornice mouldings k, l, m, n, and o",
       "facets": {
         "languages": [
           "English",
@@ -3666,7 +3705,8 @@
       "description": "Crowning the frieze rises the cornice (cornicione, labeled k, l, m, o on Plate 0215), whose complete ascending sequence of classical and workshop mouldings Pacioli enumerates in strict tectonic order. Beginning from the frieze cymatium…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XVI — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_16/arch_0215_entablature.svg",
+      "image_alt": "Interactive callout overlay of Plate 0215 highlighting cornice mouldings k, l, m, n, and o",
       "facets": {
         "languages": [
           "English",
@@ -3689,7 +3729,8 @@
       "description": "Sodann werden über diese ganze Composition des Epistyls und Gesimses zuletzt nach allem Uebrigen die Tygraphen, d. h. gewisse kleine Strebepfeiler mit drei Rippen und zwei Canälen gemacht, wie gewisse kleine vierseitige Säulen, die eine…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitel XVII. Von der Lage der Tygraphen",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_17/arch_0185_portal.svg",
+      "image_alt": "Interactive structural callout overlay of Porta Speciosa uniting pediment, entablature, arched portal, columns, and MA./LV. stylobates",
       "facets": {
         "languages": [
           "English",
@@ -3712,7 +3753,8 @@
       "description": "Placement of grooved triglyphs and synthesis of columns, stylobates, epistyle, frieze, and cornice in the monumental temple portal called Porta Speciosa (Plate 0185).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XVII",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_17/arch_0185_portal.svg",
+      "image_alt": "Interactive structural callout overlay of Porta Speciosa uniting pediment, entablature, arched portal, columns, and MA./LV. stylobates",
       "facets": {
         "languages": [
           "English",
@@ -3736,7 +3778,8 @@
       "description": "Poi sopra tutta questa compositione depistilio ecornice in lultimo apresso el tutto se pongano li tigraphi cioè certi pilastrelli con tre coste facti e doi canellati comme certe colonnette quadre distanti vno dalaltro doi loro larghezze…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Capitolo XVII. Del sito deli tigraphi",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_17/arch_0185_portal.svg",
+      "image_alt": "Interactive structural callout overlay of Porta Speciosa uniting pediment, entablature, arched portal, columns, and MA./LV. stylobates",
       "facets": {
         "languages": [
           "English",
@@ -3759,7 +3802,8 @@
       "description": "Paganini 1509 Plate Referenced: Folio 0185 (0185.rst, 0185.g1.png) is the magnificent full-page woodcut inscribed PORTA TEMPLI DOMINI DICTA SPECIOSA (“The Gate of the Lord’s Temple Called Beautiful”, referencing Acts 3:2 and Ezekiel…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XVII — Critical Notes",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_17/arch_0185_portal.svg",
+      "image_alt": "Interactive structural callout overlay of Porta Speciosa uniting pediment, entablature, arched portal, columns, and MA./LV. stylobates",
       "facets": {
         "languages": [
           "English",
@@ -3782,7 +3826,8 @@
       "description": "Pacioli completes the classical ornamental program by describing the placement of grooved triglyphs (tigrafi—carved with three vertical ribs and two channels aligned axially above the columns at 2 or 2\\frac{1}{2} widths) alternating with…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image_alt": "Chapter XVII — Summary",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/architectura/cap_17/arch_0185_portal.svg",
+      "image_alt": "Interactive structural callout overlay of Porta Speciosa uniting pediment, entablature, arched portal, columns, and MA./LV. stylobates",
       "facets": {
         "languages": [
           "English",
@@ -4266,13 +4311,13 @@
       "description": "Dedicatory epistle and twenty chapters addressed to the stonemasons of Borgo Sansepolcro, uniting Vitruvian human proportions, the Doric, Ionic, and Corinthian column orders, entablatures, and architectural stereometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0137.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_3d6d14abb3.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0137.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_b79f59fc10.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 817,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_714deaf142.webp",
-      "image_hero_width": 825,
-      "image_hero_height": 1404,
+      "image_thumb_height": 735,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_c23a121715.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1470,
       "image_alt": "Part II: Treatise on Architecture",
       "media_style": "dark-plate",
       "labels": [
@@ -14331,12 +14376,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_c774847a1f.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_6479ba0a50.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 502,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_70d5f73e3c.webp",
-      "image_hero_width": 726,
-      "image_hero_height": 760,
+      "image_thumb_height": 674,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_9306603154.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1349,
       "image_alt": "On the Divine Proportion",
       "media_style": "dark-plate",
       "facets": {
@@ -14392,12 +14437,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0311.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_544f0c2e68.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_d644f2babb.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 624,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_66cccd67ff.webp",
+      "image_thumb_height": 715,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_a9495642b7.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1248,
+      "image_hero_height": 1430,
       "image_alt": "Critical Introduction",
       "media_style": "dark-plate",
       "facets": {
@@ -17898,12 +17943,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0161.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0161_g1_thumb_000e9ec8c6.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0161_g1_thumb_a37b944888.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 366,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0161_g1_hero_27b82cb96f.webp",
-      "image_hero_width": 795,
-      "image_hero_height": 606,
+      "image_thumb_height": 677,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0161_g1_hero_c5ce53512a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1353,
       "image_alt": "Buchstabe M",
       "facets": {
         "languages": [
@@ -17928,12 +17973,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0161.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0161_g1_thumb_000e9ec8c6.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0161_g1_thumb_a37b944888.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 366,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0161_g1_hero_27b82cb96f.webp",
-      "image_hero_width": 795,
-      "image_hero_height": 606,
+      "image_thumb_height": 677,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0161_g1_hero_c5ce53512a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1353,
       "image_alt": "Letter M",
       "media_style": "dark-plate",
       "facets": {
@@ -17960,12 +18005,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0161.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0161_g1_thumb_000e9ec8c6.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0161_g1_thumb_a37b944888.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 366,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0161_g1_hero_27b82cb96f.webp",
-      "image_hero_width": 795,
-      "image_hero_height": 606,
+      "image_thumb_height": 677,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0161_g1_hero_c5ce53512a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1353,
       "image_alt": "Lettera M",
       "facets": {
         "languages": [
@@ -18358,12 +18403,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0171.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0171_g1_thumb_453b38b789.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0171_g1_thumb_8ba7847cc9.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 438,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0171_g1_hero_1b0202a958.webp",
-      "image_hero_width": 928,
-      "image_hero_height": 847,
+      "image_thumb_height": 675,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0171_g1_hero_481b3bd523.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1350,
       "image_alt": "Buchstabe Q",
       "facets": {
         "languages": [
@@ -18388,12 +18433,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0171.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0171_g1_thumb_453b38b789.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0171_g1_thumb_8ba7847cc9.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 438,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0171_g1_hero_1b0202a958.webp",
-      "image_hero_width": 928,
-      "image_hero_height": 847,
+      "image_thumb_height": 675,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0171_g1_hero_481b3bd523.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1350,
       "image_alt": "Letter Q",
       "media_style": "dark-plate",
       "facets": {
@@ -18420,12 +18465,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0171.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0171_g1_thumb_453b38b789.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0171_g1_thumb_8ba7847cc9.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 438,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0171_g1_hero_1b0202a958.webp",
-      "image_hero_width": 928,
-      "image_hero_height": 847,
+      "image_thumb_height": 675,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0171_g1_hero_481b3bd523.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1350,
       "image_alt": "Lettera Q",
       "facets": {
         "languages": [
@@ -18742,12 +18787,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0179.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0179_g1_thumb_873dfe9014.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0179_g1_thumb_84617f1d4e.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 344,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0179_g1_hero_9837d8f924.webp",
-      "image_hero_width": 838,
-      "image_hero_height": 600,
+      "image_thumb_height": 670,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0179_g1_hero_77f86d1f2c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1341,
       "image_alt": "Buchstabe V",
       "facets": {
         "languages": [
@@ -18772,12 +18817,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0179.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0179_g1_thumb_873dfe9014.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0179_g1_thumb_84617f1d4e.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 344,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0179_g1_hero_9837d8f924.webp",
-      "image_hero_width": 838,
-      "image_hero_height": 600,
+      "image_thumb_height": 670,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0179_g1_hero_77f86d1f2c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1341,
       "image_alt": "Letter V",
       "media_style": "dark-plate",
       "facets": {
@@ -18804,12 +18849,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0179.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0179_g1_thumb_873dfe9014.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0179_g1_thumb_84617f1d4e.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 344,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0179_g1_hero_9837d8f924.webp",
-      "image_hero_width": 838,
-      "image_hero_height": 600,
+      "image_thumb_height": 670,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0179_g1_hero_77f86d1f2c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1341,
       "image_alt": "Lettera V",
       "facets": {
         "languages": [
@@ -18834,12 +18879,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0181.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0181_g1_thumb_e3acac3efc.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0181_g1_thumb_a829e3c5eb.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 354,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0181_g1_hero_948ab0766f.webp",
-      "image_hero_width": 815,
-      "image_hero_height": 601,
+      "image_thumb_height": 670,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0181_g1_hero_22de59117d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1341,
       "image_alt": "Buchstabe X",
       "facets": {
         "languages": [
@@ -18864,12 +18909,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0181.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0181_g1_thumb_e3acac3efc.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0181_g1_thumb_a829e3c5eb.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 354,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0181_g1_hero_948ab0766f.webp",
-      "image_hero_width": 815,
-      "image_hero_height": 601,
+      "image_thumb_height": 670,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0181_g1_hero_22de59117d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1341,
       "image_alt": "Letter X",
       "media_style": "dark-plate",
       "facets": {
@@ -18896,12 +18941,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0181.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0181_g1_thumb_e3acac3efc.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0181_g1_thumb_a829e3c5eb.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 354,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0181_g1_hero_948ab0766f.webp",
-      "image_hero_width": 815,
-      "image_hero_height": 601,
+      "image_thumb_height": 670,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0181_g1_hero_22de59117d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1341,
       "image_alt": "Lettera X",
       "facets": {
         "languages": [
@@ -18926,12 +18971,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0183.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0183_g1_thumb_4a355fb891.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0183_g1_thumb_b49cfcfa62.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 343,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0183_g1_hero_b74e49f5bd.webp",
-      "image_hero_width": 835,
-      "image_hero_height": 597,
+      "image_thumb_height": 669,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0183_g1_hero_13a9661a0f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1338,
       "image_alt": "Buchstabe Y",
       "facets": {
         "languages": [
@@ -18956,12 +19001,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0183.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0183_g1_thumb_4a355fb891.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0183_g1_thumb_b49cfcfa62.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 343,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0183_g1_hero_b74e49f5bd.webp",
-      "image_hero_width": 835,
-      "image_hero_height": 597,
+      "image_thumb_height": 669,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0183_g1_hero_13a9661a0f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1338,
       "image_alt": "Letter Y",
       "media_style": "dark-plate",
       "facets": {
@@ -18988,12 +19033,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0183.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0183_g1_thumb_4a355fb891.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0183_g1_thumb_b49cfcfa62.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 343,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0183_g1_hero_b74e49f5bd.webp",
-      "image_hero_width": 835,
-      "image_hero_height": 597,
+      "image_thumb_height": 669,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0183_g1_hero_13a9661a0f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1338,
       "image_alt": "Lettera Y",
       "facets": {
         "languages": [
@@ -19119,12 +19164,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0311.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_544f0c2e68.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_d644f2babb.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 624,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_66cccd67ff.webp",
+      "image_thumb_height": 715,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_a9495642b7.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1248,
+      "image_hero_height": 1430,
       "image_alt": "Baum der Proportion und Proportionalität",
       "facets": {
         "languages": [
@@ -19149,14 +19194,14 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0311.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_544f0c2e68.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_d644f2babb.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 624,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_66cccd67ff.webp",
+      "image_thumb_height": 715,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_a9495642b7.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1248,
+      "image_hero_height": 1430,
       "image_alt": "Tree of Proportion and Proportionality",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19181,12 +19226,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0311.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_544f0c2e68.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0311_g1_thumb_d644f2babb.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 624,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_66cccd67ff.webp",
+      "image_thumb_height": 715,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0311_g1_hero_a9495642b7.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1248,
+      "image_hero_height": 1430,
       "image_alt": "Arbor Proportio et Proportionalitas",
       "facets": {
         "languages": [
@@ -19210,13 +19255,13 @@
       "description": "Divina Proportio. Proportionale Construction des menschlichen Kopfes im Dreieck- und Quadratnetz (Tractat über die Architektur, Cap. I–II).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0137.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_3d6d14abb3.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0137.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_b79f59fc10.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 817,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_714deaf142.webp",
-      "image_hero_width": 825,
-      "image_hero_height": 1404,
+      "image_thumb_height": 735,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_c23a121715.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1470,
       "image_alt": "Proportionalprofil des menschlichen Kopfes",
       "facets": {
         "languages": [
@@ -19240,15 +19285,15 @@
       "description": "Full-page 1509 woodcut of the human head in profile inscribed within the equilateral triangle and modular grid illustrating Pacioli’s Vitruvian proportional canon (Architectura Chapters I–II).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0137.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_3d6d14abb3.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0137.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_b79f59fc10.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 817,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_714deaf142.webp",
-      "image_hero_width": 825,
-      "image_hero_height": 1404,
+      "image_thumb_height": 735,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_c23a121715.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1470,
       "image_alt": "Caput Humanum",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19272,13 +19317,13 @@
       "description": "Divina Proportio. Figura del capo humano proportionato secondo il triangolo equilatero e il quadrato (Tractato de l’Architectura, Cap. I–II).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0137.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_3d6d14abb3.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0137.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0137_g1_thumb_b79f59fc10.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 817,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_714deaf142.webp",
-      "image_hero_width": 825,
-      "image_hero_height": 1404,
+      "image_thumb_height": 735,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0137_g1_hero_c23a121715.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1470,
       "image_alt": "Divina Proportio — Caput Humanum",
       "facets": {
         "languages": [
@@ -19302,13 +19347,13 @@
       "description": "Randinschrift links: Säule, korinthisch genannt, bezüglich des Capitäls, Abacus und Gesims; jonische und Polstersäule bezüglich der Basis und am Capitäl, wie Vitruv in seinem Buche vor Allem deutlich darlegt.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0213.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0213_g1_thumb_9c30e7e64b.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0213.g12.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0213_g1_thumb_91e30d7c3f.webp",
       "image_thumb_width": 480,
       "image_thumb_height": 719,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0213_g1_hero_ea60b325fb.webp",
-      "image_hero_width": 914,
-      "image_hero_height": 1370,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0213_g1_hero_13064fb9f4.webp",
+      "image_hero_width": 936,
+      "image_hero_height": 1402,
       "image_alt": "Korinthische, ionische und pulvinierte Säule mit Stylobat und Stereobat",
       "facets": {
         "languages": [
@@ -19332,15 +19377,15 @@
       "description": "Full-page 1509 architectural woodcut presenting the Corinthian, Ionic, and pulvinated column shaft with its Attic base, pedestal stylobate, and stereobate foundation (Architectura Chapters IV–VII).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0213.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0213_g1_thumb_9c30e7e64b.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0213.g12.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0213_g1_thumb_91e30d7c3f.webp",
       "image_thumb_width": 480,
       "image_thumb_height": 719,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0213_g1_hero_ea60b325fb.webp",
-      "image_hero_width": 914,
-      "image_hero_height": 1370,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0213_g1_hero_13064fb9f4.webp",
+      "image_hero_width": 936,
+      "image_hero_height": 1402,
       "image_alt": "Corinthian, Ionic, and Pulvinated Column",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19364,13 +19409,13 @@
       "description": "Iscrizione marginale sinistra: Colonna detta Corinta respecto al Capitello, Abaco e Cimasa; Jonica e Pulvinata quanto ala Basa e in capitello come apieno nel suo libro Vitruvio expone de tutte.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0213.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0213_g1_thumb_9c30e7e64b.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0213.g12.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0213_g1_thumb_91e30d7c3f.webp",
       "image_thumb_width": 480,
       "image_thumb_height": 719,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0213_g1_hero_ea60b325fb.webp",
-      "image_hero_width": 914,
-      "image_hero_height": 1370,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0213_g1_hero_13064fb9f4.webp",
+      "image_hero_width": 936,
+      "image_hero_height": 1402,
       "image_alt": "Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata",
       "facets": {
         "languages": [
@@ -19394,13 +19439,13 @@
       "description": "Die ganze Zusammensetzung vom Zophoros abwärts wird von den Alten Epistyl und von den Modernen Architrav genannt, und die ganze Zusammensetzung oberhalb desselben von den Alten „Karnies“ und von den Modernen „Cornicione“.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0215.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0215_g1_thumb_4e21cc77ea.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0215.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0215_g1_thumb_bdb5efb1e5.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 544,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0215_g1_hero_fcc38e30c0.webp",
+      "image_thumb_height": 717,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0215_g1_hero_c0d3a4886a.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1089,
+      "image_hero_height": 1435,
       "image_alt": "Epistyl, Zophoros und Gesims",
       "facets": {
         "languages": [
@@ -19424,15 +19469,15 @@
       "description": "Full-page 1509 architectural woodcut detailing the modular assembly of the classical entablature—epistyle (architrave), zophorus (frieze), and cornice mouldings (Architectura Chapters XIV–XVI).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0215.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0215_g1_thumb_4e21cc77ea.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0215.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0215_g1_thumb_bdb5efb1e5.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 544,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0215_g1_hero_fcc38e30c0.webp",
+      "image_thumb_height": 717,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0215_g1_hero_c0d3a4886a.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1089,
+      "image_hero_height": 1435,
       "image_alt": "Epistyle, Zophorus, and Cornice",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19456,13 +19501,13 @@
       "description": "Tutto el composto dal Zophoro in giù da li Antichi fia detto Epistilio e da li moderni Architrave, e tutto el composto sopra depso li Antichi cornice e moderni cornicione.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0215.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0215_g1_thumb_4e21cc77ea.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0215.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0215_g1_thumb_bdb5efb1e5.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 544,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0215_g1_hero_fcc38e30c0.webp",
+      "image_thumb_height": 717,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0215_g1_hero_c0d3a4886a.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1089,
+      "image_hero_height": 1435,
       "image_alt": "Epistilio, Zophoro e Cornicione",
       "facets": {
         "languages": [
@@ -19485,13 +19530,13 @@
       "description": "Five full-page 1509 architectural and diagrammatic woodcuts depicting the human head profile, the Porta Speciosa temple portal, classical column and entablature canons, and the Boethian Tree of Proportions.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0185.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_24ca0216c9.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0185.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_691fa292c7.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 685,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_663b552f92.webp",
+      "image_thumb_height": 683,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_ee6d57632a.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1370,
+      "image_hero_height": 1365,
       "image_alt": "Appendix II: Architectural Plates & Arbor Proportionis",
       "media_style": "dark-plate",
       "labels": [
@@ -19513,13 +19558,13 @@
       "description": "PORTA TEMPLI DOMINI DICTA SPECIOSA.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0185.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_24ca0216c9.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0185.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_691fa292c7.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 685,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_663b552f92.webp",
+      "image_thumb_height": 683,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_ee6d57632a.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1370,
+      "image_hero_height": 1365,
       "image_alt": "Pforte des Tempels des Herrn, genannt Speciosa",
       "facets": {
         "languages": [
@@ -19543,15 +19588,15 @@
       "description": "Full-page 1509 woodcut of the Porta Speciosa temple portal uniting columns, stylobates, triglyphs, epistyle, frieze, and crowning cornice into one proportional ensemble (Architectura Chapter XVII).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0185.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_24ca0216c9.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0185.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_691fa292c7.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 685,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_663b552f92.webp",
+      "image_thumb_height": 683,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_ee6d57632a.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1370,
+      "image_hero_height": 1365,
       "image_alt": "Porta Speciosa",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19575,13 +19620,13 @@
       "description": "PORTA TEMPLI DOMINI DICTA SPECIOSA.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0185.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_24ca0216c9.webp",
+      "image": "https://geometor.github.io/pacioli/_images/0185.g11.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0185_g1_thumb_691fa292c7.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 685,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_663b552f92.webp",
+      "image_thumb_height": 683,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0185_g1_hero_ee6d57632a.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1370,
+      "image_hero_height": 1365,
       "image_alt": "Porta Templi Domini Dicta Speciosa",
       "facets": {
         "languages": [
@@ -19621,12 +19666,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0261.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0261_g1_thumb_ba3686308a.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0261_g1_thumb_a738631cee.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 526,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0261_g1_hero_b242093ecd.webp",
-      "image_hero_width": 626,
-      "image_hero_height": 686,
+      "image_thumb_height": 674,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0261_g1_hero_ffbf6575c8.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1349,
       "image_alt": "Appendices: Woodcut Plates & Mathematical Commentary",
       "media_style": "dark-plate",
       "labels": [
@@ -19644,12 +19689,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_c774847a1f.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_6479ba0a50.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 502,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_70d5f73e3c.webp",
-      "image_hero_width": 726,
-      "image_hero_height": 760,
+      "image_thumb_height": 674,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_9306603154.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1349,
       "image_alt": "Appendix III: Polyhedra Plates by Leonardo da Vinci",
       "media_style": "dark-plate",
       "labels": [
@@ -19672,7 +19717,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_01/poly_01.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Tetraedron Planum Solidum (Solid Tetrahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19695,15 +19740,9 @@
       "description": "Tabula I (1509): Tetrahedron planum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0187.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0187_g1_thumb_fa65ec9770.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 416,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0187_g1_hero_d29de6bdc7.webp",
-      "image_hero_width": 795,
-      "image_hero_height": 689,
-      "image_alt": "Tabula I — Tetrahedron Planum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_01/poly_01.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 1",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19727,7 +19766,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_02/poly_02.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Tetraedron Planum Vacuum (Hollow Tetrahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19750,15 +19789,9 @@
       "description": "Tabula II (1509): Tetrahedron planum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0189.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0189_g1_thumb_89564e26a1.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 414,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0189_g1_hero_9e11eab87e.webp",
-      "image_hero_width": 709,
-      "image_hero_height": 611,
-      "image_alt": "Tabula II — Tetrahedron Planum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_02/poly_02.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 2",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19782,7 +19815,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_03/poly_03.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Tetraedron Abscisum Solidum (Solid Truncated Tetrahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19805,15 +19838,9 @@
       "description": "Tabula III (1509): Tetrahedron abscisum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0191.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0191_g1_thumb_58deafd41b.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 503,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0191_g1_hero_c91b0476f9.webp",
-      "image_hero_width": 655,
-      "image_hero_height": 686,
-      "image_alt": "Tabula III — Tetrahedron Abscisum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_03/poly_03.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 3",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19837,7 +19864,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_04/poly_04.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Tetraedron Abscisum Vacuum (Hollow Truncated Tetrahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19860,15 +19887,9 @@
       "description": "Tabula IIII (1509): Tetrahedron abscisum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0193.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0193_g1_thumb_400317e88d.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 473,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0193_g1_hero_2ff7926f47.webp",
-      "image_hero_width": 685,
-      "image_hero_height": 675,
-      "image_alt": "Tabula IIII — Tetrahedron Abscisum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_04/poly_04.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 4",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19892,7 +19913,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_05/poly_05.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Tetraedron Elevatum Solidum (Solid Elevated Tetrahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19915,15 +19936,9 @@
       "description": "Tabula V (1509): Tetrahedron elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0195.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0195_g1_thumb_ea52e69518.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 499,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0195_g1_hero_3dea1337db.webp",
-      "image_hero_width": 679,
-      "image_hero_height": 706,
-      "image_alt": "Tabula V — Tetrahedron Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_05/poly_05.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 5",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19947,7 +19962,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_06/poly_06.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Tetraedron Elevatum Vacuum (Hollow Elevated Tetrahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -19970,15 +19985,9 @@
       "description": "Tabula VI (1509): Tetrahedron elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0197.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0197_g1_thumb_f4747a8dd3.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 401,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0197_g1_hero_0f44f000ec.webp",
-      "image_hero_width": 828,
-      "image_hero_height": 692,
-      "image_alt": "Tabula VI — Tetrahedron Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_06/poly_06.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 6",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20002,7 +20011,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_07/poly_07.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Planum Solidum (Solid Cube (Hexahedron))",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20025,15 +20034,9 @@
       "description": "Tabula VII (1509): Exahedron sive cubus planum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0199.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0199_g1_thumb_aa6aeffbdf.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 496,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0199_g1_hero_d78ecadda6.webp",
-      "image_hero_width": 670,
-      "image_hero_height": 693,
-      "image_alt": "Tabula VII — Exahedron sive Cubus Planum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_07/poly_07.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 7",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20057,7 +20060,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_08/poly_08.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Planum Vacuum (Hollow Cube (Hexahedron))",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20080,15 +20083,9 @@
       "description": "Tabula VIII (1509): Exahedron planum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0201.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0201_g1_thumb_d18b3b68b7.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 485,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0201_g1_hero_d0d4f1371c.webp",
-      "image_hero_width": 676,
-      "image_hero_height": 683,
-      "image_alt": "Tabula VIII — Exahedron Planum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_08/poly_08.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 8",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20112,7 +20109,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_09/poly_09.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Abscisum Solidum (Solid Cuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20135,15 +20132,9 @@
       "description": "Tabula VIIII (1509): Exahedron abscisum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0203.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0203_g1_thumb_310ab837c8.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 412,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0203_g1_hero_51f3a2222a.webp",
-      "image_hero_width": 765,
-      "image_hero_height": 656,
-      "image_alt": "Tabula VIIII — Exahedron Abscisum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_09/poly_09.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 9",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20167,7 +20158,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_10/poly_10.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Abscisum Vacuum (Hollow Cuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20190,15 +20181,9 @@
       "description": "Tabula X (1509): Exahedron abscisum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0205.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0205_g1_thumb_00c45a37eb.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 415,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0205_g1_hero_8b7dd74bcd.webp",
-      "image_hero_width": 760,
-      "image_hero_height": 657,
-      "image_alt": "Tabula X — Exahedron Abscisum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_10/poly_10.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 10",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20222,7 +20207,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_11/poly_11.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Elevatum Solidum (Solid Elevated Cube)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20245,15 +20230,9 @@
       "description": "Tabula XI (1509): Exahedron elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0207.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0207_g1_thumb_4390d30c7a.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 442,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0207_g1_hero_2b21f85dbf.webp",
-      "image_hero_width": 811,
-      "image_hero_height": 747,
-      "image_alt": "Tabula XI — Exahedron Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_11/poly_11.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 11",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20277,7 +20256,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_12/poly_12.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Elevatum Vacuum (Hollow Elevated Cube)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20300,15 +20279,9 @@
       "description": "Tabula XII (1509): Exahedron elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0209.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0209_g1_thumb_46ff2bb4a3.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 442,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0209_g1_hero_2c3450a6d9.webp",
-      "image_hero_width": 821,
-      "image_hero_height": 756,
-      "image_alt": "Tabula XII — Exahedron Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_12/poly_12.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 12",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20332,7 +20305,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_13/poly_13.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Abscisum Elevatum Solidum (Solid Elevated Cuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20355,15 +20328,9 @@
       "description": "Tabula XIII (1509): Exahedron abscisum elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0211.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0211_g1_thumb_a290fb7097.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 514,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0211_g1_hero_5a9e7a72ef.webp",
-      "image_hero_width": 630,
-      "image_hero_height": 675,
-      "image_alt": "Tabula XIII — Exahedron Abscisum Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_13/poly_13.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 13",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20387,7 +20354,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_14/poly_14.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Hexaedron Abscisum Elevatum Vacuum (Hollow Elevated Cuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20410,15 +20377,9 @@
       "description": "Tabula XIIII (1509): Exahedron abscisum elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0217.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0217_g1_thumb_caebe82235.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 567,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0217_g1_hero_f166bc696f.webp",
-      "image_hero_width": 599,
-      "image_hero_height": 707,
-      "image_alt": "Tabula XIIII — Exahedron Abscisum Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_14/poly_14.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 14",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20442,7 +20403,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_15/poly_15.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Octaedron Planum Solidum (Solid Octahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20465,15 +20426,9 @@
       "description": "Tabula XV (1509): Octahedron planum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0219.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0219_g1_thumb_2180b075b9.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 499,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0219_g1_hero_37cc2ec1bb.webp",
-      "image_hero_width": 658,
-      "image_hero_height": 684,
-      "image_alt": "Tabula XV — Octahedron Planum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_15/poly_15.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 15",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20497,7 +20452,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_16/poly_16.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Octaedron Planum Vacuum (Hollow Octahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20520,15 +20475,9 @@
       "description": "Tabula XVI (1509): Octahedron planum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0221.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0221_g1_thumb_258f939613.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 503,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0221_g1_hero_00e80600b6.webp",
-      "image_hero_width": 660,
-      "image_hero_height": 692,
-      "image_alt": "Tabula XVI — Octahedron Planum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_16/poly_16.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 16",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20552,7 +20501,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_17/poly_17.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Octaedron Abscisum Solidum (Solid Truncated Octahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20575,15 +20524,9 @@
       "description": "Tabula XVII (1509): Octahedron abscisum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0223.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0223_g1_thumb_587e55d55b.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 480,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0223_g1_hero_f2c26d47c6.webp",
-      "image_hero_width": 716,
-      "image_hero_height": 716,
-      "image_alt": "Tabula XVII — Octahedron Abscisum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_17/poly_17.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 17",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20607,7 +20550,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_18/poly_18.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Octaedron Abscisum Vacuum (Hollow Truncated Octahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20630,15 +20573,9 @@
       "description": "Tabula XVIII (1509): Octahedron abscisum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0225.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0225_g1_thumb_2a9116fa29.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 482,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0225_g1_hero_bb373a0154.webp",
-      "image_hero_width": 715,
-      "image_hero_height": 718,
-      "image_alt": "Tabula XVIII — Octahedron Abscisum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_18/poly_18.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 18",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20662,7 +20599,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_19/poly_19.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Octaedron Elevatum Solidum (Solid Stella Octangula)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20685,15 +20622,9 @@
       "description": "Tabula XIX (1509): Octahedron elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0227.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0227_g1_thumb_b176db9162.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 476,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0227_g1_hero_752ffd8c5e.webp",
-      "image_hero_width": 718,
-      "image_hero_height": 712,
-      "image_alt": "Tabula XIX — Octahedron Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_19/poly_19.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 19",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20717,7 +20648,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_20/poly_20.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Octaedron Elevatum Vacuum (Hollow Stella Octangula)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20740,15 +20671,9 @@
       "description": "Tabula XX (1509): Octahedron elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0229.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0229_g1_thumb_fd4bafde11.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 541,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0229_g1_hero_7172c5bfac.webp",
-      "image_hero_width": 687,
-      "image_hero_height": 775,
-      "image_alt": "Tabula XX — Octahedron Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_20/poly_20.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 20",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20772,7 +20697,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_21/poly_21.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Icosaedron Planum Solidum (Solid Icosahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20795,15 +20720,9 @@
       "description": "Tabula XXI (1509): Icosahedron planum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0231.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0231_g1_thumb_8d48107f12.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 523,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0231_g1_hero_a1e4c6e9f1.webp",
-      "image_hero_width": 628,
-      "image_hero_height": 684,
-      "image_alt": "Tabula XXI — Icosahedron Planum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_21/poly_21.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 21",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20827,7 +20746,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_22/poly_22.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Icosaedron Planum Vacuum (Hollow Icosahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20850,15 +20769,9 @@
       "description": "Tabula XXII (1509): Icosahedron planum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0233.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0233_g1_thumb_53f1225ecb.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 511,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0233_g1_hero_0a0e94e337.webp",
-      "image_hero_width": 642,
-      "image_hero_height": 683,
-      "image_alt": "Tabula XXII — Icosahedron Planum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_22/poly_22.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 22",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20882,7 +20795,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_23/poly_23.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Icosaedron Abscisum Solidum (Solid Truncated Icosahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20905,15 +20818,9 @@
       "description": "Tabula XXIII (1509): Icosahedron abscisum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0235.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0235_g1_thumb_f14563745c.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 468,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0235_g1_hero_2a202bf75b.webp",
-      "image_hero_width": 716,
-      "image_hero_height": 698,
-      "image_alt": "Tabula XXIII — Icosahedron Abscisum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_23/poly_23.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 23",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20937,7 +20844,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_24/poly_24.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Icosaedron Abscisum Vacuum (Hollow Truncated Icosahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20960,15 +20867,9 @@
       "description": "Tabula XXIIII (1509): Icosahedron abscisum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0237.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0237_g1_thumb_a8ec20bf65.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 477,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0237_g1_hero_c54c319ecf.webp",
-      "image_hero_width": 716,
-      "image_hero_height": 712,
-      "image_alt": "Tabula XXIIII — Icosahedron Abscisum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_24/poly_24.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 24",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -20992,7 +20893,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_25/poly_25.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Icosaedron Elevatum Solidum (Solid Elevated Icosahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21015,15 +20916,9 @@
       "description": "Tabula XXV (1509): Icosahedron elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0239.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0239_g1_thumb_a064b7dd6a.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 478,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0239_g1_hero_5f7eb434f0.webp",
-      "image_hero_width": 737,
-      "image_hero_height": 734,
-      "image_alt": "Tabula XXV — Icosahedron Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_25/poly_25.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 25",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21047,7 +20942,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_26/poly_26.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Icosaedron Elevatum Vacuum (Hollow Elevated Icosahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21070,15 +20965,9 @@
       "description": "Tabula XXVI (1509): Icosahedron elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0241.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0241_g1_thumb_e0da25264b.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 462,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0241_g1_hero_7a3b55f74c.webp",
-      "image_hero_width": 756,
-      "image_hero_height": 728,
-      "image_alt": "Tabula XXVI — Icosahedron Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_26/poly_26.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 26",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21102,7 +20991,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_27/poly_27.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Planum Solidum (Solid Dodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21125,15 +21014,9 @@
       "description": "Tabula XXVII (1509): Dodecahedron planum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0243.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0243_g1_thumb_3981333229.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 509,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0243_g1_hero_498bded74d.webp",
-      "image_hero_width": 702,
-      "image_hero_height": 745,
-      "image_alt": "Tabula XXVII — Dodecahedron Planum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_27/poly_27.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 27",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21157,7 +21040,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_28/poly_28.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Planum Vacuum (Hollow Dodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21180,15 +21063,9 @@
       "description": "Tabula XXVIII (1509): Dodecahedron planum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_c774847a1f.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 502,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_70d5f73e3c.webp",
-      "image_hero_width": 726,
-      "image_hero_height": 760,
-      "image_alt": "Tabula XXVIII — Dodecahedron Planum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_28/poly_28.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 28",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21212,7 +21089,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_29/poly_29.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Abscisum Solidum (Solid Icosidodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21235,15 +21112,9 @@
       "description": "Tabula XXIX (1509): Dodecahedron abscisum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0247.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0247_g1_thumb_7e2e1e0c65.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 459,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0247_g1_hero_c9a0ff3ad7.webp",
-      "image_hero_width": 749,
-      "image_hero_height": 716,
-      "image_alt": "Tabula XXIX — Dodecahedron Abscisum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_29/poly_29.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 29",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21267,7 +21138,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_30/poly_30.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Abscisum Vacuum (Hollow Icosidodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21290,15 +21161,9 @@
       "description": "Tabula XXX (1509): Dodecahedron abscisum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0249.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0249_g1_thumb_84328fb57b.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 457,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0249_g1_hero_f5de983f3e.webp",
-      "image_hero_width": 777,
-      "image_hero_height": 739,
-      "image_alt": "Tabula XXX — Dodecahedron Abscisum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_30/poly_30.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 30",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21322,7 +21187,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_31/poly_31.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Elevatum Solidum (Solid Elevated Dodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21345,15 +21210,9 @@
       "description": "Tabula XXXI (1509): Dodecahedron elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0251.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0251_g1_thumb_94aa547eda.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 485,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0251_g1_hero_df23afae0d.webp",
-      "image_hero_width": 667,
-      "image_hero_height": 674,
-      "image_alt": "Tabula XXXI — Dodecahedron Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_31/poly_31.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 31",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21377,7 +21236,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_32/poly_32.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Elevatum Vacuum (Hollow Elevated Dodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21400,15 +21259,9 @@
       "description": "Tabula XXXII (1509): Dodecahedron elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0253.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0253_g1_thumb_6cfa752fbf.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 494,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0253_g1_hero_dfbab94c7a.webp",
-      "image_hero_width": 669,
-      "image_hero_height": 688,
-      "image_alt": "Tabula XXXII — Dodecahedron Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_32/poly_32.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 32",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21432,7 +21285,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_33/poly_33.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Abscisum Elevatum Solidum (Solid Elevated Icosidodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21455,15 +21308,9 @@
       "description": "Tabula XXXIII (1509): Dodecahedron abscisum elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0255.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0255_g1_thumb_6ab87cfd1e.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 517,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0255_g1_hero_680c34c761.webp",
-      "image_hero_width": 652,
-      "image_hero_height": 702,
-      "image_alt": "Tabula XXXIII — Dodecahedron Abscisum Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_33/poly_33.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 33",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21487,7 +21334,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_34/poly_34.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Dodecaedron Abscisum Elevatum Vacuum (Hollow Elevated Icosidodecahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21510,15 +21357,9 @@
       "description": "Tabula XXXIIII (1509): Dodecahedron abscisum elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0257.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0257_g1_thumb_4af3bfa2e4.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 508,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0257_g1_hero_f4d970500b.webp",
-      "image_hero_width": 655,
-      "image_hero_height": 693,
-      "image_alt": "Tabula XXXIIII — Dodecahedron Abscisum Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_34/poly_34.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 34",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21542,7 +21383,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_35/poly_35.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Vigintisex Basium Planum Solidum (Solid Rhombicuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21565,15 +21406,9 @@
       "description": "Tabula XXXV (1509): Vigintisex basium planum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0259.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0259_g1_thumb_7c34133bd0.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 525,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0259_g1_hero_f892dc5caa.webp",
-      "image_hero_width": 624,
-      "image_hero_height": 683,
-      "image_alt": "Tabula XXXV — Vigintisex Basium Planum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_35/poly_35.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 35",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21597,7 +21432,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_36/poly_36.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Vigintisex Basium Planum Vacuum (Hollow Rhombicuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21620,15 +21455,9 @@
       "description": "Tabula XXXVI (1509): Vigintisex basium planum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0261.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0261_g1_thumb_ba3686308a.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 526,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0261_g1_hero_b242093ecd.webp",
-      "image_hero_width": 626,
-      "image_hero_height": 686,
-      "image_alt": "Tabula XXXVI — Vigintisex Basium Planum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_36/poly_36.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 36",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21652,7 +21481,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_37/poly_37.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Vigintisex Basium Elevatum Solidum (Solid Elevated Rhombicuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21675,15 +21504,9 @@
       "description": "Tabula XXXVII (1509): Vigintisex basium abscisum elevatum solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0263.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0263_g1_thumb_db75d913d4.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 478,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0263_g1_hero_3befedc50d.webp",
-      "image_hero_width": 688,
-      "image_hero_height": 685,
-      "image_alt": "Tabula XXXVII — Vigintisex Basium Abscisum Elevatum Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_37/poly_37.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 37",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21707,7 +21530,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_38/poly_38.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Vigintisex Basium Elevatum Vacuum (Hollow Elevated Rhombicuboctahedron)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21730,15 +21553,9 @@
       "description": "Tabula XXXVIII (1509): Vigintisex basium abscisum elevatum vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0265.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0265_g1_thumb_ae1d3ac997.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 479,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0265_g1_hero_b83960ee8e.webp",
-      "image_hero_width": 692,
-      "image_hero_height": 691,
-      "image_alt": "Tabula XXXVIII — Vigintisex Basium Abscisum Elevatum Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_38/poly_38.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 38",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21762,7 +21579,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_39/poly_39.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Septuaginta Duarum Basium Solidum (Solid 72-Base Architectural Sphere)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21785,15 +21602,9 @@
       "description": "Tabula XXXIX (1509): Septuaginta duarum basium solidum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0267.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0267_g1_thumb_f68ff3ffa7.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 473,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0267_g1_hero_3d36f095e9.webp",
-      "image_hero_width": 717,
-      "image_hero_height": 707,
-      "image_alt": "Tabula XXXIX — Septuaginta Duarum Basium Solidum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_39/poly_39.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 39",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21817,7 +21628,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_40/poly_40.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Septuaginta Duarum Basium Vacuum (Hollow 72-Base Architectural Sphere)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21840,15 +21651,9 @@
       "description": "Tabula XL (1509): Septuaginta duarum basium vacuum a Leonardo Vincio delineatum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0269.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0269_g1_thumb_07eee945ca.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 476,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0269_g1_hero_f5b958707c.webp",
-      "image_hero_width": 726,
-      "image_hero_height": 720,
-      "image_alt": "Tabula XL — Septuaginta Duarum Basium Vacuum",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_40/poly_40.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 40",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21872,7 +21677,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_41/poly_41.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Triangula Solida (Solid Triangular Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21895,15 +21700,9 @@
       "description": "Tabula XLI (1509): Columna laterata triangula solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0271.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0271_g1_thumb_e7ccf7c0c3.webp",
-      "image_thumb_width": 305,
-      "image_thumb_height": 722,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0271_g1_hero_54c138252c.webp",
-      "image_hero_width": 305,
-      "image_hero_height": 722,
-      "image_alt": "Tabula XLI — Columna Laterata Triangula Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_41/poly_41.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 41",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21927,7 +21726,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_42/poly_42.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Triangula Vacua (Hollow Triangular Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21950,15 +21749,9 @@
       "description": "Tabula XLII (1509): Columna laterata triangula vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0273.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0273_g1_thumb_33fefa9e2a.webp",
-      "image_thumb_width": 305,
-      "image_thumb_height": 743,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0273_g1_hero_f72eeb6a46.webp",
-      "image_hero_width": 305,
-      "image_hero_height": 743,
-      "image_alt": "Tabula XLII — Columna Laterata Triangula Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_42/poly_42.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 42",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -21982,7 +21775,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_43/poly_43.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Triangula Solida (Solid Triangular Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22005,15 +21798,9 @@
       "description": "Tabula XLIII (1509): Pyramis laterata triangula solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0275.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0275_g1_thumb_652c88da21.webp",
-      "image_thumb_width": 317,
-      "image_thumb_height": 714,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0275_g1_hero_a619148668.webp",
-      "image_hero_width": 317,
-      "image_hero_height": 714,
-      "image_alt": "Tabula XLIII — Pyramis Laterata Triangula Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_43/poly_43.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 43",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22037,7 +21824,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_44/poly_44.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Triangula Vacua (Hollow Triangular Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22060,15 +21847,9 @@
       "description": "Tabula XLIIII (1509): Pyramis laterata triangula vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0277.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0277_g1_thumb_6a9b5d8c33.webp",
-      "image_thumb_width": 244,
-      "image_thumb_height": 602,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0277_g1_hero_769c5f077b.webp",
-      "image_hero_width": 244,
-      "image_hero_height": 602,
-      "image_alt": "Tabula XLIIII — Pyramis Laterata Triangula Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_44/poly_44.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 44",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22092,7 +21873,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_45/poly_45.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Quadrangula Solida (Solid Quadrangular Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22115,15 +21896,9 @@
       "description": "Tabula XLV (1509): Columna laterata quadrangula solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0279.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0279_g1_thumb_d98562198d.webp",
-      "image_thumb_width": 428,
-      "image_thumb_height": 797,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0279_g1_hero_c809345c0f.webp",
-      "image_hero_width": 428,
-      "image_hero_height": 797,
-      "image_alt": "Tabula XLV — Columna Laterata Quadrangula Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_45/poly_45.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 45",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22147,7 +21922,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_46/poly_46.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Quadrangula Vacua (Hollow Quadrangular Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22170,15 +21945,9 @@
       "description": "Tabula XLVI (1509): Columna laterata quadrangula vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0281.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0281_g1_thumb_c63aba8a5e.webp",
-      "image_thumb_width": 428,
-      "image_thumb_height": 793,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0281_g1_hero_024edb6b80.webp",
-      "image_hero_width": 428,
-      "image_hero_height": 793,
-      "image_alt": "Tabula XLVI — Columna Laterata Quadrangula Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_46/poly_46.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 46",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22202,7 +21971,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_47/poly_47.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Quadrangula Solida (Solid Quadrangular Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22225,15 +21994,9 @@
       "description": "Tabula XLVII (1509): Pyramis laterata quadrangula solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0283.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0283_g1_thumb_b7a1676fa0.webp",
-      "image_thumb_width": 400,
-      "image_thumb_height": 708,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0283_g1_hero_7e1f3b24d7.webp",
-      "image_hero_width": 400,
-      "image_hero_height": 708,
-      "image_alt": "Tabula XLVII — Pyramis Laterata Quadrangula Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_47/poly_47.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 47",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22257,7 +22020,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_48/poly_48.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Quadrangula Solida (bis) (Solid Quadrangular Pyramid (Duplicate Witness))",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22280,15 +22043,9 @@
       "description": "Tabula XLVII-bis (1509): Pyramis laterata quadrangula solida (duplicata) a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0285.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0285_g1_thumb_d4f5948648.webp",
-      "image_thumb_width": 400,
-      "image_thumb_height": 708,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0285_g1_hero_26e3f09624.webp",
-      "image_hero_width": 400,
-      "image_hero_height": 708,
-      "image_alt": "Tabula XLVII bis — Pyramis Laterata Quadrangula Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_48/poly_48.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 48",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22312,7 +22069,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_49/poly_49.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Quadrangula Vacua (Hollow Quadrangular Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22335,15 +22092,9 @@
       "description": "Tabula XLVIII (1509): Pyramis laterata quadrangula vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0287.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0287_g1_thumb_c1504d4f6f.webp",
-      "image_thumb_width": 420,
-      "image_thumb_height": 709,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0287_g1_hero_71da0e244d.webp",
-      "image_hero_width": 420,
-      "image_hero_height": 709,
-      "image_alt": "Tabula XLVIII — Pyramis Laterata Quadrangula Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_49/poly_49.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 49",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22367,7 +22118,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_50/poly_50.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Penthagona Solida (Solid Pentagonal Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22390,15 +22141,9 @@
       "description": "Tabula XLIX (1509): Columna laterata penthagona solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0289.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0289_g1_thumb_7d530df1c9.webp",
-      "image_thumb_width": 359,
-      "image_thumb_height": 715,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0289_g1_hero_651b94e382.webp",
-      "image_hero_width": 359,
-      "image_hero_height": 715,
-      "image_alt": "Tabula XLIX — Columna Laterata Penthagona Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_50/poly_50.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 50",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22422,7 +22167,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_51/poly_51.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Penthagona Vacua (Hollow Pentagonal Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22445,15 +22190,9 @@
       "description": "Tabula L (1509): Columna laterata penthagona vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0291.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0291_g1_thumb_7750cab6d6.webp",
-      "image_thumb_width": 362,
-      "image_thumb_height": 721,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0291_g1_hero_8c8fd3f16a.webp",
-      "image_hero_width": 362,
-      "image_hero_height": 721,
-      "image_alt": "Tabula L — Columna Laterata Penthagona Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_51/poly_51.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 51",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22477,7 +22216,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_52/poly_52.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Penthagona Solida (Solid Pentagonal Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22500,15 +22239,9 @@
       "description": "Tabula LI (1509): Pyramis laterata penthagona solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0293.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0293_g1_thumb_3c3896f377.webp",
-      "image_thumb_width": 374,
-      "image_thumb_height": 720,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0293_g1_hero_142780fd2d.webp",
-      "image_hero_width": 374,
-      "image_hero_height": 720,
-      "image_alt": "Tabula LI — Pyramis Laterata Penthagona Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_52/poly_52.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 52",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22532,7 +22265,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_53/poly_53.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Penthagona Vacua (Hollow Pentagonal Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22555,15 +22288,9 @@
       "description": "Tabula LII (1509): Pyramis laterata penthagona vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0295.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0295_g1_thumb_6d14d233cd.webp",
-      "image_thumb_width": 381,
-      "image_thumb_height": 722,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0295_g1_hero_437c3e9f13.webp",
-      "image_hero_width": 381,
-      "image_hero_height": 722,
-      "image_alt": "Tabula LII — Pyramis Laterata Penthagona Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_53/poly_53.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 53",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22587,7 +22314,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_54/poly_54.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Exagona Solida (Solid Hexagonal Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22610,15 +22337,9 @@
       "description": "Tabula LIII (1509): Columna laterata exagona solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0297.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0297_g1_thumb_d713fd6317.webp",
-      "image_thumb_width": 370,
-      "image_thumb_height": 726,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0297_g1_hero_5583dc6657.webp",
-      "image_hero_width": 370,
-      "image_hero_height": 726,
-      "image_alt": "Tabula LIII — Columna Laterata Exagona Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_54/poly_54.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 54",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22642,7 +22363,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_55/poly_55.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Laterata Exagona Vacua (Hollow Hexagonal Prism)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22665,15 +22386,9 @@
       "description": "Tabula LIIII (1509): Columna laterata exagona vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0299.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0299_g1_thumb_e2f44e0073.webp",
-      "image_thumb_width": 372,
-      "image_thumb_height": 731,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0299_g1_hero_73def35864.webp",
-      "image_hero_width": 372,
-      "image_hero_height": 731,
-      "image_alt": "Tabula LIIII — Columna Laterata Exagona Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_55/poly_55.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 55",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22697,7 +22412,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_56/poly_56.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Triangula Inaequilatera Solida (Solid Scalene Triangular Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22720,15 +22435,9 @@
       "description": "Tabula LV (1509): Pyramis laterata triangula inaequilatera solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0301.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0301_g1_thumb_7a8f5d4ebd.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 501,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0301_g1_hero_c00faa9470.webp",
-      "image_hero_width": 697,
-      "image_hero_height": 728,
-      "image_alt": "Tabula LV — Pyramis Laterata Triangula Inaequilatera Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_56/poly_56.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 56",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22752,7 +22461,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_57/poly_57.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Laterata Triangula Inaequilatera Vacua (Hollow Scalene Triangular Pyramid)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22775,15 +22484,9 @@
       "description": "Tabula LVI (1509): Pyramis laterata triangula inaequilatera vacua a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0303.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0303_g1_thumb_86e7bf1806.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 491,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0303_g1_hero_742f99c180.webp",
-      "image_hero_width": 701,
-      "image_hero_height": 717,
-      "image_alt": "Tabula LVI — Pyramis Laterata Triangula Inaequilatera Vacua",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_57/poly_57.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 57",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22807,7 +22510,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_58/poly_58.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Columna Rotunda Solida (Solid Round Column (Cylinder))",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22830,15 +22533,9 @@
       "description": "Tabula LVII (1509): Columna rotunda solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0305.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0305_g1_thumb_90000337ec.webp",
-      "image_thumb_width": 293,
-      "image_thumb_height": 766,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0305_g1_hero_94caa8d748.webp",
-      "image_hero_width": 293,
-      "image_hero_height": 766,
-      "image_alt": "Tabula LVII — Columna Rotunda Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_58/poly_58.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 58",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22862,7 +22559,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_59/poly_59.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Pyramis Rotunda Solida (Solid Round Pyramid (Cone))",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22885,15 +22582,9 @@
       "description": "Tabula LVIII (1509): Pyramis rotunda solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0307.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0307_g1_thumb_06f9c95277.webp",
-      "image_thumb_width": 301,
-      "image_thumb_height": 739,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0307_g1_hero_1281bbe374.webp",
-      "image_hero_width": 301,
-      "image_hero_height": 739,
-      "image_alt": "Tabula LVIII — Pyramis Rotunda Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_59/poly_59.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 59",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22917,7 +22608,7 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_60/poly_60.svg",
       "image_alt": "Exact symbolic 3D perspective reconstruction of Sphera Solida (Solid Sphere)",
-      "media_style": "dark-plate",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -22940,15 +22631,9 @@
       "description": "Tabula LIX (1509): Sphera solida a Leonardo Vincio delineata.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0309.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0309_g1_thumb_a8d81eb11d.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 473,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0309_g1_hero_406e4e12b1.webp",
-      "image_hero_width": 740,
-      "image_hero_height": 729,
-      "image_alt": "Tabula LIX — Sphera Solida",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/pacioli/de_divina_proportione/plates/polyhedra/plate_60/poly_60.svg",
+      "image_alt": "Exact symbolic 3D perspective reconstruction of Plate 60",
+      "media_style": "color-plate",
       "facets": {
         "languages": [
           "English",
@@ -26236,12 +25921,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_c774847a1f.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_6479ba0a50.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 502,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_70d5f73e3c.webp",
-      "image_hero_width": 726,
-      "image_hero_height": 760,
+      "image_thumb_height": 674,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_9306603154.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1349,
       "image_alt": "On the Divine Proportion — Sources & Build",
       "media_style": "dark-plate",
       "facets": {
@@ -26267,12 +25952,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_c774847a1f.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_6479ba0a50.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 502,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_70d5f73e3c.webp",
-      "image_hero_width": 726,
-      "image_hero_height": 760,
+      "image_thumb_height": 674,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_9306603154.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1349,
       "image_alt": "On the Divine Proportion — Sources & Build",
       "media_style": "dark-plate",
       "facets": {
@@ -26296,12 +25981,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_c774847a1f.webp",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_6479ba0a50.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 502,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_70d5f73e3c.webp",
-      "image_hero_width": 726,
-      "image_hero_height": 760,
+      "image_thumb_height": 674,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_9306603154.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1349,
       "image_alt": "On the Divine Proportion — Sources & Build",
       "media_style": "dark-plate",
       "facets": {

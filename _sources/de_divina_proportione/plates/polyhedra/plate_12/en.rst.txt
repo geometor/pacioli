@@ -3,7 +3,7 @@
 :folio: 0209
 :folios: 0209
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated hexahedron, tracing the six pyramidal peaks rising from a cubic frame.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XII
 :subtitle: Hollow Elevated Hexahedron
 :breadcrumb_title: Plate XII
@@ -14,11 +14,17 @@
 Plate XII
 =========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p12.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CIr, Plate XII)** — *EXACEDRON ELEVATVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini · Unclipped BSB Munich Copy)
 
 .. figure:: 0209.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Elevated Hexahedron** — :term:`*Exahedron Elevatum Vacuum* <exahedron-elevatum>` (:term:`Ἑξάεδρον ἐπηρμένον <exahedron-elevatum>` :term:`κενόν <vacuum>`)
 
@@ -34,3 +40,4 @@ Hollowed elevation of the cube with open triangular windows across all six pyram
 - **Exact Number Field**: :math:`\mathbb{Q}(\sqrt{2})`
 - **Dual Polyhedron**: Truncated Octahedron
 - **Treatise Reference**: :ref:`Chapter XLIX <compendio-cap_49-en>`
+- **1509 Woodcut Witness**: Digitized from Bayerische Staatsbibliothek ``bsb00117331`` (preserving full margins and vertices unclipped on warm rag paper).

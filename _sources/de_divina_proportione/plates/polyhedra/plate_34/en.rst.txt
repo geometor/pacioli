@@ -3,7 +3,7 @@
 :folio: 0257
 :folios: 0257
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated icosidodecahedron, revealing its intricate network of one hundred twenty triangular star slopes.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXXIIII
 :subtitle: Hollow Elevated Truncated Dodecahedron
 :breadcrumb_title: Plate XXXIIII
@@ -14,11 +14,17 @@
 Plate XXXIIII
 =============
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p34.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CIXr, Plate XXXIIII)** — *DVODECEDRON ABSCISVS ELEVATVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0257.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Elevated Truncated Dodecahedron** — :term:`*Dodecahedron Abscisum Elevatum Vacuum* <dodecahedron-abscisum-elevatum>` (:term:`Δωδεκάεδρον ἀποτετμημένον ἐπηρμένον <dodecahedron-abscisum-elevatum>` :term:`κενόν <vacuum>`)
 

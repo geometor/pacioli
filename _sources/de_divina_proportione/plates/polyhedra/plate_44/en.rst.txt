@@ -3,7 +3,7 @@
 :folio: 0277
 :folios: 0277
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elongated triangular pyramid, showing its triangular base and three steep lateral ribs.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XLIIII
 :subtitle: Hollow Triangular Pyramid
 :breadcrumb_title: Plate XLIIII
@@ -14,11 +14,17 @@
 Plate XLIIII
 ============
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p44.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CXVIr, Plate LII)** — *PYRAMIS LATERATA TRIANGVLA VACVA*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0277.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Triangular Pyramid** — :term:`*Pyramis Laterata Triangula Vacua* <pyramide-triangula>` (:term:`Πυραμὶς πλευρώδης τρίγωνος <pyramide-triangula>` κενή)
 

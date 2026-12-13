@@ -3,7 +3,7 @@
 :folio: 0225
 :folios: 0225
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the truncated octahedron, revealing its hexagonal and square face lattice.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XVIII
 :subtitle: Hollow Truncated Octahedron
 :breadcrumb_title: Plate XVIII
@@ -14,11 +14,17 @@
 Plate XVIII
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p18.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXVIIr, Plate XVIII)** — *OCTOCEDRON ABSCISVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0225.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Truncated Octahedron** — :term:`*Octahedron Abscisum Vacuum* <octahedron-abscisum>` (:term:`Ὀκτάεδρον ἀποτετμημένον <octahedron-abscisum>` :term:`κενόν <vacuum>`)
 

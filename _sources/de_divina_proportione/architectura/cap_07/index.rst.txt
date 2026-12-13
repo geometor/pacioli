@@ -16,9 +16,12 @@ Chapter VII
 
 .. rubric:: *Capitolo VII. In quello sienno differenti le tre spetie de dicte colonne fra loro*
 
-You must further note that while the three species of columns—**Ionic**, **Doric**, and **Corinthian**—may share similar bases and stylobates, they differ fundamentally in the slenderness of their shafts and the form of their **capitals**:
+You must further note that while the three species of columns—**Ionic**, **Doric**, and **Corinthian**—may share similar bases and stylobates (see :ref:`Plate 0213 <plates-architectural-colonna_corinta-en>`), they differ fundamentally in the slenderness of their shafts and the form of their **capitals**:
 
 .. rubric:: Character and Proportions of the Three Classical Orders (Vitruvius IV.1)
+
+.. picture:: arch_0213_column.svg
+   :alt: Interactive callout overlay of Plate 0213 illustrating the Corinthian capital, shaft entasis, and pedestal stylobate
 
 .. assertion::
 

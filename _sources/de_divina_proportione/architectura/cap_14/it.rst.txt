@@ -24,3 +24,11 @@ Cioè che fra vna fascia elaltra si fanno dicti ornamenti e questo fia el primo 
 In taulato :term:`Echino <echino>` Scothica e Tinia li antichi chiamano :term:`Epistilio <epistilio>` e li nostri li dicano Architraue qual comme e diclo va dalun capo alaltro incatenando le colonne equesta dispositione comme nel 3. libro :person:`Victruuio <vitruvius>` parlando delo interuallo o ver thetrante del tempio de Apollo e de quello de diana dici che per troppo interuallo lo :term:`epistilio <epistilio>` se rompea lej cui parolle formali sonno queste videlicet. Cum trium columnarum crassitudinem intercolumnio interponerepossumus tanquam est ApoHinis et Diane edes. Hec disposiiio hanc habet difficultatem quod epistylia propter Interuallorum magnitudine m franguntur etc. E al quanto più de sotto in dicto capitolo.
 
 Nam que facienda sunt interuaüis spatia duarum columnarum: et quarte partis columne crassitudinis medium quoque intercolumnium: vnum quod erit in fronte. Alterum quod in postico trium columnarum crassitudine. sic enim habebit: et figurationis aspectum venustum et aditus vsum sine impeditionibus etc. Siche vole che dicti interualli non sianno troppo enormi. E pero atali lui dici che si debia fare li lor fastigii Tuscanico more doue aquel tempo vsauano farli da remo inuolupato torno a vna forte traue de legno e quello indorauano e trouaualo più fermo estabile al peso e non cosi frangibile per lo grande interuallo comme le preti o altri marmi etc.
+
+.. figure:: 0215.g1.png
+   :align: center
+
+   *Epistilio (Architrave), Zophoro (Fregio) e Cornicione* (Paganini 1509, BSB Monaco ``bsb00117331``; vedi :ref:`Tavola 0215 <plates-architectural-epistilio_cornice-it>`)
+
+.. picture:: arch_0215_entablature.svg
+   :alt: Interactive callout overlay of Plate 0215 mapping epistyle bands a-h, zophorus V, and cornice k-o

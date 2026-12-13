@@ -3,7 +3,7 @@
 :folio: 0303
 :folios: 0303
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the scalene triangular pyramid, showing its unequal triangular base and three lateral ribs.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate LVI
 :subtitle: Hollow Scalene Triangular Pyramid
 :breadcrumb_title: Plate LVI
@@ -14,11 +14,17 @@
 Plate LVI
 =========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p57.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CXVIIr, Plate LVIII)** — *PYRAMIS LATERATA TRIANGVLA INAEQVILATERA VACVA*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0303.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Scalene Triangular Pyramid** — :term:`*Pyramis Laterata Triangula Inaequilatera Vacua* <pyramide-triangula>` (:term:`Πυραμὶς πλευρώδης τρίγωνος <pyramide-triangula>` ἀνισόπλευρος κενή)
 

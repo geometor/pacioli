@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="arch_0185_portal" class="euclid-graphic" viewBox="0 0 1021 1452" data-coord-space="pixel" width="100%">
+  <style>
+    .geom-line { stroke: currentColor; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .geom-guide { stroke: currentColor; stroke-width: 1.4; stroke-dasharray: 8 6; fill: none; opacity: 0.55; }
+    .geom-highlight { fill: #d4a64a; fill-opacity: 0.16; stroke: #d4a64a; stroke-width: 2.2; }
+    .geom-point { fill: currentColor; stroke: #121215; stroke-width: 1.5; }
+    .geom-label { fill: currentColor; }
+  </style>
+  <g data-layer="graphics">
+    <line id="axis-sym" class="geom-guide" x1="456" y1="12" x2="456" y2="1290" />
+  </g>
+  <g data-layer="highlights">
+    <polygon id="hl-pediment" class="geom-highlight" points="4,178 476,12 1012,178" />
+    <polygon id="hl-MA" class="geom-highlight" points="32,1015 152,1015 152,1290 32,1290" />
+    <polygon id="hl-LV" class="geom-highlight" points="772,1015 892,1015 892,1290 772,1290" />
+  </g>
+  <g data-layer="elements">
+    <polygon id="portal-pediment" class="geom-line" points="4,178 476,12 1012,178" />
+    <polygon id="portal-entablature" class="geom-line" points="24,178 929,178 929,470 24,470" />
+    <polygon id="portal-balustrade" class="geom-line" points="124,470 786,470 786,625 124,625" />
+    <polygon id="col-left" class="geom-line" points="48,470 124,470 124,1015 48,1015" />
+    <polygon id="col-right" class="geom-line" points="786,470 862,470 862,1015 786,1015" />
+    <polygon id="stylobate-MA" class="geom-line" points="32,1015 152,1015 152,1290 32,1290" />
+    <polygon id="stylobate-LV" class="geom-line" points="772,1015 892,1015 892,1290 772,1290" />
+    <path id="portal-arch" class="geom-line" d="M 308 825 L 308 1285 M 598 825 L 598 1285 M 308 825 A 145 145 0 0 1 598 825" />
+    <line id="baseline" class="geom-line" x1="12" y1="1290" x2="912" y2="1290" />
+  </g>
+  <g data-layer="points">
+    <circle id="pt-Apex" class="geom-point" cx="476.0" cy="12.0" r="5.5" />
+    <circle id="pt-Entablature" class="geom-point" cx="476.0" cy="336.0" r="5.5" />
+    <circle id="pt-Arch" class="geom-point" cx="453.0" cy="680.0" r="5.5" />
+    <circle id="pt-MA." class="geom-point" cx="92.0" cy="1145.0" r="5.5" />
+    <circle id="pt-LV." class="geom-point" cx="832.0" cy="1145.0" r="5.5" />
+  </g>
+  <g data-layer="labels">
+    <text class="geom-label" x="476.0" y="44.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">Apex</text>
+    <text class="geom-label" x="476.0" y="322.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">Entablature</text>
+    <text class="geom-label" x="453.0" y="664.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">Arch</text>
+    <text class="geom-label" x="92.0" y="1131.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">MA.</text>
+    <text class="geom-label" x="832.0" y="1131.0" font-family="Fira Sans Condensed, DejaVu Sans, sans-serif" font-size="24" font-weight="700" font-style="normal" text-anchor="middle">LV.</text>
+  </g>
+</svg>

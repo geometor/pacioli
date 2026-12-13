@@ -28,6 +28,14 @@ Quando dixe triangulum equilaterum supra datam lineam rectam collocare. La qual 
 .. picture:: 0066.g1.svg
    :alt: Proportional profile of the human head on the 7x7 square grid and equilateral triangle amk (Paganini 1509, f. 25v)
 
+.. figure:: 0137.g1.png
+   :align: center
+
+   *Diuina Proportio — Caput Humanum* (Paganini 1509, BSB Munich ``bsb00117331``; vedi :ref:`Tavola Caput Humanum <plates-architectural-caput_humanum-it>`)
+
+.. picture:: arch_0137_head.svg
+   :alt: Interactive proportional callout overlay of Caput Humanum showing equilateral triangle AMK and rectangle KMSB
+
 E da diete nare al k. piano del mento che cadauna fia la terza parte del mk. Onde da linfimo dela fronte cauo del naso 1, al ceglio fin ale radici de capelli, m. cioè fin alacima dela fronte fia el terzo de dicto lato mk. siche lasua fronte fia aponto alta la terza parte de tutta la testa el naso similmente ne fia laltro terzo. E da diete nare fin al pian del mento houer k. ne fia vnaltro terzo. E questo vltimo terzo ancora se diuide in tre altre parti equali che luna ne fia dale nare ala bocca laltra dala bocca al cauo del mento la terza da dicto cauo al pian dei mento k.
 
 In modo che cadauna fia el nono de tutta mk. cioè el terzo de vn terzo benchel mento alquanto deuii del profilo dela facia mk. comme vedi desegnato in dicta figura la cui quantità a noi non e nota precise ma solo quella li egregii pictori lano dala natura reseruata ala gratia e albitrio de lochio. E questa fia vna specie dele proportionì :term:`irrationali <irrationale>` qual per numero non e possibile anominare. El simile se dici dela distantia dala radici deli capelli ala fine de langalo m. quale ancora al quanto da quello se discosta comme vedi che altramente non hauerebe gratia alochio.

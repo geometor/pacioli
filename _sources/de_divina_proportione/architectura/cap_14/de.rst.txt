@@ -26,3 +26,11 @@ Und bei dem, welcher zwischen der Tänia h und dem Echinus/" ist, nämlich g, do
 Buch :person:`Vitruv <vitruvius>`, als er vom Intervall oder Tetranten des Tempels Apollo's und dem der Diana spricht, dass wegen zu grossen Intervalles der Epistyl zerbrach; seine formellen Worte sind folgende: „Obwohl wir die Dicke von drei Säulen für das Intercolumnium einsetzen können, wie der Tempel Apolls und Dianas ist, so hat diese Anordnung die Schwierigkeit, dass die Epistyle wegen der Grösse der Intervalle brechen" u. s. w. Und noch etwas mehr unten im besagten Capitell „Nämlich für die Intervalle sind die Räume der Dicken zweier Säulen und dazu noch ein viertel der Säulendicke auch für das mittlere Intercolumnium zu nehmen, nämlich das eine, welches in der Front steht.
 
 Das andere was an der Rückseite von der Dicke dreier Säulen: denn so wird dasselbe sowohl einen schönen Anblick der Bildung als auch die Benutzung des Zugangs ohne Hindernisse haben" u. s. w., so dass er will, dass besagte Inter- •) wohl 1/4. valls nicht zu enorm seien. Und deshalb sagt er mit Bezug hierauf, man müsse ihren Giebelschmuck, nach Toscanischer Art machen, woselbst man sie zu jener Zeit au; Kupfer, ringsum von einem starken hölzernen Balken eingehüllt zu machen pflegte und diesen vergoldete man, und fand ihn viel fester und für das Gewichte stabiler und für das grosse Intervall nicht so zerbrechlich wiedie Steinplatten oder andere Marniorarten.
+
+.. figure:: 0215.g1.png
+   :align: center
+
+   *Epistyl (Architrav), Zophoros (Fries) und Gesims* (Paganini 1509, BSB München ``bsb00117331``; siehe :ref:`Tafel 0215 <plates-architectural-epistilio_cornice-de>`)
+
+.. picture:: arch_0215_entablature.svg
+   :alt: Interactive callout overlay of Plate 0215 mapping epistyle bands a-h, zophorus V, and cornice k-o

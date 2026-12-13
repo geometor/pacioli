@@ -30,3 +30,11 @@ E pero a questo fine ho posto ancora in questo nostro volume detto dela diuina p
 Comme apien in le dispositioni de tutti li :term:`corpi regulari <corpi-regulari>` edependenti di sopra in questo vedete quali sonno stati facti dal degnissimo pletore prospectiuo architecto musico. E de tutte virtù doctato. :person:`Lionardo <leonardo>` dauinci fiorentino nella cita de Milano quando ali stipendii dello Excellentissimo Duca di quello :person:`Ludouico Maria Sforza Anglo <ludovico-sforza>` ciretrouauamo nelli anni de nostra Salute 1496. fin al 99. donde poi da siemi per diuersi sucessi in quelle parti ci partemmo e a firenze pur insiemi. Trahemmo domicilio et cetera. E cosi sonno dicti nomi ancora in la basa de dicto :term:`stilobata <stilobata>` giontoui sima; bastone intauolato etc.
 
 Eie forme de dicti corpi materiali bellissime con tutta ligiadria quiui in Milano demie proprie mani disposi colorite e adorno e formo numero 60. fra regulari e lor dependentì. El simile altre tanti nedisposi per lo mio patrone San :person:`Galeazzo Sanseuerino <galeazzo-sanseverino>` in quel luogo. E poi altre tante in firenze ala exempla del nostro Signore Gonfalonieri perpetuo Petro Sederino quali al presente in suo palazo seritrouano.
+
+.. figure:: 0213.g1.png
+   :align: center
+
+   *Stilobata (cdef), Cimasa (efmn) e Steriobata (abcd)* (Paganini 1509; vedi :ref:`Tavola 0213 <plates-architectural-colonna_corinta-it>`)
+
+.. picture:: arch_0213_column.svg
+   :alt: Interactive callout overlay of Plate 0213 highlighting the stylobate die cdef and foundation abcd

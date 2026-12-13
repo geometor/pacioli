@@ -3,7 +3,7 @@
 :folio: 0221
 :folios: 0221
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal perspective woodcut of the regular octahedron, showing its twelve edges and six four-valent vertices.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XVI
 :subtitle: Hollow Regular Octahedron
 :breadcrumb_title: Plate XVI
@@ -14,11 +14,17 @@
 Plate XVI
 =========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p16.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXVIIIr, Plate XVI)** — *OCTOCEDRON PLANVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0221.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Regular Octahedron** — :term:`*Octahedron Planum Vacuum* <octahedron>` (:term:`Ὀκτάεδρον <octahedron>` :term:`ἐπίπεδον <planum>` :term:`κενόν <vacuum>`)
 

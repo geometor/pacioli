@@ -3,7 +3,7 @@
 :folio: 0227
 :folios: 0227
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated octahedron (stella octangula), formed by raising equilateral pyramids on all eight octahedral faces.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XIX
 :subtitle: Solid Elevated Octahedron
 :breadcrumb_title: Plate XIX
@@ -14,11 +14,17 @@
 Plate XIX
 =========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p19.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CIIv, Plate XVIIII)** — *OCTOCEDRON ELEVATVS SOLIDVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0227.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Elevated Octahedron (Stella Octangula)** — :term:`*Octahedron Elevatum Solidum* <octahedron-elevatum>` (:term:`Ὀκτάεδρον ἐπηρμένον <octahedron-elevatum>` :term:`στερεόν <solidum>`)
 

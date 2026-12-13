@@ -3,7 +3,7 @@
 :folio: 0307
 :folios: 0307
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the right circular cone (round pyramid), equal to one-third the volume of its enclosing cylinder.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate LVIII
 :subtitle: Solid Round Pyramid
 :breadcrumb_title: Plate LVIII
@@ -14,11 +14,17 @@
 Plate LVIII
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p59.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CXIXr, Plate L)** — *PYRAMIS ROTVNDA SOLIDA*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0307.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Round Pyramid (Cone)** — :term:`*Pyramis Rotunda Solida* <pyramide-rotonda>` (:term:`Πυραμὶς στρογγύλη <pyramide-rotonda>` στερεά)
 
