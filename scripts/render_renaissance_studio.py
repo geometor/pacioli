@@ -161,7 +161,12 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
     }
 
 
-def _setup_chiaroscuro_lighting(bpy: ModuleType, mats: dict[str, object]) -> None:
+def _setup_chiaroscuro_lighting(
+    bpy: ModuleType,
+    mats: dict[str, object],
+    *,
+    include_bench: bool = True,
+) -> None:
     """Create dark walnut backdrop and warm-window / parchment-fill / cool-rim lights."""
     scene = bpy.context.scene
 
@@ -170,15 +175,16 @@ def _setup_chiaroscuro_lighting(bpy: ModuleType, mats: dict[str, object]) -> Non
     world.use_nodes = True
     bg = world.node_tree.nodes.get("Background")
     if bg is not None:
-        bg.inputs["Color"].default_value = (0.022, 0.017, 0.013, 1.0)
-        bg.inputs["Strength"].default_value = 0.65
+        bg.inputs["Color"].default_value = (0.024, 0.019, 0.014, 1.0)
+        bg.inputs["Strength"].default_value = 0.72
     scene.world = world
 
-    # Dark walnut floor pedestal disc below hanging model
-    bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=2.6, depth=0.06, location=(0.0, 0.0, -1.36))
-    floor_obj = bpy.context.active_object
-    floor_obj.name = "Bottega_Bench"
-    floor_obj.data.materials.append(mats["backdrop"])
+    # Dark walnut floor pedestal disc below hanging model (omit for upward low-angle shots)
+    if include_bench:
+        bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=2.6, depth=0.06, location=(0.0, 0.0, -1.55))
+        floor_obj = bpy.context.active_object
+        floor_obj.name = "Bottega_Bench"
+        floor_obj.data.materials.append(mats["backdrop"])
 
     def add_area_light(
         name: str,
@@ -201,11 +207,11 @@ def _setup_chiaroscuro_lighting(bpy: ModuleType, mats: dict[str, object]) -> Non
         lobj.rotation_euler = Vector(direction).to_track_quat("-Z", "Y").to_euler()
 
     # Warm north-window key light
-    add_area_light("North_Window_Key", (3.6, -4.2, 4.4), (0.0, 0.0, 0.0), 260.0, (1.0, 0.91, 0.78), 2.4)
+    add_area_light("North_Window_Key", (3.6, -4.2, 4.4), (0.0, 0.0, 0.0), 300.0, (1.0, 0.91, 0.78), 2.4)
     # Soft parchment bounce fill
-    add_area_light("Parchment_Fill", (-4.4, -2.5, 1.4), (0.0, 0.0, 0.0), 75.0, (0.96, 0.89, 0.76), 3.6)
+    add_area_light("Parchment_Fill", (-4.4, -2.5, 1.4), (0.0, 0.0, 0.0), 95.0, (0.96, 0.89, 0.76), 3.6)
     # Cool dusk rim separating walnut & boxwood silhouettes from dark backdrop
-    add_area_light("Dusk_Rim", (-2.6, 4.8, 2.8), (0.0, 0.0, 0.1), 110.0, (0.66, 0.80, 1.0), 1.8)
+    add_area_light("Dusk_Rim", (-2.6, 4.8, 2.8), (0.0, 0.0, 0.1), 120.0, (0.66, 0.80, 1.0), 1.8)
 
 
 def _create_polyhedron_objects(
@@ -308,34 +314,65 @@ def _setup_camera(
     is_turntable: bool,
 ) -> object:
     """Configure Cycles camera from ``leonardo_1498`` or ``axonometric_34`` preset."""
-    from mathutils import Vector
+    from mathutils import Matrix, Vector
 
     preset_key = "axonometric_34" if camera_mode == "axonometric" else "leonardo_1498"
     preset = rec["presets"][preset_key]
 
+    render = bpy.context.scene.render
+    res_x = 1920 if is_turntable else 1440
+    res_y = 1080 if is_turntable else 1800
+    render.resolution_x = res_x
+    render.resolution_y = res_y
+    render.resolution_percentage = 100
+    render.image_settings.file_format = "PNG"
+
     cam_data = bpy.data.cameras.new("Studio_Camera")
+    pos = Vector(preset["position"])
+    tgt = Vector(preset["target"])
+
     if preset.get("ortho"):
         cam_data.type = "ORTHO"
         cam_data.ortho_scale = 2.85
+        cam_obj = bpy.data.objects.new("Studio_Camera", cam_data)
+        bpy.context.collection.objects.link(cam_obj)
+        cam_obj.location = pos
+        direction = (tgt - pos).normalized()
+        cam_obj.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
     else:
+        fov_deg = float(preset["fov_deg"])
+        fov_rad = math.radians(fov_deg)
         cam_data.type = "PERSP"
-        cam_data.angle_y = math.radians(float(preset["fov_deg"]))
+        cam_data.angle_y = fov_rad
         cam_data.sensor_fit = "VERTICAL"
 
-    cam_obj = bpy.data.objects.new("Studio_Camera", cam_data)
-    bpy.context.collection.objects.link(cam_obj)
-    pos = Vector(preset["position"])
-    tgt = Vector(preset["target"])
-    cam_obj.location = pos
-    direction = (tgt - pos).normalized()
-    cam_obj.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
-    bpy.context.scene.camera = cam_obj
+        leo = rec.get("leonardo_camera", {})
+        sx = float(leo.get("shift_x", 0.0)) if camera_mode == "leonardo" else 0.0
+        sy = float(leo.get("shift_y", 0.0)) if camera_mode == "leonardo" else 0.0
 
-    render = bpy.context.scene.render
-    render.resolution_x = 1920 if is_turntable else 1440
-    render.resolution_y = 1080 if is_turntable else 1800
-    render.resolution_percentage = 100
-    render.image_settings.file_format = "PNG"
+        cam_obj = bpy.data.objects.new("Studio_Camera", cam_data)
+        bpy.context.collection.objects.link(cam_obj)
+
+        if (abs(sx) > 1e-4 or abs(sy) > 1e-4) and leo.get("right") and leo.get("up"):
+            # True architectural one-point perspective: preserve forward parallel planes,
+            # displace eye along (-sx, -sy), and apply matching Blender frustum shift.
+            r_vec = Vector(leo["right"]).normalized()
+            u_vec = Vector(leo["up"]).normalized()
+            f_vec = Vector(leo.get("forward") or (tgt - pos)).normalized()
+            dist = max((tgt - pos).length, 0.5)
+            pos_shifted = pos - r_vec * sx - u_vec * sy
+            cam_obj.location = pos_shifted
+            rot_m = Matrix((r_vec, u_vec, -f_vec)).transposed()
+            cam_obj.rotation_euler = rot_m.to_euler()
+            span_max = 2.0 * dist * math.tan(fov_rad * 0.5) * max(1.0, res_x / float(res_y))
+            cam_data.shift_x = sx / span_max
+            cam_data.shift_y = sy / span_max
+        else:
+            cam_obj.location = pos
+            direction = (tgt - pos).normalized()
+            cam_obj.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
+
+    bpy.context.scene.camera = cam_obj
     return cam_obj
 
 
@@ -369,6 +406,7 @@ def render_studio_plates(args: argparse.Namespace) -> None:
     requested = [int(tok.strip()) for tok in args.plates.split(",") if tok.strip()]
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
+    preset_key = "axonometric_34" if args.camera == "axonometric" else "leonardo_1498"
 
     for pnum in requested:
         if pnum not in by_num:
@@ -377,7 +415,10 @@ def render_studio_plates(args: argparse.Namespace) -> None:
         rec = by_num[pnum]
         _clear_scene(bpy)
         mats = _build_bottega_materials(bpy)
-        _setup_chiaroscuro_lighting(bpy, mats)
+        cam_z = float(rec["presets"][preset_key]["position"][2])
+        leo_sy = float(rec.get("leonardo_camera", {}).get("shift_y", 0.0)) if args.camera == "leonardo" else 0.0
+        include_bench = (cam_z - leo_sy) > -0.20
+        _setup_chiaroscuro_lighting(bpy, mats, include_bench=include_bench)
         pivot = _create_polyhedron_objects(bpy, bmesh, rec, mats)
         _setup_camera(bpy, rec, args.camera, is_turntable=args.turntable > 0)
         _configure_cycles(bpy, args.samples)
