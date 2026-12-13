@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0269.g1.png",
       "bbox": [
-        94,
-        147,
-        726,
-        720
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XL: Septuaginta Duarum Basium Vacuum (Ἑβδομηκονταδισσάεδρον κενόν) — Hollow 72-Base Body",
       "type": "plate",
       "plate_number": 40,
@@ -20,7 +19,7 @@
       "title_en": "Hollow 72-Base Body",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 269,

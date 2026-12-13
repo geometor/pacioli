@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0221.g1.png",
       "bbox": [
-        134,
-        150,
-        660,
-        692
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XVI: Octahedron Planum Vacuum (Ὀκτάεδρον ἐπίπεδον κενόν) — Hollow Regular Octahedron",
       "type": "plate",
       "plate_number": 16,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Regular Octahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 221,

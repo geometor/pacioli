@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0223.g1.png",
       "bbox": [
-        91,
-        189,
-        716,
-        716
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XVII: Octahedron Abscisum Solidum (Ὀκτάεδρον ἀποτετμημένον στερεόν) — Solid Truncated Octahedron",
       "type": "plate",
       "plate_number": 17,
@@ -20,7 +19,7 @@
       "title_en": "Solid Truncated Octahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 223,

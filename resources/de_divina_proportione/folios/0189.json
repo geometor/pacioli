@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0189.g1.png",
       "bbox": [
-        8,
-        237,
-        709,
-        611
+        21,
+        21,
+        1127,
+        1664
       ],
-      "white_point": 226,
       "caption": "Plate II: Tetrahedron Planum Vacuum (Τετράεδρον ἐπίπεδον κενόν) — Hollow Regular Tetrahedron",
       "type": "plate",
       "plate_number": 2,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Regular Tetrahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 189,
@@ -28,5 +27,7 @@
   "original_folio": "Plate Folio 0189 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Plate II — Tetrahedron Planum Vacuum (Hollow Regular Tetrahedron)"
+  "title": "Plate II — Tetrahedron Planum Vacuum (Hollow Regular Tetrahedron)",
+  "witness": "bsb-1509",
+  "bsb_canvas": 193
 }

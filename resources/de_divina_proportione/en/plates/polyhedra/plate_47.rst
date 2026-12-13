@@ -3,7 +3,7 @@
 :folio: 0283
 :folios: 0283
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the square-based lateral pyramid, representing architectural spires and obelisks.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XLVII
 :subtitle: Solid Quadrangular Pyramid
 :breadcrumb_title: Plate XLVII
@@ -14,11 +14,17 @@
 Plate XLVII
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p47.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CXIXv, Plate LIII)** — *PYRAMIS LATERATA QVADRANGVLA SOLIDA*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0283.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Quadrangular Pyramid** — *Pyramis Laterata Quadrangula Solida* (Πυραμὶς πλευρώδης τετράγωνος στερεά)
 

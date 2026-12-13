@@ -3,7 +3,7 @@
 :folio: 0241
 :folios: 0241
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated icosahedron, revealing twenty pyramidal spikes radiating from the icosahedral core.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXVI
 :subtitle: Hollow Elevated Icosahedron
 :breadcrumb_title: Plate XXVI
@@ -14,11 +14,17 @@
 Plate XXVI
 ==========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p26.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXIIIIr, Plate XXVI)** — *YCOCEDRON ELEVATVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0241.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Elevated Icosahedron** — :term:`*Icosahedron Elevatum Vacuum* <icosahedron-elevatum>` (:term:`Εἰκοσάεδρον ἐπηρμένον <icosahedron-elevatum>` :term:`κενόν <vacuum>`)
 

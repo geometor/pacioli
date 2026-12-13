@@ -3,7 +3,7 @@
 :folio: 0289
 :folios: 0289
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the pentagonal prismatic column (two regular pentagonal bases and five rectangular sides).
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XLIX
 :subtitle: Solid Pentagonal Prism
 :breadcrumb_title: Plate XLIX
@@ -14,11 +14,17 @@
 Plate XLIX
 ==========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p50.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CXIIIv, Plate XLVII)** — *COLVMNA LATERATA PENTAGONA*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0289.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Pentagonal Prism** — *Columna Laterata Penthagona Solida* (:term:`Κίων πλευρώδης πεντάγωνος <colonna-pentagona>` στερεός)
 

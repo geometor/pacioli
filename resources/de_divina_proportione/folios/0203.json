@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0203.g1.png",
       "bbox": [
-        107,
-        192,
-        765,
-        656
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate VIIII: Exahedron Abscisum Solidum (Ἑξάεδρον ἀποτετμημένον στερεόν) — Solid Truncated Hexahedron (Cuboctahedron)",
       "type": "plate",
       "plate_number": 9,
@@ -20,7 +19,7 @@
       "title_en": "Solid Truncated Hexahedron (Cuboctahedron)",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 203,

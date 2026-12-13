@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0171.g1.png",
       "bbox": [
-        7,
-        113,
-        928,
-        847
+        20,
+        76,
+        1129,
+        1635
       ],
-      "white_point": 226,
       "caption": "Roman Geometric Alphabet — Lettera Q",
       "type": "plate",
       "letter": "Q",
@@ -24,5 +23,7 @@
   "original_folio": "Plate Folio 0171 (recto)",
   "section_id": "alphabet",
   "section": "Appendix I: The Roman Geometric Alphabet",
-  "title": "Roman Geometric Alphabet — Lettera Q"
+  "title": "Roman Geometric Alphabet — Lettera Q",
+  "witness": "bsb-1509",
+  "bsb_canvas": 175
 }

@@ -1,0 +1,615 @@
+{
+  "source_id": "geneva-le210",
+  "institution": "Bibliothèque de Genève",
+  "shelfmark": "Ms. l.e. 210",
+  "year": 1498,
+  "plates": [
+    {
+      "plate_num": 1,
+      "unit": "plates/polyhedra/plate_01",
+      "file": "ms_le210_p01.jpg",
+      "canvas_idx": 211,
+      "ms_folio": "LXLv",
+      "ms_roman": "I",
+      "ms_cartouche": "TETRACEDRON PLANVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0090v.jp2"
+    },
+    {
+      "plate_num": 2,
+      "unit": "plates/polyhedra/plate_02",
+      "file": "ms_le210_p02.jpg",
+      "canvas_idx": 212,
+      "ms_folio": "LXXXXIr",
+      "ms_roman": "II",
+      "ms_cartouche": "TETRACEDRON PLANVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0091r.jp2"
+    },
+    {
+      "plate_num": 3,
+      "unit": "plates/polyhedra/plate_03",
+      "file": "ms_le210_p03.jpg",
+      "canvas_idx": 215,
+      "ms_folio": "LXXXXIIv",
+      "ms_roman": "III",
+      "ms_cartouche": "TETRACEDRON ABSCISVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0092v.jp2"
+    },
+    {
+      "plate_num": 4,
+      "unit": "plates/polyhedra/plate_04",
+      "file": "ms_le210_p04.jpg",
+      "canvas_idx": 216,
+      "ms_folio": "LXXXXIIIr",
+      "ms_roman": "IIII",
+      "ms_cartouche": "TETRACEDRON ABSCISVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0093r.jp2"
+    },
+    {
+      "plate_num": 5,
+      "unit": "plates/polyhedra/plate_05",
+      "file": "ms_le210_p05.jpg",
+      "canvas_idx": 243,
+      "ms_folio": "CVIv",
+      "ms_roman": "V",
+      "ms_cartouche": "TETRACEDRON ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0106v.jp2"
+    },
+    {
+      "plate_num": 6,
+      "unit": "plates/polyhedra/plate_06",
+      "file": "ms_le210_p06.jpg",
+      "canvas_idx": 244,
+      "ms_folio": "CVIIr",
+      "ms_roman": "VI",
+      "ms_cartouche": "TETRACEDRON ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0107r.jp2"
+    },
+    {
+      "plate_num": 7,
+      "unit": "plates/polyhedra/plate_07",
+      "file": "ms_le210_p07.jpg",
+      "canvas_idx": 213,
+      "ms_folio": "LXXXXIv",
+      "ms_roman": "VII",
+      "ms_cartouche": "EXACEDRON SIVE CVBVS PLANVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0091v.jp2"
+    },
+    {
+      "plate_num": 8,
+      "unit": "plates/polyhedra/plate_08",
+      "file": "ms_le210_p08.jpg",
+      "canvas_idx": 214,
+      "ms_folio": "LXXXXIIr",
+      "ms_roman": "VIII",
+      "ms_cartouche": "EXACEDRON SIVE CVBVS PLANVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0092r.jp2"
+    },
+    {
+      "plate_num": 9,
+      "unit": "plates/polyhedra/plate_09",
+      "file": "ms_le210_p09.jpg",
+      "canvas_idx": 219,
+      "ms_folio": "LXXXXIIIIv",
+      "ms_roman": "VIIII",
+      "ms_cartouche": "EXACEDRON ABSCISVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0094v.jp2"
+    },
+    {
+      "plate_num": 10,
+      "unit": "plates/polyhedra/plate_10",
+      "file": "ms_le210_p10.jpg",
+      "canvas_idx": 220,
+      "ms_folio": "LXXXXVr",
+      "ms_roman": "X",
+      "ms_cartouche": "EXACEDRON ABSCISVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0095r.jp2"
+    },
+    {
+      "plate_num": 11,
+      "unit": "plates/polyhedra/plate_11",
+      "file": "ms_le210_p11.jpg",
+      "canvas_idx": 231,
+      "ms_folio": "Cv",
+      "ms_roman": "XI",
+      "ms_cartouche": "EXACEDRON ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0100v.jp2"
+    },
+    {
+      "plate_num": 12,
+      "unit": "plates/polyhedra/plate_12",
+      "file": "ms_le210_p12.jpg",
+      "canvas_idx": 232,
+      "ms_folio": "CIr",
+      "ms_roman": "XII",
+      "ms_cartouche": "EXACEDRON ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0101r.jp2"
+    },
+    {
+      "plate_num": 13,
+      "unit": "plates/polyhedra/plate_13",
+      "file": "ms_le210_p13.jpg",
+      "canvas_idx": 239,
+      "ms_folio": "CIIIIv",
+      "ms_roman": "XIII",
+      "ms_cartouche": "EXACEDRON ABSCISVS ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0104v.jp2"
+    },
+    {
+      "plate_num": 14,
+      "unit": "plates/polyhedra/plate_14",
+      "file": "ms_le210_p14.jpg",
+      "canvas_idx": 240,
+      "ms_folio": "CVr",
+      "ms_roman": "XIIII",
+      "ms_cartouche": "EXACEDRON ABSCISVS ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0105r.jp2"
+    },
+    {
+      "plate_num": 15,
+      "unit": "plates/polyhedra/plate_15",
+      "file": "ms_le210_p15.jpg",
+      "canvas_idx": 225,
+      "ms_folio": "LXXXXVIIv",
+      "ms_roman": "XV",
+      "ms_cartouche": "OCTOCEDRON PLANVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0097v.jp2"
+    },
+    {
+      "plate_num": 16,
+      "unit": "plates/polyhedra/plate_16",
+      "file": "ms_le210_p16.jpg",
+      "canvas_idx": 226,
+      "ms_folio": "LXXXXVIIIr",
+      "ms_roman": "XVI",
+      "ms_cartouche": "OCTOCEDRON PLANVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0098r.jp2"
+    },
+    {
+      "plate_num": 17,
+      "unit": "plates/polyhedra/plate_17",
+      "file": "ms_le210_p17.jpg",
+      "canvas_idx": 223,
+      "ms_folio": "LXXXXVIv",
+      "ms_roman": "XVII",
+      "ms_cartouche": "OCTOCEDRON ABSCISVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0096v.jp2"
+    },
+    {
+      "plate_num": 18,
+      "unit": "plates/polyhedra/plate_18",
+      "file": "ms_le210_p18.jpg",
+      "canvas_idx": 224,
+      "ms_folio": "LXXXXVIIr",
+      "ms_roman": "XVIII",
+      "ms_cartouche": "OCTOCEDRON ABSCISVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0097r.jp2"
+    },
+    {
+      "plate_num": 19,
+      "unit": "plates/polyhedra/plate_19",
+      "file": "ms_le210_p19.jpg",
+      "canvas_idx": 235,
+      "ms_folio": "CIIv",
+      "ms_roman": "XVIIII",
+      "ms_cartouche": "OCTOCEDRON ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0102v.jp2"
+    },
+    {
+      "plate_num": 20,
+      "unit": "plates/polyhedra/plate_20",
+      "file": "ms_le210_p20.jpg",
+      "canvas_idx": 236,
+      "ms_folio": "CIIIr",
+      "ms_roman": "XX",
+      "ms_cartouche": "OCTOCEDRON ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0103r.jp2"
+    },
+    {
+      "plate_num": 21,
+      "unit": "plates/polyhedra/plate_21",
+      "file": "ms_le210_p21.jpg",
+      "canvas_idx": 229,
+      "ms_folio": "LXXXXIXv",
+      "ms_roman": "XXI",
+      "ms_cartouche": "YCOCEDRON PLANVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0099v.jp2"
+    },
+    {
+      "plate_num": 22,
+      "unit": "plates/polyhedra/plate_22",
+      "file": "ms_le210_p22.jpg",
+      "canvas_idx": 230,
+      "ms_folio": "Cr",
+      "ms_roman": "XXII",
+      "ms_cartouche": "YCOCEDRON PLANVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0100r.jp2"
+    },
+    {
+      "plate_num": 23,
+      "unit": "plates/polyhedra/plate_23",
+      "file": "ms_le210_p23.jpg",
+      "canvas_idx": 245,
+      "ms_folio": "CVIIv",
+      "ms_roman": "XXIII",
+      "ms_cartouche": "YCOCEDRON ABSCISVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0107v.jp2"
+    },
+    {
+      "plate_num": 24,
+      "unit": "plates/polyhedra/plate_24",
+      "file": "ms_le210_p24.jpg",
+      "canvas_idx": 246,
+      "ms_folio": "CVIIIr",
+      "ms_roman": "XXIIII",
+      "ms_cartouche": "YCOCEDRON ABSCISVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0108r.jp2"
+    },
+    {
+      "plate_num": 25,
+      "unit": "plates/polyhedra/plate_25",
+      "file": "ms_le210_p25.jpg",
+      "canvas_idx": 217,
+      "ms_folio": "LXXXXIIIv",
+      "ms_roman": "XXV",
+      "ms_cartouche": "YCOCEDRON ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0093v.jp2"
+    },
+    {
+      "plate_num": 26,
+      "unit": "plates/polyhedra/plate_26",
+      "file": "ms_le210_p26.jpg",
+      "canvas_idx": 218,
+      "ms_folio": "LXXXXIIIIr",
+      "ms_roman": "XXVI",
+      "ms_cartouche": "YCOCEDRON ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0094r.jp2"
+    },
+    {
+      "plate_num": 27,
+      "unit": "plates/polyhedra/plate_27",
+      "file": "ms_le210_p27.jpg",
+      "canvas_idx": 237,
+      "ms_folio": "CIIIv",
+      "ms_roman": "XXVII",
+      "ms_cartouche": "DVODECEDRON PLANVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0103v.jp2"
+    },
+    {
+      "plate_num": 28,
+      "unit": "plates/polyhedra/plate_28",
+      "file": "ms_le210_p28.jpg",
+      "canvas_idx": 238,
+      "ms_folio": "CIIIIr",
+      "ms_roman": "XXVIII",
+      "ms_cartouche": "DVODECEDRON PLANVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0104r.jp2"
+    },
+    {
+      "plate_num": 29,
+      "unit": "plates/polyhedra/plate_29",
+      "file": "ms_le210_p29.jpg",
+      "canvas_idx": 221,
+      "ms_folio": "LXXXXVv",
+      "ms_roman": "XXVIIII",
+      "ms_cartouche": "DVODECEDRON ABSCISVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0095v.jp2"
+    },
+    {
+      "plate_num": 30,
+      "unit": "plates/polyhedra/plate_30",
+      "file": "ms_le210_p30.jpg",
+      "canvas_idx": 222,
+      "ms_folio": "LXXXXVIr",
+      "ms_roman": "XXX",
+      "ms_cartouche": "DVODECEDRON ABSCISVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0096r.jp2"
+    },
+    {
+      "plate_num": 31,
+      "unit": "plates/polyhedra/plate_31",
+      "file": "ms_le210_p31.jpg",
+      "canvas_idx": 233,
+      "ms_folio": "CIv",
+      "ms_roman": "XXXI",
+      "ms_cartouche": "DVODECEDRON ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0101v.jp2"
+    },
+    {
+      "plate_num": 32,
+      "unit": "plates/polyhedra/plate_32",
+      "file": "ms_le210_p32.jpg",
+      "canvas_idx": 234,
+      "ms_folio": "CIIr",
+      "ms_roman": "XXXII",
+      "ms_cartouche": "DVODECEDRON ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0102r.jp2"
+    },
+    {
+      "plate_num": 33,
+      "unit": "plates/polyhedra/plate_33",
+      "file": "ms_le210_p33.jpg",
+      "canvas_idx": 247,
+      "ms_folio": "CVIIIv",
+      "ms_roman": "XXXIII",
+      "ms_cartouche": "DVODECEDRON ABSCISVS ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0108v.jp2"
+    },
+    {
+      "plate_num": 34,
+      "unit": "plates/polyhedra/plate_34",
+      "file": "ms_le210_p34.jpg",
+      "canvas_idx": 248,
+      "ms_folio": "CIXr",
+      "ms_roman": "XXXIIII",
+      "ms_cartouche": "DVODECEDRON ABSCISVS ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0109r.jp2"
+    },
+    {
+      "plate_num": 35,
+      "unit": "plates/polyhedra/plate_35",
+      "file": "ms_le210_p35.jpg",
+      "canvas_idx": 227,
+      "ms_folio": "LXXXXVIIIv",
+      "ms_roman": "XXXV",
+      "ms_cartouche": "VIGINTISEX BASIVM PLANVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0098v.jp2"
+    },
+    {
+      "plate_num": 36,
+      "unit": "plates/polyhedra/plate_36",
+      "file": "ms_le210_p36.jpg",
+      "canvas_idx": 228,
+      "ms_folio": "LXXXXIXr",
+      "ms_roman": "XXXVI",
+      "ms_cartouche": "VIGINTISEX BASIVM PLANVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0099r.jp2"
+    },
+    {
+      "plate_num": 37,
+      "unit": "plates/polyhedra/plate_37",
+      "file": "ms_le210_p37.jpg",
+      "canvas_idx": 241,
+      "ms_folio": "CVv",
+      "ms_roman": "XXXVII",
+      "ms_cartouche": "VIGINTISEX BASIVM ELEVATVS SOLIDVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0105v.jp2"
+    },
+    {
+      "plate_num": 38,
+      "unit": "plates/polyhedra/plate_38",
+      "file": "ms_le210_p38.jpg",
+      "canvas_idx": 242,
+      "ms_folio": "CVIr",
+      "ms_roman": "XXXVIII",
+      "ms_cartouche": "VIGINTISEX BASIVM ELEVATVS VACVVS",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0106r.jp2"
+    },
+    {
+      "plate_num": 39,
+      "unit": "plates/polyhedra/plate_39",
+      "file": "ms_le210_p39.jpg",
+      "canvas_idx": 249,
+      "ms_folio": "CIXv",
+      "ms_roman": "XXXIX",
+      "ms_cartouche": "SEPTVAGINTA DVARVM BASIVM SOLIDVM",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0109v.jp2"
+    },
+    {
+      "plate_num": 40,
+      "unit": "plates/polyhedra/plate_40",
+      "file": "ms_le210_p40.jpg",
+      "canvas_idx": 250,
+      "ms_folio": "CXr",
+      "ms_roman": "XL",
+      "ms_cartouche": "SEPTVAGINTA DVARVM BASIVM VACVVM",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0110r.jp2"
+    },
+    {
+      "plate_num": 41,
+      "unit": "plates/polyhedra/plate_41",
+      "file": "ms_le210_p41.jpg",
+      "canvas_idx": 253,
+      "ms_folio": "CXIv",
+      "ms_roman": "XLIII",
+      "ms_cartouche": "COLVMNA LATERATA TRIANGVLA SEV CORPVS SERATILE",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0111v.jp2"
+    },
+    {
+      "plate_num": 42,
+      "unit": "plates/polyhedra/plate_42",
+      "file": "ms_le210_p42.jpg",
+      "canvas_idx": 254,
+      "ms_folio": "CXIIr",
+      "ms_roman": "XLIIII",
+      "ms_cartouche": "COLVMNA LATERATA TRIANGVLA VACVA SEV COR. SERAT.",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0112r.jp2"
+    },
+    {
+      "plate_num": 43,
+      "unit": "plates/polyhedra/plate_43",
+      "file": "ms_le210_p43.jpg",
+      "canvas_idx": 261,
+      "ms_folio": "CXVv",
+      "ms_roman": "LI",
+      "ms_cartouche": "PYRAMIS LATERATA TRIANGVLA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0115v.jp2"
+    },
+    {
+      "plate_num": 44,
+      "unit": "plates/polyhedra/plate_44",
+      "file": "ms_le210_p44.jpg",
+      "canvas_idx": 262,
+      "ms_folio": "CXVIr",
+      "ms_roman": "LII",
+      "ms_cartouche": "PYRAMIS LATERATA TRIANGVLA VACVA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0116r.jp2"
+    },
+    {
+      "plate_num": 45,
+      "unit": "plates/polyhedra/plate_45",
+      "file": "ms_le210_p45.jpg",
+      "canvas_idx": 255,
+      "ms_folio": "CXIIv",
+      "ms_roman": "XLV",
+      "ms_cartouche": "COLVMNA LATERATA QVADRANGVLA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0112v.jp2"
+    },
+    {
+      "plate_num": 46,
+      "unit": "plates/polyhedra/plate_46",
+      "file": "ms_le210_p46.jpg",
+      "canvas_idx": 256,
+      "ms_folio": "CXIIIr",
+      "ms_roman": "XLVI",
+      "ms_cartouche": "COLVMNA LATERATA QVADRANGVLA VACVA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0113r.jp2"
+    },
+    {
+      "plate_num": 47,
+      "unit": "plates/polyhedra/plate_47",
+      "file": "ms_le210_p47.jpg",
+      "canvas_idx": 269,
+      "ms_folio": "CXIXv",
+      "ms_roman": "LIII",
+      "ms_cartouche": "PYRAMIS LATERATA QVADRANGVLA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0119v.jp2"
+    },
+    {
+      "plate_num": 48,
+      "unit": "plates/polyhedra/plate_48",
+      "file": "ms_le210_p47.jpg",
+      "canvas_idx": 269,
+      "ms_folio": "CXIXv",
+      "ms_roman": "LIII",
+      "ms_cartouche": "PYRAMIS LATERATA QVADRANGVLA SOLIDA (1509 duplicate XLVII-bis)",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0119v.jp2"
+    },
+    {
+      "plate_num": 49,
+      "unit": "plates/polyhedra/plate_49",
+      "file": "ms_le210_p49.jpg",
+      "canvas_idx": 270,
+      "ms_folio": "CXXr",
+      "ms_roman": "LIIII",
+      "ms_cartouche": "PYRAMIS LATERATA QVADRANGVLA VACVA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0120r.jp2"
+    },
+    {
+      "plate_num": 50,
+      "unit": "plates/polyhedra/plate_50",
+      "file": "ms_le210_p50.jpg",
+      "canvas_idx": 257,
+      "ms_folio": "CXIIIv",
+      "ms_roman": "XLVII",
+      "ms_cartouche": "COLVMNA LATERATA PENTAGONA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0113v.jp2"
+    },
+    {
+      "plate_num": 51,
+      "unit": "plates/polyhedra/plate_51",
+      "file": "ms_le210_p51.jpg",
+      "canvas_idx": 258,
+      "ms_folio": "CXIIIIr",
+      "ms_roman": "XLVIII",
+      "ms_cartouche": "COLVMNA LATERATA PENTAGONA VACVA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0114r.jp2"
+    },
+    {
+      "plate_num": 52,
+      "unit": "plates/polyhedra/plate_52",
+      "file": "ms_le210_p52.jpg",
+      "canvas_idx": 265,
+      "ms_folio": "CXVIIv",
+      "ms_roman": "LV",
+      "ms_cartouche": "PYRAMIS LATERATA PENTAGONA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0117v.jp2"
+    },
+    {
+      "plate_num": 53,
+      "unit": "plates/polyhedra/plate_53",
+      "file": "ms_le210_p53.jpg",
+      "canvas_idx": 266,
+      "ms_folio": "CXVIIIr",
+      "ms_roman": "LVI",
+      "ms_cartouche": "PYRAMIS LATERATA PENTAGONA VACVA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0118r.jp2"
+    },
+    {
+      "plate_num": 54,
+      "unit": "plates/polyhedra/plate_54",
+      "file": "ms_le210_p54.jpg",
+      "canvas_idx": 259,
+      "ms_folio": "CXIIIIv",
+      "ms_roman": "XLVIIII",
+      "ms_cartouche": "COLVMNA LATERATA EXAGONA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0114v.jp2"
+    },
+    {
+      "plate_num": 55,
+      "unit": "plates/polyhedra/plate_55",
+      "file": "ms_le210_p55.jpg",
+      "canvas_idx": 260,
+      "ms_folio": "CXVr",
+      "ms_roman": "XLVIIII (L)",
+      "ms_cartouche": "COLVMNA LATERATA EXAGONA VACVA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0115r.jp2"
+    },
+    {
+      "plate_num": 56,
+      "unit": "plates/polyhedra/plate_56",
+      "file": "ms_le210_p56.jpg",
+      "canvas_idx": 263,
+      "ms_folio": "CXVIv",
+      "ms_roman": "LVII",
+      "ms_cartouche": "PYRAMIS LATERATA TRIANGVLA INAEQVILATERA SOLI.",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0116v.jp2"
+    },
+    {
+      "plate_num": 57,
+      "unit": "plates/polyhedra/plate_57",
+      "file": "ms_le210_p57.jpg",
+      "canvas_idx": 264,
+      "ms_folio": "CXVIIr",
+      "ms_roman": "LVIII",
+      "ms_cartouche": "PYRAMIS LATERATA TRIANGVLA INAEQVILATERA VACVA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0117r.jp2"
+    },
+    {
+      "plate_num": 58,
+      "unit": "plates/polyhedra/plate_58",
+      "file": "ms_le210_p58.jpg",
+      "canvas_idx": 267,
+      "ms_folio": "CXVIIIIv",
+      "ms_roman": "XLII",
+      "ms_cartouche": "COLVMNA ROTVNDA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0118v.jp2"
+    },
+    {
+      "plate_num": 59,
+      "unit": "plates/polyhedra/plate_59",
+      "file": "ms_le210_p59.jpg",
+      "canvas_idx": 268,
+      "ms_folio": "CXIXr",
+      "ms_roman": "L",
+      "ms_cartouche": "PYRAMIS ROTVNDA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0119r.jp2"
+    },
+    {
+      "plate_num": 60,
+      "unit": "plates/polyhedra/plate_60",
+      "file": "ms_le210_p60.jpg",
+      "canvas_idx": 252,
+      "ms_folio": "CXIr",
+      "ms_roman": "XLI",
+      "ms_cartouche": "SPHERA SOLIDA",
+      "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0111r.jp2"
+    }
+  ],
+  "superflua": {
+    "file": "ms_le210_cxv_superflua.jpg",
+    "canvas_idx": 251,
+    "ms_folio": "CXv",
+    "ms_cartouche": "HEC FIGURA EST SUPERFLVA EX ERRORE",
+    "iiif_service": "https://www.e-codices.unifr.ch/loris/bge/bge-le0210/bge-le0210_2_0110v.jp2"
+  }
+}

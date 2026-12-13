@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0195.g1.png",
       "bbox": [
-        6,
-        194,
-        679,
-        706
+        21,
+        22,
+        1127,
+        1678
       ],
-      "white_point": 226,
       "caption": "Plate V: Tetrahedron Elevatum Solidum (Τετράεδρον ἐπηρμένον στερεόν) — Solid Stellated (Elevated) Tetrahedron",
       "type": "plate",
       "plate_number": 5,
@@ -20,7 +19,7 @@
       "title_en": "Solid Stellated (Elevated) Tetrahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 195,
@@ -28,5 +27,7 @@
   "original_folio": "Plate Folio 0195 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Plate V — Tetrahedron Elevatum Solidum (Solid Stellated (Elevated) Tetrahedron)"
+  "title": "Plate V — Tetrahedron Elevatum Solidum (Solid Stellated (Elevated) Tetrahedron)",
+  "witness": "bsb-1509",
+  "bsb_canvas": 199
 }

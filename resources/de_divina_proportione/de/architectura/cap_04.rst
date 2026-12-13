@@ -28,3 +28,11 @@ Und von der Höhe des ganzen Zehntels machten sie die Glocke oder Trommel, oder 
 In dessen Mitte pflegt man eine grosse Blume oder Rose oder anderes Blatt zum Schmuck zu machen, d. h. eins per Tetrant, und es wird Auge des Kapitells genannt. Diese Tetranten werden auf folgende Ait gebildet, nämlich: man nimmt den Durchmesser der Verjüngung unterhalb, d. h. von jener Kehle, die sich unterhalb der Basis befindet, und denselben verdopple man, und mache ihn zur :term:`Diagonale <diagonale>` eines Quadrats,, welches genau im Kreise liegt. Und dieses Quadrat ist genau der Abacus besagten Capitells. Und jener Tetrant wird gegen das Centrum besagten Vierecks hin hohl oder abgerundet gemacht, indem man ihn um ein Neuntel der Seite des besagten Vierecks krümmt, d. h. gekrümmt bis zur Lage seines Auges in der Front.
 
 Und dieser wird bald mehr, bald weniger verziert, je nach dem, der die Ausgabe macht und anordnet, mit einem oder zwei Abacus über einander gestellt, wie es ihm besser zusagt, nach Belieben, indem man die vorgeschriebenen Proportionen ihrer Abstufungen beibehalt, die bei jedem Entwürfe stets als beobachtet vorausgesetzt werden, indem man sie verhältnissmässig herabsetzt, d. h. auf kleineres Mass reducirt, und sie vergrössert, d. h. zu grösseren anwachsen lässt, wie bei den Entwürfen zu allen Modellen, die zuerst gemacht werden, welchen gemäss der Architekt nothwendigerweise das ganze darin Enthaltene auf den wirklichen Bau anzuwenden verstehen muss u. s. w. Und dies genüge, soweit es sich auf sein Capitell bezieht, welches der korinthischen zugehört.
+
+.. figure:: 0213.g1.png
+   :align: center
+
+   *Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata* (Paganini 1509; siehe :ref:`Tafel 0213 <plates-architectural-colonna_corinta-de>`)
+
+.. picture:: arch_0213_column.svg
+   :alt: Interactive callout overlay of Plate 0213 mapping column capital abacus, shaft, and stylobate

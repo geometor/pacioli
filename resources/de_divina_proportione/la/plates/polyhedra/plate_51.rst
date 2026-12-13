@@ -3,7 +3,7 @@
 :folio: 0291
 :folios: 0291
 :excerpt: Tabula L (1509): Columna laterata penthagona vacua a Leonardo Vincio delineata.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Tabula L — Columna Laterata Penthagona Vacua
 :subtitle: Columna Laterata Penthagona Vacua
 :breadcrumb_title: Tabula L
@@ -13,12 +13,23 @@
 Tabula L — Columna Laterata Penthagona Vacua
 ============================================
 
-.. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
+.. rubric:: Codex Mediolanensis Anno 1498 (:person:`Leonardus Vincius <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p51.jpg
+   :align: center
+
+   **Geneva, Ms. l.e. 210, f. CXIIIIr (Tabula XLVIII)** — *COLVMNA LATERATA PENTAGONA VACVA*
+
+.. rubric:: Figura Xylographica Veneta (Paganini, 1509)
 
 .. figure:: 0291.g1.png
    :align: center
-   :class: archival-plate
 
    *Columna Laterata Penthagona Vacua* (:term:`Κίων πλευρώδης πεντάγωνος <colonna-pentagona>` κενός)
 
 - **Inscriptio Marginalis (1509)**: *Cion Pleurodis pentagonos Cenos*
+
+.. rubric:: Reconstructio Geometrica (``geometor.polyhedra``)
+
+.. picture:: poly_51.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Plate 51

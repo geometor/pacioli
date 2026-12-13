@@ -3,7 +3,7 @@
 :folio: 0205
 :folios: 0205
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the cuboctahedron (truncated cube), showing its fourteen open square and triangular faces.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate X
 :subtitle: Hollow Truncated Hexahedron
 :breadcrumb_title: Plate X
@@ -14,11 +14,17 @@
 Plate X
 =======
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p10.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXVr, Plate X)** — *EXACEDRON ABSCISVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0205.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Truncated Hexahedron (Cuboctahedron)** — :term:`*Exahedron Abscisum Vacuum* <exahedron-abscisum>` (:term:`Ἑξάεδρον ἀποτετμημένον <exahedron-abscisum>` :term:`κενόν <vacuum>`)
 

@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0295.g1.png",
       "bbox": [
-        269,
-        175,
-        381,
-        722
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate LII: Pyramis Laterata Penthagona Vacua (Πυραμὶς πλευρώδης πεντάγωνος κενή) — Hollow Pentagonal Pyramid",
       "type": "plate",
       "plate_number": 52,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Pentagonal Pyramid",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 295,

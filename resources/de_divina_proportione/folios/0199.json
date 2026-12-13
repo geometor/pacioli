@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0199.g1.png",
       "bbox": [
-        146,
-        181,
-        670,
-        693
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate VII: Exahedron sive Cubus Planum Solidum (Ἑξάεδρον ἢ κύβος ἐπίπεδον στερεόν) — Solid Regular Hexahedron (Cube)",
       "type": "plate",
       "plate_number": 7,
@@ -20,7 +19,7 @@
       "title_en": "Solid Regular Hexahedron (Cube)",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 199,

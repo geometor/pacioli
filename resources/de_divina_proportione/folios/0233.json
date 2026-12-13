@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0233.g1.png",
       "bbox": [
-        133,
-        170,
-        642,
-        683
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XXII: Icosahedron Planum Vacuum (Εἰκοσάεδρον ἐπίπεδον κενόν) — Hollow Regular Icosahedron",
       "type": "plate",
       "plate_number": 22,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Regular Icosahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 233,

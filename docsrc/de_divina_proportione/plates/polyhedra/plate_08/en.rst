@@ -3,7 +3,7 @@
 :folio: 0201
 :folios: 0201
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the regular cube, displaying its twelve edges and orthogonal face frames.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate VIII
 :subtitle: Hollow Regular Hexahedron
 :breadcrumb_title: Plate VIII
@@ -14,11 +14,17 @@
 Plate VIII
 ==========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p08.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXIIr, Plate VIII)** — *EXACEDRON SIVE CVBVS PLANVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0201.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Regular Hexahedron (Cube)** — :term:`*Exahedron Planum Vacuum* <exahedron>` (:term:`Ἑξάεδρον <exahedron>` :term:`ἐπίπεδον <planum>` :term:`κενόν <vacuum>`)
 

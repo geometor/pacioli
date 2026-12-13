@@ -3,7 +3,7 @@
 :folio: 0267
 :folios: 0267
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the seventy-two-base polyhedron (twenty-four triangles and forty-eight quadrilaterals), Pacioli's model for domes and vaults.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXXIX
 :subtitle: Solid 72-Base Body
 :breadcrumb_title: Plate XXXIX
@@ -14,11 +14,17 @@
 Plate XXXIX
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p39.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CIXv, Plate XXXIX)** — *SEPTVAGINTA DVARVM BASIVM SOLIDVM*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0267.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid 72-Base Body** — :term:`*Septuaginta Duarum Basium Solidum* <septuaginta-duarum-basium>` (:term:`Ἑβδομηκονταδισσάεδρον <septuaginta-duarum-basium>` :term:`στερεόν <solidum>`)
 

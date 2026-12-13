@@ -13,7 +13,6 @@ Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata
 
 .. figure:: 0213.g1.png
    :align: center
-   :class: archival-plate
 
    Colonna Corinta, Jonica e :term:`Pulvinata <pulvinata>` con :term:`Stilobata <stilobata>` e :term:`Steriobata <steriobata>`
 
@@ -23,3 +22,5 @@ Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata
 - **Fusto troncato**: Colonna troncata over scapeça.
 - **Esortazione inferiore destra**: Non si po qui lectore a pieno de l'architettura parlare comme per te lo ingegno accomodatissimo ti poi prestare del qual in nul[la] parte me diffido. E benche qui sol depsa un ceno te si ponga (per le ragioni di sotto a suo luogo in questo adduete) non pero deve el sopito ingegno in quello al tutto fermarse comme piu dirne non si possa per esser scientia e arte (quantumque subalternata) de grandissima perscrutatione al iudicio de chi ben in lei experto si trova. Ma chi in le proportioni e proportionalita non be[n] monito sia a torto el nostro :person:`Vitruvio <vitruvius>` biasimano. Ideo lector escute somnum: quoniam vigilantibus coronam promittit Dominus, et non per dormire poteris ad alta venire.
 - **Piedistallo e fondazione** (con lettere :math:`a\text{–}p`): Questo :person:`Vitruvio <vitruvius>` lo chiama Stillobata e da li Moderni fia detto :term:`Pilastrello <stilobata>` overo :term:`basamento <stilobata>`. El fundamento soto terra fin al suo piano largo quanto sua basa fia detto :term:`Steriobata <steriobata>`.
+
+- **Nota sulla legatura dei testimoni**: Nell'esemplare digitalizzato del Getty Research Institute, questa tavola (``0213``) e l':ref:`Epistilio e Cornice <plates-architectural-epistilio_cornice-it>` (``0215``) furono rilegate fuori posto tra i poliedri dell'Appendice II, mentre la :ref:`Porta Speciosa <plates-architectural-porta_speciosa-it>` (``0185``) segue la lettera ``Y``; nell'esemplare BSB di Monaco (``bsb00117331``) compaiono tra le tavole V e VI. L'iscrizione su ``0215`` (*"In la sequente figura de la Porta detta Speciosa..."*) dimostra che entrambe precedevano ``0185``.

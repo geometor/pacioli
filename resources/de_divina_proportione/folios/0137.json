@@ -5,17 +5,16 @@
       "id": "g1",
       "file": "0137.g1.png",
       "bbox": [
-        48,
-        32,
-        825,
-        1404
+        6,
+        0,
+        1142,
+        1739
       ],
-      "white_point": 226,
       "caption": "Divina Proportio — Caput Humanum (Proportional Profile of the Human Head)",
       "type": "plate",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 137,
@@ -23,5 +22,7 @@
   "original_folio": "Plate Folio 0137 (recto)",
   "section_id": "alphabet",
   "section": "Appendix I: The Roman Geometric Alphabet",
-  "title": "Divina Proportio — Caput Humanum (Proportional Profile of the Human Head)"
+  "title": "Divina Proportio — Caput Humanum (Proportional Profile of the Human Head)",
+  "witness": "bsb-1509",
+  "bsb_canvas": 141
 }

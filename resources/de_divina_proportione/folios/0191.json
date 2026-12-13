@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0191.g1.png",
       "bbox": [
-        6,
-        200,
-        655,
-        686
+        21,
+        22,
+        1127,
+        1682
       ],
-      "white_point": 226,
       "caption": "Plate III: Tetrahedron Abscisum Solidum (Τετράεδρον ἀποτετμημένον στερεόν) — Solid Truncated Tetrahedron",
       "type": "plate",
       "plate_number": 3,
@@ -20,7 +19,7 @@
       "title_en": "Solid Truncated Tetrahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 191,
@@ -28,5 +27,7 @@
   "original_folio": "Plate Folio 0191 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Plate III — Tetrahedron Abscisum Solidum (Solid Truncated Tetrahedron)"
+  "title": "Plate III — Tetrahedron Abscisum Solidum (Solid Truncated Tetrahedron)",
+  "witness": "bsb-1509",
+  "bsb_canvas": 195
 }

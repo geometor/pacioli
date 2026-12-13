@@ -16,29 +16,37 @@ Chapter VI
 
 .. rubric:: *Capitolo VI. Sequita lordine del stilobata ouero pilastro ouero basamento dela colonna comme si facia*
 
-The :term:`**stylobate** <stilobata>` (:term:`*stilobata* <stilobata>`, which we call the :term:`*pilastrello* <stilobata>` or :term:`*basamento* <stilobata>` of the column, marked :math:`cdef` in :ref:`Plate 0213 <plates-architectural-en>`) is the rectangular pedestal that supports the column and its base.
+The :term:`**stylobate** <stilobata>` (:term:`*stilobata* <stilobata>`, which we call the :term:`*pilastrello* <stilobata>` or :term:`*basamento* <stilobata>` of the column, marked :g:`cdef <arch_0213_column:rect-cdef, hl-cdef, c, d, e, f>` in :ref:`Plate 0213 <plates-architectural-colonna_corinta-en>`) is the rectangular pedestal that supports the column and its base.
 
-.. rubric:: Proportions and Mouldings of the Stylobate and Stereobate (:ref:`Plate 0213 <plates-architectural-en>`, :ref:`Plate 0185 <plates-architectural-en>`)
+.. rubric:: Proportions and Mouldings of the Stylobate and Stereobate (:ref:`Plate 0213 <plates-architectural-colonna_corinta-en>`, :ref:`Plate 0185 <plates-architectural-porta_speciosa-en>`)
+
+.. figure:: 0213.g1.png
+   :align: center
+
+   **Full-Page Architectural Plate — Pedestal Stylobate (cdef), Cornice (efmn), Base (abcd), and Stereobate** (Venice, 1509; see :ref:`Plate 0213 <plates-architectural-colonna_corinta-en>`)
+
+.. picture:: arch_0213_column.svg
+   :alt: Interactive callout overlay of Plate 0213 highlighting the stylobate die cdef, cornice efmn, and pedestal base abcd
 
 .. assertion::
 
-   1. **Width and Height of the Stylobate Die** (:math:`cdef`):
+   1. **Width and Height of the Stylobate Die** (:g:`cdef <arch_0213_column:rect-cdef, hl-cdef, c, d, e, f>`):
 
       - The width :math:`ef = cd` of the vertical die (shaft) of the :term:`stylobate <stilobata>` must be **exactly equal to the width of the plinth** (:math:`hg`) **of the column base** standing upon it (:math:`1\frac{1}{2}` column diameters), aligned plumb (*a livello*) so that the vertical lines :math:`ce` and :math:`df` carry the load directly without overhang or obliquity.
-      - The **height** of the :term:`stylobate <stilobata>` must be **twice its width** (:math:`2 : 1` ratio, i.e., equal to two plinth lengths), so that it combines structural strength with visual grace, as seen in the :term:`**Porta Speciosa** <porta-speciosa>` (:ref:`Plate 0185 <plates-architectural-en>`).
+      - The **height** of the :term:`stylobate <stilobata>` must be **twice its width** (:math:`2 : 1` ratio, i.e., equal to two plinth lengths), so that it combines structural strength with visual grace, as seen in the :term:`**Porta Speciosa** <porta-speciosa>` (:ref:`Plate 0185 <plates-architectural-porta_speciosa-en>`).
 
    2. **Universal Law of Square Projections (*Proiecture / Sportafore*)**:
 
-      - Both the **base** (:math:`abcd`) and the **capital or cornice** (*cimasa*, :math:`efmn`) of the :term:`stylobate <stilobata>` are adorned with stepped mouldings (plinth, tori, scotias, fillets).
+      - Both the **base** (:g:`abcd <arch_0213_column:rect-abcd, hl-abcd, a, b, c, d>`) and the **capital or cornice** (*cimasa*, :g:`efmn <arch_0213_column:rect-efmn, hl-efmn, e, f, m', n'>`) of the :term:`stylobate <stilobata>` are adorned with stepped mouldings (plinth, tori, scotias, fillets).
       - In all these mouldings—and likewise in the :term:`architrave <epistilio>` and cornice above the column—observe this universal rule: **every projecting moulding (*sportafore / proiectura*) on the right and left must project outward by the exact amount of its own vertical height**, so that its profile forms a **square** (*respondino quadrate*) even if there were 10,000 mouldings!
-      - And the projection of the :term:`stylobate <stilobata>`'s base (:math:`abcd`) must be at least equal to (or slightly wider than, **never** narrower than) the projection of its upper cornice (:math:`efmn`).
+      - And the projection of the :term:`stylobate <stilobata>`'s base (:g:`abcd <arch_0213_column:rect-abcd, hl-abcd>`) must be at least equal to (or slightly wider than, **never** narrower than) the projection of its upper cornice (:g:`efmn <arch_0213_column:rect-efmn, hl-efmn>`).
 
    3. **The Subterranean Foundation** (:term:`Steriobata <steriobata>`):
 
-      - Beneath the :term:`stylobate <stilobata>` base :math:`ab` must be laid a solid masonry foundation carried down underground to firm, level ground (*fin al vivo piano a livello de bon muraro*), equal in width at least to the full spread of the :term:`stylobate <stilobata>` base :math:`ab`; this foundation is called the :term:`**stereobate** <steriobata>` (:term:`*steriobata* <steriobata>`) by the Ancients.
+      - Beneath the :term:`stylobate <stilobata>` base :g:`ab <arch_0213_column:a, b, rect-abcd>` must be laid a solid masonry foundation carried down underground to firm, level ground (*fin al vivo piano a livello de bon muraro*), equal in width at least to the full spread of the :term:`stylobate <stilobata>` base :g:`ab <arch_0213_column:a, b>`; this foundation is called the :term:`**stereobate** <steriobata>` (:term:`*steriobata* <steriobata>`) by the Ancients.
 
    4. **Nomenclature of the Seven Mouldings of the Stylobate Cornice**:
-      Counting downward from the top of the :term:`stylobate <stilobata>` capital (:math:`efmn`):
+      Counting downward from the top of the :term:`stylobate <stilobata>` capital (:g:`efmn <arch_0213_column:rect-efmn, hl-efmn>`):
 
       - 1st (highest): **Acrotherio** (ancient) / top fillet;
       - 2nd: **Cimatio** (ancient) / **Intaulato** (modern);

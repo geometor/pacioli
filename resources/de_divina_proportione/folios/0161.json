@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0161.g1.png",
       "bbox": [
-        6,
-        243,
-        795,
-        606
+        20,
+        77,
+        1129,
+        1640
       ],
-      "white_point": 226,
       "caption": "Roman Geometric Alphabet — Lettera M",
       "type": "plate",
       "letter": "M",
@@ -24,5 +23,7 @@
   "original_folio": "Plate Folio 0161 (recto)",
   "section_id": "alphabet",
   "section": "Appendix I: The Roman Geometric Alphabet",
-  "title": "Roman Geometric Alphabet — Lettera M"
+  "title": "Roman Geometric Alphabet — Lettera M",
+  "witness": "bsb-1509",
+  "bsb_canvas": 165
 }

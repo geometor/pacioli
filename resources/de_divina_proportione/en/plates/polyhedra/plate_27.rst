@@ -3,7 +3,7 @@
 :folio: 0243
 :folios: 0243
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the regular dodecahedron (twelve pentagonal faces), symbol of the Quintessence and governed by the Divine Proportion.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXVII
 :subtitle: Solid Regular Dodecahedron
 :breadcrumb_title: Plate XXVII
@@ -14,11 +14,17 @@
 Plate XXVII
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p27.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CIIIv, Plate XXVII)** — *DVODECEDRON PLANVS SOLIDVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0243.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Regular Dodecahedron** — :term:`*Dodecahedron Planum Solidum* <dodecahedron>` (:term:`Δωδεκάεδρον <dodecahedron>` :term:`ἐπίπεδον <planum>` :term:`στερεόν <solidum>`)
 

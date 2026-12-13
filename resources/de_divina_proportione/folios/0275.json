@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0275.g1.png",
       "bbox": [
-        206,
-        175,
-        317,
-        714
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XLIII: Pyramis Laterata Triangula Solida (Πυραμὶς πλευρώδης τρίγωνος στερεά) — Solid Triangular Pyramid",
       "type": "plate",
       "plate_number": 43,
@@ -20,7 +19,7 @@
       "title_en": "Solid Triangular Pyramid",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 275,

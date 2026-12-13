@@ -3,7 +3,7 @@
 :folio: 0223
 :folios: 0223
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated octahedron, an Archimedean solid bounded by six squares and eight regular hexagons.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XVII
 :subtitle: Solid Truncated Octahedron
 :breadcrumb_title: Plate XVII
@@ -14,11 +14,17 @@
 Plate XVII
 ==========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p17.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXVIv, Plate XVII)** — *OCTOCEDRON ABSCISVS SOLIDVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0223.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Truncated Octahedron** — :term:`*Octahedron Abscisum Solidum* <octahedron-abscisum>` (:term:`Ὀκτάεδρον ἀποτετμημένον <octahedron-abscisum>` :term:`στερεόν <solidum>`)
 

@@ -24,3 +24,4 @@ Diplomatic & Textual Observations
 - **Folio Signature / Numeration**: ``Plate Folio 0213 (recto)`` (Scan page ``213``, *recto*)
 - **Book & Section Slug**: Appendix II: Polyhedra Plates by :person:`Leonardo da Vinci <leonardo>` (``05_polyhedra_plates``)
 - **Leaf Category**: Architectural Plate — Colonna Corinta, Jonica e :term:`Pulvinata <pulvinata>` con :term:`Stilobata <stilobata>` e :term:`Steriobata <steriobata>`
+- **Archival Conservation & Binding Provenance**: Retained in warm archival RGB woodcut ink (``invert_png: false``). In the Getty 1509 copy, ``0213`` and ``0215`` were misbound inside Appendix II between polyhedra Plates XIII and XIV (and in BSB Munich ``bsb00117331`` between Plates V and VI); folio ``0215``'s right-frieze caption (*"In la sequente figura de la Porta detta Speciosa..."*) confirms both architectural leaves originally preceded ``0185``.

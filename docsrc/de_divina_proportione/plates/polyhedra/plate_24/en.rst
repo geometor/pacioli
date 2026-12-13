@@ -3,7 +3,7 @@
 :folio: 0237
 :folios: 0237
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the truncated icosahedron, exposing its open pentagonal and hexagonal geodesic lattice.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXIIII
 :subtitle: Hollow Truncated Icosahedron
 :breadcrumb_title: Plate XXIIII
@@ -14,11 +14,17 @@
 Plate XXIIII
 ============
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p24.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CVIIIr, Plate XXIIII)** — *YCOCEDRON ABSCISVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0237.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Truncated Icosahedron** — :term:`*Icosahedron Abscisum Vacuum* <icosahedron-abscisum>` (:term:`Εἰκοσάεδρον ἀποτετμημένον <icosahedron-abscisum>` :term:`κενόν <vacuum>`)
 

@@ -30,3 +30,11 @@ Comme Ig. ouero mh. che tutto quello fia dicto :term:`capitello <capitello>` con
 Questi tetranti se formano in questo modo videlicet. seprende el diametro dela contractura desotto cioè de quella gola che posa in sula basa desotto equello se dopia e fasse :term:`diagonale <diagonale>` de vn quadrato situato nel cerchio aponto. E quel tal quadrato aponto fia labaco de dicto :term:`capitello <capitello>`. El suo tetrante se fa cauo verso el eentro de dicto quadro o ver tondo curuandolo el nono dela eosta del dicto quadro, cioè euruato fin al sito de lochio suo in fronte.
 
 E questo sa adorna or più or manco secondo chi fa e chi ordina la spesa con vno e doi abachi sopraposti comme meglio li agrada alibito seruando le debite proportioni de lor gradamenti quali sempre se prosupongano seruati in ogni dispositione degradandoli cioè a menori reducendoli e augraentandoli cioè crescendoli amagiori si comme in le dispositioni de tutti li modelli cheprima se fanno secondo li quali de necessita bisogna che larchitecto el tutto in quelli contenuto sapia ala vera fabrica àplicare et eetera. E questo basti quanto a suo :term:`capitello <capitello>` qual fia dela corinta.
+
+.. figure:: 0213.g1.png
+   :align: center
+
+   *Colonna Corinta, Jonica e Pulvinata con Stilobata e Steriobata* (Paganini 1509; vedi :ref:`Tavola 0213 <plates-architectural-colonna_corinta-it>`)
+
+.. picture:: arch_0213_column.svg
+   :alt: Interactive callout overlay of Plate 0213 mapping column capital abacus, shaft, and stylobate

@@ -3,7 +3,7 @@
 :folio: 0253
 :folios: 0253
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated dodecahedron, tracing twelve pentagonal star pyramids rising from an open core.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXXII
 :subtitle: Hollow Elevated Dodecahedron
 :breadcrumb_title: Plate XXXII
@@ -14,11 +14,17 @@
 Plate XXXII
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p32.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CIIr, Plate XXXII)** — *DVODECEDRON ELEVATVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0253.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Elevated Dodecahedron** — :term:`*Dodecahedron Elevatum Vacuum* <dodecahedron-elevatum>` (:term:`Δωδεκάεδρον ἐπηρμένον <dodecahedron-elevatum>` :term:`κενόν <vacuum>`)
 

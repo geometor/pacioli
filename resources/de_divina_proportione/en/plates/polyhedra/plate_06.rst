@@ -3,7 +3,7 @@
 :folio: 0197
 :folios: 0197
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal woodcut of the elevated (stellated) tetrahedron, highlighting its tetrahedral core and four pyramidal spikes.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate VI
 :subtitle: Hollow Elevated Tetrahedron
 :breadcrumb_title: Plate VI
@@ -14,11 +14,17 @@
 Plate VI
 ========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p06.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CVIIr, Plate VI)** — *TETRACEDRON ELEVATVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0197.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Stellated (Elevated) Tetrahedron** — :term:`*Tetrahedron Elevatum Vacuum* <tetrahedron-elevatum>` (:term:`Τετράεδρον ἐπηρμένον <tetrahedron-elevatum>` :term:`κενόν <vacuum>`)
 

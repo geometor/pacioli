@@ -3,7 +3,7 @@
 :folio: 0251
 :folios: 0251
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated dodecahedron, formed by erecting pentagonal pyramids upon all twelve faces of the dodecahedron.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXXI
 :subtitle: Solid Elevated Dodecahedron
 :breadcrumb_title: Plate XXXI
@@ -14,11 +14,17 @@
 Plate XXXI
 ==========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p31.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CIv, Plate XXXI)** — *DVODECEDRON ELEVATVS SOLIDVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0251.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Elevated Dodecahedron** — :term:`*Dodecahedron Elevatum Solidum* <dodecahedron-elevatum>` (:term:`Δωδεκάεδρον ἐπηρμένον <dodecahedron-elevatum>` :term:`στερεόν <solidum>`)
 

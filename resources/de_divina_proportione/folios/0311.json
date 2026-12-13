@@ -5,17 +5,16 @@
       "id": "g1",
       "file": "0311.g1.png",
       "bbox": [
-        25,
-        10,
-        1085,
-        1410
+        6,
+        0,
+        1142,
+        1692
       ],
-      "white_point": 226,
       "caption": "Arbor Proportio et Proportionalitas",
       "type": "plate",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 311,
@@ -23,5 +22,7 @@
   "original_folio": "End Matter 0311 (recto)",
   "section_id": "end_matter",
   "section": "End Matter and Colophon",
-  "title": "Arbor Proportio et Proportionalitas"
+  "title": "Arbor Proportio et Proportionalitas",
+  "witness": "bsb-1509",
+  "bsb_canvas": 313
 }

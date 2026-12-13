@@ -5,17 +5,16 @@
       "id": "g1",
       "file": "0215.g1.png",
       "bbox": [
-        18,
-        105,
-        1000,
-        1134
+        6,
+        0,
+        1142,
+        1698
       ],
-      "white_point": 226,
       "caption": "Epistilio (Architrave), Zophoro (Fregio) e Cornicione",
       "type": "plate",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 215,
@@ -23,5 +22,7 @@
   "original_folio": "Plate Folio 0215 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Architectural Plate — Epistilio (Architrave), Zophoro (Fregio) e Cornicione"
+  "title": "Architectural Plate — Epistilio (Architrave), Zophoro (Fregio) e Cornicione",
+  "witness": "bsb-1509",
+  "bsb_canvas": 203
 }

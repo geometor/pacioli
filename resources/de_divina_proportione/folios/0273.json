@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0273.g1.png",
       "bbox": [
-        222,
-        165,
-        305,
-        743
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XLII: Columna Laterata Triangula Vacua (Κίων πλευρώδης τρίγωνος κενός) — Hollow Triangular Prism",
       "type": "plate",
       "plate_number": 42,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Triangular Prism",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 273,

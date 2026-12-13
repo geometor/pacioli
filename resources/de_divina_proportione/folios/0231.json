@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0231.g1.png",
       "bbox": [
-        121,
-        177,
-        628,
-        684
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XXI: Icosahedron Planum Solidum (Εἰκοσάεδρον ἐπίπεδον στερεόν) — Solid Regular Icosahedron",
       "type": "plate",
       "plate_number": 21,
@@ -20,7 +19,7 @@
       "title_en": "Solid Regular Icosahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 231,

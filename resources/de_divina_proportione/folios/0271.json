@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0271.g1.png",
       "bbox": [
-        305,
-        167,
-        305,
-        722
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XLI: Columna Laterata Triangula Solida (Κίων πλευρώδης τρίγωνος στερεός) — Solid Triangular Prism (Corpus Seratile)",
       "type": "plate",
       "plate_number": 41,
@@ -20,7 +19,7 @@
       "title_en": "Solid Triangular Prism (Corpus Seratile)",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 271,

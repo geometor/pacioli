@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0277.g1.png",
       "bbox": [
-        266,
-        249,
-        244,
-        602
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XLIIII: Pyramis Laterata Triangula Vacua (Πυραμὶς πλευρώδης τρίγωνος κενή) — Hollow Triangular Pyramid",
       "type": "plate",
       "plate_number": 44,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Triangular Pyramid",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 277,

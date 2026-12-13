@@ -3,7 +3,7 @@
 :folio: 0189
 :folios: 0189
 :excerpt: Leonardo da Vinci's 1509 hollow skeletal perspective woodcut of the regular tetrahedron, revealing its interior geometry through open edge beams.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate II
 :subtitle: Hollow Regular Tetrahedron
 :breadcrumb_title: Plate II
@@ -14,11 +14,17 @@
 Plate II
 ========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p02.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXIr, Plate II)** — *TETRACEDRON PLANVS VACVVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini · Unclipped BSB Munich Copy)
 
 .. figure:: 0189.g1.png
    :align: center
-   :class: archival-plate
 
    **Hollow Regular Tetrahedron** — :term:`*Tetrahedron Planum Vacuum* <tetrahedron>` (:term:`Τετράεδρον <tetrahedron>` :term:`ἐπίπεδον <planum>` :term:`κενόν <vacuum>`)
 
@@ -34,3 +40,4 @@ Skeletal open-frame construction of the regular tetrahedron displaying interior 
 - **Exact Number Field**: :math:`\mathbb{Z}`
 - **Dual Polyhedron**: Self-dual
 - **Treatise Reference**: :ref:`Chapter XXVI <compendio-cap_26-en>`
+- **1509 Woodcut Witness**: Digitized from Bayerische Staatsbibliothek ``bsb00117331`` (preserving full margins and vertices unclipped on warm rag paper).

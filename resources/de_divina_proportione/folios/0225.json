@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0225.g1.png",
       "bbox": [
-        37,
-        124,
-        715,
-        718
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XVIII: Octahedron Abscisum Vacuum (Ὀκτάεδρον ἀποτετμημένον κενόν) — Hollow Truncated Octahedron",
       "type": "plate",
       "plate_number": 18,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Truncated Octahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 225,

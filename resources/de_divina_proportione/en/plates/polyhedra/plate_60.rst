@@ -3,7 +3,7 @@
 :folio: 0309
 :folios: 0309
 :excerpt: Leonardo da Vinci's 1509 woodcut of the solid sphere (printed Plate LXI), the supreme enclosing body of all five Platonic solids.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate LIX
 :subtitle: Solid Sphere
 :breadcrumb_title: Plate LIX
@@ -14,11 +14,17 @@
 Plate LIX
 =========
 
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p60.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CXIr, Plate XLI)** — *SPHERA SOLIDA* (bound immediately after the 72-base dome before Paganini moved it to the close as LXI in 1509)
+
 .. rubric:: Geometric Figure Drawn by Leonardo da Vinci (printed LXI in the 1509 Venice witness)
 
 .. figure:: 0309.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Sphere** — *Sphera Solida* (:term:`Σφαῖρα <spera>` στερεά)
 

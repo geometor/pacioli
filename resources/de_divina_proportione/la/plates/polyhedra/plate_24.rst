@@ -3,7 +3,7 @@
 :folio: 0237
 :folios: 0237
 :excerpt: Tabula XXIIII (1509): Icosahedron abscisum vacuum a Leonardo Vincio delineatum.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Tabula XXIIII — Icosahedron Abscisum Vacuum
 :subtitle: Icosahedron Abscisum Vacuum
 :breadcrumb_title: Tabula XXIIII
@@ -13,12 +13,23 @@
 Tabula XXIIII — Icosahedron Abscisum Vacuum
 ===========================================
 
-.. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
+.. rubric:: Codex Mediolanensis Anno 1498 (:person:`Leonardus Vincius <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p24.jpg
+   :align: center
+
+   **Geneva, Ms. l.e. 210, f. CVIIIr (Tabula XXIIII)** — *YCOCEDRON ABSCISVS VACVVS*
+
+.. rubric:: Figura Xylographica Veneta (Paganini, 1509)
 
 .. figure:: 0237.g1.png
    :align: center
-   :class: archival-plate
 
    :term:`*Icosahedron Abscisum Vacuum* <icosahedron-abscisum>` (:term:`Εἰκοσάεδρον ἀποτετμημένον <icosahedron-abscisum>` :term:`κενόν <vacuum>`)
 
 - **Inscriptio Marginalis (1509)**: *Icosaedron Apotetmimenon Cenon*
+
+.. rubric:: Reconstructio Geometrica (``geometor.polyhedra``)
+
+.. picture:: poly_24.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Plate 24

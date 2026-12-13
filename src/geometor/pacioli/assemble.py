@@ -96,7 +96,11 @@ _FIGURE_PNG_BLOCK_RE = re.compile(
 )
 _INLINE_FOLIO_RE = re.compile(r"^\.\.\s+folio::\s*(.+?)\s*$", re.MULTILINE)
 _LOCAL_SVG_DIRECTIVE_RE = re.compile(
-    r"^\.\.\s+(?:picture|figure|image)::\s+(\d{4}\.g\d+\.svg)\s*$",
+    r"^\.\.\s+(?:picture|figure|image)::\s+([\w.-]+\.svg)\s*$",
+    re.MULTILINE,
+)
+_LOCAL_PNG_DIRECTIVE_RE = re.compile(
+    r"^\.\.\s+(?:picture|figure|image)::\s+(\d{4}\.g\d+\.png)\s*$",
     re.MULTILINE,
 )
 
@@ -332,6 +336,7 @@ def assemble_edition(
     container_summaries: list[str] = []
     units_summary: list[dict[str, Any]] = []
     inverted_plates = 0
+    color_plates = 0
     synced_svgs = 0
     pruned_pngs = 0
 
@@ -403,9 +408,10 @@ def assemble_edition(
         ch_dir = book_dir / rel_unit
         records = [_get_record(fid) for fid in ch_folios if (folios_dir / f"{fid}.rst").is_file()]
 
-        # Read chapter editorial tracks from resources/ and discover local calibrated SVGs from prose
+        # Read chapter editorial tracks from resources/ and discover local calibrated SVGs & plates from prose
         track_sources: list[tuple[str, str]] = []
         referenced_svgs: set[str] = set()
+        referenced_pngs: set[str] = set()
         if not notes_only:
             for src_root, dst_name in (
                 (en_dir, "index.rst"),
@@ -420,17 +426,30 @@ def assemble_edition(
                 track_sources.append((dst_name, raw))
                 if dst_name in ("index.rst", "it.rst", "de.rst"):
                     referenced_svgs.update(_LOCAL_SVG_DIRECTIVE_RE.findall(raw))
+                    referenced_pngs.update(_LOCAL_PNG_DIRECTIVE_RE.findall(raw))
 
             svg_names = sorted(referenced_svgs)
             svg_stems = {Path(name).stem for name in svg_names}
+            # Keep only PNGs not superseded by a matching <fid>.g<k>.svg diagram
+            kept_png_names = sorted(p for p in referenced_pngs if Path(p).stem not in svg_stems)
 
-            # Sync calibrated SVGs from resources/de_divina_proportione/folios/ -> docsrc chapter dir
+            # Sync calibrated SVGs from folios/ or architectura/ -> docsrc chapter dir
+            arch_svg_dir = res_dir / "architectura"
             for svg_name in svg_names:
                 src_svg = folios_dir / svg_name
                 if not src_svg.is_file():
-                    raise FileNotFoundError(f"Missing calibrated SVG in folios/: {src_svg}")
+                    src_svg = arch_svg_dir / svg_name
+                if not src_svg.is_file():
+                    raise FileNotFoundError(f"Missing calibrated SVG in folios/ or architectura/: {svg_name}")
                 _sync_copied_file(src_svg, ch_dir / svg_name, check=check, diffs=diffs, rel_root=root)
                 synced_svgs += 1
+
+            # Sync explicitly embedded archival plate PNGs into architectura chapters
+            for png_name in kept_png_names:
+                src_png = folios_dir / png_name
+                if not src_png.is_file():
+                    raise FileNotFoundError(f"Missing embedded plate PNG in folios/: {src_png}")
+                _sync_copied_file(src_png, ch_dir / png_name, check=check, diffs=diffs, rel_root=root)
 
             # Prune superseded diagram PNGs (*.g*.png) and stale unreferenced SVGs
             if ch_dir.is_dir():
@@ -441,6 +460,8 @@ def assemble_edition(
                         else:
                             stale_svg.unlink()
                 for png_path in sorted(ch_dir.glob("*.png")):
+                    if png_path.name in kept_png_names:
+                        continue
                     pruned_pngs += 1
                     if check:
                         diffs.append(f"pruned_png:{png_path.relative_to(root).as_posix()}")
@@ -491,6 +512,17 @@ def assemble_edition(
     # 7. Compile all 88 curated fine-art plates (Alphabet 23, Architectural 5, Polyhedra 60)
     if not notes_only:
         track_roots = {"en": en_dir, "it": it_dir, "de": de_dir, "la": la_dir}
+        geneva_dir = res_dir / "geneva_1498"
+        geneva_map_path = geneva_dir / "mapping.json"
+        geneva_by_unit: dict[str, dict[str, Any]] = {}
+        geneva_superflua: str | None = None
+        if geneva_map_path.is_file():
+            gdata = json.loads(geneva_map_path.read_text(encoding="utf-8"))
+            for rec in gdata.get("plates", []):
+                geneva_by_unit[str(rec["unit"])] = rec
+            if isinstance(gdata.get("superflua"), dict):
+                geneva_superflua = str(gdata["superflua"].get("file") or "")
+
         with tempfile.TemporaryDirectory(prefix="pacioli_plates_") as tmp_str:
             tmp_dir = Path(tmp_str)
             for rel_unit, category, fid in discover_plate_units(smap):
@@ -499,19 +531,39 @@ def assemble_edition(
                 if not src_plate.is_file():
                     raise FileNotFoundError(f"Missing archival plate crop in folios/: {src_plate}")
                 dst_plate = unit_dir / f"{fid}.g1.png"
-                _sync_inverted_plate(
-                    src_plate,
-                    dst_plate,
-                    check=check,
-                    diffs=diffs,
-                    rel_root=root,
-                    tmp_dir=tmp_dir,
-                )
-                inverted_plates += 1
+
+                # Respect invert_png flag in folios/<fid>.json (preserve warm archival ink when False)
+                should_invert = True
+                fjson = folios_dir / f"{fid}.json"
+                if fjson.is_file():
+                    fmeta = json.loads(fjson.read_text(encoding="utf-8"))
+                    fgraphics = fmeta.get("graphics") or []
+                    if fgraphics and isinstance(fgraphics[0], dict):
+                        should_invert = bool(fgraphics[0].get("invert_png", True))
+
+                if should_invert:
+                    _sync_inverted_plate(
+                        src_plate,
+                        dst_plate,
+                        check=check,
+                        diffs=diffs,
+                        rel_root=root,
+                        tmp_dir=tmp_dir,
+                    )
+                    inverted_plates += 1
+                else:
+                    _sync_copied_file(
+                        src_plate,
+                        dst_plate,
+                        check=check,
+                        diffs=diffs,
+                        rel_root=root,
+                    )
+                    color_plates += 1
 
                 if category == "polyhedra":
                     poly_svg_name = f"poly_{unit_dir.name.split('_')[1]}.svg"
-                    src_poly_svg = folios_dir.parent / "polyhedra" / poly_svg_name
+                    src_poly_svg = res_dir / "polyhedra" / poly_svg_name
                     if src_poly_svg.is_file():
                         _sync_copied_file(
                             src_poly_svg,
@@ -521,6 +573,28 @@ def assemble_edition(
                             rel_root=root,
                         )
                         synced_svgs += 1
+                    grec = geneva_by_unit.get(rel_unit)
+                    if grec:
+                        gfile = str(grec["file"])
+                        src_g = geneva_dir / gfile
+                        if src_g.is_file():
+                            _sync_copied_file(
+                                src_g,
+                                unit_dir / gfile,
+                                check=check,
+                                diffs=diffs,
+                                rel_root=root,
+                            )
+                    if unit_dir.name == "plate_40" and geneva_superflua:
+                        src_sup = geneva_dir / geneva_superflua
+                        if src_sup.is_file():
+                            _sync_copied_file(
+                                src_sup,
+                                unit_dir / geneva_superflua,
+                                check=check,
+                                diffs=diffs,
+                                rel_root=root,
+                            )
 
                 for track_key, dst_name in PLATE_TRACK_SPECS[category]:
                     src_track = track_roots[track_key] / f"{rel_unit}.rst"
@@ -531,7 +605,7 @@ def assemble_edition(
                         raw,
                         explicit_folios=[fid],
                     )
-                    styled = _ensure_archival_plate_class(migrated)
+                    styled = _ensure_archival_plate_class(migrated) if should_invert else migrated
                     _sync_file_text(unit_dir / dst_name, styled, check=check, diffs=diffs, rel_root=root)
 
                 units_summary.append(
@@ -578,6 +652,7 @@ def assemble_edition(
         "units": units_summary,
         "synced_svgs": synced_svgs,
         "inverted_plates": inverted_plates,
+        "color_plates": color_plates,
         "pruned_pngs": pruned_pngs,
         "diffs": diffs,
     }

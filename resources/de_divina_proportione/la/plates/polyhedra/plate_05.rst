@@ -3,7 +3,7 @@
 :folio: 0195
 :folios: 0195
 :excerpt: Tabula V (1509): Tetrahedron elevatum solidum a Leonardo Vincio delineatum.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Tabula V — Tetrahedron Elevatum Solidum
 :subtitle: Tetrahedron Elevatum Solidum
 :breadcrumb_title: Tabula V
@@ -13,12 +13,23 @@
 Tabula V — Tetrahedron Elevatum Solidum
 =======================================
 
-.. rubric:: Figura Geometrica per Manum Leonardi Vincii (1509)
+.. rubric:: Codex Mediolanensis Anno 1498 (:person:`Leonardus Vincius <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p05.jpg
+   :align: center
+
+   **Geneva, Ms. l.e. 210, f. CVIv (Tabula V)** — *TETRACEDRON ELEVATVS SOLIDVS*
+
+.. rubric:: Figura Xylographica Veneta (Paganini, 1509)
 
 .. figure:: 0195.g1.png
    :align: center
-   :class: archival-plate
 
    :term:`*Tetrahedron Elevatum Solidum* <tetrahedron-elevatum>` (:term:`Τετράεδρον ἐπηρμένον <tetrahedron-elevatum>` :term:`στερεόν <solidum>`)
 
 - **Inscriptio Marginalis (1509)**: *Tetraedron Epirmenon Stereon*
+
+.. rubric:: Reconstructio Geometrica (``geometor.polyhedra``)
+
+.. picture:: poly_05.svg
+   :alt: Exact symbolic 3D perspective reconstruction of Plate 5

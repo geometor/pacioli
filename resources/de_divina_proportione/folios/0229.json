@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0229.g1.png",
       "bbox": [
-        50,
-        174,
-        687,
-        775
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XX: Octahedron Elevatum Vacuum (Ὀκτάεδρον ἐπηρμένον κενόν) — Hollow Elevated Octahedron (Stella Octangula)",
       "type": "plate",
       "plate_number": 20,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Elevated Octahedron (Stella Octangula)",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 229,

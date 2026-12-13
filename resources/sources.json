@@ -4,7 +4,7 @@
   "sources": [
     {
       "id": "paganini-1509",
-      "title": "De Divina Proportione (Venice, 1509)",
+      "title": "De Divina Proportione (Venice, 1509 — Getty Research Institute Witness)",
       "author": "Fra Luca Pacioli",
       "year": "1509",
       "era": "Internet Archive",
@@ -18,7 +18,45 @@
       "publisher": "Paganino de' Paganini, Venice",
       "holding_institution": "Getty Research Institute",
       "rights": "Public Domain (1509)",
-      "excerpt": "1509 Venice editio princeps with Leonardo da Vinci's 60 polyhedra, 318 pp., Getty copy on Internet Archive."
+      "excerpt": "1509 Venice editio princeps with Leonardo da Vinci's 60 polyhedra, 318 pp., Getty copy on Internet Archive (used as primary folio backbone; clipped/stained leaves supplemented by BSB Munich witness)."
+    },
+    {
+      "id": "geneva-le210",
+      "title": "De Divina Proportione (Milan Presentation Manuscript, 1498)",
+      "author": "Fra Luca Pacioli; polyhedra drawings by Leonardo da Vinci",
+      "year": "1498",
+      "era": "e-codices",
+      "languages": [
+        "Italian",
+        "Latin",
+        "Greek"
+      ],
+      "site_url": "https://www.e-codices.unifr.ch/en/list/one/bge/le0210",
+      "iiif_manifest": "https://www.e-codices.unifr.ch/metadata/iiif/bge-le0210/manifest.json",
+      "local_path": "resources/de_divina_proportione/geneva_1498/",
+      "pages": 285,
+      "publisher": "Presentation manuscript for Duke Ludovico Maria Sforza, Milan",
+      "holding_institution": "Bibliothèque de Genève (BGE), Ms. l.e. 210",
+      "rights": "CC BY-NC 4.0 (e-codices / Bibliothèque de Genève digitization; 1498 manuscript in public domain)",
+      "excerpt": "1498 Milan presentation codex written for Ludovico Sforza, preserving Leonardo da Vinci's original full-color ink-and-watercolor geometric polyhedra drawings on folios 90v–120r."
+    },
+    {
+      "id": "bsb-1509",
+      "title": "Divina Proportione (Venice, 1509 — BSB Munich Witness)",
+      "author": "Fra Luca Pacioli",
+      "year": "1509",
+      "era": "MDZ / BSB",
+      "languages": [
+        "Italian",
+        "Latin"
+      ],
+      "site_url": "https://www.digitale-sammlungen.de/en/view/bsb00117331",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00117331/manifest",
+      "pages": 321,
+      "publisher": "Paganino de' Paganini, Venice",
+      "holding_institution": "Bayerische Staatsbibliothek, München (Res/2 Math.p. 22)",
+      "rights": "Public Domain Mark 1.0",
+      "excerpt": "Unclipped 1509 Venice editio princeps digitized by Bayerische Staatsbibliothek Munich, preserving warm rag-paper ink tones, complete woodcut margins, and two-color red-and-black Arbor Proportionis rubrication."
     }
   ]
 }

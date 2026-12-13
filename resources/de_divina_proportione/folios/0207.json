@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0207.g1.png",
       "bbox": [
-        6,
-        168,
-        811,
-        747
+        21,
+        20,
+        1127,
+        1634
       ],
-      "white_point": 226,
       "caption": "Plate XI: Exahedron Elevatum Solidum (Ἑξάεδρον ἐπηρμένον στερεόν) — Solid Elevated Hexahedron",
       "type": "plate",
       "plate_number": 11,
@@ -20,7 +19,7 @@
       "title_en": "Solid Elevated Hexahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 207,
@@ -28,5 +27,7 @@
   "original_folio": "Plate Folio 0207 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Plate XI — Exahedron Elevatum Solidum (Solid Elevated Hexahedron)"
+  "title": "Plate XI — Exahedron Elevatum Solidum (Solid Elevated Hexahedron)",
+  "witness": "bsb-1509",
+  "bsb_canvas": 215
 }

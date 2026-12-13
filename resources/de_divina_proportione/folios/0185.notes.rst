@@ -24,3 +24,4 @@ Diplomatic & Textual Observations
 - **Folio Signature / Numeration**: ``Plate Folio 0185 (recto)`` (Scan page ``185``, *recto*)
 - **Book & Section Slug**: Appendix I: The Roman Geometric Alphabet (``04_alphabet``)
 - **Leaf Category**: :term:`Porta Templi Domini Dicta Speciosa <porta-speciosa>`
+- **Archival Conservation & Binding Provenance**: Retained in warm archival RGB woodcut ink (``invert_png: false``). Although bound in the Getty 1509 copy immediately after Alphabet ``Y``, its two constituent plates (``0213`` and ``0215``) refer directly to this *Porta Speciosa* as *"la sequente figura"* and were misplaced by binders into Appendix II.

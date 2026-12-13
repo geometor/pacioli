@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0247.g1.png",
       "bbox": [
-        6,
-        173,
-        749,
-        716
+        21,
+        21,
+        1127,
+        1645
       ],
-      "white_point": 226,
       "caption": "Plate XXIX: Dodecahedron Abscisum Solidum (Δωδεκάεδρον ἀποτετμημένον στερεόν) — Solid Truncated Dodecahedron (Icosidodecahedron)",
       "type": "plate",
       "plate_number": 29,
@@ -20,7 +19,7 @@
       "title_en": "Solid Truncated Dodecahedron (Icosidodecahedron)",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 247,
@@ -28,5 +27,7 @@
   "original_folio": "Plate Folio 0247 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Plate XXIX — Dodecahedron Abscisum Solidum (Solid Truncated Dodecahedron (Icosidodecahedron))"
+  "title": "Plate XXIX — Dodecahedron Abscisum Solidum (Solid Truncated Dodecahedron (Icosidodecahedron))",
+  "witness": "bsb-1509",
+  "bsb_canvas": 251
 }

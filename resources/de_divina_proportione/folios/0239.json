@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0239.g1.png",
       "bbox": [
-        11,
-        149,
-        737,
-        734
+        21,
+        21,
+        1127,
+        1644
       ],
-      "white_point": 226,
       "caption": "Plate XXV: Icosahedron Elevatum Solidum (Εἰκοσάεδρον ἐπηρμένον στερεόν) — Solid Elevated Icosahedron",
       "type": "plate",
       "plate_number": 25,
@@ -20,7 +19,7 @@
       "title_en": "Solid Elevated Icosahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 239,
@@ -28,5 +27,7 @@
   "original_folio": "Plate Folio 0239 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Plate XXV — Icosahedron Elevatum Solidum (Solid Elevated Icosahedron)"
+  "title": "Plate XXV — Icosahedron Elevatum Solidum (Solid Elevated Icosahedron)",
+  "witness": "bsb-1509",
+  "bsb_canvas": 243
 }

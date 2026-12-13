@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0209.g1.png",
       "bbox": [
-        6,
-        172,
-        821,
-        756
+        21,
+        21,
+        1127,
+        1670
       ],
-      "white_point": 226,
       "caption": "Plate XII: Exahedron Elevatum Vacuum (Ἑξάεδρον ἐπηρμένον κενόν) — Hollow Elevated Hexahedron",
       "type": "plate",
       "plate_number": 12,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Elevated Hexahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 209,
@@ -28,5 +27,7 @@
   "original_folio": "Plate Folio 0209 (recto)",
   "section_id": "polyhedra_plates",
   "section": "Appendix II: Polyhedra Plates by Leonardo da Vinci",
-  "title": "Plate XII — Exahedron Elevatum Vacuum (Hollow Elevated Hexahedron)"
+  "title": "Plate XII — Exahedron Elevatum Vacuum (Hollow Elevated Hexahedron)",
+  "witness": "bsb-1509",
+  "bsb_canvas": 217
 }

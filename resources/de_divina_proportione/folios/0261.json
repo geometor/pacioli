@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0261.g1.png",
       "bbox": [
-        122,
-        176,
-        626,
-        686
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XXXVI: Vigintisex Basium Planum Vacuum (Εἰκοσιεξάεδρον ἐπίπεδον κενόν) — Hollow 26-Base Body (Rhombicuboctahedron)",
       "type": "plate",
       "plate_number": 36,
@@ -20,7 +19,7 @@
       "title_en": "Hollow 26-Base Body (Rhombicuboctahedron)",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 261,

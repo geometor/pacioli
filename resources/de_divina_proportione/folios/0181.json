@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0181.g1.png",
       "bbox": [
-        6,
-        279,
-        815,
-        601
+        20,
+        76,
+        1129,
+        1625
       ],
-      "white_point": 226,
       "caption": "Roman Geometric Alphabet — Lettera X",
       "type": "plate",
       "letter": "X",
@@ -24,5 +23,7 @@
   "original_folio": "Plate Folio 0181 (recto)",
   "section_id": "alphabet",
   "section": "Appendix I: The Roman Geometric Alphabet",
-  "title": "Roman Geometric Alphabet — Lettera X"
+  "title": "Roman Geometric Alphabet — Lettera X",
+  "witness": "bsb-1509",
+  "bsb_canvas": 185
 }

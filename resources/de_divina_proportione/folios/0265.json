@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0265.g1.png",
       "bbox": [
-        109,
-        199,
-        692,
-        691
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XXXVIII: Vigintisex Basium Abscisum Elevatum Vacuum (Εἰκοσιεξάεδρον ἀποτετμημένον ἐπηρμένον κενόν) — Hollow Elevated 26-Base Body",
       "type": "plate",
       "plate_number": 38,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Elevated 26-Base Body",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 265,

@@ -3,7 +3,7 @@
 :folio: 0203
 :folios: 0203
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the truncated hexahedron (cuboctahedron), bounded by six squares and eight equilateral triangles.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate VIIII
 :subtitle: Solid Truncated Hexahedron
 :breadcrumb_title: Plate VIIII
@@ -14,11 +14,17 @@
 Plate VIIII
 ===========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p09.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXIIIIv, Plate VIIII)** — *EXACEDRON ABSCISVS SOLIDVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0203.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Truncated Hexahedron (Cuboctahedron)** — :term:`*Exahedron Abscisum Solidum* <exahedron-abscisum>` (:term:`Ἑξάεδρον ἀποτετμημένον <exahedron-abscisum>` :term:`στερεόν <solidum>`)
 

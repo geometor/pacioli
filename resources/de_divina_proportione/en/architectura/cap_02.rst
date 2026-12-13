@@ -30,9 +30,12 @@ Having explained the vertical divisions of the facial profile :math:`mk`, we now
 
 .. rubric:: Proportions of the Eye, Ear, Neck, Occiput, and Vertex
 
+.. picture:: arch_0137_head.svg
+   :alt: Interactive proportional callout diagram of Caput Humanum showing AMK triangle and KMSB grid
+
 .. assertion::
 
-   Returning now to the head in our gridded rectangle :math:`kmsb` (:ref:`Chapter I <architectura-cap_01-en>` and :ref:`Caput Humanum <plates-architectural-en>`):
+   Returning now to the head in our gridded rectangle :g:`kmsb <arch_0137_head:rect-KMSB, K, M, S, B>` (:ref:`Chapter I <architectura-cap_01-en>` and :ref:`Caput Humanum <plates-architectural-caput_humanum-en>`):
 
    1. **The Eye (*L'Ochio*)**: Including the upper and lower eyelids and eyebrow, its height is **one-sixth** (:math:`\frac{1}{6}`) of the facial profile :math:`mk`, and its width is likewise **one-sixth**.
    2. **The Ear (*L'Orechia*)**: Its height is **equal to the length of the nose**, namely **one-third** (:math:`\frac{1}{3}`) of the profile :math:`mk`; its width is **one-sixth** (:math:`\frac{1}{6}`) of the width :math:`ms` of the rectangle; and it is positioned midway between the nape (:math:`a`) and the bridge of the nose along the central perpendicular :math:`a`, terminating below at the level of the bottom of the nose and the beginning of the cheek.

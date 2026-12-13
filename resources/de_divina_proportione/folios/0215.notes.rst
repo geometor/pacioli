@@ -24,3 +24,4 @@ Diplomatic & Textual Observations
 - **Folio Signature / Numeration**: ``Plate Folio 0215 (recto)`` (Scan page ``215``, *recto*)
 - **Book & Section Slug**: Appendix II: Polyhedra Plates by :person:`Leonardo da Vinci <leonardo>` (``05_polyhedra_plates``)
 - **Leaf Category**: Architectural Plate — :term:`Epistilio <epistilio>` (:term:`Architrave <epistilio>`), :term:`Zophoro <zophoro>` (:term:`Fregio <zophoro>`) e :term:`Cornicione <cornicione>`
+- **Archival Conservation & Binding Provenance**: Replaced clipped Getty leaf with unclipped Bayerische Staatsbibliothek ``bsb00117331`` canvas ``203`` (``invert_png: false``), restoring the top inscription (*"Tutto el composto..."*). Its right-frieze inscription (*"In la sequente figura de la Porta detta Speciosa..."*) proves that ``0213`` and ``0215`` originally preceded ``0185`` before binder displacement in the Getty (between Plates XIII and XIV) and BSB (between Plates V and VI) copies.

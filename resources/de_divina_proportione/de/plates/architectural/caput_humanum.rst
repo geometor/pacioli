@@ -15,8 +15,9 @@ Proportionalprofil des menschlichen Kopfes
 
 .. figure:: 0137.g1.png
    :align: center
-   :class: archival-plate
 
    Divina Proportio — Caput Humanum (Proportional Profile of the Human Head)
 
 Divina Proportio. Proportionale Construction des menschlichen Kopfes im Dreieck- und Quadratnetz (Tractat über die Architektur, Cap. I–II).
+
+- **Archivalischer Zeuge**: Unbeschnittener Druck der Paganini-Ausgabe 1509 aus der Bayerischen Staatsbibliothek (``bsb00117331``), im warmen Originalton ohne binäre Umkehrung wiedergegeben.

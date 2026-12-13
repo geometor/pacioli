@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0241.g1.png",
       "bbox": [
-        74,
-        201,
-        756,
-        728
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XXVI: Icosahedron Elevatum Vacuum (Εἰκοσάεδρον ἐπηρμένον κενόν) — Hollow Elevated Icosahedron",
       "type": "plate",
       "plate_number": 26,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Elevated Icosahedron",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 241,

@@ -13,7 +13,6 @@ Arbor Proportio et Proportionalitas
 
 .. figure:: 0311.g1.png
    :align: center
-   :class: archival-plate
 
    :term:`Arbor Proportio et Proportionalitas <arbor-proportionis>`
 
@@ -24,3 +23,5 @@ Maxime geometre interest de proportionibus totaliter disserere. Nam arithmeticus
 Sicut numeri caput est unitas, ita proportionum aequalitatem esse principium. B. 2. musi. capi. 15. Amica. n. est similitudo.
 
 Et sic in infinitum in ultimis speciebus. Quae omnia et singula in Summa nostra arithmetice et geometrie theorice et pratice sigillatim declarata sunt distinctione 6. tractatu primo per totum. Ideo ibi recurras et contentaberis non immemor 5. Euclidis.
+
+- **Stampa bicolore nero-vermiglio (BSB Monaco ``bsb00117331``)**: Impressa in nero e rosso vermiglio su carta vergata (conservata nei colori originali senza inversione binaria) per distinguere i rami delle proporzioni razionali e superparticolari da quelli della disuguaglianza.

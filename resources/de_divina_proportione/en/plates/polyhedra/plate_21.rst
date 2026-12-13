@@ -3,7 +3,7 @@
 :folio: 0231
 :folios: 0231
 :excerpt: Leonardo da Vinci's 1509 solid perspective woodcut of the regular icosahedron (twenty equilateral triangular faces), the Platonic solid of Water.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XXI
 :subtitle: Solid Regular Icosahedron
 :breadcrumb_title: Plate XXI
@@ -14,11 +14,17 @@
 Plate XXI
 =========
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p21.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. LXXXXIXv, Plate XXI)** — *YCOCEDRON PLANVS SOLIDVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini)
 
 .. figure:: 0231.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Regular Icosahedron** — :term:`*Icosahedron Planum Solidum* <icosahedron>` (:term:`Εἰκοσάεδρον <icosahedron>` :term:`ἐπίπεδον <planum>` :term:`στερεόν <solidum>`)
 

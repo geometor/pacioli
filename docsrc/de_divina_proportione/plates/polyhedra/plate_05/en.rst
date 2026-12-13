@@ -3,7 +3,7 @@
 :folio: 0195
 :folios: 0195
 :excerpt: Leonardo da Vinci's 1509 solid woodcut of the elevated (stellated) tetrahedron formed by erecting equilateral triangular pyramids on all four faces.
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate V
 :subtitle: Solid Elevated Tetrahedron
 :breadcrumb_title: Plate V
@@ -14,11 +14,17 @@
 Plate V
 =======
 
-.. rubric:: Perspective Woodcut by Leonardo da Vinci (1509)
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p05.jpg
+   :align: center
+
+   **1498 Watercolor Drawing (Geneva, Ms. l.e. 210, f. CVIv, Plate V)** — *TETRACEDRON ELEVATVS SOLIDVS*
+
+.. rubric:: 1509 Venice Perspective Woodcut (Paganini · Unclipped BSB Munich Copy)
 
 .. figure:: 0195.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Stellated (Elevated) Tetrahedron** — :term:`*Tetrahedron Elevatum Solidum* <tetrahedron-elevatum>` (:term:`Τετράεδρον ἐπηρμένον <tetrahedron-elevatum>` :term:`στερεόν <solidum>`)
 
@@ -34,3 +40,4 @@ First stellation/augmentation formed by erecting regular tetrahedral pyramids on
 - **Exact Number Field**: :math:`\mathbb{Q}`
 - **Dual Polyhedron**: Truncated Tetrahedron
 - **Treatise Reference**: :ref:`Chapter XLIX <compendio-cap_49-en>`
+- **1509 Woodcut Witness**: Digitized from Bayerische Staatsbibliothek ``bsb00117331`` (preserving full margins and vertices unclipped on warm rag paper).

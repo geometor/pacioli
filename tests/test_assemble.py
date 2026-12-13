@@ -44,8 +44,22 @@ def _clone_edition_sources(src_edition: Path, dst_edition: Path) -> None:
     """Copy/hardlink source-first edition assets (excluding large PDFs) into ``dst_edition``."""
     dst_edition.mkdir(parents=True, exist_ok=True)
     shutil.copy2(src_edition / "structure_map.json", dst_edition / "structure_map.json")
-    for folder in ("folios", "polyhedra", "en", "it", "de", "la", "summaries", "notes", "frontmatter"):
+    for folder in (
+        "folios",
+        "architectura",
+        "polyhedra",
+        "geneva_1498",
+        "en",
+        "it",
+        "de",
+        "la",
+        "summaries",
+        "notes",
+        "frontmatter",
+    ):
         src_dir = src_edition / folder
+        if not src_dir.is_dir():
+            continue
         dst_dir = dst_edition / folder
         for src_file in src_dir.rglob("*"):
             if not src_file.is_file():
@@ -84,8 +98,9 @@ def test_assembler_check_mode_is_clean() -> None:
     assert res["diffs"] == [], res["diffs"][:10]
     assert res["ok"] is True
     assert res["collections_count"] == 7
-    assert res["synced_svgs"] == 102
-    assert res["inverted_plates"] == 88
+    assert res["synced_svgs"] == 112
+    assert res["inverted_plates"] == 23
+    assert res["color_plates"] == 65
 
 
 def test_source_first_resources_completeness() -> None:
@@ -140,18 +155,19 @@ def test_source_first_cold_rebuild_and_idempotence(tmp_path: Path) -> None:
     _clone_edition_sources(RES_DIR, tmp_repo / "resources" / EDITION_SLUG)
     (tmp_repo / "docsrc").mkdir(parents=True, exist_ok=True)
 
-    # Empty docsrc fails --check with all 876 expected files reported as diffs
+    # Empty docsrc fails --check with all 952 expected files reported as diffs
     pre_check = assemble_edition(tmp_repo, check=True)
     assert pre_check["ok"] is False
-    assert len(pre_check["diffs"]) == 876
+    assert len(pre_check["diffs"]) == 952
 
     # Cold assembly builds the entire codex cleanly from scratch
     built = assemble_edition(tmp_repo, check=False)
     assert built["ok"] is True
     assert built["audit"]["ok"] is True
     assert built["collections_count"] == 7
-    assert built["synced_svgs"] == 102
-    assert built["inverted_plates"] == 88
+    assert built["synced_svgs"] == 112
+    assert built["inverted_plates"] == 23
+    assert built["color_plates"] == 65
     assert len(built["units"]) == 182
 
     # Immediate --check confirms zero diffs (100% idempotence)
@@ -172,7 +188,7 @@ def test_source_first_cold_rebuild_and_idempotence(tmp_path: Path) -> None:
         p.relative_to(rebuilt_book).as_posix() for p in rebuilt_book.rglob("*") if p.is_file()
     )
     assert rebuilt_rel == expected_rel
-    assert len(rebuilt_rel) == 876
+    assert len(rebuilt_rel) == 952
 
     for rel in expected_rel:
         assert (rebuilt_book / rel).read_bytes() == (BOOK_DIR / rel).read_bytes(), (
@@ -201,25 +217,42 @@ def test_zero_inline_folio_directives_in_docsrc() -> None:
 
 
 def test_docsrc_pngs_are_strictly_88_inverted_art_plates() -> None:
-    """Only the 88 curated woodcut plates may live in docsrc/de_divina_proportione/ and all must be dark-inverted."""
-    ddp_pngs = sorted(BOOK_DIR.rglob("*.png"))
-    assert len(ddp_pngs) == 88
-    # Zero orphaned root plates/*.png and zero chapter diagram/initial PNGs
+    """Verify 23 dark-inverted alphabet plates, 65 warm archival color plates, 5 inline arch embeds, and 61 Geneva drawings."""
+    plate_pngs = sorted((BOOK_DIR / "plates").rglob("*.png"))
+    assert len(plate_pngs) == 88
+    arch_pngs = sorted((BOOK_DIR / "architectura").rglob("*.png"))
+    assert [p.name for p in arch_pngs] == [
+        "0137.g1.png",
+        "0213.g1.png",
+        "0213.g1.png",
+        "0215.g1.png",
+        "0185.g1.png",
+    ]
+    # Zero orphaned root plates/*.png and zero compendio raster PNGs
     assert list((BOOK_DIR / "plates").glob("*.png")) == []
     assert list((BOOK_DIR / "compendio").rglob("*.png")) == []
-    assert list((BOOK_DIR / "architectura").rglob("*.png")) == []
 
-    # Full polarity verification: all 88 docsrc plates dark-inverted; resources untouched
-    bright_plates = [p.name for p in ddp_pngs if _outer_border_median(p) >= 60.0]
-    assert bright_plates == [], bright_plates[:10]
-    # Original resources plate remains ink-on-white
+    # Alphabet A-Y (23) remain dark-inverted; Architectural (5) + Polyhedra (60) remain warm ink-on-parchment
+    alphabet_pngs = sorted((BOOK_DIR / "plates" / "alphabet").rglob("*.png"))
+    warm_plate_pngs = sorted((BOOK_DIR / "plates" / "architectural").rglob("*.png")) + sorted(
+        (BOOK_DIR / "plates" / "polyhedra").rglob("*.png")
+    )
+    assert len(alphabet_pngs) == 23
+    assert len(warm_plate_pngs) == 65
+    assert [p.name for p in alphabet_pngs if _outer_border_median(p) >= 60.0] == []
+    assert [p.name for p in warm_plate_pngs if _outer_border_median(p) <= 150.0] == []
+    assert [p.name for p in arch_pngs if _outer_border_median(p) <= 150.0] == []
+    # Original resources plate remains ink-on-parchment
     assert _outer_border_median(FOLIOS_DIR / "0245.g1.png") > 180.0
+    # Geneva 1498 full-color drawings synced alongside Leonardo's polyhedra woodcuts
+    geneva_jpgs = sorted((BOOK_DIR / "plates" / "polyhedra").rglob("*.jpg"))
+    assert len(geneva_jpgs) == 61
 
 
 def test_all_svgs_are_valid_xml_and_non_sketch() -> None:
-    """All 111 content SVGs must parse cleanly and contain zero Hough-line sketch dumps."""
+    """All 121 content SVGs must parse cleanly and contain zero Hough-line sketch dumps."""
     svgs = [p for p in sorted(DOCSRC.rglob("*.svg")) if p.name != "medallion.svg"]
-    assert len(svgs) == 111
+    assert len(svgs) == 121
     for svg in svgs:
         root = ET.fromstring(svg.read_text(encoding="utf-8"))
         geom_lines = 0

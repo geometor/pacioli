@@ -1,0 +1,1145 @@
+{
+  "schema_version": "geometor.facts.v1",
+  "repo": "pacioli",
+  "author": "Fra Luca Pacioli · Plates by Leonardo da Vinci",
+  "works": [
+    {
+      "slug": "de_divina_proportione",
+      "title": "De Divina Proportione (Compendio & Plate Appendices)",
+      "year": "1498/1509"
+    },
+    {
+      "slug": "tractato_architectura",
+      "title": "Tractato de l'Architectura",
+      "year": "1509"
+    },
+    {
+      "slug": "summa_1494",
+      "title": "Summa de Arithmetica, Geometria, Proportioni et Proportionalita",
+      "year": "1494"
+    }
+  ],
+  "facts": [
+    {
+      "id": "PAC-DDP-S01",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. V (f. 5v–6r, fol. 0022–0023)",
+      "kind": "definition",
+      "title": "Five Theological and Metaphysical Correspondences of the Divine Proportion",
+      "enunciation": "Pacioli names extreme and mean ratio the 'Divine Proportion' through five correspondences with God: (1) unicity (only one ratio of its kind), (2) trinity of terms (whole, major part, minor part sharing one ratio), (3) ineffable irrationality beyond rational number, (4) self-similar immutability across every continuous or discrete magnitude, and (5) formal causation of heaven via the dodecahedron (Timaeus 53c–56c).",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "(a + b) / a = a / b = phi = (1 + sqrt(5)) / 2",
+        "phi^2 - phi - 1 = 0"
+      ],
+      "uses": [
+        "euclid:VI.def.3",
+        "euclid:XIII.6",
+        "plato:timaeus-53c-56c"
+      ],
+      "concordant_with": [
+        "livio:the-golden-ratio",
+        "kepler:mysterium-cosmographicum"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_extreme_and_mean_ratio",
+      "tags": [
+        "divine-proportion",
+        "golden-ratio",
+        "metaphysics",
+        "naming"
+      ]
+    },
+    {
+      "id": "PAC-DDP-S02",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. VI (f. 6r–6v, fol. 0023)",
+      "kind": "observation",
+      "title": "Campanus's Irrational Symphony of the Inscribed Platonic Solids",
+      "enunciation": "Quoting Campanus of Novara on Euclid XIV.10, Pacioli celebrates the Divine Proportion as the single 'irrational symphony' reconciling the edges and altitudes of the Platonic solids inscribed in a common sphere.",
+      "field_or_domain": "Q(phi, sqrt(2), sqrt(3))",
+      "invariants": [
+        "Icosahedron and dodecahedron share the same circumsphere circle for their pentagonal cross-sections",
+        "(s_12 + s_12_minor)^2 = s_6^2 in Euclid XIII.17"
+      ],
+      "uses": [
+        "hypsicles:XIV.10",
+        "euclid:XIII.13",
+        "euclid:XIII.14",
+        "euclid:XIII.15",
+        "euclid:XIII.16",
+        "euclid:XIII.17",
+        "euclid:XIII.18"
+      ],
+      "concordant_with": [
+        "euclid:XIII.13",
+        "euclid:XIII.14",
+        "euclid:XIII.15",
+        "euclid:XIII.16",
+        "euclid:XIII.17",
+        "euclid:XIII.18",
+        "knott:golden-section"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:inscribed_polyhedra_sphere_table",
+      "tags": [
+        "campanus",
+        "irrational-symphony",
+        "platonic-solids"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E01",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. VII, X (f. 7r–8v, fols. 0024–0025)",
+      "kind": "theorem",
+      "title": "First Effect: Quintuple-Square Identity on the Greater Segment Plus Half the Whole",
+      "enunciation": "If a straight line AB = a + b is divided in extreme and mean ratio with greater segment a and lesser segment b, then the square on (a + (a + b)/2) equals five times the square on ((a + b)/2).",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "(a + (a + b)/2)^2 = 5 * ((a + b)/2)^2",
+        "For length 10: a = sqrt(125) - 5, (a + 5)^2 = 125 = 5 * 25"
+      ],
+      "uses": [
+        "euclid:XIII.1",
+        "euclid:II.6"
+      ],
+      "concordant_with": [
+        "euclid:XIII.1",
+        "livio:the-golden-ratio"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_extreme_and_mean_ratio",
+      "tags": [
+        "thirteen-effects",
+        "effect-01",
+        "quintuple-square"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E02",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XI (f. 9r, fol. 0026)",
+      "kind": "theorem",
+      "title": "Second Effect: Converse of the Quintuple-Square Theorem",
+      "enunciation": "If a straight line c is adjoined in a straight line to a segment a such that (a + c/2)^2 = 5 * (c/2)^2, then c is divided in extreme and mean ratio with greater segment a.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "5 * (c/2)^2 = (a + c/2)^2 <=> c / a = a / (c - a) = phi"
+      ],
+      "uses": [
+        "euclid:XIII.2",
+        "PAC-DDP-E01"
+      ],
+      "concordant_with": [
+        "euclid:XIII.2"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_extreme_and_mean_ratio",
+      "tags": [
+        "thirteen-effects",
+        "effect-02",
+        "converse"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E03",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XII (f. 9v–10r, fols. 0026–0027)",
+      "kind": "theorem",
+      "title": "Third Effect: Quintuple-Square on the Lesser Segment Plus Half the Greater Segment",
+      "enunciation": "When a line is divided in extreme and mean ratio into greater segment a and lesser segment b, the square on the lesser segment plus half the greater segment equals five times the square on half the greater segment.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "(b + a/2)^2 = 5 * (a/2)^2",
+        "b = a / phi => b + a/2 = a * sqrt(5) / 2"
+      ],
+      "uses": [
+        "euclid:XIII.3",
+        "PAC-DDP-E01"
+      ],
+      "concordant_with": [
+        "euclid:XIII.3"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_extreme_and_mean_ratio",
+      "tags": [
+        "thirteen-effects",
+        "effect-03",
+        "quintuple-square"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E04",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XIII (f. 10r–10v, fol. 0027)",
+      "kind": "theorem",
+      "title": "Fourth Effect: Upward Self-Replication by Adjoining the Greater Segment",
+      "enunciation": "If a straight line divided in extreme and mean ratio has its greater segment a adjoined in a straight line to the whole c = a + b, the extended line (c + a) is likewise divided in extreme and mean ratio with greater segment c.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "(c + a) / c = c / a = phi",
+        "For c = 10: (10 + sqrt(125) - 5) / 10 = 10 / (sqrt(125) - 5) = phi"
+      ],
+      "uses": [
+        "euclid:XIII.5"
+      ],
+      "concordant_with": [
+        "euclid:XIII.5",
+        "fibonacci:liber-abaci"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_extreme_and_mean_ratio",
+      "tags": [
+        "thirteen-effects",
+        "effect-04",
+        "self-similarity"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E05",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XIV (f. 10v–11r, fol. 0027–0028)",
+      "kind": "identity",
+      "title": "Fifth Effect: Triple-Square Sum on Whole and Lesser Segment",
+      "enunciation": "If a straight line c = a + b is divided in extreme and mean ratio, the sum of the square on the whole line and the square on the lesser segment equals three times the square on the greater segment.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "(a + b)^2 + b^2 = 3 * a^2",
+        "phi^2 + phi^(-2) = 3"
+      ],
+      "uses": [
+        "euclid:XIII.4"
+      ],
+      "concordant_with": [
+        "euclid:XIII.4",
+        "knott:golden-section"
+      ],
+      "verifier": "geometor.pacioli.proportions:solve_cossic_quadratic",
+      "tags": [
+        "thirteen-effects",
+        "effect-05",
+        "triple-square"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E06",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XV (f. 11r–11v, fol. 0028)",
+      "kind": "theorem",
+      "title": "Sixth Effect: Necessary Irrationality of Both Segments as Euclidean Apotomes",
+      "enunciation": "If a rational straight line is cut in extreme and mean ratio, each of its two segments is an irrational straight line called an apotome (residuum); and conversely, no golden cut of any rational magnitude yields rational parts.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "a = (c / 2) * (sqrt(5) - 1) is a first apotome",
+        "b = (c / 2) * (3 - sqrt(5)) is a rational-minus-surd apotome"
+      ],
+      "uses": [
+        "euclid:XIII.6",
+        "euclid:X.73"
+      ],
+      "concordant_with": [
+        "euclid:XIII.6"
+      ],
+      "verifier": "geometor.pacioli.proportions:solve_cossic_quadratic",
+      "tags": [
+        "thirteen-effects",
+        "effect-06",
+        "apotome",
+        "irrationality"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E07",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XVI (f. 11v–12r, fol. 0028–0029)",
+      "kind": "theorem",
+      "title": "Seventh Effect: Collinear Sum of Inscribed Hexagon and Decagon Sides",
+      "enunciation": "If the side of an equilateral decagon inscribed in a circle is placed in a straight line with the side of an equilateral hexagon inscribed in the same circle, the composite line is cut in extreme and mean ratio, with the hexagon side (radius) as greater segment.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "(s_6 + s_10) / s_6 = s_6 / s_10 = phi",
+        "s_6 = R, s_10 = R / phi"
+      ],
+      "uses": [
+        "euclid:XIII.9"
+      ],
+      "concordant_with": [
+        "euclid:XIII.9",
+        "ptolemy:almagest-I.9"
+      ],
+      "verifier": null,
+      "tags": [
+        "thirteen-effects",
+        "effect-07",
+        "hexagon",
+        "decagon"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E08",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XVII (f. 12r–12v, fol. 0029)",
+      "kind": "theorem",
+      "title": "Eighth Effect: Converse Hexagon–Decagon Theorem and Ptolemy's Chord Base",
+      "enunciation": "Whenever the radius of a circle is extended collinearly to divide in extreme and mean ratio with the radius as greater segment, the lesser segment is the side of the inscribed regular decagon—founding Ptolemy's trigonometric chord of 36 degrees (Almagest I.9).",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "chord(36 deg) = s_10 = R * (sqrt(5) - 1) / 2"
+      ],
+      "uses": [
+        "euclid:XIII.9",
+        "ptolemy:almagest-I.9"
+      ],
+      "concordant_with": [
+        "ptolemy:almagest-I.9"
+      ],
+      "verifier": null,
+      "tags": [
+        "thirteen-effects",
+        "effect-08",
+        "trigonometry",
+        "ptolemy"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E09",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XVIII (f. 12v–13r, fols. 0029–0030)",
+      "kind": "theorem",
+      "title": "Ninth Effect: Mutual Golden Section of Intersecting Pentagon Diagonals",
+      "enunciation": "In an equilateral and equiangular pentagon, straight lines subtending two adjacent angles cut each other in extreme and mean ratio, and each greater segment equals the side of the pentagon.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "d_5 / s_5 = s_5 / (d_5 - s_5) = phi"
+      ],
+      "uses": [
+        "euclid:XIII.8"
+      ],
+      "concordant_with": [
+        "euclid:XIII.8",
+        "campanus:XIV.1"
+      ],
+      "verifier": null,
+      "tags": [
+        "thirteen-effects",
+        "effect-09",
+        "pentagon",
+        "pentagram"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E10",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XIX (f. 13r–13v, fol. 0030)",
+      "kind": "law",
+      "title": "Tenth Effect: Universal Scale Invariance of Extreme and Mean Division",
+      "enunciation": "Any two magnitudes divided in extreme and mean ratio divide in the same proportionality—whole to greater equals greater to lesser, and greater parts are proportional to wholes—verified numerically on lines of length 10 and 12.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "c_1 : c_2 = a_1 : a_2 = b_1 : b_2"
+      ],
+      "uses": [
+        "hypsicles:XIV.2",
+        "euclid:V.16"
+      ],
+      "concordant_with": [
+        "euclid:V.16"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_extreme_and_mean_ratio",
+      "tags": [
+        "thirteen-effects",
+        "effect-10",
+        "scale-invariance"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E11",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XX (f. 13v–14r, fol. 0030–0031)",
+      "kind": "theorem",
+      "title": "Eleventh Effect: Golden Division of the Hexagon Side Produces the Decagon Side",
+      "enunciation": "If the side of an equilateral hexagon inscribed in a circle is divided in extreme and mean ratio, its greater segment equals the side of the equilateral decagon inscribed in the same circle.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "s_6 / s_10 = phi => s_10 is greater segment of s_6"
+      ],
+      "uses": [
+        "hypsicles:XIV.3",
+        "euclid:XIII.9"
+      ],
+      "concordant_with": [
+        "hypsicles:XIV.3"
+      ],
+      "verifier": null,
+      "tags": [
+        "thirteen-effects",
+        "effect-11",
+        "hexagon",
+        "decagon"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E12",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXI (f. 14r–15r, fols. 0031–0032)",
+      "kind": "theorem",
+      "title": "Twelfth Effect: Cube-to-Icosahedron Edge Ratio via Nested Universal Roots",
+      "enunciation": "When a line c = a + b is divided in extreme and mean ratio, the side of the inscribed cube stands to the side of the inscribed regular icosahedron in the same sphere as sqrt(c^2 + a^2) stands to sqrt(c^2 + b^2).",
+      "field_or_domain": "Q(sqrt(2), sqrt(3), sqrt(5))",
+      "invariants": [
+        "s_cube / s_icosahedron = sqrt((a + b)^2 + a^2) / sqrt((a + b)^2 + b^2)"
+      ],
+      "uses": [
+        "hypsicles:XIV.9",
+        "euclid:XIII.15",
+        "euclid:XIII.16"
+      ],
+      "concordant_with": [
+        "hypsicles:XIV.9"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:inscribed_polyhedra_sphere_table",
+      "tags": [
+        "thirteen-effects",
+        "effect-12",
+        "cube",
+        "icosahedron"
+      ]
+    },
+    {
+      "id": "PAC-DDP-E13",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXII (f. 15r–16r, fols. 0032–0033)",
+      "kind": "construction",
+      "title": "Thirteenth Effect: Golden Isosceles Triangle, Regular Pentagon, and Dodecahedron",
+      "enunciation": "By dividing the radius in extreme and mean ratio (Euclid II.11, IV.10), one constructs the 36-72-72 golden isosceles triangle, inscribes the regular pentagon in a circle (Euclid IV.11), and thence constructs the regular dodecahedron—the Platonic figure of heaven.",
+      "field_or_domain": "Q(sqrt(5))",
+      "invariants": [
+        "Base angles = 2 * apex angle = 72 deg",
+        "Leg / base = phi"
+      ],
+      "uses": [
+        "euclid:II.11",
+        "euclid:IV.10",
+        "euclid:IV.11",
+        "euclid:XIII.17"
+      ],
+      "concordant_with": [
+        "euclid:IV.10",
+        "plato:timaeus-55c"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_extreme_and_mean_ratio",
+      "tags": [
+        "thirteen-effects",
+        "effect-13",
+        "golden-triangle",
+        "pentagon",
+        "dodecahedron"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P01",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXVI (f. 17r–17v, fol. 0034; Plates I–VI)",
+      "kind": "construction",
+      "title": "Regular Tetrahedron Inscribed in a Sphere (Element of Fire)",
+      "enunciation": "Inscribing four equilateral triangular faces (V=4, E=6, F=4) into a sphere of diameter D yields D^2 = (3/2) s_4^2; hence s_4 = D * sqrt(2/3), assigned to Fire.",
+      "field_or_domain": "Q(sqrt(6))",
+      "invariants": [
+        "D^2 / s_4^2 = 3 / 2",
+        "V - E + F = 4 - 6 + 4 = 2"
+      ],
+      "uses": [
+        "euclid:XIII.13"
+      ],
+      "concordant_with": [
+        "euclid:XIII.13",
+        "polyhedra:tetrahedron"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:inscribed_polyhedra_sphere_table",
+      "tags": [
+        "platonic-solid",
+        "tetrahedron",
+        "fire"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P02",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXVII (f. 17v–18r, fols. 0034–0035; Plates VII–XII)",
+      "kind": "construction",
+      "title": "Regular Hexahedron / Cube Inscribed in a Sphere (Element of Earth)",
+      "enunciation": "Inscribing six square faces (V=8, E=12, F=6) into a sphere of diameter D yields D^2 = 3 s_6^2; hence s_6 = D / sqrt(3), assigned to Earth.",
+      "field_or_domain": "Q(sqrt(3))",
+      "invariants": [
+        "D^2 / s_6^2 = 3",
+        "V - E + F = 8 - 12 + 6 = 2"
+      ],
+      "uses": [
+        "euclid:XIII.15"
+      ],
+      "concordant_with": [
+        "euclid:XIII.15",
+        "polyhedra:hexahedron"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:inscribed_polyhedra_sphere_table",
+      "tags": [
+        "platonic-solid",
+        "cube",
+        "earth"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P03",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXVIII (f. 18r–18v, fol. 0035; Plates XIII–XVIII)",
+      "kind": "construction",
+      "title": "Regular Octahedron Inscribed in a Sphere (Element of Air)",
+      "enunciation": "Joining two regular square pyramids at their shared equatorial square yields eight equilateral triangles (V=6, E=12, F=8) with D^2 = 2 s_8^2, assigned to Air.",
+      "field_or_domain": "Q(sqrt(2))",
+      "invariants": [
+        "D^2 / s_8^2 = 2",
+        "V - E + F = 6 - 12 + 8 = 2"
+      ],
+      "uses": [
+        "euclid:XIII.14"
+      ],
+      "concordant_with": [
+        "euclid:XIII.14",
+        "polyhedra:octahedron"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:inscribed_polyhedra_sphere_table",
+      "tags": [
+        "platonic-solid",
+        "octahedron",
+        "air"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P04",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXIX (f. 18v–20r, fols. 0035–0037; Plates XIX–XXII)",
+      "kind": "construction",
+      "title": "Regular Icosahedron Inscribed in a Sphere (Element of Water)",
+      "enunciation": "Suspended from opposite regular pentagons over a polar axis, the 20-faced icosahedron (V=12, E=30, F=20) has an edge Euclideanly classified as a Minor irrational line satisfying D^2 = ((5 + sqrt(5))/2) s_20^2, assigned to Water.",
+      "field_or_domain": "Q(sqrt(5), sqrt(2))",
+      "invariants": [
+        "D^2 / s_20^2 = (5 + sqrt(5)) / 2",
+        "V - E + F = 12 - 30 + 20 = 2"
+      ],
+      "uses": [
+        "euclid:XIII.16",
+        "PAC-DDP-E01"
+      ],
+      "concordant_with": [
+        "euclid:XIII.16",
+        "polyhedra:icosahedron"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:inscribed_polyhedra_sphere_table",
+      "tags": [
+        "platonic-solid",
+        "icosahedron",
+        "water"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P05",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXX (f. 20r–21r, fols. 0037–0038; Plates XXIII–XXVI)",
+      "kind": "construction",
+      "title": "Regular Dodecahedron Roofed Over the Cube (Fifth Essence / Cosmos)",
+      "enunciation": "Erecting pentagonal hip-roofs along each face of an inscribed cube yields the 12-pentagon dodecahedron (V=20, E=30, F=12), whose edge s_12 equals the greater golden segment of the inscribed cube edge s_6 (an Apotome) and whose sphere diameter sqrt(48) yields s_6 = 4.",
+      "field_or_domain": "Q(sqrt(3), sqrt(5))",
+      "invariants": [
+        "s_12 = s_6 / phi = s_6 * (sqrt(5) - 1) / 2",
+        "For D = sqrt(48): s_6 = 4, s_12 = sqrt(20) - 2"
+      ],
+      "uses": [
+        "euclid:XIII.17",
+        "PAC-DDP-E06"
+      ],
+      "concordant_with": [
+        "euclid:XIII.17",
+        "polyhedra:dodecahedron"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:dodecahedron_in_sphere_sqrt48",
+      "tags": [
+        "platonic-solid",
+        "dodecahedron",
+        "fifth-essence",
+        "apotome"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P06",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXXIII (f. 21v–22r, fol. 0038)",
+      "kind": "theorem",
+      "title": "Exhaustive Five-Solid Classification and Sphere-Diameter Edge Ordering",
+      "enunciation": "Exactly five convex regular polyhedra can exist because plane facial angles around any solid vertex must sum to strictly less than four right angles (Euclid XI.21, XIII.18 Scholia), ordering their edges inside a common sphere cleanly.",
+      "field_or_domain": "Q(phi, sqrt(2), sqrt(3))",
+      "invariants": [
+        "3*60 = 180 (tetra), 4*60 = 240 (octa), 5*60 = 300 (icosa), 3*90 = 270 (cube), 3*108 = 324 < 360 (dodeca)",
+        "Only 5 regular convex polyhedra exist in R^3"
+      ],
+      "uses": [
+        "euclid:XI.21",
+        "euclid:XIII.18"
+      ],
+      "concordant_with": [
+        "euclid:XIII.18",
+        "polyhedra:platonic"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:inscribed_polyhedra_sphere_table",
+      "tags": [
+        "completeness",
+        "angle-defect",
+        "classification"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P07",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XXXIV–XLV (f. 22r–25r, fols. 0039–0042)",
+      "kind": "construction",
+      "title": "Campanus Book XV Mutual Inscriptions of the Five Regular Solids",
+      "enunciation": "Each Platonic solid embeds canonically inside the others—notably the dodecahedron (vertices at centroids of the 20 icosahedral faces) and the icosahedron (vertices at centroids of the 12 dodecahedral pentagons) share the same circumsphere circle (Campanus XV.6–12).",
+      "field_or_domain": "Q(sqrt(5), sqrt(3))",
+      "invariants": [
+        "Dual inversion: V_dual = F_host, F_dual = V_host, E_dual = E_host",
+        "Dodecahedron vertices sit at centroids of icosahedral triangles (12 dual faces -> 12 vertices; 20 triangles -> 20 vertices)"
+      ],
+      "uses": [
+        "hypsicles:XV.1-12"
+      ],
+      "concordant_with": [
+        "euclid:XIII.18",
+        "polyhedra:duality"
+      ],
+      "verifier": "geometor.pacioli.polyhedra_3d:build_solid_for_spec",
+      "tags": [
+        "duality",
+        "campanus",
+        "mutual-inscription"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P08",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XLVII (f. 25r–25v, fol. 0042)",
+      "kind": "construction",
+      "title": "Inscribed Tangent Sphere Inside Every Regular Solid (Campanus XV.13)",
+      "enunciation": "Dropping equal perpendiculars from the circumcenter of any Platonic solid to each congruent polygonal face determines the common inradius r_in and constructs the unique sphere tangent internally to all faces.",
+      "field_or_domain": "Q(phi, sqrt(2), sqrt(3))",
+      "invariants": [
+        "All face centroids are equidistant from the circumcenter"
+      ],
+      "uses": [
+        "hypsicles:XV.13"
+      ],
+      "concordant_with": [
+        "polyhedra:inscribed-spheres"
+      ],
+      "verifier": null,
+      "tags": [
+        "insphere",
+        "campanus",
+        "symmetry"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P09",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. XLVIII–LII (f. 25v–27r; Plates I–XXVI)",
+      "kind": "taxonomy",
+      "title": "Dependent Polyhedral Operators: Abscisus (Truncated), Elevatus (Stellated), and Vacuum (Open-Frame)",
+      "enunciation": "Pacioli and Leonardo derive dependent Archimedean and stellated solids from each Platonic seed by three systematic geometric operators: abscisio (corner truncation at 1/3 or 1/2 edge), elevatio (erecting pyramids on faces), and vacuatio (hollowing faces into bevelled skeletal beams).",
+      "field_or_domain": "Q(phi, sqrt(2), sqrt(3))",
+      "invariants": [
+        "Truncation replaces each k-valent vertex by a k-gon and each n-gon by a 2n-gon",
+        "Vacuatio preserves polyhedral skeleton topology and circumradius while opening sightlines"
+      ],
+      "uses": [
+        "PAC-DDP-P06"
+      ],
+      "concordant_with": [
+        "polyhedra:archimedean",
+        "kepler:harmonices-mundi"
+      ],
+      "verifier": "geometor.pacioli.polyhedra_3d:build_solid_for_spec",
+      "tags": [
+        "archimedean",
+        "truncation",
+        "stellation",
+        "vacuatio",
+        "leonardo"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P10",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. LIII–LIV (f. 27r–27v; Plates XXXV–XXXVI)",
+      "kind": "construction",
+      "title": "Vigintisex Basium (Rhombicuboctahedron) — 18 Squares and 8 Equilateral Triangles",
+      "enunciation": "The twenty-six-base dependent body (rhombicuboctahedron) combines 18 square faces and 8 equilateral triangular faces (V=24, E=48, F=26), praised by Pacioli as an architectural crown seen in Leonardo's suspended portrait and plates.",
+      "field_or_domain": "Q(sqrt(2))",
+      "invariants": [
+        "V = 24, E = 48, F = 18 + 8 = 26",
+        "chi = 24 - 48 + 26 = 2"
+      ],
+      "uses": [
+        "PAC-DDP-P09"
+      ],
+      "concordant_with": [
+        "polyhedra:rhombicuboctahedron"
+      ],
+      "verifier": "geometor.pacioli.polyhedra_3d:build_solid_for_spec",
+      "tags": [
+        "rhombicuboctahedron",
+        "vigintisex-basium",
+        "archimedean"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P11",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. LV (f. 27v; Plates XXXIX–XL)",
+      "kind": "construction",
+      "title": "Septuaginta Duarum Basium (72-Base Architectural Cupola Sphere)",
+      "enunciation": "Dividing the sphere along 12 meridians and latitude bands produces a 72-face architectural cupola (60 quadrilaterals and 12 polar triangles; V=62, E=132, F=72 in solidum) modeled directly after Brunelleschi's ribbed vaults and Roman domes.",
+      "field_or_domain": "Q(sqrt(3))",
+      "invariants": [
+        "12 meridians x (5 quad bands + 1 polar triangle cap) = 72 faces",
+        "Solidum chi = 62 - 132 + 72 = 2"
+      ],
+      "uses": [
+        "PAC-DDP-P09"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-IV"
+      ],
+      "verifier": "geometor.pacioli.polyhedra_3d:build_dome_72_solid",
+      "tags": [
+        "cupola",
+        "architecture",
+        "72-base",
+        "dome"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P12",
+      "work": "de_divina_proportione",
+      "locus": "Compendio Cap. LVII–LXX (f. 28r–32r; Plates XLII–LVIII)",
+      "kind": "taxonomy",
+      "title": "Lateral Prisms, Pyramids, and Obelisks (Columnae et Pyramides Lateratae)",
+      "enunciation": "Completing the geometric series from the regular solids and spheres, Pacioli classifies triangular, square, pentagonal, hexagonal, and conical prisms (columnae) and pyramids—right, inclined, and truncated frusta (curtae)—for stone and sculptural fabrication.",
+      "field_or_domain": "Q(sqrt(2), sqrt(3), phi)",
+      "invariants": [
+        "Prisms: V = 2n, E = 3n, F = n + 2 => chi = 2",
+        "Pyramids: V = n + 1, E = 2n, F = n + 1 => chi = 2"
+      ],
+      "uses": [
+        "euclid:XI.def.12"
+      ],
+      "concordant_with": [
+        "euclid:XII.7"
+      ],
+      "verifier": "geometor.pacioli.polyhedra_3d:build_regular_pyramid",
+      "tags": [
+        "prisms",
+        "pyramids",
+        "frustum",
+        "obelisks"
+      ]
+    },
+    {
+      "id": "PAC-DDP-P13",
+      "work": "de_divina_proportione",
+      "locus": "Geneva Ms. l.e. 210 f. CXv vs. Venice 1509 Plate XLVII-bis (fol. 0285)",
+      "kind": "observation",
+      "title": "Bibliographic Divergence Between 1498 Ms. l.e. 210 Folio CXv and 1509 Plate XLVII-bis",
+      "enunciation": "Leonardo's 1498 Milan presentation codex (Geneva Ms. l.e. 210) includes 59 polyhedral subjects plus a cancelled 16-pointed star polygon on f. CXv inscribed 'HEC FIGURA EST SUPERFLVA EX ERRORE'; Paganini's 1509 print dropped CXv and duplicated Plate XLVII as XLVII-bis to keep the numbered plate series at 60.",
+      "field_or_domain": "Archival stemmatics / dihedral star polygon",
+      "invariants": [
+        "1498 Geneva sequence: 59 distinct polyhedra + 1 cancelled f. CXv = 60 drawings",
+        "1509 Venice sequence: 59 distinct polyhedra + 1 duplicated Plate XLVII-bis = 60 woodcuts"
+      ],
+      "uses": [],
+      "concordant_with": [],
+      "verifier": null,
+      "tags": [
+        "geneva-le210",
+        "ms-witness",
+        "superflua",
+        "bibliography"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-01",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. I (f. 25r–25v, fols. 0065–0066)",
+      "kind": "construction",
+      "title": "Vitruvian Homo ad Circulum et Quadratum (Navel Center and Square Span)",
+      "enunciation": "Extending arms and legs supine centers a circle at the navel touching fingertips, great toes, and crown; standing with outstretched arms inscribes the body in an equilateral square whose side equals both stature and horizontal arm-span.",
+      "field_or_domain": "Euclidean plane / Q",
+      "invariants": [
+        "Arm-span = total stature (1 : 1 square enclosure)",
+        "Circle centered at navel is tangent to crown, middle fingertips, and toes"
+      ],
+      "uses": [
+        "euclid:I.def.15",
+        "vitruvius:de-arch-III.1.3"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-III.1"
+      ],
+      "verifier": null,
+      "tags": [
+        "vitruvian-man",
+        "anthropometry",
+        "circle-and-square"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-02",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. I–II (f. 25v–26r, fols. 0066–0067; Plate 0137)",
+      "kind": "construction",
+      "title": "Equilateral-Triangle Canon of the Human Head and Modular Painter's Net (La Rete)",
+      "enunciation": "Framing the head profile mk (hairline m to chin k) as one side of equilateral triangle amk (Euclid I.1) defines the oblong rectangle kmsb of width equal to altitude a; mk divides into rational thirds (forehead, nose, mouth-chin) and ninths while chin and brow recesses obey irrational 'gratia visuale' transferred via the squared painter's grid (la rete).",
+      "field_or_domain": "Q(sqrt(3))",
+      "invariants": [
+        "Triangle amk equilateral => width ms = altitude = mk * sqrt(3) / 2",
+        "Facial profile mk partitioned at 1/3 and 1/9; eye = 1/6, ear = 1/3"
+      ],
+      "uses": [
+        "euclid:I.1",
+        "euclid:I.def.1"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-III.1"
+      ],
+      "verifier": null,
+      "tags": [
+        "caput-humanum",
+        "equilateral-triangle",
+        "la-rete",
+        "gratia"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-03",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. III (f. 26v–27r, fols. 0068–0069)",
+      "kind": "law",
+      "title": "Skeletal Body Proportions and Perfect Numbers 6, 10, and 16",
+      "enunciation": "Measured on bare bone, face and hand each equal 1/10 stature, whole head 1/8, foot 1/6, cubit and chest 1/4; uniting Plato's 10 with Euclid's perfect number 6 (= 1 + 2 + 3, Euclid IX.36) produces Vitruvius's 'most perfect number' 16 = 10 + 6 = (2^2)^2 (censo de censo).",
+      "field_or_domain": "Q / Integer arithmetic",
+      "invariants": [
+        "face/stature = 1/10, head/stature = 1/8, foot/stature = 1/6, cubit/stature = 1/4",
+        "6 = 2^1 * (2^2 - 1), 16 = 10 + 6 = 2^4"
+      ],
+      "uses": [
+        "euclid:IX.36",
+        "vitruvius:de-arch-III.1.2-8"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-III.1"
+      ],
+      "verifier": null,
+      "tags": [
+        "perfect-numbers",
+        "skeletal-canon",
+        "censo-de-censo"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-04",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. IV (f. 27r–27v, fols. 0069–0070; Plate 0213)",
+      "kind": "construction",
+      "title": "Corinthian Capital Abacus Thickness Rule (1/8 - 1/10 = 1/40) and Tetrants",
+      "enunciation": "Subtracting one-tenth (capital bell) from one-eighth (total capital) leaves 1/40 of column height for abacus thickness; its square plan has diagonal 2D (twice lower shaft diameter) with each of four tetrants curved inward by 1/9 of its side toward the central rosette (ochio).",
+      "field_or_domain": "Q(sqrt(2))",
+      "invariants": [
+        "Abacus height = (1/8 - 1/10) H = (1/40) H",
+        "Abacus side = sqrt(2) * D; inward tetrant curve depth = (1/9) * side"
+      ],
+      "uses": [
+        "vitruvius:de-arch-IV.1"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-IV.1"
+      ],
+      "verifier": null,
+      "tags": [
+        "corinthian-capital",
+        "abacus",
+        "column",
+        "1-40"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-05",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. V, VII (f. 27v–28v, fols. 0071, 0073–0074; Plate 0213)",
+      "kind": "law",
+      "title": "Column Slenderness Ratios (6:1, 7:1, 8:1), Entasis, and Attic Base Subdivision",
+      "enunciation": "Columns stand 6:1 or 7:1 (Doric), 8:1 or 9:1 (Ionic), and 8:1 (Corinthian) of lower diameter D, swelling over the lower third (entasis); the Attic base stands D/2 high on a 1.5D square plinth of height D/6, dividing the remaining D/3 into 1/4 upper torus, 3/8 lower torus, and 3/8 scotia plus fillets.",
+      "field_or_domain": "Q",
+      "invariants": [
+        "Plinth width = 3/2 * D, total base height = 1/2 * D",
+        "D/6 (plinth) + 1/4*(D/3) (upper torus) + 3/8*(D/3) (lower torus) + 3/8*(D/3) (scotia/fillets) = D/2"
+      ],
+      "uses": [
+        "vitruvius:de-arch-III.5",
+        "vitruvius:de-arch-IV.1"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-III.5"
+      ],
+      "verifier": null,
+      "tags": [
+        "orders",
+        "entasis",
+        "attic-base",
+        "plinth"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-06",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. VI (f. 28r, fols. 0071–0072; Plate 0213)",
+      "kind": "law",
+      "title": "Stylobate 2:1 Pedestal Rule and Universal 1:1 Square Moulding Projection Law",
+      "enunciation": "The rectangular stylobate die (cdef) matches the column plinth width plumb (1.5D) and rises twice its own width (2:1 ratio) above a subterranean stereobate; across every stylobate and cornice, every projecting moulding protrudes horizontally by the exact measure of its vertical height (1:1 square profile).",
+      "field_or_domain": "Q",
+      "invariants": [
+        "Stylobate width = plinth width = 1.5 D; height = 2 * width = 3 D",
+        "Proiectura (horizontal overhang) = height (1 : 1 square rule)"
+      ],
+      "uses": [
+        "vitruvius:de-arch-III.4"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-III.4"
+      ],
+      "verifier": null,
+      "tags": [
+        "stylobate",
+        "stereobate",
+        "proiectura",
+        "square-rule"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-07",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. XIV–XVI (f. 31v–32r, fols. 0078–0079; Plate 0215)",
+      "kind": "construction",
+      "title": "Epistyle 3:4:5 Fasciae and Carved Zophorus 5:4 Sesquiquarta Ratio",
+      "enunciation": "Assigning the top 1/7 of the epistyle (architrave) to its taenia h leaves 6/7 divided into 12 parts in the 3:4:5 arithmetic progression (fasciae a=3, c=4, e=5); above it, a carved zophorus (frieze V) stands one-fourth taller than the epistyle (5:4 sesquiquarta), crowned by cornice courses k–o obeying 1:1 projection.",
+      "field_or_domain": "Q",
+      "invariants": [
+        "Taenia h = 1/7 H_epistyle; fasciae a : c : e = 3 : 4 : 5 totaling 6/7 H_epistyle",
+        "Carved frieze height / epistyle height = 5 / 4"
+      ],
+      "uses": [
+        "vitruvius:de-arch-III.5.10"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-III.5"
+      ],
+      "verifier": "geometor.pacioli.proportions:classify_boethian_ratio",
+      "tags": [
+        "epistyle",
+        "architrave",
+        "frieze",
+        "cornice",
+        "sesquiquarta"
+      ]
+    },
+    {
+      "id": "PAC-ARCH-08",
+      "work": "tractato_architectura",
+      "locus": "Architectura Cap. XIV, XVII (f. 31v–32r, fols. 0078–0079; Plate 0185)",
+      "kind": "observation",
+      "title": "Eustyle 2.25D Architrave Span Law and Architectural Plate Sequence Reconstruction",
+      "enunciation": "Citing Vitruvius III.3.4–8, Pacioli limits stone intercolumniation to 2.25D (with 3D central bay) to prevent lintel fracture; the right-frieze caption on Plate 0215 ('In la sequente figura de la Porta detta Speciosa...') proves that column plate 0213 and entablature plate 0215 originally preceded Porta Speciosa (0185) despite binder displacement in Getty and BSB witnesses.",
+      "field_or_domain": "Q / Structural mechanics & stemmatics",
+      "invariants": [
+        "Eustyle side span = 9/4 D (central bay = 3 D)",
+        "Correct architectural plate order: 0137 -> 0213 -> 0215 -> 0185"
+      ],
+      "uses": [
+        "vitruvius:de-arch-III.3.4-8"
+      ],
+      "concordant_with": [
+        "vitruvius:de-arch-III.3"
+      ],
+      "verifier": null,
+      "tags": [
+        "eustyle",
+        "porta-speciosa",
+        "structural-span",
+        "witness-binding"
+      ]
+    },
+    {
+      "id": "PAC-SUM-01",
+      "work": "summa_1494",
+      "locus": "Summa Part I, Dist. IX, Tract. XI, Cap. 12 & 14 (fols. 201r–202r)",
+      "kind": "law",
+      "title": "Fundamental Conservation Law of Venetian Double-Entry Bookkeeping and Cassa Non-Negativity",
+      "enunciation": "Every journal entry 'Per u // A v' posts equal magnitude to Dare (debit) of account u and Avere (credit) of account v, yielding unconditional ledger equilibrium Summa(Dare) = Summa(Avere) at Bilancio; meanwhile the Cash account (Cassa) can only be debtor or balanced and never net creditor.",
+      "field_or_domain": "Skew-symmetric directed flow graph / Z",
+      "invariants": [
+        "sum_u (Dare_u - Avere_u) = 0",
+        "Dare_Cassa - Avere_Cassa >= 0"
+      ],
+      "uses": [
+        "euclid:I.cn.2"
+      ],
+      "concordant_with": [],
+      "verifier": "geometor.pacioli.ledger_conservation:build_venetian_merchant_quaderno_1493",
+      "tags": [
+        "double-entry",
+        "accounting",
+        "conservation-law",
+        "cassa"
+      ]
+    },
+    {
+      "id": "PAC-SUM-02",
+      "work": "summa_1494",
+      "locus": "Summa Part I, Dist. IX, Tract. X, fols. 197r–197v",
+      "kind": "observation",
+      "title": "Interrupted Game of Ball (Problem of Points) — Proportional vs. Pascal–Fermat Expectation",
+      "enunciation": "When a game to 60 points is interrupted at (50, 20) or (4, 3, 2) out of 6 crossbow hits, Pacioli divides the 10-ducat stake in partnership proportion to completed rounds (e.g., 5:3), historically triggering Pascal and Fermat's combinatorial probability calculus based on remaining rounds needed.",
+      "field_or_domain": "Q (Historical probability benchmark)",
+      "invariants": [
+        "Pacioli proportional split (50, 30): (5/8, 3/8) * 10 = (25/4, 15/4)",
+        "Pascal-Fermat remaining-round expectation (1 to 3 needed): (7/8, 1/8) * 10"
+      ],
+      "uses": [],
+      "concordant_with": [],
+      "verifier": "geometor.pacioli.ledger_conservation:compare_problem_of_points",
+      "tags": [
+        "problem-of-points",
+        "probability",
+        "balla",
+        "summa"
+      ]
+    },
+    {
+      "id": "PAC-SUM-03",
+      "work": "summa_1494",
+      "locus": "Summa Part I, Dist. VI, Tract. I; Arbor Proportionis (fol. 0311)",
+      "kind": "taxonomy",
+      "title": "Boethian Ratio Genera and Six Euclidean Modes of Proportionality",
+      "enunciation": "Every rational ratio of greater inequality belongs to one of five Boethian genera—Multiplex, Superparticularis, Superpartiens, Multiplex superparticularis, or Multiplex superpartiens—and compounds multiplicatively under the six Euclidean proportionality transforms (permutata, inversa, coniuncta, disiuncta, eversa, aequa).",
+      "field_or_domain": "Q",
+      "invariants": [
+        "Five exhaustive genera for p > q > 0 in Q",
+        "Compounding p1/q1 with p2/q2 yields (p1*p2)/(q1*q2)"
+      ],
+      "uses": [
+        "euclid:V.def.12",
+        "euclid:V.def.13",
+        "euclid:V.def.14",
+        "euclid:V.def.15",
+        "euclid:V.def.16",
+        "euclid:V.def.17",
+        "boethius:de-institutione-arithmetica"
+      ],
+      "concordant_with": [
+        "euclid:V.def.12",
+        "euclid:V.def.13",
+        "euclid:V.def.14",
+        "euclid:V.def.15",
+        "euclid:V.def.16",
+        "euclid:V.def.17"
+      ],
+      "verifier": "geometor.pacioli.proportions:classify_boethian_ratio",
+      "tags": [
+        "boethian-ratios",
+        "arbor-proportionis",
+        "euclid-v"
+      ]
+    },
+    {
+      "id": "PAC-SUM-04",
+      "work": "summa_1494",
+      "locus": "Summa Part I, Dist. VI, Tract. II; Compendio Cap. VI",
+      "kind": "identity",
+      "title": "Three Classical Means (Arithmetic, Geometric, Harmonic) and Cube Harmony 6 : 8 : 12",
+      "enunciation": "Between positive quantities a > b, the arithmetic mean (a+b)/2, geometric mean sqrt(a*b), and harmonic mean 2ab/(a+b) satisfy A * H = G^2; on (12, 6), they yield the musical octave-fifth-fourth triad 6 : 8 : 9 : 12 exemplified by the cube (6 faces, 8 vertices, 12 edges).",
+      "field_or_domain": "Q(sqrt(a*b))",
+      "invariants": [
+        "A * H = G^2",
+        "For (12, 6): A = 9, H = 8, G = sqrt(72); 12 : 9 = 8 : 6 = 4 : 3 (diatessaron), 12 : 8 = 9 : 6 = 3 : 2 (diapente)"
+      ],
+      "uses": [
+        "boethius:de-institutione-musica-II"
+      ],
+      "concordant_with": [
+        "plato:timaeus-36a"
+      ],
+      "verifier": "geometor.pacioli.proportions:construct_three_means",
+      "tags": [
+        "means",
+        "harmonic-proportion",
+        "music",
+        "cube"
+      ]
+    },
+    {
+      "id": "PAC-SUM-05",
+      "work": "summa_1494",
+      "locus": "Summa Part II, Dist. I (Tractatus Geometriae)",
+      "kind": "construction",
+      "title": "Heron's 13–14–15 Rational Triangle Construction and Area 84",
+      "enunciation": "Splitting base BC = 14 at the altitude foot into rational parts 5 and 9 yields height h = 12 (Pythagorean triples 5-12-13 and 9-12-15) and exact rational area A = 84.",
+      "field_or_domain": "Q",
+      "invariants": [
+        "5^2 + 12^2 = 13^2, 9^2 + 12^2 = 15^2",
+        "Area = 1/2 * 14 * 12 = 84"
+      ],
+      "uses": [
+        "euclid:I.47",
+        "euclid:II.12",
+        "euclid:II.13"
+      ],
+      "concordant_with": [
+        "heron:metrica-I.8"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:construct_heron_13_14_15",
+      "tags": [
+        "heron-triangle",
+        "pythagorean-triples",
+        "mensuration"
+      ]
+    },
+    {
+      "id": "PAC-SUM-06",
+      "work": "summa_1494",
+      "locus": "Summa Part II, Dist. II (Division of Surfaces)",
+      "kind": "construction",
+      "title": "Proportional Division of a Triangle by Vertex Cevian or Parallel Cut",
+      "enunciation": "Dividing a triangle in ratio p:q by a cevian from a vertex partitions the opposite base in p:q, whereas cutting parallel to the base scales linear dimensions by sqrt(p/(p+q)) in accordance with Euclid VI.1 and VI.19.",
+      "field_or_domain": "Q(sqrt(p/(p+q)))",
+      "invariants": [
+        "Cevian: Area_1 / Area_2 = base_1 / base_2 = p / q",
+        "Parallel cut: scale = sqrt(p / (p + q))"
+      ],
+      "uses": [
+        "euclid:VI.1",
+        "euclid:VI.19"
+      ],
+      "concordant_with": [
+        "euclid:VI.1",
+        "euclid:VI.19"
+      ],
+      "verifier": "geometor.pacioli.tractatus_geometriae:construct_triangle_division_parallel",
+      "tags": [
+        "land-surveying",
+        "area-division",
+        "similarity"
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 :folio: 0285
 :folios: 0285
 :excerpt: Duplicate impression in the 1509 Venice witness of Leonardo da Vinci's solid square-based lateral pyramid (Plate XLVII-bis).
-:media_style: dark-plate
+:media_style: color-plate
 :title: Plate XLVII bis
 :subtitle: Solid Quadrangular Pyramid
 :breadcrumb_title: Plate XLVII bis
@@ -14,11 +14,19 @@
 Plate XLVII bis
 ===============
 
+.. rubric:: 1498 Milan Presentation Manuscript (:person:`Leonardo da Vinci <leonardo>` · Geneva, Ms. l.e. 210)
+
+.. figure:: ms_le210_p47.jpg
+   :align: center
+
+   **Geneva Ms. l.e. 210, f. CXIIIr (Plate XLVII)** — *PYRAMIS LATERATA QVADRANGVLA SOLIDA*
+
+The 1498 Geneva manuscript contains **no duplicate Plate XLVII bis**; leaf ``CXIIIr`` shows the single watercolor of this quadrangular pyramid (see :ref:`Plate XLVII <plates-polyhedra-plate_47-en>`). In 1509, Paganini omitted Geneva's cancelled folio ``CXv`` and duplicated Plate XLVII here to preserve the numbered sequence.
+
 .. rubric:: Geometric Figure Drawn by Leonardo da Vinci (duplicate impression of Plate XLVII in the 1509 witness)
 
 .. figure:: 0285.g1.png
    :align: center
-   :class: archival-plate
 
    **Solid Quadrangular Pyramid (Duplicate Scan in Witness)** — *Pyramis Laterata Quadrangula Solida (bis)* (Πυραμὶς πλευρώδης τετράγωνος στερεά)
 

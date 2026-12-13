@@ -22,6 +22,14 @@ Ebenso geschieht es bei dem Menschen, dass wenn er im Kopf belästigt oder behin
 .. picture:: 0066.g1.svg
    :alt: Proportional profile of the human head on the 7x7 square grid and equilateral triangle amk (Paganini 1509, f. 25v)
 
+.. figure:: 0137.g1.png
+   :align: center
+
+   *Diuina Proportio — Caput Humanum* (Paganini 1509, BSB München ``bsb00117331``; siehe :ref:`Tafel Caput Humanum <plates-architectural-caput_humanum-de>`)
+
+.. picture:: arch_0137_head.svg
+   :alt: Interactive proportional callout overlay of Caput Humanum showing equilateral triangle AMK and rectangle KMSB
+
 Und dies sind diejenigen, die von den beiden Hauptlinien, nämlich krummer und gerader hervorgebracht werden.
 
 Hinsichtlich der Kreislinie offenbart es sich, dass wenn ein Mensch sich auf dem Rücken liegend ausstreckt und soweit es möglich die Beine und Arme wohl auseinanderstellt, der Nabel genau der Mittelpunkt seiner ganzen Lage ist, derart, dass wenn man einen hinreichend langen Faden hat, und die eine Spitze von ihm im genannten Nabel befestigt und die andere rings im Kreise herumführt, man genau finden wird, dass er gleicherart den höchsten Punkt des Kopfes und die Spitzen der Mittelfinger der Hände und die der grossen Zehen der Füsse berühre, welches die zur wahren Definition des Kreises von unserm :person:`Euklid <euclid>` im Anfang seines ersten Buches aufgestellten erforderlichen Bedingungen sind.

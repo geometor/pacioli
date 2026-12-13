@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0289.g1.png",
       "bbox": [
-        238,
-        168,
-        359,
-        715
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XLIX: Columna Laterata Penthagona Solida (Κίων πλευρώδης πεντάγωνος στερεός) — Solid Pentagonal Prism",
       "type": "plate",
       "plate_number": 49,
@@ -20,7 +19,7 @@
       "title_en": "Solid Pentagonal Prism",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 289,

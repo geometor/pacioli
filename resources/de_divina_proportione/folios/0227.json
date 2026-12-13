@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0227.g1.png",
       "bbox": [
-        87,
-        182,
-        718,
-        712
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XIX: Octahedron Elevatum Solidum (Ὀκτάεδρον ἐπηρμένον στερεόν) — Solid Elevated Octahedron (Stella Octangula)",
       "type": "plate",
       "plate_number": 19,
@@ -20,7 +19,7 @@
       "title_en": "Solid Elevated Octahedron (Stella Octangula)",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 227,

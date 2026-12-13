@@ -2,7 +2,7 @@
 :canonical_id: Arch. Folio 0215
 :folio: 0215
 :folios: 0215
-:media_style: dark-plate
+:media_style: color-plate
 :excerpt: Full-page 1509 architectural woodcut detailing the modular assembly of the classical entablature—epistyle (architrave), zophorus (frieze), and cornice mouldings (Architectura Chapters XIV–XVI).
 :title: Epistyle, Zophorus, and Cornice
 :subtitle: Mouldings and Proportions of the Classical Entablature (Architectura Chapters XIV–XVI)
@@ -18,7 +18,6 @@ Epistyle, Zophorus, and Cornice
 
 .. figure:: 0215.g1.png
    :align: center
-   :class: archival-plate
 
    :term:`Epistilio <epistilio>` (:term:`Architrave <epistilio>`), :term:`Zophoro <zophoro>` (:term:`Fregio <zophoro>`) e :term:`Cornicione <cornicione>`
 
@@ -37,3 +36,5 @@ The entire assembly from the :term:`Zophorus <zophoro>` downward is called by th
 **Left Frieze Inscription**: What is set here of Column, :term:`Architrave <epistilio>`, and :term:`Cornice <cornicione>` is given only as a hint of the whole example, because one cannot speak of them in full within brief compass, especially on account of the great variety of ratios and proportionalities required in their due dispositions. All this is made clear by the sublime volume of our worthy ancient architect :person:`Vitruvius <vitruvius>` Pollio—wherefore, well admonished in :term:`Arithmetic <arithmetica>`, :term:`Geometry <geometria>`, and the Fifth Book of our most perspicacious Platonic and Megarian philosopher :person:`Euclid <euclid>`, to him I refer you entirely, Reader, without whose doctrine it is impossible to practice anything well in practical or theoretical affairs (*in agibilibus practice et theorice*), since :cite:`the Most High has disposed all things in number, weight, and measure <biblia:sapientia:11.21>`, *et cetera*.
 
 **Right Frieze Inscription (v)**: In the following figure of the Gate called Speciosa, the two parts adduced here—namely the round column with its capital, base, :term:`stylobate <stilobata>`, and :term:`stereobate <steriobata>`, together with its :term:`epistyle <epistilio>`, :term:`zophorus <zophoro>`, and :term:`cornice <cornicione>`—I am certain, Reader, present themselves duly to the eye of your discerning intellect, with the reminders that you will find below in the index table, *etc.*
+
+- **Archival Witness & Sequence Provenance**: Digitized from the unclipped Bayerische Staatsbibliothek copy (``bsb00117331``) so the top inscription (*"Tutto el composto..."*) remains completely intact. As inscription **(v)** states (*"In the following figure of the Gate called Speciosa..."*), this plate and :ref:`Corinthian Column <plates-architectural-colonna_corinta-en>` (``0213``) originally stood immediately before :ref:`Porta Speciosa <plates-architectural-porta_speciosa-en>` (``0185``) before binder displacement in the Getty (mid-polyhedra) and BSB (after Plate V) witnesses.

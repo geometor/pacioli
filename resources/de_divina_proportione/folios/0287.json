@@ -5,12 +5,11 @@
       "id": "g1",
       "file": "0287.g1.png",
       "bbox": [
-        191,
-        171,
-        420,
-        709
+        0,
+        19,
+        1018,
+        1449
       ],
-      "white_point": 226,
       "caption": "Plate XLVIII: Pyramis Laterata Quadrangula Vacua (Πυραμὶς πλευρώδης τετράγωνος κενή) — Hollow Quadrangular Pyramid",
       "type": "plate",
       "plate_number": 48,
@@ -20,7 +19,7 @@
       "title_en": "Hollow Quadrangular Pyramid",
       "svg_file": "",
       "publish_png": true,
-      "invert_png": true
+      "invert_png": false
     }
   ],
   "page_num": 287,

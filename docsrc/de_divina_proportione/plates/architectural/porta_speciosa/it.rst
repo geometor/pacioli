@@ -13,10 +13,11 @@ Porta Templi Domini Dicta Speciosa
 
 .. figure:: 0185.g1.png
    :align: center
-   :class: archival-plate
 
    :term:`Porta Templi Domini Dicta Speciosa <porta-speciosa>`
 
 :term:`PORTA TEMPLI DOMINI DICTA SPECIOSA <porta-speciosa>`.
 
 In la presente figura de la porta detta Speciosa le doi parti qui aducte cioè de la colonna rotonda con suo :term:`capitello <capitello>`, Basa, :term:`Stilobata <stilobata>` et :term:`Steriobata <steriobata>`, :term:`Epistilio <epistilio>` cum suo :term:`Zophoro <zophoro>` e :term:`Cornicione <cornicione>` mi rendo certo Lectore che al intellecto debitamente lochio del tuo peregrino ingegno lo representa.
+
+- **Contesto di legatura**: Nell'esemplare Getty la tavola è legata subito dopo la lettera ``Y``, mentre le due tavole preparatorie—:ref:`Colonna Corinta <plates-architectural-colonna_corinta-it>` (``0213``) ed :ref:`Epistilio e Cornice <plates-architectural-epistilio_cornice-it>` (``0215``)—furono spostate tra i poliedri dell'Appendice II.
