@@ -37,6 +37,7 @@ Submodules
    /modules/api/geometor/pacioli/__main__/index
    /modules/api/geometor/pacioli/app/index
    /modules/api/geometor/pacioli/assemble/index
+   /modules/api/geometor/pacioli/craft_studio/index
    /modules/api/geometor/pacioli/extraction/index
    /modules/api/geometor/pacioli/graphics/index
    /modules/api/geometor/pacioli/ledger_conservation/index

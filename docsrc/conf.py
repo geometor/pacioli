@@ -30,6 +30,7 @@ setup_globals(org, org_name, repo, repo_name)  # noqa: F405
 
 site_title = "Fra Luca Pacioli"
 html_static_path = ["_static"]
+html_extra_path = ["_extra"]
 html_css_files = [*globals().get("html_css_files", []), "css/custom.css"]
 
 autoapi_dirs = [str(_REPO_ROOT / "src" / "geometor")]
@@ -80,14 +81,16 @@ if _orders_inv.is_file():
 
 if "intro.rst" not in exclude_patterns:  # noqa: F405
     exclude_patterns.append("intro.rst")  # noqa: F405
+if "_extra" not in exclude_patterns:  # noqa: F405
+    exclude_patterns.append("_extra")  # noqa: F405
 suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]
 
 
 def setup(app: object) -> None:
-    """Copy canonical Leonardo overlay assets into built ``_static/leonardo_compare/``."""
+    """Copy canonical Leonardo overlay and 3D craft studio assets into built ``_static/``."""
     import shutil
 
-    def _copy_leonardo_compare(sphinx_app: object, exception: Exception | None) -> None:
+    def _copy_leonardo_assets(sphinx_app: object, exception: Exception | None) -> None:
         if exception is not None:
             return
         res_ddp = _REPO_ROOT / "resources" / "de_divina_proportione"
@@ -105,5 +108,13 @@ def setup(app: object) -> None:
             if proof.is_file():
                 shutil.copy2(proof, dst_root / "proof_pilot_12.jpg")
 
-    app.connect("build-finished", _copy_leonardo_compare)
+        craft_src = res_ddp / "craft_models"
+        dst_models = Path(sphinx_app.outdir) / "_static" / "leonardo_studio" / "models"
+        if craft_src.is_dir():
+            dst_models.mkdir(parents=True, exist_ok=True)
+            for asset in craft_src.iterdir():
+                if asset.is_file() and asset.suffix in {".obj", ".mtl", ".stl"}:
+                    shutil.copy2(asset, dst_models / asset.name)
+
+    app.connect("build-finished", _copy_leonardo_assets)
 
