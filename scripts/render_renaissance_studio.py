@@ -1,14 +1,15 @@
-r"""Blender 5.x Cycles Chiaroscuro Studio renderer for Leonardo's suspended polyhedra.
+r"""Blender 5.x Cycles Chiaroscuro Studio renderer for Leonardo's hand-crafted wooden polyhedra.
 
 Reads ``docsrc/_static/leonardo_studio/studio_scene.json`` and renders still
-plates or turntable frames using oiled boxwood, aged walnut, warm alabaster,
-burnished brass eyelet, and vermilion silk cord materials under a 1498 Milan
-bottega three-point chiaroscuro lighting rig.
+plates or turntable frames with separate hand-crafted wooden pieces
+(``edge_bars`` or ``face_boards``), lengthwise procedural boxwood/walnut woodgrain,
+sawn miter end-grain, hardwood corner dowel pins, whittled suspension toggles,
+knotted vermilion silk cord, and optional exploded assembly.
 
 Usage::
 
     blender --background --python scripts/render_renaissance_studio.py -- \
-        --plates 02,08,22,28,36 --camera leonardo --samples 128
+        --plates 08,28,36 --camera leonardo --joinery edge_bars --samples 64
 """
 
 from __future__ import annotations
@@ -42,21 +43,58 @@ def _parse_args(argv: list[str]) -> argparse.Namespace:
     )
     parser.add_argument(
         "--camera",
-        choices=("leonardo", "axonometric"),
+        choices=(
+            "leonardo",
+            "axonometric",
+            "face_axis",
+            "edge_axis",
+            "vertex_axis",
+            "joinery_detail",
+        ),
         default="leonardo",
-        help="Camera preset: leonardo (1498 Pose) or axonometric (Orthographic 3/4).",
+        help="Camera preset or axis-aligned snapshot mode.",
+    )
+    parser.add_argument(
+        "--joinery",
+        choices=("edge_bars", "face_boards", "monolithic"),
+        default="edge_bars",
+        help="Woodworking piece decomposition for hollow plates (default: edge_bars).",
+    )
+    parser.add_argument(
+        "--explode",
+        type=float,
+        default=0.0,
+        help="Radial explode distance in unit sphere coordinates to expose miter/bevel joinery.",
     )
     parser.add_argument(
         "--samples",
         type=int,
-        default=128,
+        default=64,
         help="Cycles render samples per frame.",
+    )
+    parser.add_argument(
+        "--res",
+        type=int,
+        default=0,
+        help="Square render resolution N x N (default 0 preserves 1440x1800 still / 1920x1080 video).",
+    )
+    parser.add_argument(
+        "--max-bounces",
+        type=int,
+        default=8,
+        help="Maximum Cycles ray bounces (default: 8).",
     )
     parser.add_argument(
         "--turntable",
         type=int,
         default=0,
         help="If > 0, render N turntable frames rotating around the vertical silk cord.",
+    )
+    parser.add_argument(
+        "--loop-frames",
+        type=int,
+        default=0,
+        help="If > 0, render N seamless looping axis-tour frames with gentle human motion.",
     )
     parser.add_argument(
         "--output-dir",
@@ -68,7 +106,7 @@ def _parse_args(argv: list[str]) -> argparse.Namespace:
 
 
 def _clear_scene(bpy: ModuleType) -> None:
-    """Remove all objects, meshes, materials, and lights from the active Blender scene."""
+    """Reset to an empty Blender scene."""
     bpy.ops.wm.read_factory_settings(use_empty=True)
 
 
@@ -89,7 +127,7 @@ def _create_principled_material(
     coat_weight: float = 0.0,
     sheen_weight: float = 0.0,
 ) -> object:
-    """Create a Principled BSDF material with optional subtle procedural wood grain."""
+    """Create a simple Principled BSDF material."""
     mat = bpy.data.materials.new(name=name)
     mat.use_nodes = True
     nt = mat.node_tree
@@ -103,27 +141,166 @@ def _create_principled_material(
     return mat
 
 
+def _create_procedural_wood_material(
+    bpy: ModuleType,
+    name: str,
+    *,
+    light_rgb: tuple[float, float, float],
+    dark_rgb: tuple[float, float, float],
+    roughness: float = 0.36,
+    coat_weight: float = 0.22,
+    wave_scale: float = 3.6,
+    bump_strength: float = 0.065,
+    tone_seed: float = 0.5,
+) -> object:
+    """Build lengthwise Object-space procedural woodgrain shader with tone variation."""
+    mat = bpy.data.materials.new(name=name)
+    mat.use_nodes = True
+    nt = mat.node_tree
+    nodes = nt.nodes
+    links = nt.links
+
+    bsdf = nodes.get("Principled BSDF")
+    if bsdf is None:
+        return mat
+
+    # Deterministic per-piece subtle warmth shift so adjacent sticks look individually planed
+    gain = 0.88 + 0.24 * tone_seed
+    warm = 0.96 + 0.08 * math.sin(tone_seed * 6.28318)
+    c_light = (
+        min(1.0, light_rgb[0] * gain * warm),
+        min(1.0, light_rgb[1] * gain),
+        min(1.0, light_rgb[2] * gain / warm),
+        1.0,
+    )
+    c_mid = (
+        0.5 * (c_light[0] + dark_rgb[0] * gain),
+        0.5 * (c_light[1] + dark_rgb[1] * gain),
+        0.5 * (c_light[2] + dark_rgb[2] * gain),
+        1.0,
+    )
+    c_dark = (
+        min(1.0, dark_rgb[0] * gain),
+        min(1.0, dark_rgb[1] * gain),
+        min(1.0, dark_rgb[2] * gain),
+        1.0,
+    )
+
+    tex_coord = nodes.new("ShaderNodeTexCoord")
+
+    # Stretch object space slightly along X so rings run smoothly lengthwise
+    mapping = nodes.new("ShaderNodeMapping")
+    mapping.inputs["Location"].default_value = (tone_seed * 4.7, tone_seed * 2.3, tone_seed * 1.9)
+    mapping.inputs["Scale"].default_value = (0.28, 1.85, 1.85)
+    links.new(tex_coord.outputs["Object"], mapping.inputs["Vector"])
+
+    wave = nodes.new("ShaderNodeTexWave")
+    wave.wave_type = "BANDS"
+    wave.bands_direction = "Y"
+    wave.wave_profile = "SIN"
+    wave.inputs["Scale"].default_value = wave_scale
+    wave.inputs["Distortion"].default_value = 3.8
+    wave.inputs["Detail"].default_value = 4.5
+    wave.inputs["Detail Scale"].default_value = 1.6
+    links.new(mapping.outputs["Vector"], wave.inputs["Vector"])
+
+    pore_map = nodes.new("ShaderNodeMapping")
+    pore_map.inputs["Location"].default_value = (tone_seed * 7.1, 0.0, tone_seed * 3.3)
+    pore_map.inputs["Scale"].default_value = (0.14, 2.8, 2.8)
+    links.new(tex_coord.outputs["Object"], pore_map.inputs["Vector"])
+
+    noise = nodes.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = 26.0
+    noise.inputs["Detail"].default_value = 8.0
+    noise.inputs["Roughness"].default_value = 0.65
+    links.new(pore_map.outputs["Vector"], noise.inputs["Vector"])
+
+    mul_noise = nodes.new("ShaderNodeMath")
+    mul_noise.operation = "MULTIPLY"
+    mul_noise.inputs[1].default_value = 0.28
+    links.new(noise.outputs["Fac"], mul_noise.inputs[0])
+
+    mul_wave = nodes.new("ShaderNodeMath")
+    mul_wave.operation = "MULTIPLY"
+    mul_wave.inputs[1].default_value = 0.72
+    links.new(wave.outputs["Fac"], mul_wave.inputs[0])
+
+    add_grain = nodes.new("ShaderNodeMath")
+    add_grain.operation = "ADD"
+    add_grain.use_clamp = True
+    links.new(mul_wave.outputs["Value"], add_grain.inputs[0])
+    links.new(mul_noise.outputs["Value"], add_grain.inputs[1])
+
+    ramp = nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = 0.14
+    ramp.color_ramp.elements[0].color = c_dark
+    mid_el = ramp.color_ramp.elements.new(0.50)
+    mid_el.color = c_mid
+    ramp.color_ramp.elements[2].position = 0.86
+    ramp.color_ramp.elements[2].color = c_light
+    links.new(add_grain.outputs["Value"], ramp.inputs["Fac"])
+
+    bump = nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = bump_strength
+    bump.inputs["Distance"].default_value = 0.008
+    links.new(add_grain.outputs["Value"], bump.inputs["Height"])
+
+    links.new(ramp.outputs["Color"], bsdf.inputs["Base Color"])
+    links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
+    _set_bsdf_input(bsdf, "Roughness", min(0.75, max(0.24, roughness + (tone_seed - 0.5) * 0.08)))
+    _set_bsdf_input(bsdf, "Coat Weight", coat_weight)
+    return mat
+
+
 def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
-    """Construct the 1498 Milan Bottega material palette."""
+    """Construct the shared 1498 Milan Bottega non-piece materials."""
     return {
-        "outer_frame": _create_principled_material(
+        "outer_frame": _create_procedural_wood_material(
             bpy,
-            "Oiled_Boxwood",
-            (0.76, 0.59, 0.34, 1.0),
+            "Oiled_Boxwood_Base",
+            light_rgb=(0.82, 0.65, 0.39),
+            dark_rgb=(0.58, 0.41, 0.21),
             roughness=0.38,
             coat_weight=0.18,
+            tone_seed=0.5,
         ),
-        "window_reveal": _create_principled_material(
+        "window_reveal": _create_procedural_wood_material(
             bpy,
-            "Aged_Walnut_Reveal",
-            (0.32, 0.21, 0.12, 1.0),
-            roughness=0.48,
+            "Sawn_Boxwood_Reveal",
+            light_rgb=(0.48, 0.33, 0.18),
+            dark_rgb=(0.30, 0.19, 0.10),
+            roughness=0.52,
+            coat_weight=0.06,
+            wave_scale=5.2,
+            bump_strength=0.08,
+            tone_seed=0.32,
         ),
-        "inner_frame": _create_principled_material(
+        "inner_frame": _create_procedural_wood_material(
             bpy,
             "Aged_Walnut_Inner",
-            (0.18, 0.11, 0.06, 1.0),
-            roughness=0.56,
+            light_rgb=(0.24, 0.15, 0.08),
+            dark_rgb=(0.13, 0.08, 0.04),
+            roughness=0.58,
+            coat_weight=0.05,
+            tone_seed=0.25,
+        ),
+        "end_grain": _create_procedural_wood_material(
+            bpy,
+            "HandPlaned_Miter_EndGrain",
+            light_rgb=(0.44, 0.28, 0.14),
+            dark_rgb=(0.24, 0.14, 0.06),
+            roughness=0.62,
+            coat_weight=0.04,
+            wave_scale=9.5,
+            bump_strength=0.11,
+            tone_seed=0.45,
+        ),
+        "walnut_pin": _create_principled_material(
+            bpy,
+            "Walnut_Treenail_Pin",
+            (0.16, 0.095, 0.048, 1.0),
+            roughness=0.44,
+            coat_weight=0.12,
         ),
         "base": _create_principled_material(
             bpy,
@@ -142,7 +319,7 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
             bpy,
             "Burnished_Brass",
             (0.85, 0.65, 0.24, 1.0),
-            roughness=0.22,
+            roughness=0.24,
             metallic=0.92,
         ),
         "cord": _create_principled_material(
@@ -161,6 +338,29 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
     }
 
 
+def _piece_material_set(bpy: ModuleType, piece_idx: int, tone_seed: float, mats: dict[str, object]) -> list[object]:
+    """Create a per-piece wood shader set aligned to [outer_face, window_reveal, inner_face, miter/seam]."""
+    outer_mat = _create_procedural_wood_material(
+        bpy,
+        f"Boxwood_Piece_{piece_idx:02d}",
+        light_rgb=(0.83, 0.66, 0.39),
+        dark_rgb=(0.56, 0.39, 0.19),
+        roughness=0.37,
+        coat_weight=0.18,
+        tone_seed=tone_seed,
+    )
+    inner_mat = _create_procedural_wood_material(
+        bpy,
+        f"Walnut_Piece_{piece_idx:02d}",
+        light_rgb=(0.30, 0.19, 0.10),
+        dark_rgb=(0.16, 0.095, 0.045),
+        roughness=0.55,
+        coat_weight=0.06,
+        tone_seed=(tone_seed + 0.17) % 1.0,
+    )
+    return [outer_mat, mats["window_reveal"], inner_mat, mats["end_grain"]]
+
+
 def _setup_chiaroscuro_lighting(
     bpy: ModuleType,
     mats: dict[str, object],
@@ -170,7 +370,6 @@ def _setup_chiaroscuro_lighting(
     """Create dark walnut backdrop and warm-window / parchment-fill / cool-rim lights."""
     scene = bpy.context.scene
 
-    # World dark bottega ambient
     world = bpy.data.worlds.new("Milan_Bottega_World")
     world.use_nodes = True
     bg = world.node_tree.nodes.get("Background")
@@ -179,7 +378,6 @@ def _setup_chiaroscuro_lighting(
         bg.inputs["Strength"].default_value = 0.72
     scene.world = world
 
-    # Dark walnut floor pedestal disc below hanging model (omit for upward low-angle shots)
     if include_bench:
         bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=2.6, depth=0.06, location=(0.0, 0.0, -1.55))
         floor_obj = bpy.context.active_object
@@ -206,12 +404,70 @@ def _setup_chiaroscuro_lighting(
 
         lobj.rotation_euler = Vector(direction).to_track_quat("-Z", "Y").to_euler()
 
-    # Warm north-window key light
-    add_area_light("North_Window_Key", (3.6, -4.2, 4.4), (0.0, 0.0, 0.0), 300.0, (1.0, 0.91, 0.78), 2.4)
-    # Soft parchment bounce fill
-    add_area_light("Parchment_Fill", (-4.4, -2.5, 1.4), (0.0, 0.0, 0.0), 95.0, (0.96, 0.89, 0.76), 3.6)
-    # Cool dusk rim separating walnut & boxwood silhouettes from dark backdrop
-    add_area_light("Dusk_Rim", (-2.6, 4.8, 2.8), (0.0, 0.0, 0.1), 120.0, (0.66, 0.80, 1.0), 1.8)
+    add_area_light("North_Window_Key", (3.6, -4.2, 4.4), (0.0, 0.0, 0.0), 305.0, (1.0, 0.91, 0.78), 2.4)
+    add_area_light("Parchment_Fill", (-4.4, -2.5, 1.4), (0.0, 0.0, 0.0), 98.0, (0.96, 0.89, 0.76), 3.6)
+    add_area_light("Dusk_Rim", (-2.6, 4.8, 2.8), (0.0, 0.0, 0.1), 125.0, (0.66, 0.80, 1.0), 1.8)
+
+
+def _create_grain_aligned_piece_object(
+    bpy: ModuleType,
+    bmesh: ModuleType,
+    piece: dict[str, Any],
+    piece_idx: int,
+    mats: dict[str, object],
+    *,
+    explode: float,
+    parent: object,
+) -> object:
+    """Create a separate beveled Blender object oriented so local +X follows ``grain_axis``."""
+    from mathutils import Matrix, Vector
+
+    e_x = Vector(piece["grain_axis"]).normalized()
+    ref_up = Vector((0.0, 0.0, 1.0)) if abs(e_x.z) < 0.9 else Vector((1.0, 0.0, 0.0))
+    e_y = ref_up.cross(e_x).normalized()
+    e_z = e_x.cross(e_y).normalized()
+    rot_m = Matrix((e_x, e_y, e_z)).transposed()
+    inv_rot = rot_m.inverted()
+
+    origin = Vector(piece["centroid"])
+    exp_vec = Vector(piece["explode_dir"]) * float(explode)
+
+    mesh_data = bpy.data.meshes.new(f"Mesh_{piece['id']}")
+    mat_slots = _piece_material_set(bpy, piece_idx, float(piece["tone_seed"]), mats)
+    for m in mat_slots:
+        mesh_data.materials.append(m)
+
+    role_map = {
+        "outer_face": 0,
+        "window_reveal": 1,
+        "inner_face": 2,
+        "miter_end_grain": 3,
+        "dihedral_seam": 3,
+    }
+
+    bm = bmesh.new()
+    verts = [bm.verts.new(inv_rot @ (Vector(v) - origin)) for v in piece["vertices"]]
+    bm.verts.ensure_lookup_table()
+    roles = piece["face_roles"]
+    for fi, face_indices in enumerate(piece["faces"]):
+        face = bm.faces.new([verts[idx] for idx in face_indices])
+        face.material_index = role_map.get(roles[fi], 0)
+    bm.normal_update()
+    bm.to_mesh(mesh_data)
+    bm.free()
+
+    piece_obj = bpy.data.objects.new(f"Wood_{piece['id']}", mesh_data)
+    bpy.context.collection.objects.link(piece_obj)
+    piece_obj.location = origin + exp_vec
+    piece_obj.rotation_euler = rot_m.to_euler()
+    piece_obj.parent = parent
+
+    bevel = piece_obj.modifiers.new(name="HandBevel", type="BEVEL")
+    bevel.width = 0.0038
+    bevel.segments = 2
+    bevel.limit_method = "ANGLE"
+    bevel.angle_limit = math.radians(24.0)
+    return piece_obj
 
 
 def _create_polyhedron_objects(
@@ -219,79 +475,129 @@ def _create_polyhedron_objects(
     bmesh: ModuleType,
     rec: dict[str, Any],
     mats: dict[str, object],
+    *,
+    joinery_mode: str,
+    explode: float,
 ) -> object:
-    """Build suspended polyhedron mesh, brass eyelet, crossbar, and silk cord under a parent empty."""
+    """Build suspended wooden joinery pieces, treenail pins, toggle bar, and knotted silk cord."""
+    from mathutils import Vector
+
     pivot = bpy.data.objects.new(f"Suspended_{rec['slug']}", None)
     bpy.context.collection.objects.link(pivot)
 
-    # 1. Polyhedron Mesh with material slots by face role
-    mesh_data = bpy.data.meshes.new(f"Mesh_{rec['slug']}")
-    role_order = ["base", "outer_frame", "window_reveal", "inner_frame", "truncation"]
-    for role in role_order:
-        mesh_data.materials.append(mats[role])
+    joinery = rec.get("joinery")
+    use_multi_piece = bool(joinery and joinery_mode in {"edge_bars", "face_boards"})
 
-    bm = bmesh.new()
-    verts = [bm.verts.new(tuple(v)) for v in rec["mesh"]["vertices"]]
-    bm.verts.ensure_lookup_table()
-    roles = rec["mesh"]["face_roles"]
-    for fi, face_indices in enumerate(rec["mesh"]["faces"]):
-        face = bm.faces.new([verts[idx] for idx in face_indices])
-        face.material_index = role_order.index(roles[fi]) if roles[fi] in role_order else 0
-    bm.normal_update()
-    bm.to_mesh(mesh_data)
-    bm.free()
+    if use_multi_piece:
+        pieces = joinery[joinery_mode]
+        for idx, piece in enumerate(pieces):
+            _create_grain_aligned_piece_object(
+                bpy,
+                bmesh,
+                piece,
+                idx,
+                mats,
+                explode=explode,
+                parent=pivot,
+            )
+        # Add subtle contrasting walnut treenail dowel pins at compound vertex joints
+        for pin in joinery.get("pins", []):
+            s_pt = Vector(pin["start"]) + Vector(pin["explode_dir"]) * (float(explode) * 0.65)
+            e_pt = Vector(pin["end"]) + Vector(pin["explode_dir"]) * (float(explode) * 0.65)
+            vec = e_pt - s_pt
+            if vec.length < 1e-5:
+                continue
+            bpy.ops.mesh.primitive_cylinder_add(
+                vertices=14,
+                radius=float(pin["radius"]),
+                depth=vec.length,
+                location=(s_pt + e_pt) * 0.5,
+            )
+            pin_obj = bpy.context.active_object
+            pin_obj.name = f"Pin_{pin['id']}"
+            pin_obj.rotation_euler = vec.normalized().to_track_quat("Z", "Y").to_euler()
+            pin_obj.data.materials.append(mats["walnut_pin"])
+            pin_obj.parent = pivot
+    else:
+        mesh_data = bpy.data.meshes.new(f"Mesh_{rec['slug']}")
+        role_order = ["base", "outer_frame", "window_reveal", "inner_frame", "truncation"]
+        for role in role_order:
+            mesh_data.materials.append(mats[role])
 
-    poly_obj = bpy.data.objects.new(f"Polyhedron_{rec['slug']}", mesh_data)
-    bpy.context.collection.objects.link(poly_obj)
-    poly_obj.parent = pivot
+        bm = bmesh.new()
+        verts = [bm.verts.new(tuple(v)) for v in rec["mesh"]["vertices"]]
+        bm.verts.ensure_lookup_table()
+        roles = rec["mesh"]["face_roles"]
+        for fi, face_indices in enumerate(rec["mesh"]["faces"]):
+            face = bm.faces.new([verts[idx] for idx in face_indices])
+            face.material_index = role_order.index(roles[fi]) if roles[fi] in role_order else 0
+        bm.normal_update()
+        bm.to_mesh(mesh_data)
+        bm.free()
 
-    bevel = poly_obj.modifiers.new(name="CraftBevel", type="BEVEL")
-    bevel.width = 0.0055
-    bevel.segments = 2
-    bevel.limit_method = "ANGLE"
-    bevel.angle_limit = math.radians(25.0)
+        poly_obj = bpy.data.objects.new(f"Polyhedron_{rec['slug']}", mesh_data)
+        bpy.context.collection.objects.link(poly_obj)
+        poly_obj.parent = pivot
 
-    # 2. Optional Crossbar across hollow top opening
+        bevel = poly_obj.modifiers.new(name="CraftBevel", type="BEVEL")
+        bevel.width = 0.0055
+        bevel.segments = 2
+        bevel.limit_method = "ANGLE"
+        bevel.angle_limit = math.radians(25.0)
+
     susp = rec["suspension"]
     if susp.get("crossbar"):
-        from mathutils import Vector
-
+        # Hand-whittled wooden toggle bar spanning top face aperture + vermilion silk lashing knot
         s_pt = Vector(susp["crossbar"]["start"])
         e_pt = Vector(susp["crossbar"]["end"])
         vec = e_pt - s_pt
         mid = (s_pt + e_pt) * 0.5
         bpy.ops.mesh.primitive_cylinder_add(
-            vertices=20,
-            radius=float(susp["crossbar"]["radius"]),
-            depth=vec.length,
+            vertices=16,
+            radius=float(susp["crossbar"]["radius"]) * 1.15,
+            depth=vec.length * 0.96,
             location=mid,
         )
         bar_obj = bpy.context.active_object
-        bar_obj.name = f"Crossbar_{rec['slug']}"
+        bar_obj.name = f"ToggleBar_{rec['slug']}"
         bar_obj.rotation_euler = vec.normalized().to_track_quat("Z", "Y").to_euler()
         bar_obj.data.materials.append(mats["inner_frame"])
         bar_obj.parent = pivot
 
-    # 3. Brass Eyelet Torus & Collar
-    eye_c = susp["eyelet_center"]
-    bpy.ops.mesh.primitive_torus_add(
-        major_radius=float(susp["eyelet_radius"]),
-        minor_radius=float(susp["eyelet_tube"]),
-        major_segments=32,
-        minor_segments=14,
-        location=tuple(eye_c),
-        rotation=(math.radians(90.0), 0.0, 0.0),
-    )
-    eye_obj = bpy.context.active_object
-    eye_obj.name = f"Brass_Eyelet_{rec['slug']}"
-    eye_obj.data.materials.append(mats["brass"])
-    eye_obj.parent = pivot
+        # Knotted silk collar around toggle bar midpoint
+        bpy.ops.mesh.primitive_torus_add(
+            major_radius=float(susp["crossbar"]["radius"]) * 1.38,
+            minor_radius=0.0068,
+            major_segments=24,
+            minor_segments=12,
+            location=(float(mid.x), float(mid.y), float(mid.z)),
+            rotation=(0.0, math.radians(90.0), 0.0),
+        )
+        knot_obj = bpy.context.active_object
+        knot_obj.name = f"SilkKnot_{rec['slug']}"
+        knot_obj.data.materials.append(mats["cord"])
+        knot_obj.parent = pivot
+        cord_start_z = float(mid.z) + float(susp["crossbar"]["radius"]) * 1.38
+    else:
+        # Vertex-hung solid keeps a tiny hammered brass eyelet ring at +Z apex
+        eye_c = susp["eyelet_center"]
+        bpy.ops.mesh.primitive_torus_add(
+            major_radius=float(susp["eyelet_radius"]) * 0.85,
+            minor_radius=float(susp["eyelet_tube"]),
+            major_segments=32,
+            minor_segments=14,
+            location=tuple(eye_c),
+            rotation=(math.radians(90.0), 0.0, 0.0),
+        )
+        eye_obj = bpy.context.active_object
+        eye_obj.name = f"Brass_Eyelet_{rec['slug']}"
+        eye_obj.data.materials.append(mats["brass"])
+        eye_obj.parent = pivot
+        cord_start_z = float(susp["cord_bottom"][2])
 
-    # 4. Vermilion Silk Cord extending upward
-    c_bot = susp["cord_bottom"]
     c_top = susp["cord_top"]
-    c_len = float(c_top[2]) - float(c_bot[2])
-    c_mid_z = float(c_bot[2]) + c_len * 0.5
+    c_len = float(c_top[2]) - cord_start_z
+    c_mid_z = cord_start_z + c_len * 0.5
     bpy.ops.mesh.primitive_cylinder_add(
         vertices=16,
         radius=float(susp["cord_radius"]),
@@ -306,22 +612,120 @@ def _create_polyhedron_objects(
     return pivot
 
 
+def _resolve_camera_spec(rec: dict[str, Any], camera_mode: str) -> dict[str, Any]:
+    """Resolve preset or study-tour stop dictionary for ``camera_mode``."""
+    if camera_mode == "axonometric":
+        return dict(rec["presets"]["axonometric_34"])
+    if camera_mode == "leonardo":
+        return dict(rec["presets"]["leonardo_1498"])
+    return dict(rec["study_tour"]["by_key"][camera_mode])
+
+
+def _smootherstep(p: float) -> float:
+    """Quintic C2 smootherstep on ``[0, 1]``."""
+    t = max(0.0, min(1.0, p))
+    return t * t * t * (t * (t * 6.0 - 15.0) + 10.0)
+
+
+def _compute_loop_frame_state(
+    stops: list[dict[str, Any]],
+    total_frames: int,
+    frame_idx: int,
+) -> tuple[object, object, float, float, float]:
+    """Compute seamless periodic camera + model sway state at ``frame_idx``."""
+    from mathutils import Quaternion, Vector
+
+    total_sec = sum(float(s.get("hold_sec", 3.0)) + float(s.get("move_sec", 1.9)) for s in stops)
+    t_cur = (frame_idx / float(max(total_frames, 1))) * total_sec
+
+    acc = 0.0
+    cur_idx = 0
+    in_move = False
+    local_frac = 0.0
+    for idx, s in enumerate(stops):
+        h_sec = float(s.get("hold_sec", 3.0))
+        m_sec = float(s.get("move_sec", 1.9))
+        if t_cur < acc + h_sec:
+            cur_idx = idx
+            in_move = False
+            local_frac = (t_cur - acc) / max(h_sec, 1e-6)
+            break
+        acc += h_sec
+        if t_cur < acc + m_sec:
+            cur_idx = idx
+            in_move = True
+            local_frac = (t_cur - acc) / max(m_sec, 1e-6)
+            break
+        acc += m_sec
+
+    s0 = stops[cur_idx]
+    s1 = stops[(cur_idx + 1) % len(stops)]
+    blend = _smootherstep(local_frac) if in_move else 0.0
+
+    pos0, tgt0 = Vector(s0["position"]), Vector(s0["target"])
+    pos1, tgt1 = Vector(s1["position"]), Vector(s1["target"])
+    off0, off1 = pos0 - tgt0, pos1 - tgt1
+    len0, len1 = max(off0.length, 0.2), max(off1.length, 0.2)
+    dir0, dir1 = off0.normalized(), off1.normalized()
+
+    q_step = dir0.rotation_difference(dir1)
+    q_cur = Quaternion().slerp(q_step, blend)
+    dir_cur = (q_cur @ dir0).normalized()
+    len_cur = len0 + (len1 - len0) * blend
+    tgt_cur = tgt0.lerp(tgt1, blend)
+    fov_cur = float(s0.get("fov_deg", 34.0)) + (float(s1.get("fov_deg", 34.0)) - float(s0.get("fov_deg", 34.0))) * blend
+
+    # Periodic integer harmonics guarantee zero-seam closure across frame N-1 -> 0
+    phase = 2.0 * math.pi * (frame_idx / float(max(total_frames, 1)))
+    dwell_env = 0.0 if in_move else math.sin(math.pi * local_frac)
+    amp = 0.35 + 0.65 * dwell_env
+
+    z_up = Vector((0.0, 0.0, 1.0))
+    right_ax = dir_cur.cross(z_up)
+    if right_ax.length < 1e-5:
+        right_ax = Vector((1.0, 0.0, 0.0))
+    else:
+        right_ax.normalize()
+    local_up = right_ax.cross(dir_cur).normalized()
+
+    yaw_rad = math.radians(1.1) * math.sin(3.0 * phase) * amp
+    pitch_rad = math.radians(0.7) * math.cos(2.0 * phase) * amp
+    dist_scale = 0.014 * math.sin(4.0 * phase) * amp
+    tgt_bias_z = 0.008 * math.sin(2.0 * phase) * dwell_env
+
+    q_yaw = Quaternion(z_up, yaw_rad)
+    q_pitch = Quaternion(right_ax, pitch_rad)
+    dir_cur = (q_pitch @ (q_yaw @ dir_cur)).normalized()
+    len_cur *= 1.0 + dist_scale
+    tgt_cur = tgt_cur + local_up * tgt_bias_z
+
+    pos_cur = tgt_cur + dir_cur * len_cur
+    sway_y = 0.012 * math.sin(2.0 * phase)
+    sway_x = 0.008 * math.cos(3.0 * phase)
+    return pos_cur, tgt_cur, fov_cur, sway_x, sway_y
+
+
 def _setup_camera(
     bpy: ModuleType,
     rec: dict[str, Any],
     camera_mode: str,
     *,
     is_turntable: bool,
-) -> object:
-    """Configure Cycles camera from ``leonardo_1498`` or ``axonometric_34`` preset."""
+    explode: float,
+    res: int = 0,
+) -> tuple[object, object]:
+    """Configure Cycles camera from preset or ``study_tour`` axis view."""
     from mathutils import Matrix, Vector
 
-    preset_key = "axonometric_34" if camera_mode == "axonometric" else "leonardo_1498"
-    preset = rec["presets"][preset_key]
+    preset = _resolve_camera_spec(rec, camera_mode)
 
     render = bpy.context.scene.render
-    res_x = 1920 if is_turntable else 1440
-    res_y = 1080 if is_turntable else 1800
+    if res > 0:
+        res_x, res_y = res, res
+    elif is_turntable:
+        res_x, res_y = 1920, 1080
+    else:
+        res_x, res_y = 1440, 1800
     render.resolution_x = res_x
     render.resolution_y = res_y
     render.resolution_percentage = 100
@@ -333,7 +737,7 @@ def _setup_camera(
 
     if preset.get("ortho"):
         cam_data.type = "ORTHO"
-        cam_data.ortho_scale = 2.85
+        cam_data.ortho_scale = 2.85 + float(explode) * 2.2
         cam_obj = bpy.data.objects.new("Studio_Camera", cam_data)
         bpy.context.collection.objects.link(cam_obj)
         cam_obj.location = pos
@@ -354,14 +758,11 @@ def _setup_camera(
         bpy.context.collection.objects.link(cam_obj)
 
         if (abs(sx) > 1e-4 or abs(sy) > 1e-4) and leo.get("right") and leo.get("up"):
-            # True architectural one-point perspective: preserve forward parallel planes,
-            # displace eye along (-sx, -sy), and apply matching Blender frustum shift.
             r_vec = Vector(leo["right"]).normalized()
             u_vec = Vector(leo["up"]).normalized()
             f_vec = Vector(leo.get("forward") or (tgt - pos)).normalized()
             dist = max((tgt - pos).length, 0.5)
-            pos_shifted = pos - r_vec * sx - u_vec * sy
-            cam_obj.location = pos_shifted
+            cam_obj.location = pos - r_vec * sx - u_vec * sy
             rot_m = Matrix((r_vec, u_vec, -f_vec)).transposed()
             cam_obj.rotation_euler = rot_m.to_euler()
             span_max = 2.0 * dist * math.tan(fov_rad * 0.5) * max(1.0, res_x / float(res_y))
@@ -373,15 +774,18 @@ def _setup_camera(
             cam_obj.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
 
     bpy.context.scene.camera = cam_obj
-    return cam_obj
+    return cam_obj, cam_data
 
 
-def _configure_cycles(bpy: ModuleType, samples: int) -> None:
+def _configure_cycles(bpy: ModuleType, samples: int, max_bounces: int = 8) -> None:
     """Enable Cycles with denoising and automatic GPU/CPU fallback."""
     scene = bpy.context.scene
     scene.render.engine = "CYCLES"
     scene.cycles.samples = samples
     scene.cycles.use_denoising = True
+    scene.cycles.max_bounces = max_bounces
+    scene.cycles.diffuse_bounces = min(max_bounces, 4)
+    scene.cycles.glossy_bounces = min(max_bounces, 4)
     try:
         prefs = bpy.context.preferences.addons["cycles"].preferences
         for dev_type in ("OPTIX", "CUDA", "HIP", "METAL"):
@@ -406,7 +810,6 @@ def render_studio_plates(args: argparse.Namespace) -> None:
     requested = [int(tok.strip()) for tok in args.plates.split(",") if tok.strip()]
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    preset_key = "axonometric_34" if args.camera == "axonometric" else "leonardo_1498"
 
     for pnum in requested:
         if pnum not in by_num:
@@ -415,16 +818,65 @@ def render_studio_plates(args: argparse.Namespace) -> None:
         rec = by_num[pnum]
         _clear_scene(bpy)
         mats = _build_bottega_materials(bpy)
-        cam_z = float(rec["presets"][preset_key]["position"][2])
-        leo_sy = float(rec.get("leonardo_camera", {}).get("shift_y", 0.0)) if args.camera == "leonardo" else 0.0
-        include_bench = (cam_z - leo_sy) > -0.20
+        cam_spec = _resolve_camera_spec(rec, args.camera)
+        cam_z = float(cam_spec["position"][2])
+        leo_sy = (
+            float(rec.get("leonardo_camera", {}).get("shift_y", 0.0))
+            if args.camera == "leonardo"
+            else 0.0
+        )
+        include_bench = (cam_z - leo_sy) > -0.20 if args.loop_frames == 0 else True
         _setup_chiaroscuro_lighting(bpy, mats, include_bench=include_bench)
-        pivot = _create_polyhedron_objects(bpy, bmesh, rec, mats)
-        _setup_camera(bpy, rec, args.camera, is_turntable=args.turntable > 0)
-        _configure_cycles(bpy, args.samples)
+        pivot = _create_polyhedron_objects(
+            bpy,
+            bmesh,
+            rec,
+            mats,
+            joinery_mode=args.joinery,
+            explode=args.explode,
+        )
+        cam_obj, cam_data = _setup_camera(
+            bpy,
+            rec,
+            args.camera,
+            is_turntable=(args.turntable > 0 or args.loop_frames > 0),
+            explode=args.explode,
+            res=args.res,
+        )
+        _configure_cycles(bpy, args.samples, max_bounces=args.max_bounces)
 
-        if args.turntable > 0:
-            tt_dir = args.output_dir / f"plate_{pnum:02d}_{args.camera}_turntable"
+        suffix_parts = [args.camera]
+        if rec.get("joinery") and args.joinery != "monolithic":
+            suffix_parts.append(args.joinery)
+        if args.explode > 1e-4:
+            suffix_parts.append("exploded")
+        suffix = "_".join(suffix_parts)
+
+        if args.loop_frames > 0:
+            loop_dir = args.output_dir / f"plate_{pnum:02d}_{suffix}_loop"
+            loop_dir.mkdir(parents=True, exist_ok=True)
+            stops = rec["study_tour"]["stops"]
+            bench_obj = bpy.data.objects.get("Bottega_Bench")
+            cam_data.type = "PERSP"
+            cam_data.shift_x = 0.0
+            cam_data.shift_y = 0.0
+            cam_data.sensor_fit = "VERTICAL"
+            for idx in range(args.loop_frames):
+                pos_f, tgt_f, fov_f, sway_x, sway_y = _compute_loop_frame_state(
+                    stops, args.loop_frames, idx
+                )
+                cam_obj.location = pos_f
+                cam_obj.rotation_euler = (tgt_f - pos_f).normalized().to_track_quat("-Z", "Y").to_euler()
+                cam_data.angle_y = math.radians(fov_f)
+                pivot.rotation_euler = (sway_x, sway_y, 0.0)
+                if bench_obj is not None:
+                    bench_obj.hide_render = pos_f[2] <= -0.20
+                out_file = loop_dir / f"frame_{idx:03d}.png"
+                bpy.context.scene.render.filepath = str(out_file)
+                bpy.ops.render.render(write_still=True)
+            print(f"[LOOP_RENDERED] {loop_dir} ({args.loop_frames} frames)")
+        elif args.turntable > 0:
+            tt_dir = args.output_dir / f"plate_{pnum:02d}_{suffix}_turntable"
             tt_dir.mkdir(parents=True, exist_ok=True)
             for idx in range(args.turntable):
                 pivot.rotation_euler[2] = (2.0 * math.pi * idx) / float(args.turntable)
@@ -432,7 +884,7 @@ def render_studio_plates(args: argparse.Namespace) -> None:
                 bpy.context.scene.render.filepath = str(out_file)
                 bpy.ops.render.render(write_still=True)
         else:
-            out_file = args.output_dir / f"plate_{pnum:02d}_{rec['catalog_slug']}_{rec['mode']}_{args.camera}.png"
+            out_file = args.output_dir / f"plate_{pnum:02d}_{rec['catalog_slug']}_{rec['mode']}_{suffix}.png"
             bpy.context.scene.render.filepath = str(out_file)
             bpy.ops.render.render(write_still=True)
             print(f"[RENDERED] {out_file}")

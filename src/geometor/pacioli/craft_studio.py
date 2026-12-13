@@ -865,6 +865,436 @@ def _alignment_presets(
     }
 
 
+def _unit_vec(vec: np.ndarray) -> np.ndarray:
+    """Return unit-length float64 copy of ``vec``."""
+    norm = float(np.linalg.norm(vec))
+    return vec / norm if norm > 1e-12 else np.array([0.0, -1.0, 0.0], dtype=np.float64)
+
+
+def _build_study_tour(
+    base_unit: Solid3D,
+    leonardo_cam: dict[str, Any],
+) -> dict[str, Any]:
+    """Build a short-travel 5-stop symmetry-axis tour in the plumb front hemisphere."""
+    verts = np.array(
+        [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_unit.vertices],
+        dtype=np.float64,
+    )
+    leo_pos = np.array(leonardo_cam["position"], dtype=np.float64)
+    leo_tgt = np.array(leonardo_cam["target"], dtype=np.float64)
+    d0 = _unit_vec(leo_pos - leo_tgt)
+    r_axis = 4.15
+
+    # Outward unit face normals in plumb Z-up space
+    face_normals: list[np.ndarray] = []
+    for f in base_unit.faces:
+        pts = verts[list(f)]
+        centroid = pts.mean(axis=0)
+        normal = np.cross(pts[1] - pts[0], pts[2] - pts[0])
+        if float(np.dot(normal, centroid)) < 0.0:
+            normal = -normal
+        face_normals.append(_unit_vec(normal))
+
+    face_candidates = [
+        fi for fi, nf in enumerate(face_normals)
+        if float(np.dot(nf, d0)) > 0.25 and abs(float(nf[2])) < 0.90
+    ]
+    if not face_candidates:
+        face_candidates = list(range(len(base_unit.faces)))
+    best_fi = max(face_candidates, key=lambda fi: float(np.dot(face_normals[fi], d0)))
+    n_f = face_normals[best_fi]
+    face_verts = base_unit.faces[best_fi]
+
+    # Unique undirected edges & vertex valences
+    edge_set: set[tuple[int, int]] = set()
+    valence: dict[int, int] = {i: 0 for i in range(len(verts))}
+    for f in base_unit.faces:
+        m = len(f)
+        for i in range(m):
+            a, b = int(f[i]), int(f[(i + 1) % m])
+            key = (min(a, b), max(a, b))
+            if key not in edge_set:
+                edge_set.add(key)
+                valence[a] += 1
+                valence[b] += 1
+
+    face_edges: set[tuple[int, int]] = set()
+    mf = len(face_verts)
+    for i in range(mf):
+        a, b = int(face_verts[i]), int(face_verts[(i + 1) % mf])
+        face_edges.add((min(a, b), max(a, b)))
+
+    def _edge_mid_dir(edge: tuple[int, int]) -> np.ndarray:
+        return _unit_vec(0.5 * (verts[edge[0]] + verts[edge[1]]))
+
+    edge_Pool = [
+        (e, _edge_mid_dir(e)) for e in sorted(face_edges)
+        if 0.50 < float(np.dot(_edge_mid_dir(e), n_f)) < 0.985 and float(_edge_mid_dir(e)[2]) > -0.35
+    ]
+    if not edge_Pool:
+        edge_Pool = [
+            (e, _edge_mid_dir(e)) for e in sorted(edge_set)
+            if 0.40 < float(np.dot(_edge_mid_dir(e), n_f)) < 0.985 and float(_edge_mid_dir(e)[2]) > -0.45
+        ]
+    if not edge_Pool:
+        edge_Pool = [(e, _edge_mid_dir(e)) for e in sorted(edge_set)]
+
+    best_edge, m_e = max(
+        edge_Pool,
+        key=lambda item: 0.35 * float(np.dot(item[1], n_f)) + 0.65 * float(np.dot(item[1], d0)),
+    )
+
+    vert_pool = [
+        (vi, _unit_vec(verts[vi])) for vi in best_edge
+        if 0.50 < float(np.dot(_unit_vec(verts[vi]), m_e)) < 0.985 and float(_unit_vec(verts[vi])[2]) > -0.45
+    ]
+    if not vert_pool:
+        vert_pool = [
+            (vi, _unit_vec(verts[vi])) for vi in range(len(verts))
+            if 0.45 < float(np.dot(_unit_vec(verts[vi]), m_e)) < 0.985 and float(_unit_vec(verts[vi])[2]) > -0.45
+        ]
+    if not vert_pool:
+        vert_pool = [(vi, _unit_vec(verts[vi])) for vi in best_edge]
+
+    best_vi, v_hat = max(
+        vert_pool,
+        key=lambda item: 0.35 * float(np.dot(item[1], m_e)) + 0.65 * float(np.dot(item[1], d0)),
+    )
+    v_pt = verts[best_vi]
+    val = valence[best_vi]
+
+    d_det = _unit_vec(v_hat * 0.88 + m_e * 0.38 + np.array([0.0, 0.0, 0.14], dtype=np.float64))
+    det_tgt = v_pt * 0.68
+    det_pos = det_tgt + d_det * 1.45
+
+    stops: list[dict[str, Any]] = [
+        {
+            "key": "leonardo_eye",
+            "label": "Leonardo's Eye (1498)",
+            "desc": "Calibrated 1498 Milan Ms. l.e. 210 hanging-cord viewpoint.",
+            "position": [round(float(x), 6) for x in leo_pos],
+            "target": [round(float(x), 6) for x in leo_tgt],
+            "fov_deg": round(float(leonardo_cam["fov_deg"]), 3),
+            "hold_sec": 3.2,
+            "move_sec": 2.0,
+        },
+        {
+            "key": "face_axis",
+            "label": f"{len(face_verts)}-Fold Face Axis",
+            "desc": f"Direct normal alignment onto a {len(face_verts)}-sided polygonal face.",
+            "position": [round(float(x * r_axis), 6) for x in n_f],
+            "target": [0.0, 0.0, 0.0],
+            "fov_deg": 32.0,
+            "hold_sec": 3.0,
+            "move_sec": 1.9,
+        },
+        {
+            "key": "edge_axis",
+            "label": "2-Fold Edge Bisector",
+            "desc": "Aligned along the dihedral edge bisector between neighboring faces.",
+            "position": [round(float(x * r_axis), 6) for x in m_e],
+            "target": [0.0, 0.0, 0.0],
+            "fov_deg": 32.0,
+            "hold_sec": 3.0,
+            "move_sec": 1.9,
+        },
+        {
+            "key": "vertex_axis",
+            "label": f"{val}-Fold Vertex Axis",
+            "desc": f"Straight down the {val}-valent corner axis where wooden struts meet.",
+            "position": [round(float(x * r_axis), 6) for x in v_hat],
+            "target": [0.0, 0.0, 0.0],
+            "fov_deg": 32.0,
+            "hold_sec": 3.0,
+            "move_sec": 1.9,
+        },
+        {
+            "key": "joinery_detail",
+            "label": "Joinery & Pin Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "position": [round(float(x), 6) for x in det_pos],
+            "target": [round(float(x), 6) for x in det_tgt],
+            "fov_deg": 30.0,
+            "hold_sec": 3.4,
+            "move_sec": 2.1,
+        },
+    ]
+    return {
+        "stops": stops,
+        "by_key": {s["key"]: s for s in stops},
+        "loop_sec": round(sum(float(s["hold_sec"]) + float(s["move_sec"]) for s in stops), 2),
+    }
+
+
+def _verify_piece_manifold(
+    verts: list[list[float]],
+    faces: list[list[int]],
+) -> tuple[bool, float, int]:
+    """Verify a decomposed wooden piece is a closed outward 2-manifold and return Euler chi."""
+    half_edges: dict[tuple[int, int], int] = {}
+    undirected_edges: set[tuple[int, int]] = set()
+    for f in faces:
+        k = len(f)
+        for i in range(k):
+            u, v = f[i], f[(i + 1) % k]
+            half_edges[(u, v)] = half_edges.get((u, v), 0) + 1
+            undirected_edges.add((u, v) if u < v else (v, u))
+
+    bad = [
+        he
+        for he, count in half_edges.items()
+        if count != 1 or (he[1], he[0]) not in half_edges
+    ]
+    pts = np.asarray(verts, dtype=np.float64)
+    vol = 0.0
+    for f in faces:
+        p0 = pts[f[0]]
+        for i in range(1, len(f) - 1):
+            p1, p2 = pts[f[i]], pts[f[i + 1]]
+            vol += float(np.dot(p0, np.cross(p1, p2))) / 6.0
+    chi = len(verts) - len(undirected_edges) + len(faces)
+    return (len(bad) == 0 and vol > 0.0), vol, chi
+
+
+def _deterministic_tone_seed(idx: int, total: int) -> float:
+    """Return deterministic wood-tone seed in [0, 1) using golden-ratio quasirandom steps."""
+    phi_inv = (math.sqrt(5.0) - 1.0) / 2.0
+    return round(((idx + 1) * phi_inv + 0.13 * (total % 7)) % 1.0, 4)
+
+
+def decompose_edge_bars(
+    base_plumb: Solid3D,
+    *,
+    aperture_float: float,
+    shell_float: float,
+    seam_inset: float = 0.0020,
+) -> list[dict[str, Any]]:
+    """Decompose a hollow Solid3D into E individual compound-mitered solid wooden edge bars.
+
+    Each bar fuses the two face half-wedges meeting along undirected edge ``(u, v)`` into
+    a closed 12-vertex, 10-quad, 20-edge convex-section prism (Euler ``chi = 2``) with
+    ``outer_face``, ``window_reveal``, ``inner_face``, and compound ``miter_end_grain`` caps.
+    """
+    pts = np.array(
+        [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_plumb.vertices],
+        dtype=np.float64,
+    )
+    half_edge_face: dict[tuple[int, int], tuple[int, np.ndarray]] = {}
+    for fi, face in enumerate(base_plumb.faces):
+        k = len(face)
+        centroid = np.mean(pts[list(face)], axis=0)
+        for i in range(k):
+            u, v = face[i], face[(i + 1) % k]
+            half_edge_face[(u, v)] = (fi, centroid)
+
+    undirected = sorted({(min(u, v), max(u, v)) for u, v in half_edge_face})
+    bars: list[dict[str, Any]] = []
+    n_bars = len(undirected)
+
+    for idx, (u, v) in enumerate(undirected):
+        if (u, v) not in half_edge_face or (v, u) not in half_edge_face:
+            raise ValueError(f"Non-manifold edge ({u}, {v}) in {base_plumb.slug}")
+        _, c_a = half_edge_face[(u, v)]
+        _, c_b = half_edge_face[(v, u)]
+
+        vu = pts[u]
+        vv = pts[v]
+        vup = vu * shell_float
+        vvp = vv * shell_float
+
+        wau = c_a + aperture_float * (vu - c_a)
+        wav = c_a + aperture_float * (vv - c_a)
+        waup = wau * shell_float
+        wavp = wav * shell_float
+
+        wbu = c_b + aperture_float * (vu - c_b)
+        wbv = c_b + aperture_float * (vv - c_b)
+        wbup = wbu * shell_float
+        wbvp = wbv * shell_float
+
+        edge_vec = vv - vu
+        edge_len = float(np.linalg.norm(edge_vec))
+        grain = edge_vec / max(edge_len, 1e-12)
+
+        # Pull miter end caps subtly inward along grain axis for crisp physical joinery shadow seams
+        shift_u = grain * seam_inset
+        shift_v = -grain * seam_inset
+
+        bar_pts = [
+            vu + shift_u,    # 0: outer u
+            vv + shift_v,    # 1: outer v
+            vup + shift_u,   # 2: inner u
+            vvp + shift_v,   # 3: inner v
+            wau + shift_u,   # 4: outer window a @ u
+            wav + shift_v,   # 5: outer window a @ v
+            waup + shift_u,  # 6: inner window a @ u
+            wavp + shift_v,  # 7: inner window a @ v
+            wbu + shift_u,   # 8: outer window b @ u
+            wbv + shift_v,   # 9: outer window b @ v
+            wbup + shift_u,  # 10: inner window b @ u
+            wbvp + shift_v,  # 11: inner window b @ v
+        ]
+        verts_list = [[round(float(x), 6) for x in p] for p in bar_pts]
+        faces_list = [
+            [0, 1, 5, 4],     # outer face a
+            [4, 5, 7, 6],     # window reveal a
+            [3, 2, 6, 7],     # inner face a
+            [1, 0, 8, 9],     # outer face b
+            [9, 8, 10, 11],   # window reveal b
+            [2, 3, 11, 10],   # inner face b
+            [0, 4, 6, 2],     # miter end grain u (side a)
+            [0, 2, 10, 8],    # miter end grain u (side b)
+            [1, 3, 7, 5],     # miter end grain v (side a)
+            [1, 9, 11, 3],    # miter end grain v (side b)
+        ]
+        face_roles = [
+            "outer_face",
+            "window_reveal",
+            "inner_face",
+            "outer_face",
+            "window_reveal",
+            "inner_face",
+            "miter_end_grain",
+            "miter_end_grain",
+            "miter_end_grain",
+            "miter_end_grain",
+        ]
+
+        ok, vol, chi = _verify_piece_manifold(verts_list, faces_list)
+        if not ok or chi != 2:
+            raise RuntimeError(
+                f"Edge bar ({u}, {v}) failed manifold check: ok={ok}, vol={vol}, chi={chi}"
+            )
+
+        mid = 0.5 * (vu + vv)
+        exp_dir = mid / max(float(np.linalg.norm(mid)), 1e-12)
+        centroid = np.mean(np.asarray(bar_pts, dtype=np.float64), axis=0)
+        bars.append(
+            {
+                "id": f"bar_{idx:02d}_{u}_{v}",
+                "edge": [int(u), int(v)],
+                "vertices": verts_list,
+                "faces": faces_list,
+                "face_roles": face_roles,
+                "grain_axis": [round(float(x), 6) for x in grain],
+                "explode_dir": [round(float(x), 6) for x in exp_dir],
+                "centroid": [round(float(x), 6) for x in centroid],
+                "tone_seed": _deterministic_tone_seed(idx, n_bars),
+            }
+        )
+    return bars
+
+
+def decompose_face_boards(
+    base_plumb: Solid3D,
+    *,
+    aperture_float: float,
+    shell_float: float,
+    seam_inset: float = 0.0018,
+) -> list[dict[str, Any]]:
+    """Decompose a hollow Solid3D into F separate beveled polygonal wooden face frames.
+
+    Each frame ring is a closed genus-1 manifold (Euler ``chi = 0``) bounded by ``4k``
+    quads: ``outer_face``, ``inner_face``, ``window_reveal``, and ``dihedral_seam``.
+    """
+    pts = np.array(
+        [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_plumb.vertices],
+        dtype=np.float64,
+    )
+    boards: list[dict[str, Any]] = []
+    n_faces = len(base_plumb.faces)
+
+    for fi, face in enumerate(base_plumb.faces):
+        k = len(face)
+        face_pts = pts[list(face)]
+        c_f = np.mean(face_pts, axis=0)
+        p0, p1, p2 = face_pts[0], face_pts[1], face_pts[2]
+        normal = np.cross(p1 - p0, p2 - p0)
+        n_len = float(np.linalg.norm(normal))
+        n_unit = normal / max(n_len, 1e-12)
+        if float(np.dot(n_unit, c_f)) < 0.0:
+            n_unit = -n_unit
+
+        inward_shift = -n_unit * seam_inset
+        board_pts: list[np.ndarray] = []
+        # Indices: 0..k-1 V_m, k..2k-1 V'_m, 2k..3k-1 W_m, 3k..4k-1 W'_m
+        v_outer = [pts[vi] + inward_shift for vi in face]
+        v_inner = [pts[vi] * shell_float + inward_shift for vi in face]
+        w_outer = [c_f + aperture_float * (pts[vi] - c_f) + inward_shift for vi in face]
+        w_inner = [(c_f + aperture_float * (pts[vi] - c_f)) * shell_float + inward_shift for vi in face]
+        board_pts.extend(v_outer)
+        board_pts.extend(v_inner)
+        board_pts.extend(w_outer)
+        board_pts.extend(w_inner)
+
+        verts_list = [[round(float(x), 6) for x in p] for p in board_pts]
+        faces_list: list[list[int]] = []
+        face_roles: list[str] = []
+        for m in range(k):
+            mn = (m + 1) % k
+            faces_list.append([m, mn, 2 * k + mn, 2 * k + m])
+            face_roles.append("outer_face")
+            faces_list.append([k + mn, k + m, 3 * k + m, 3 * k + mn])
+            face_roles.append("inner_face")
+            faces_list.append([2 * k + m, 2 * k + mn, 3 * k + mn, 3 * k + m])
+            face_roles.append("window_reveal")
+            faces_list.append([mn, m, k + m, k + mn])
+            face_roles.append("dihedral_seam")
+
+        ok, vol, chi = _verify_piece_manifold(verts_list, faces_list)
+        if not ok or chi != 0:
+            raise RuntimeError(
+                f"Face board {fi} failed genus-1 manifold check: ok={ok}, vol={vol}, chi={chi}"
+            )
+
+        g_vec = p1 - p0
+        grain = g_vec / max(float(np.linalg.norm(g_vec)), 1e-12)
+        exp_dir = c_f / max(float(np.linalg.norm(c_f)), 1e-12)
+        centroid = np.mean(np.asarray(board_pts, dtype=np.float64), axis=0)
+        boards.append(
+            {
+                "id": f"board_{fi:02d}_{k}gon",
+                "face_index": fi,
+                "sides": k,
+                "vertices": verts_list,
+                "faces": faces_list,
+                "face_roles": face_roles,
+                "grain_axis": [round(float(x), 6) for x in grain],
+                "explode_dir": [round(float(x), 6) for x in exp_dir],
+                "centroid": [round(float(x), 6) for x in centroid],
+                "tone_seed": _deterministic_tone_seed(fi, n_faces),
+            }
+        )
+    return boards
+
+
+def _build_joint_pins(
+    base_plumb: Solid3D,
+    *,
+    shell_float: float,
+) -> list[dict[str, Any]]:
+    """Compute walnut corner treenail dowel pins locking mitered joints at every vertex."""
+    pts = np.array(
+        [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_plumb.vertices],
+        dtype=np.float64,
+    )
+    pins: list[dict[str, Any]] = []
+    for vi, p in enumerate(pts):
+        p_norm = float(np.linalg.norm(p))
+        r_unit = p / max(p_norm, 1e-12)
+        pins.append(
+            {
+                "id": f"pin_{vi:02d}",
+                "vertex_index": vi,
+                "start": [round(float(x), 6) for x in (p * 0.996)],
+                "end": [round(float(x), 6) for x in (p * (shell_float + 0.014))],
+                "explode_dir": [round(float(x), 6) for x in r_unit],
+                "radius": 0.0085,
+            }
+        )
+    return pins
+
+
 def _solid_to_scene_mesh_payload(solid_unit: Solid3D) -> dict[str, Any]:
     """Serialize unit-radius plumb-hung Solid3D into JSON vertices, faces, roles, and edges."""
     verts = [
@@ -935,6 +1365,13 @@ def build_renaissance_studio_bundle(
             ap_cut = ap_val
 
         cut_sheet = compute_cut_sheet(spec, aperture_val=ap_cut, shell_val=shell)
+        assert spec.catalog_slug is not None
+        plumb_cfg = get_plumb_config(spec.catalog_slug)
+        base_unit = transform_solid_to_plumb(
+            build_catalog_solid(spec.catalog_slug),
+            plumb_cfg.basis_rows,
+            circumradius=sp.Integer(1),
+        )
         solid_unit, plumb = build_plumb_solid(
             spec,
             aperture_val=ap_val,
@@ -951,6 +1388,23 @@ def build_renaissance_studio_bundle(
         ok_manifold, signed_vol = verify_watertight_manifold(solid_mm)
         if not ok_manifold:
             raise RuntimeError(f"Plate {pnum:02d} failed watertight manifold check (vol={signed_vol})")
+
+        joinery_payload: dict[str, Any] | None = None
+        if spec.mode == "vacuum":
+            sh_float = float(shell.evalf())
+            joinery_payload = {
+                "edge_bars": decompose_edge_bars(
+                    base_unit,
+                    aperture_float=ap_val,
+                    shell_float=sh_float,
+                ),
+                "face_boards": decompose_face_boards(
+                    base_unit,
+                    aperture_float=ap_val,
+                    shell_float=sh_float,
+                ),
+                "pins": _build_joint_pins(base_unit, shell_float=sh_float),
+            }
 
         stem = f"plate_{pnum:02d}_{spec.catalog_slug}_{spec.mode}"
         obj_path, mtl_path = export_craft_obj_mtl(
@@ -970,6 +1424,7 @@ def build_renaissance_studio_bundle(
             plumb.basis_rows,
         )
         presets = _alignment_presets(spec.catalog_slug or "", leonardo_cam)
+        study_tour = _build_study_tour(base_unit, leonardo_cam)
         suspension = _suspension_geometry(
             solid_unit,
             plumb,
@@ -1002,9 +1457,11 @@ def build_renaissance_studio_bundle(
                     "stl": f"models/{stl_path.name}",
                 },
                 "mesh": _solid_to_scene_mesh_payload(solid_unit),
+                "joinery": joinery_payload,
                 "suspension": suspension,
                 "leonardo_camera": leonardo_cam,
                 "presets": presets,
+                "study_tour": study_tour,
                 "cut_sheet": asdict(cut_sheet),
             }
         )

@@ -1,7 +1,7 @@
 /* Interactive Leonardo Model-to-Drawing Overlay Compare Lab */
 (() => {
-  const STATIC_BASE = "../_static/leonardo_compare";
-  const IMG_BASE = "../_images";
+  const STATIC_BASE = "../../_static/leonardo_compare";
+  const IMG_BASE = "../../_images";
 
   function mountLeonardoCompareLab() {
     const root = document.getElementById("leonardoCompareLab");

@@ -14,6 +14,7 @@ import sympy as sp
 from geometor.pacioli.craft_studio import (
     DEFAULT_SHELL,
     WORKSHOP_CIRCUMRADIUS_MM,
+    _verify_piece_manifold,
     build_plumb_solid,
     compute_cut_sheet,
     verify_watertight_manifold,
@@ -149,3 +150,73 @@ def test_studio_scene_json_and_exported_craft_models() -> None:
                 r = math.sqrt(floats[vi] ** 2 + floats[vi + 1] ** 2 + floats[vi + 2] ** 2)
                 max_r = max(max_r, r)
         assert max_r == pytest.approx(100.0, abs=0.05)
+
+
+def test_multi_piece_wood_joinery_manifolds_and_counts() -> None:
+    """Verify every decomposed wooden edge bar (chi=2) and face board (chi=0) is a watertight manifold."""
+    expected_counts = {
+        2: (6, 4, 4),
+        8: (12, 6, 8),
+        16: (12, 8, 6),
+        22: (30, 20, 12),
+        28: (30, 12, 20),
+        36: (48, 26, 24),
+    }
+    data = json.loads(SCENE_PATH.read_text(encoding="utf-8"))
+    by_num = {int(s["plate_num"]): s for s in data["solids"]}
+
+    for pnum, (n_edges, n_faces, n_verts) in expected_counts.items():
+        rec = by_num[pnum]
+        joinery = rec["joinery"]
+        assert joinery is not None
+        bars = joinery["edge_bars"]
+        boards = joinery["face_boards"]
+        pins = joinery["pins"]
+        assert len(bars) == n_edges
+        assert len(boards) == n_faces
+        assert len(pins) == n_verts
+
+        for bar in bars:
+            ok, vol, chi = _verify_piece_manifold(bar["vertices"], bar["faces"])
+            assert ok and vol > 0.0 and chi == 2, f"Plate {pnum} {bar['id']}: ok={ok}, vol={vol}, chi={chi}"
+            assert math.isclose(math.sqrt(sum(c * c for c in bar["grain_axis"])), 1.0, abs_tol=1e-4)
+            assert math.isclose(math.sqrt(sum(c * c for c in bar["explode_dir"])), 1.0, abs_tol=1e-4)
+            assert {"outer_face", "window_reveal", "inner_face", "miter_end_grain"} == set(bar["face_roles"])
+
+        for board in boards:
+            ok, vol, chi = _verify_piece_manifold(board["vertices"], board["faces"])
+            assert ok and vol > 0.0 and chi == 0, f"Plate {pnum} {board['id']}: ok={ok}, vol={vol}, chi={chi}"
+            assert math.isclose(math.sqrt(sum(c * c for c in board["grain_axis"])), 1.0, abs_tol=1e-4)
+            assert math.isclose(math.sqrt(sum(c * c for c in board["explode_dir"])), 1.0, abs_tol=1e-4)
+            assert {"outer_face", "window_reveal", "inner_face", "dihedral_seam"} == set(board["face_roles"])
+
+
+def test_study_tour_short_travel_and_axes() -> None:
+    """Verify every pilot solid carries a 5-stop short-travel symmetry-axis tour."""
+    expected_keys = ["leonardo_eye", "face_axis", "edge_axis", "vertex_axis", "joinery_detail"]
+    data = json.loads(SCENE_PATH.read_text(encoding="utf-8"))
+    for rec in data["solids"]:
+        tour = rec["study_tour"]
+        stops = tour["stops"]
+        assert [s["key"] for s in stops] == expected_keys
+        assert set(tour["by_key"].keys()) == set(expected_keys)
+        assert tour["loop_sec"] > 10.0
+
+        dirs: list[tuple[float, float, float]] = []
+        for s in stops:
+            dx = float(s["position"][0]) - float(s["target"][0])
+            dy = float(s["position"][1]) - float(s["target"][1])
+            dz = float(s["position"][2]) - float(s["target"][2])
+            norm = math.sqrt(dx * dx + dy * dy + dz * dz)
+            assert norm > 0.8
+            dirs.append((dx / norm, dy / norm, dz / norm))
+
+        for i in range(len(dirs)):
+            a = dirs[i]
+            b = dirs[(i + 1) % len(dirs)]
+            dot = max(-1.0, min(1.0, a[0] * b[0] + a[1] * b[1] + a[2] * b[2]))
+            ang_deg = math.degrees(math.acos(dot))
+            assert ang_deg < 65.0, (
+                f"Plate {rec['plate_num']} step {expected_keys[i]}->{expected_keys[(i + 1) % len(dirs)]} "
+                f"exceeded short-travel bound: {ang_deg:.2f} deg"
+            )

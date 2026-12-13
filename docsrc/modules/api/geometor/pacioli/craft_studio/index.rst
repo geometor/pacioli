@@ -49,6 +49,8 @@ Functions
    geometor.pacioli.craft_studio.verify_watertight_manifold
    geometor.pacioli.craft_studio.export_craft_obj_mtl
    geometor.pacioli.craft_studio.export_craft_stl_binary
+   geometor.pacioli.craft_studio.decompose_edge_bars
+   geometor.pacioli.craft_studio.decompose_face_boards
    geometor.pacioli.craft_studio.build_renaissance_studio_bundle
    geometor.pacioli.craft_studio.main
 
@@ -324,6 +326,23 @@ Module Contents
 .. py:function:: export_craft_stl_binary(solid: geometor.polyhedra.Solid3D, stl_path: pathlib.Path, *, title: str) -> pathlib.Path
 
    Export a watertight Solid3D as a binary little-endian STL (in mm).
+
+
+.. py:function:: decompose_edge_bars(base_plumb: geometor.polyhedra.Solid3D, *, aperture_float: float, shell_float: float, seam_inset: float = 0.002) -> list[dict[str, Any]]
+
+   Decompose a hollow Solid3D into E individual compound-mitered solid wooden edge bars.
+
+   Each bar fuses the two face half-wedges meeting along undirected edge ``(u, v)`` into
+   a closed 12-vertex, 10-quad, 20-edge convex-section prism (Euler ``chi = 2``) with
+   ``outer_face``, ``window_reveal``, ``inner_face``, and compound ``miter_end_grain`` caps.
+
+
+.. py:function:: decompose_face_boards(base_plumb: geometor.polyhedra.Solid3D, *, aperture_float: float, shell_float: float, seam_inset: float = 0.0018) -> list[dict[str, Any]]
+
+   Decompose a hollow Solid3D into F separate beveled polygonal wooden face frames.
+
+   Each frame ring is a closed genus-1 manifold (Euler ``chi = 0``) bounded by ``4k``
+   quads: ``outer_face``, ``inner_face``, ``window_reveal``, and ``dihedral_seam``.
 
 
 .. py:function:: build_renaissance_studio_bundle(repo_root: pathlib.Path, *, shell: sympy.Expr = DEFAULT_SHELL) -> dict[str, Any]

@@ -551,6 +551,8 @@
     </a>
 
     <div class="viewer-quick-bar">
+      <button id="tourToggleBtn" class="cutaway-btn" type="button" title="Seamless Short-Travel Symmetry-Axis Tour with Human Dwell (T)">&#9654; Axis Loop <span class="kbd-badge">T</span></button>
+      <button id="snapshotBtn" class="cutaway-btn" type="button" title="Save Instant 3D PNG Snapshot (S)">&#128247; Snapshot <span class="kbd-badge">S</span></button>
       <button id="cordToggleBtn" class="cutaway-btn cord-active" type="button" title="Toggle Vermilion Silk Cord, Brass Eyelet &amp; Plumb Axis (C)">&#9675; Cord &amp; Plumb <span class="kbd-badge">C</span></button>
       <button id="spinToggleBtn" class="cutaway-btn" type="button" title="Spin Suspended Polyhedron Around Vertical Cord Axis (R)">&#8635; Spin <span class="kbd-badge">R</span></button>
       <button id="orthoToggleBtn" class="cutaway-btn" type="button" title="Switch Perspective &harr; Orthographic Axonometric (O)">&#9645; Ortho <span class="kbd-badge">O</span></button>
@@ -563,8 +565,8 @@
 
     <nav class="suite-nav" aria-label="Pacioli Navigation">
       <a href="index.html" class="suite-link">Home</a>
-      <a href="studio/index.html" class="suite-link">Craft Guide</a>
-      <a href="compare/index.html" class="suite-link">Compare Lab</a>
+      <a href="studies/leonardo_studio/index.html" class="suite-link">Craft Guide</a>
+      <a href="studies/leonardo_compare/index.html" class="suite-link">Compare Lab</a>
       <a href="de_divina_proportione/plates/polyhedra/index.html" class="suite-link">60 Plates</a>
       <a href="leonardo-studio-3d.html" class="suite-link is-active">&#9670; 3D Studio</a>
     </nav>
@@ -584,6 +586,11 @@
         <button type="button" class="pill-btn" data-mode="solidum">Solidum</button>
         <button type="button" class="pill-btn active" data-mode="vacuum">Vacuum</button>
       </div>
+      <div class="mode-pills tabs-3" id="joineryPills" style="margin-top:6px;">
+        <button type="button" class="pill-btn active" data-joinery="edge_bars" title="Individual compound-mitered wooden struts">Edge Struts</button>
+        <button type="button" class="pill-btn" data-joinery="face_boards" title="Separate beveled polygon frames">Face Rings</button>
+        <button type="button" class="pill-btn" data-joinery="monolithic" title="Single unified manifold shell">Unified</button>
+      </div>
       <div class="solid-grid" id="familyButtons"></div>
     </div>
 
@@ -593,8 +600,23 @@
     </div>
 
     <div>
-      <div class="panel-heading">Suspension &amp; Motion</div>
+      <div class="panel-heading">
+        <span>Axis Study Tour</span>
+        <span style="color:var(--brass);font-size:0.64rem;">Short Moves</span>
+      </div>
+      <div class="preset-grid" id="axisTourButtons"></div>
+    </div>
+
+    <div>
+      <div class="panel-heading">Suspension, Joinery &amp; Motion</div>
       <div class="sec-box">
+        <div class="slider-row">
+          <div class="slider-hdr">
+            <span>Explode Joinery Assembly</span>
+            <span class="slider-val" id="explodeVal">0%</span>
+          </div>
+          <input type="range" id="explodeSlider" min="0" max="35" step="1" value="0" />
+        </div>
         <label class="toggle-row">
           <span>Vermilion Silk Cord &amp; Eyelet</span>
           <input type="checkbox" id="chkCord" checked />
@@ -606,6 +628,10 @@
         <label class="toggle-row">
           <span>Gentle Pendulum Sway</span>
           <input type="checkbox" id="chkSway" />
+        </label>
+        <label class="toggle-row">
+          <span>Human Breathing &amp; Sway (Tour)</span>
+          <input type="checkbox" id="chkHumanMotion" checked />
         </label>
         <div class="slider-row">
           <div class="slider-hdr">
@@ -626,7 +652,7 @@
 
     <div style="font-size:0.68rem;color:var(--text-muted);line-height:1.45;">
       <strong>Orbit:</strong> Left Drag &middot; <strong>Pan:</strong> Right Drag &middot; <strong>Zoom:</strong> Scroll<br>
-      <strong>Keys:</strong> <span class="kbd-badge">1–5</span> Presets &middot; <span class="kbd-badge">Space</span> Solid/Hollow
+      <strong>Keys:</strong> <span class="kbd-badge">1–5</span> Presets &middot; <span class="kbd-badge">T</span> Tour &middot; <span class="kbd-badge">S</span> Snap &middot; <span class="kbd-badge">Space</span> Solid/Hollow
     </div>
   </aside>
 
@@ -752,13 +778,16 @@
       outer_frame: new THREE.MeshStandardMaterial({ color: 0xdcc088, roughness: 0.44, metalness: 0.03 }),
       window_reveal: new THREE.MeshStandardMaterial({ color: 0x9c7442, roughness: 0.54, metalness: 0.04 }),
       inner_frame: new THREE.MeshStandardMaterial({ color: 0x614226, roughness: 0.62, metalness: 0.03 }),
+      end_grain: new THREE.MeshStandardMaterial({ color: 0x6b4722, roughness: 0.68, metalness: 0.02 }),
+      walnut_pin: new THREE.MeshStandardMaterial({ color: 0x3b2412, roughness: 0.46, metalness: 0.03 }),
       truncation: new THREE.MeshStandardMaterial({ color: 0xd4c3a4, roughness: 0.44, metalness: 0.04 }),
       brass: new THREE.MeshStandardMaterial({ color: 0xd9ad4e, roughness: 0.24, metalness: 0.86 }),
       cord: new THREE.MeshStandardMaterial({ color: 0xc93b2b, roughness: 0.68, metalness: 0.02 }),
-      edgeLine: new THREE.LineBasicMaterial({ color: 0x261a10, transparent: true, opacity: 0.52 }),
+      edgeLine: new THREE.LineBasicMaterial({ color: 0x261a10, transparent: true, opacity: 0.56 }),
     };
     const ROLE_MAT_LIST = [MATS.base, MATS.outer_frame, MATS.window_reveal, MATS.inner_frame, MATS.truncation];
     const ROLE_INDEX = { base: 0, outer_frame: 1, window_reveal: 2, inner_frame: 3, truncation: 4 };
+    const PIECE_ROLE_INDEX = { outer_face: 0, window_reveal: 1, inner_face: 2, miter_end_grain: 3, dihedral_seam: 3 };
 
     // Root Pivots for Plumb Suspension & Spin
     const topHookPivot = new THREE.Group();
@@ -817,36 +846,37 @@
     let solidsByPlate = new Map();
     let currentFamily = 'tetrahedron';
     let currentMode = 'vacuum';
+    let currentJoinery = 'edge_bars';
     let currentPresetKey = 'leonardo_1498';
     let currentCraftTab = 'wood_strip_joinery';
+    let explodeAmount = 0.0;
+    let explodablePieces = [];
     let showCord = true;
     let showPlumb = true;
     let showEdges = true;
     let enableSway = false;
+    let humanMotion = true;
+    let tourPlaying = false;
+    let tourElapsed = 0.0;
+    let currentTourKey = null;
+    let glideState = null;
     let showBackdrop = false;
     let spinRpm = 0.0;
     let spinAngle = 0.0;
 
-    function buildMeshForRecord(rec) {
-      while (solidGroup.children.length) solidGroup.remove(solidGroup.children[0]);
-      while (cordGroup.children.length) cordGroup.remove(cordGroup.children[0]);
-      edgeLinesObj = null;
-
-      const verts = rec.mesh.vertices.map(toThree);
+    function buildFlatMesh(vertsThree, faces, faceRoles, roleMap, matList) {
       const positions = [];
       const normals = [];
-      const groups = [];
-      let triCursor = 0;
+      const buckets = {};
+      for (let mIdx = 0; mIdx < matList.length; mIdx++) buckets[mIdx] = [];
 
-      // Build flat-shaded triangle soup grouped by face role
-      const buckets = { 0: [], 1: [], 2: [], 3: [], 4: [] };
-      rec.mesh.faces.forEach((face, fi) => {
-        const role = rec.mesh.face_roles[fi] || 'base';
-        const matIdx = ROLE_INDEX[role] ?? 0;
-        const p0 = verts[face[0]];
+      faces.forEach((face, fi) => {
+        const role = faceRoles[fi] || 'outer_face';
+        const matIdx = roleMap[role] ?? 0;
+        const p0 = vertsThree[face[0]];
         for (let i = 1; i < face.length - 1; i++) {
-          const p1 = verts[face[i]];
-          const p2 = verts[face[i + 1]];
+          const p1 = vertsThree[face[i]];
+          const p2 = vertsThree[face[i + 1]];
           const e1 = new THREE.Vector3().subVectors(p1, p0);
           const e2 = new THREE.Vector3().subVectors(p2, p0);
           const n = new THREE.Vector3().crossVectors(e1, e2).normalize();
@@ -855,9 +885,10 @@
       });
 
       const geom = new THREE.BufferGeometry();
-      for (let mIdx = 0; mIdx < 5; mIdx++) {
+      let triCursor = 0;
+      for (let mIdx = 0; mIdx < matList.length; mIdx++) {
         const b = buckets[mIdx];
-        if (!b.length) continue;
+        if (!b || !b.length) continue;
         const start = triCursor;
         for (let k = 0; k < b.length; k += 4) {
           const p0 = b[k], p1 = b[k + 1], p2 = b[k + 2], n = b[k + 3];
@@ -869,59 +900,131 @@
       }
       geom.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
       geom.setAttribute('normal', new THREE.Float32BufferAttribute(normals, 3));
+      const mesh = new THREE.Mesh(geom, matList);
+      mesh.castShadow = true;
+      mesh.receiveShadow = true;
+      return mesh;
+    }
 
-      const polyMesh = new THREE.Mesh(geom, ROLE_MAT_LIST);
-      polyMesh.castShadow = true;
-      polyMesh.receiveShadow = true;
-      solidGroup.add(polyMesh);
-
-      // Crisp Ink Edge Overlay
-      const edgePts = [];
-      rec.mesh.edges.forEach(([u, v]) => {
-        const a = verts[u], b = verts[v];
-        edgePts.push(a.x, a.y, a.z, b.x, b.y, b.z);
+    function applyExplodeOffsets() {
+      explodablePieces.forEach(({ obj, dir, weight }) => {
+        obj.position.copy(dir).multiplyScalar(explodeAmount * weight);
       });
-      const edgeGeom = new THREE.BufferGeometry();
-      edgeGeom.setAttribute('position', new THREE.Float32BufferAttribute(edgePts, 3));
-      edgeLinesObj = new THREE.LineSegments(edgeGeom, MATS.edgeLine);
-      edgeLinesObj.visible = showEdges;
-      solidGroup.add(edgeLinesObj);
+    }
 
-      // Hanging Silk Cord, Brass Eyelet & Optional Crossbar
+    function buildMeshForRecord(rec) {
+      while (solidGroup.children.length) solidGroup.remove(solidGroup.children[0]);
+      while (cordGroup.children.length) cordGroup.remove(cordGroup.children[0]);
+      edgeLinesObj = null;
+      explodablePieces = [];
+
+      const useJoinery = Boolean(rec.joinery && currentJoinery !== 'monolithic');
+      if (useJoinery) {
+        const pieces = rec.joinery[currentJoinery] || [];
+        const edgeHost = new THREE.Group();
+        pieces.forEach(piece => {
+          const holder = new THREE.Group();
+          const pVerts = piece.vertices.map(toThree);
+          const seed = piece.tone_seed ?? 0.5;
+          const gain = 0.88 + 0.24 * seed;
+          const outerPieceMat = new THREE.MeshStandardMaterial({
+            color: new THREE.Color(0.84 * gain, 0.68 * gain, 0.43 * gain),
+            roughness: 0.42 + (seed - 0.5) * 0.1,
+            metalness: 0.02,
+          });
+          const pMatList = [outerPieceMat, MATS.window_reveal, MATS.inner_frame, MATS.end_grain];
+          holder.add(buildFlatMesh(pVerts, piece.faces, piece.face_roles, PIECE_ROLE_INDEX, pMatList));
+
+          const edgePts = [];
+          const seenE = new Set();
+          piece.faces.forEach(f => {
+            for (let i = 0; i < f.length; i++) {
+              const u = f[i], v = f[(i + 1) % f.length];
+              const key = u < v ? `${u}_${v}` : `${v}_${u}`;
+              if (!seenE.has(key)) {
+                seenE.add(key);
+                const a = pVerts[u], b = pVerts[v];
+                edgePts.push(a.x, a.y, a.z, b.x, b.y, b.z);
+              }
+            }
+          });
+          const eGeom = new THREE.BufferGeometry();
+          eGeom.setAttribute('position', new THREE.Float32BufferAttribute(edgePts, 3));
+          const eLine = new THREE.LineSegments(eGeom, MATS.edgeLine);
+          eLine.visible = showEdges;
+          holder.add(eLine);
+
+          solidGroup.add(holder);
+          explodablePieces.push({ obj: holder, dir: toThree(piece.explode_dir), weight: 1.0 });
+        });
+
+        (rec.joinery.pins || []).forEach(pin => {
+          const sPt = toThree(pin.start);
+          const ePt = toThree(pin.end);
+          const dir = new THREE.Vector3().subVectors(ePt, sPt);
+          const pGeom = new THREE.CylinderGeometry(pin.radius, pin.radius, dir.length(), 10);
+          const pMesh = new THREE.Mesh(pGeom, MATS.walnut_pin);
+          const pHolder = new THREE.Group();
+          pMesh.position.copy(sPt).addScaledVector(dir, 0.5);
+          pMesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize());
+          pMesh.castShadow = true;
+          pHolder.add(pMesh);
+          solidGroup.add(pHolder);
+          explodablePieces.push({ obj: pHolder, dir: toThree(pin.explode_dir), weight: 0.65 });
+        });
+        applyExplodeOffsets();
+      } else {
+        const verts = rec.mesh.vertices.map(toThree);
+        solidGroup.add(buildFlatMesh(verts, rec.mesh.faces, rec.mesh.face_roles, ROLE_INDEX, ROLE_MAT_LIST));
+
+        const edgePts = [];
+        rec.mesh.edges.forEach(([u, v]) => {
+          const a = verts[u], b = verts[v];
+          edgePts.push(a.x, a.y, a.z, b.x, b.y, b.z);
+        });
+        const edgeGeom = new THREE.BufferGeometry();
+        edgeGeom.setAttribute('position', new THREE.Float32BufferAttribute(edgePts, 3));
+        edgeLinesObj = new THREE.LineSegments(edgeGeom, MATS.edgeLine);
+        edgeLinesObj.visible = showEdges;
+        solidGroup.add(edgeLinesObj);
+      }
+
+      // Hanging Silk Cord, Whittled Toggle + Silk Lashing Knot (or Brass Apex Eyelet)
       const susp = rec.suspension;
+      let cordStartY = toThree(susp.cord_bottom).y;
       if (susp.crossbar) {
         const sPt = toThree(susp.crossbar.start);
         const ePt = toThree(susp.crossbar.end);
         const dir = new THREE.Vector3().subVectors(ePt, sPt);
-        const barGeom = new THREE.CylinderGeometry(susp.crossbar.radius, susp.crossbar.radius, dir.length(), 14);
+        const barGeom = new THREE.CylinderGeometry(susp.crossbar.radius * 1.12, susp.crossbar.radius * 1.12, dir.length() * 0.96, 14);
         const barMesh = new THREE.Mesh(barGeom, MATS.inner_frame);
         barMesh.position.copy(sPt).addScaledVector(dir, 0.5);
         barMesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize());
         barMesh.castShadow = true;
         cordGroup.add(barMesh);
+
+        const knotCenter = sPt.clone().addScaledVector(dir, 0.5);
+        const knotGeom = new THREE.TorusGeometry(susp.crossbar.radius * 1.35, 0.0068, 12, 24);
+        knotGeom.rotateY(Math.PI / 2);
+        const knotMesh = new THREE.Mesh(knotGeom, MATS.cord);
+        knotMesh.position.copy(knotCenter);
+        knotMesh.castShadow = true;
+        cordGroup.add(knotMesh);
+        cordStartY = knotCenter.y + susp.crossbar.radius * 1.35;
+      } else {
+        const eyeCenter = toThree(susp.eyelet_center);
+        const eyeGeom = new THREE.TorusGeometry(susp.eyelet_radius * 0.85, susp.eyelet_tube, 14, 32);
+        const eyeMesh = new THREE.Mesh(eyeGeom, MATS.brass);
+        eyeMesh.position.copy(eyeCenter);
+        eyeMesh.castShadow = true;
+        cordGroup.add(eyeMesh);
       }
 
-      const eyeCenter = toThree(susp.eyelet_center);
-      const eyeGeom = new THREE.TorusGeometry(susp.eyelet_radius, susp.eyelet_tube, 14, 32);
-      const eyeMesh = new THREE.Mesh(eyeGeom, MATS.brass);
-      eyeMesh.position.copy(eyeCenter);
-      eyeMesh.castShadow = true;
-      cordGroup.add(eyeMesh);
-
-      // Brass ferrule collar at anchor point
-      const anchorPt = toThree(susp.anchor_point);
-      const collarGeom = new THREE.CylinderGeometry(0.015, 0.019, 0.024, 16);
-      const collarMesh = new THREE.Mesh(collarGeom, MATS.brass);
-      collarMesh.position.copy(anchorPt).add(new THREE.Vector3(0, 0.008, 0));
-      cordGroup.add(collarMesh);
-
-      // Vermilion silk cord from eyelet up to suspension hook
-      const cordBot = toThree(susp.cord_bottom);
       const cordTop = toThree(susp.cord_top);
-      const cordLen = cordTop.y - cordBot.y;
+      const cordLen = cordTop.y - cordStartY;
       const cordGeom = new THREE.CylinderGeometry(susp.cord_radius, susp.cord_radius, cordLen, 12);
       const cordMesh = new THREE.Mesh(cordGeom, MATS.cord);
-      cordMesh.position.set(0, cordBot.y + cordLen * 0.5, 0);
+      cordMesh.position.set(0, cordStartY + cordLen * 0.5, 0);
       cordMesh.castShadow = true;
       cordGroup.add(cordMesh);
 
@@ -929,7 +1032,103 @@
       plumbRefGroup.visible = showPlumb;
     }
 
+    function smootherstep(p) {
+      const t = Math.max(0.0, Math.min(1.0, p));
+      return t * t * t * (t * (t * 6.0 - 15.0) + 10.0);
+    }
+
+    function applyInterpolatedView(fromPos, fromTgt, fromFov, toPos, toTgt, toFov, tBlend, dwellBreath = null) {
+      const offA = new THREE.Vector3().subVectors(fromPos, fromTgt);
+      const offB = new THREE.Vector3().subVectors(toPos, toTgt);
+      const lenA = Math.max(offA.length(), 0.2);
+      const lenB = Math.max(offB.length(), 0.2);
+      const dirA = offA.clone().normalize();
+      const dirB = offB.clone().normalize();
+
+      const qStep = new THREE.Quaternion().setFromUnitVectors(dirA, dirB);
+      const qBlend = new THREE.Quaternion().slerpQuaternions(new THREE.Quaternion(), qStep, tBlend);
+      const dirCur = dirA.clone().applyQuaternion(qBlend).normalize();
+      let lenCur = THREE.MathUtils.lerp(lenA, lenB, tBlend);
+      const tgtCur = new THREE.Vector3().lerpVectors(fromTgt, toTgt, tBlend);
+      const fovCur = THREE.MathUtils.lerp(fromFov, toFov, tBlend);
+
+      if (dwellBreath && humanMotion) {
+        const upAxis = new THREE.Vector3(0, 1, 0);
+        const rightAxis = new THREE.Vector3().crossVectors(upAxis, dirCur).normalize();
+        const localUp = new THREE.Vector3().crossVectors(dirCur, rightAxis).normalize();
+        const qYaw = new THREE.Quaternion().setFromAxisAngle(upAxis, dwellBreath.yawRad);
+        const qPitch = new THREE.Quaternion().setFromAxisAngle(rightAxis, dwellBreath.pitchRad);
+        dirCur.applyQuaternion(qYaw).applyQuaternion(qPitch).normalize();
+        lenCur *= 1.0 + dwellBreath.distScale;
+        tgtCur.addScaledVector(localUp, dwellBreath.tgtBiasY);
+      }
+
+      const posCur = tgtCur.clone().addScaledVector(dirCur, lenCur);
+      isOrtho = false;
+      document.getElementById('orthoToggleBtn').classList.remove('active');
+      activeCam = perspCam;
+      controls.object = perspCam;
+      perspCam.fov = fovCur;
+      perspCam.position.copy(posCur);
+      perspCam.up.set(0, 1, 0);
+      perspCam.updateProjectionMatrix();
+      controls.target.copy(tgtCur);
+    }
+
+    function startCameraGlide(stop, durationSec = 1.2) {
+      const rec = currentRecord();
+      if (!rec || !stop) return;
+      tourPlaying = false;
+      document.getElementById('tourToggleBtn').classList.remove('active');
+      currentTourKey = stop.key;
+      document.querySelectorAll('#axisTourButtons .cam-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tourKey === stop.key);
+      });
+      glideState = {
+        fromPos: activeCam.position.clone(),
+        fromTgt: controls.target.clone(),
+        fromFov: perspCam.fov,
+        toPos: toThree(stop.position),
+        toTgt: toThree(stop.target),
+        toFov: stop.fov_deg || 34.0,
+        elapsed: 0.0,
+        duration: Math.max(0.25, durationSec),
+        stop,
+      };
+      updateHud(rec, stop);
+    }
+
+    function renderAxisTourButtons(rec) {
+      const host = document.getElementById('axisTourButtons');
+      const stops = rec?.study_tour?.stops || [];
+      host.innerHTML = stops
+        .filter(s => s.key !== 'leonardo_eye')
+        .map((s, idx) => `<button type="button" class="cam-btn" data-tour-key="${s.key}">${idx + 1}. ${s.label}</button>`)
+        .join('');
+      host.querySelectorAll('.cam-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const curRec = currentRecord();
+          const stop = curRec?.study_tour?.by_key?.[btn.dataset.tourKey];
+          if (stop) startCameraGlide(stop, 1.25);
+        });
+      });
+    }
+
+    function stopTourAndGlide() {
+      tourPlaying = false;
+      glideState = null;
+      const tourBtn = document.getElementById('tourToggleBtn');
+      if (tourBtn) tourBtn.classList.remove('active');
+    }
+
+    controls.addEventListener('start', () => {
+      if (tourPlaying || glideState) stopTourAndGlide();
+    });
+
     function applyCameraPreset(presetKey) {
+      stopTourAndGlide();
+      currentTourKey = null;
+      document.querySelectorAll('#axisTourButtons .cam-btn').forEach(btn => btn.classList.remove('active'));
       const rec = currentRecord();
       if (!rec) return;
       currentPresetKey = presetKey;
@@ -1051,6 +1250,7 @@
       img.src = `./_images/${rec.ms_file}`;
 
       buildMeshForRecord(rec);
+      renderAxisTourButtons(rec);
       updateWorkshopDrawer(rec);
       applyCameraPreset(keepPreset ? currentPresetKey : 'leonardo_1498');
     }
@@ -1086,6 +1286,24 @@
         btn.addEventListener('click', () => selectSolid(currentFamily, btn.dataset.mode));
       });
 
+      document.querySelectorAll('#joineryPills .pill-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentJoinery = btn.dataset.joinery;
+          document.querySelectorAll('#joineryPills .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+          const rec = currentRecord();
+          if (rec) buildMeshForRecord(rec);
+        });
+      });
+
+      const explodeSlider = document.getElementById('explodeSlider');
+      const explodeValEl = document.getElementById('explodeVal');
+      explodeSlider.addEventListener('input', e => {
+        const pct = parseInt(e.target.value, 10);
+        explodeAmount = pct / 100.0;
+        explodeValEl.textContent = `${pct}%`;
+        applyExplodeOffsets();
+      });
+
       document.querySelectorAll('#craftTabs .pill-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           currentCraftTab = btn.dataset.craft;
@@ -1114,8 +1332,40 @@
 
       document.getElementById('chkSway').addEventListener('change', e => {
         enableSway = e.target.checked;
-        if (!enableSway) swayPivot.rotation.set(0, 0, 0);
+        if (!enableSway && !tourPlaying) swayPivot.rotation.set(0, 0, 0);
       });
+
+      document.getElementById('chkHumanMotion').addEventListener('change', e => {
+        humanMotion = e.target.checked;
+      });
+
+      const tourBtn = document.getElementById('tourToggleBtn');
+      const setTour = (on) => {
+        tourPlaying = Boolean(on);
+        glideState = null;
+        if (tourPlaying) {
+          tourElapsed = 0.0;
+          currentTourKey = null;
+        } else if (!enableSway) {
+          swayPivot.rotation.set(0, 0, 0);
+        }
+        tourBtn.classList.toggle('active', tourPlaying);
+      };
+      tourBtn.addEventListener('click', () => setTour(!tourPlaying));
+
+      const snapBtn = document.getElementById('snapshotBtn');
+      const captureSnapshot = () => {
+        const rec = currentRecord();
+        renderer.render(scene, activeCam);
+        const link = document.createElement('a');
+        const tag = currentTourKey ? `_${currentTourKey}` : '';
+        const pnumStr = rec ? String(rec.plate_num).padStart(2, '0') : '00';
+        const modeStr = rec ? rec.mode : currentMode;
+        link.download = `pacioli_plate_${pnumStr}_${modeStr}_${currentJoinery}${tag}.png`;
+        link.href = renderer.domElement.toDataURL('image/png');
+        link.click();
+      };
+      snapBtn.addEventListener('click', captureSnapshot);
 
       const spinSlider = document.getElementById('spinRpmSlider');
       const spinVal = document.getElementById('spinRpmVal');
@@ -1161,6 +1411,7 @@
       document.getElementById('edgesToggleBtn').addEventListener('click', () => {
         showEdges = !showEdges;
         if (edgeLinesObj) edgeLinesObj.visible = showEdges;
+        solidGroup.traverse(ch => { if (ch.isLineSegments) ch.visible = showEdges; });
         document.getElementById('edgesToggleBtn').classList.toggle('active', showEdges);
       });
 
@@ -1183,7 +1434,9 @@
       window.addEventListener('keydown', e => {
         if (e.target.tagName === 'INPUT') return;
         const k = e.key.toLowerCase();
-        if (k === 'c') cordBtn.click();
+        if (k === 't') tourBtn.click();
+        else if (k === 's') captureSnapshot();
+        else if (k === 'c') cordBtn.click();
         else if (k === 'r') spinBtn.click();
         else if (k === 'o') document.getElementById('orthoToggleBtn').click();
         else if (k === 'b') backdropBtn.click();
@@ -1218,7 +1471,88 @@
         spinAngle += dt * (spinRpm * 2 * Math.PI / 60);
         spinGroup.rotation.y = spinAngle;
       }
-      if (enableSway) {
+
+      if (glideState) {
+        glideState.elapsed += dt;
+        const p = Math.min(1.0, glideState.elapsed / glideState.duration);
+        applyInterpolatedView(
+          glideState.fromPos,
+          glideState.fromTgt,
+          glideState.fromFov,
+          glideState.toPos,
+          glideState.toTgt,
+          glideState.toFov,
+          smootherstep(p),
+          null
+        );
+        if (p >= 1.0) glideState = null;
+      } else if (tourPlaying) {
+        const rec = currentRecord();
+        const tour = rec?.study_tour;
+        const stops = tour?.stops || [];
+        if (stops.length > 0 && tour.loop_sec > 0) {
+          tourElapsed = (tourElapsed + dt) % tour.loop_sec;
+          let acc = 0.0;
+          let curIdx = 0;
+          let inMove = false;
+          let localFrac = 0.0;
+          for (let i = 0; i < stops.length; i++) {
+            const s = stops[i];
+            const hSec = Number(s.hold_sec || 3.0);
+            const mSec = Number(s.move_sec || 1.9);
+            if (tourElapsed < acc + hSec) {
+              curIdx = i;
+              inMove = false;
+              localFrac = (tourElapsed - acc) / hSec;
+              break;
+            }
+            acc += hSec;
+            if (tourElapsed < acc + mSec) {
+              curIdx = i;
+              inMove = true;
+              localFrac = (tourElapsed - acc) / mSec;
+              break;
+            }
+            acc += mSec;
+          }
+          const s0 = stops[curIdx];
+          const s1 = stops[(curIdx + 1) % stops.length];
+          const phase = (2.0 * Math.PI * tourElapsed) / tour.loop_sec;
+          const dwellEnv = inMove ? 0.0 : Math.sin(Math.PI * localFrac);
+          const breath = humanMotion ? {
+            yawRad: THREE.MathUtils.degToRad(1.1) * Math.sin(3.0 * phase) * (0.35 + 0.65 * dwellEnv),
+            pitchRad: THREE.MathUtils.degToRad(0.7) * Math.cos(2.0 * phase) * (0.35 + 0.65 * dwellEnv),
+            distScale: 0.014 * Math.sin(4.0 * phase) * (0.35 + 0.65 * dwellEnv),
+            tgtBiasY: 0.008 * Math.sin(2.0 * phase) * dwellEnv,
+          } : null;
+
+          const blend = inMove ? smootherstep(localFrac) : 0.0;
+          applyInterpolatedView(
+            toThree(s0.position),
+            toThree(s0.target),
+            s0.fov_deg || 34.0,
+            toThree(s1.position),
+            toThree(s1.target),
+            s1.fov_deg || 34.0,
+            blend,
+            breath
+          );
+
+          const activeStop = (inMove && localFrac > 0.5) ? s1 : s0;
+          if (currentTourKey !== activeStop.key) {
+            currentTourKey = activeStop.key;
+            document.querySelectorAll('#axisTourButtons .cam-btn').forEach(btn => {
+              btn.classList.toggle('active', btn.dataset.tourKey === activeStop.key);
+            });
+            document.getElementById('hudDesc').textContent = `Axis Loop — ${activeStop.label}: ${activeStop.desc}`;
+          }
+
+          if (humanMotion) {
+            swayPivot.rotation.z = 0.012 * Math.sin(phase * 2.0);
+            swayPivot.rotation.x = 0.008 * Math.cos(phase * 3.0);
+          }
+        }
+      } else if (enableSway) {
         const t = now * 0.001;
         swayPivot.rotation.z = 0.024 * Math.sin(t * 1.45);
         swayPivot.rotation.x = 0.014 * Math.cos(t * 1.05);
