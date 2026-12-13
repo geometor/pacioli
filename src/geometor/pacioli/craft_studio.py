@@ -1255,6 +1255,7 @@ def decompose_face_boards(
             {
                 "id": f"board_{fi:02d}_{k}gon",
                 "face_index": fi,
+                "face_vertices": [int(vi) for vi in face],
                 "sides": k,
                 "vertices": verts_list,
                 "faces": faces_list,
@@ -1293,6 +1294,146 @@ def _build_joint_pins(
             }
         )
     return pins
+
+
+def _order_bench_assembly(
+    base_plumb: Solid3D,
+    bars: list[dict[str, Any]],
+    boards: list[dict[str, Any]],
+    pins: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    """Order wooden pieces bottom-up on the workbench with strict connectivity (no floaters)."""
+    pts = np.array(
+        [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_plumb.vertices],
+        dtype=np.float64,
+    )
+
+    # 1. Edge bars: connected bottom-up sweep from lowest bench ring to crown keystone
+    bar_meta = []
+    for b in bars:
+        u, v = int(b["edge"][0]), int(b["edge"][1])
+        z_min = min(float(pts[u][2]), float(pts[v][2]))
+        z_mid = 0.5 * (float(pts[u][2]) + float(pts[v][2]))
+        az = math.atan2(float(b["centroid"][1]), float(b["centroid"][0]))
+        bar_meta.append((b, {u, v}, z_min, z_mid, az))
+
+    first_idx = min(
+        range(len(bar_meta)),
+        key=lambda i: (
+            round(bar_meta[i][2], 2),
+            round(bar_meta[i][3], 2),
+            abs(((bar_meta[i][4] + 0.5 * math.pi + math.pi) % (2.0 * math.pi)) - math.pi),
+        ),
+    )
+    placed_verts: set[int] = set(bar_meta[first_idx][1])
+    prev_az = bar_meta[first_idx][4]
+    order_indices = [first_idx]
+    remaining = set(range(len(bar_meta))) - {first_idx}
+
+    while remaining:
+        connected = [i for i in remaining if bar_meta[i][1] & placed_verts]
+        pool = connected if connected else list(remaining)
+        nxt = min(
+            pool,
+            key=lambda i: (
+                round(bar_meta[i][2], 2),
+                round(bar_meta[i][3], 2),
+                (bar_meta[i][4] - prev_az) % (2.0 * math.pi),
+            ),
+        )
+        order_indices.append(nxt)
+        remaining.remove(nxt)
+        placed_verts.update(bar_meta[nxt][1])
+        prev_az = bar_meta[nxt][4]
+
+    min_zm = min(m[3] for m in bar_meta)
+    max_zm = max(m[3] for m in bar_meta)
+    ordered_bars: list[dict[str, Any]] = []
+    bars_at_v: dict[int, list[int]] = {vi: [] for vi in range(len(pts))}
+    for step_idx, bi in enumerate(order_indices, start=1):
+        b, edge_vs, _, z_mid, _ = bar_meta[bi]
+        if step_idx == len(order_indices):
+            tier = "Crown Keystone"
+        elif z_mid <= min_zm + 0.14:
+            tier = "Base Ring"
+        elif z_mid >= max_zm - 0.14:
+            tier = "Crown Ring"
+        elif z_mid < 0.0:
+            tier = "Lower Tier"
+        else:
+            tier = "Upper Tier"
+        b_copy = dict(b)
+        b_copy["assembly_step"] = step_idx
+        b_copy["tier_label"] = tier
+        ordered_bars.append(b_copy)
+        for vi in edge_vs:
+            bars_at_v[vi].append(step_idx)
+
+    # 2. Face boards: connected edge-adjacent bottom-up sweep
+    board_meta = []
+    for brd in boards:
+        fvs = [int(vi) for vi in brd["face_vertices"]]
+        f_edges = {
+            (min(fvs[j], fvs[(j + 1) % len(fvs)]), max(fvs[j], fvs[(j + 1) % len(fvs)]))
+            for j in range(len(fvs))
+        }
+        cz = float(brd["centroid"][2])
+        az = math.atan2(float(brd["centroid"][1]), float(brd["centroid"][0]))
+        board_meta.append((brd, fvs, f_edges, cz, az))
+
+    first_fi = min(range(len(board_meta)), key=lambda i: round(board_meta[i][3], 2))
+    placed_edges: set[tuple[int, int]] = set(board_meta[first_fi][2])
+    prev_az_f = board_meta[first_fi][4]
+    board_order = [first_fi]
+    rem_f = set(range(len(board_meta))) - {first_fi}
+
+    while rem_f:
+        conn_f = [i for i in rem_f if board_meta[i][2] & placed_edges]
+        pool_f = conn_f if conn_f else list(rem_f)
+        nxt_f = min(
+            pool_f,
+            key=lambda i: (
+                round(board_meta[i][3], 2),
+                (board_meta[i][4] - prev_az_f) % (2.0 * math.pi),
+            ),
+        )
+        board_order.append(nxt_f)
+        rem_f.remove(nxt_f)
+        placed_edges.update(board_meta[nxt_f][2])
+        prev_az_f = board_meta[nxt_f][4]
+
+    min_cz = min(m[3] for m in board_meta)
+    ordered_boards: list[dict[str, Any]] = []
+    boards_at_v: dict[int, list[int]] = {vi: [] for vi in range(len(pts))}
+    for step_idx, fi in enumerate(board_order, start=1):
+        brd, fvs, _, cz, _ = board_meta[fi]
+        if step_idx == len(board_order):
+            tier = "Crown Capstone"
+        elif cz <= min_cz + 0.14:
+            tier = "Base Frame"
+        elif cz < 0.0:
+            tier = "Lower Tier"
+        else:
+            tier = "Upper Tier"
+        brd_copy = dict(brd)
+        brd_copy["assembly_step"] = step_idx
+        brd_copy["tier_label"] = tier
+        ordered_boards.append(brd_copy)
+        for vi in fvs:
+            boards_at_v[vi].append(step_idx)
+
+    # 3. Annotate walnut treenail pins with the 2nd arriving strut/board step
+    ordered_pins: list[dict[str, Any]] = []
+    for p in pins:
+        vi = int(p["vertex_index"])
+        p_copy = dict(p)
+        b_steps = bars_at_v.get(vi, [2])
+        f_steps = boards_at_v.get(vi, [2])
+        p_copy["pin_step_bars"] = b_steps[1] if len(b_steps) >= 2 else b_steps[0]
+        p_copy["pin_step_boards"] = f_steps[1] if len(f_steps) >= 2 else f_steps[0]
+        ordered_pins.append(p_copy)
+
+    return ordered_bars, ordered_boards, ordered_pins
 
 
 def _solid_to_scene_mesh_payload(solid_unit: Solid3D) -> dict[str, Any]:
@@ -1392,18 +1533,24 @@ def build_renaissance_studio_bundle(
         joinery_payload: dict[str, Any] | None = None
         if spec.mode == "vacuum":
             sh_float = float(shell.evalf())
+            raw_bars = decompose_edge_bars(
+                base_unit,
+                aperture_float=ap_val,
+                shell_float=sh_float,
+            )
+            raw_boards = decompose_face_boards(
+                base_unit,
+                aperture_float=ap_val,
+                shell_float=sh_float,
+            )
+            raw_pins = _build_joint_pins(base_unit, shell_float=sh_float)
+            ord_bars, ord_boards, ord_pins = _order_bench_assembly(
+                base_unit, raw_bars, raw_boards, raw_pins
+            )
             joinery_payload = {
-                "edge_bars": decompose_edge_bars(
-                    base_unit,
-                    aperture_float=ap_val,
-                    shell_float=sh_float,
-                ),
-                "face_boards": decompose_face_boards(
-                    base_unit,
-                    aperture_float=ap_val,
-                    shell_float=sh_float,
-                ),
-                "pins": _build_joint_pins(base_unit, shell_float=sh_float),
+                "edge_bars": ord_bars,
+                "face_boards": ord_boards,
+                "pins": ord_pins,
             }
 
         stem = f"plate_{pnum:02d}_{spec.catalog_slug}_{spec.mode}"

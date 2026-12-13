@@ -97,6 +97,18 @@ def _parse_args(argv: list[str]) -> argparse.Namespace:
         help="If > 0, render N seamless looping axis-tour frames with gentle human motion.",
     )
     parser.add_argument(
+        "--assembly-step",
+        type=float,
+        default=-1.0,
+        help="If >= 0, render progressive bench assembly state at fractional piece progress.",
+    )
+    parser.add_argument(
+        "--assembly-frames",
+        type=int,
+        default=0,
+        help="If > 0, render N stop-motion piece-by-piece bench assembly video frames.",
+    )
+    parser.add_argument(
         "--output-dir",
         type=Path,
         default=repo_default / "renders" / "renaissance_studio",
@@ -366,6 +378,7 @@ def _setup_chiaroscuro_lighting(
     mats: dict[str, object],
     *,
     include_bench: bool = True,
+    bench_z: float = -1.55,
 ) -> None:
     """Create dark walnut backdrop and warm-window / parchment-fill / cool-rim lights."""
     scene = bpy.context.scene
@@ -379,7 +392,7 @@ def _setup_chiaroscuro_lighting(
     scene.world = world
 
     if include_bench:
-        bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=2.6, depth=0.06, location=(0.0, 0.0, -1.55))
+        bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=2.6, depth=0.06, location=(0.0, 0.0, bench_z))
         floor_obj = bpy.context.active_object
         floor_obj.name = "Bottega_Bench"
         floor_obj.data.materials.append(mats["backdrop"])
@@ -478,12 +491,16 @@ def _create_polyhedron_objects(
     *,
     joinery_mode: str,
     explode: float,
-) -> object:
+) -> tuple[object, list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
     """Build suspended wooden joinery pieces, treenail pins, toggle bar, and knotted silk cord."""
     from mathutils import Vector
 
     pivot = bpy.data.objects.new(f"Suspended_{rec['slug']}", None)
     bpy.context.collection.objects.link(pivot)
+
+    piece_records: list[dict[str, Any]] = []
+    pin_records: list[dict[str, Any]] = []
+    cord_records: list[dict[str, Any]] = []
 
     joinery = rec.get("joinery")
     use_multi_piece = bool(joinery and joinery_mode in {"edge_bars", "face_boards"})
@@ -491,7 +508,7 @@ def _create_polyhedron_objects(
     if use_multi_piece:
         pieces = joinery[joinery_mode]
         for idx, piece in enumerate(pieces):
-            _create_grain_aligned_piece_object(
+            piece_obj = _create_grain_aligned_piece_object(
                 bpy,
                 bmesh,
                 piece,
@@ -500,6 +517,15 @@ def _create_polyhedron_objects(
                 explode=explode,
                 parent=pivot,
             )
+            piece_records.append(
+                {
+                    "obj": piece_obj,
+                    "step": int(piece.get("assembly_step", idx + 1)),
+                    "base_loc": Vector(piece["centroid"]),
+                    "explode_dir": Vector(piece["explode_dir"]),
+                }
+            )
+        pin_key = "pin_step_boards" if joinery_mode == "face_boards" else "pin_step_bars"
         # Add subtle contrasting walnut treenail dowel pins at compound vertex joints
         for pin in joinery.get("pins", []):
             s_pt = Vector(pin["start"]) + Vector(pin["explode_dir"]) * (float(explode) * 0.65)
@@ -518,6 +544,14 @@ def _create_polyhedron_objects(
             pin_obj.rotation_euler = vec.normalized().to_track_quat("Z", "Y").to_euler()
             pin_obj.data.materials.append(mats["walnut_pin"])
             pin_obj.parent = pivot
+            pin_records.append(
+                {
+                    "obj": pin_obj,
+                    "step": int(pin.get(pin_key, 2)),
+                    "base_loc": (Vector(pin["start"]) + Vector(pin["end"])) * 0.5,
+                    "explode_dir": Vector(pin["explode_dir"]),
+                }
+            )
     else:
         mesh_data = bpy.data.meshes.new(f"Mesh_{rec['slug']}")
         role_order = ["base", "outer_frame", "window_reveal", "inner_frame", "truncation"]
@@ -563,6 +597,7 @@ def _create_polyhedron_objects(
         bar_obj.rotation_euler = vec.normalized().to_track_quat("Z", "Y").to_euler()
         bar_obj.data.materials.append(mats["inner_frame"])
         bar_obj.parent = pivot
+        cord_records.append({"obj": bar_obj, "base_loc": bar_obj.location.copy()})
 
         # Knotted silk collar around toggle bar midpoint
         bpy.ops.mesh.primitive_torus_add(
@@ -577,6 +612,7 @@ def _create_polyhedron_objects(
         knot_obj.name = f"SilkKnot_{rec['slug']}"
         knot_obj.data.materials.append(mats["cord"])
         knot_obj.parent = pivot
+        cord_records.append({"obj": knot_obj, "base_loc": knot_obj.location.copy()})
         cord_start_z = float(mid.z) + float(susp["crossbar"]["radius"]) * 1.38
     else:
         # Vertex-hung solid keeps a tiny hammered brass eyelet ring at +Z apex
@@ -593,6 +629,7 @@ def _create_polyhedron_objects(
         eye_obj.name = f"Brass_Eyelet_{rec['slug']}"
         eye_obj.data.materials.append(mats["brass"])
         eye_obj.parent = pivot
+        cord_records.append({"obj": eye_obj, "base_loc": eye_obj.location.copy()})
         cord_start_z = float(susp["cord_bottom"][2])
 
     c_top = susp["cord_top"]
@@ -608,8 +645,9 @@ def _create_polyhedron_objects(
     cord_obj.name = f"Silk_Cord_{rec['slug']}"
     cord_obj.data.materials.append(mats["cord"])
     cord_obj.parent = pivot
+    cord_records.append({"obj": cord_obj, "base_loc": cord_obj.location.copy()})
 
-    return pivot
+    return pivot, piece_records, pin_records, cord_records
 
 
 def _resolve_camera_spec(rec: dict[str, Any], camera_mode: str) -> dict[str, Any]:
@@ -800,10 +838,69 @@ def _configure_cycles(bpy: ModuleType, samples: int, max_bounces: int = 8) -> No
         scene.cycles.device = "CPU"
 
 
+def _apply_assembly_progress(
+    piece_records: list[dict[str, Any]],
+    pin_records: list[dict[str, Any]],
+    cord_records: list[dict[str, Any]],
+    progress: float,
+    *,
+    explode: float = 0.0,
+) -> None:
+    """Show/seat pieces ``1..progress`` along bench assembly order, sliding the arriving piece in."""
+    from mathutils import Vector
+
+    n_total = len(piece_records)
+    whole = int(math.floor(progress))
+    frac = progress - float(whole)
+
+    for p in piece_records:
+        step = int(p["step"])
+        obj = p["obj"]
+        if step <= whole:
+            obj.hide_render = False
+            obj.hide_viewport = False
+            obj.location = p["base_loc"] + p["explode_dir"] * float(explode)
+        elif step == whole + 1 and frac > 1e-4 and step <= n_total:
+            obj.hide_render = False
+            obj.hide_viewport = False
+            off = (1.0 - _smootherstep(frac)) * 0.42
+            obj.location = p["base_loc"] + p["explode_dir"] * (float(explode) + off)
+        else:
+            obj.hide_render = True
+            obj.hide_viewport = True
+
+    for pn in pin_records:
+        pstep = int(pn["step"])
+        obj = pn["obj"]
+        if pstep <= whole:
+            obj.hide_render = False
+            obj.hide_viewport = False
+            obj.location = pn["base_loc"] + pn["explode_dir"] * (float(explode) * 0.65)
+        elif pstep == whole + 1 and frac > 1e-4 and whole < n_total:
+            obj.hide_render = False
+            obj.hide_viewport = False
+            off = (1.0 - _smootherstep(frac)) * 0.30
+            obj.location = pn["base_loc"] + pn["explode_dir"] * (float(explode) * 0.65 + off)
+        else:
+            obj.hide_render = True
+            obj.hide_viewport = True
+
+    cord_visible = progress > float(n_total) + 1e-4
+    c_frac = max(0.0, min(1.0, progress - float(n_total)))
+    z_lift = (1.0 - _smootherstep(c_frac)) * 0.48
+    for c in cord_records:
+        obj = c["obj"]
+        obj.hide_render = not cord_visible
+        obj.hide_viewport = not cord_visible
+        if cord_visible:
+            obj.location = c["base_loc"] + Vector((0.0, 0.0, z_lift))
+
+
 def render_studio_plates(args: argparse.Namespace) -> None:
     """Execute Blender Cycles studio rendering for requested plates."""
     import bmesh  # type: ignore[import-not-found]
     import bpy  # type: ignore[import-not-found]
+    from mathutils import Vector
 
     scene_payload = json.loads(args.scene.read_text(encoding="utf-8"))
     by_num = {int(s["plate_num"]): s for s in scene_payload["solids"]}
@@ -825,9 +922,12 @@ def render_studio_plates(args: argparse.Namespace) -> None:
             if args.camera == "leonardo"
             else 0.0
         )
-        include_bench = (cam_z - leo_sy) > -0.20 if args.loop_frames == 0 else True
-        _setup_chiaroscuro_lighting(bpy, mats, include_bench=include_bench)
-        pivot = _create_polyhedron_objects(
+        is_bench_assembly = args.assembly_step >= 0.0 or args.assembly_frames > 0
+        include_bench = True if (args.loop_frames > 0 or is_bench_assembly) else (cam_z - leo_sy) > -0.20
+        min_v_z = min(float(v[2]) for v in rec["mesh"]["vertices"])
+        bench_z = (min_v_z - 0.031) if is_bench_assembly else -1.55
+        _setup_chiaroscuro_lighting(bpy, mats, include_bench=include_bench, bench_z=bench_z)
+        pivot, piece_records, pin_records, cord_records = _create_polyhedron_objects(
             bpy,
             bmesh,
             rec,
@@ -839,7 +939,7 @@ def render_studio_plates(args: argparse.Namespace) -> None:
             bpy,
             rec,
             args.camera,
-            is_turntable=(args.turntable > 0 or args.loop_frames > 0),
+            is_turntable=(args.turntable > 0 or args.loop_frames > 0 or args.assembly_frames > 0),
             explode=args.explode,
             res=args.res,
         )
@@ -852,7 +952,46 @@ def render_studio_plates(args: argparse.Namespace) -> None:
             suffix_parts.append("exploded")
         suffix = "_".join(suffix_parts)
 
-        if args.loop_frames > 0:
+        if args.assembly_frames > 0:
+            asm_dir = args.output_dir / f"plate_{pnum:02d}_{suffix}_assembly"
+            asm_dir.mkdir(parents=True, exist_ok=True)
+            n_total = len(piece_records)
+            n_frames = args.assembly_frames
+            cam_data.type = "PERSP"
+            cam_data.shift_x = 0.0
+            cam_data.shift_y = 0.0
+            cam_data.sensor_fit = "VERTICAL"
+            cam_data.angle_y = math.radians(34.0)
+            base_pos = Vector((3.35, -3.55, 2.35))
+            tgt_pt = Vector((0.0, 0.0, -0.04))
+            base_az = math.atan2(base_pos.y, base_pos.x)
+            rad_xy = math.hypot(base_pos.x, base_pos.y)
+            half_arc = math.radians(14.0)
+
+            for idx in range(n_frames):
+                u = idx / float(max(n_frames - 1, 1))
+                if u <= 0.86:
+                    progress = (u / 0.86) * float(n_total)
+                elif u <= 0.94:
+                    progress = float(n_total) + (u - 0.86) / 0.08
+                else:
+                    progress = float(n_total) + 1.0
+                _apply_assembly_progress(
+                    piece_records,
+                    pin_records,
+                    cord_records,
+                    progress,
+                    explode=args.explode,
+                )
+                az = base_az - half_arc + (2.0 * half_arc) * _smootherstep(u)
+                pos_f = Vector((rad_xy * math.cos(az), rad_xy * math.sin(az), base_pos.z))
+                cam_obj.location = pos_f
+                cam_obj.rotation_euler = (tgt_pt - pos_f).normalized().to_track_quat("-Z", "Y").to_euler()
+                out_file = asm_dir / f"frame_{idx:03d}.png"
+                bpy.context.scene.render.filepath = str(out_file)
+                bpy.ops.render.render(write_still=True)
+            print(f"[ASSEMBLY_RENDERED] {asm_dir} ({n_frames} frames)")
+        elif args.loop_frames > 0:
             loop_dir = args.output_dir / f"plate_{pnum:02d}_{suffix}_loop"
             loop_dir.mkdir(parents=True, exist_ok=True)
             stops = rec["study_tour"]["stops"]
@@ -883,6 +1022,19 @@ def render_studio_plates(args: argparse.Namespace) -> None:
                 out_file = tt_dir / f"frame_{idx:03d}.png"
                 bpy.context.scene.render.filepath = str(out_file)
                 bpy.ops.render.render(write_still=True)
+        elif args.assembly_step >= 0.0:
+            _apply_assembly_progress(
+                piece_records,
+                pin_records,
+                cord_records,
+                args.assembly_step,
+                explode=args.explode,
+            )
+            step_code = int(round(args.assembly_step * 10.0))
+            out_file = args.output_dir / f"plate_{pnum:02d}_{rec['catalog_slug']}_{rec['mode']}_build_{step_code:03d}.png"
+            bpy.context.scene.render.filepath = str(out_file)
+            bpy.ops.render.render(write_still=True)
+            print(f"[RENDERED] {out_file}")
         else:
             out_file = args.output_dir / f"plate_{pnum:02d}_{rec['catalog_slug']}_{rec['mode']}_{suffix}.png"
             bpy.context.scene.render.filepath = str(out_file)

@@ -308,6 +308,7 @@
       margin-top: 6px;
     }
     .mode-pills.tabs-3 { grid-template-columns: repeat(3, 1fr); }
+    .mode-pills.tabs-5 { grid-template-columns: auto auto 1fr auto auto; }
 
     .pill-btn {
       background: rgba(255, 255, 255, 0.055);
@@ -552,6 +553,7 @@
 
     <div class="viewer-quick-bar">
       <button id="tourToggleBtn" class="cutaway-btn" type="button" title="Seamless Short-Travel Symmetry-Axis Tour with Human Dwell (T)">&#9654; Axis Loop <span class="kbd-badge">T</span></button>
+      <button id="buildToggleBtn" class="cutaway-btn" type="button" title="Assemble Polyhedron One Wooden Piece at a Time (A)">&#9874; Build <span class="kbd-badge">A</span></button>
       <button id="snapshotBtn" class="cutaway-btn" type="button" title="Save Instant 3D PNG Snapshot (S)">&#128247; Snapshot <span class="kbd-badge">S</span></button>
       <button id="cordToggleBtn" class="cutaway-btn cord-active" type="button" title="Toggle Vermilion Silk Cord, Brass Eyelet &amp; Plumb Axis (C)">&#9675; Cord &amp; Plumb <span class="kbd-badge">C</span></button>
       <button id="spinToggleBtn" class="cutaway-btn" type="button" title="Spin Suspended Polyhedron Around Vertical Cord Axis (R)">&#8635; Spin <span class="kbd-badge">R</span></button>
@@ -608,6 +610,30 @@
     </div>
 
     <div>
+      <div class="panel-heading">
+        <span>Piece-by-Piece Assembly</span>
+        <span class="slider-val" id="buildStepVal">0 / 0</span>
+      </div>
+      <div class="sec-box">
+        <div class="slider-row">
+          <input type="range" id="buildStepSlider" min="0" max="1" step="1" value="1" />
+        </div>
+        <div class="mode-pills tabs-5" style="margin-top:2px;">
+          <button type="button" class="pill-btn" id="buildStartBtn" title="Reset Bench to Step 0">&#9198;</button>
+          <button type="button" class="pill-btn" id="buildPrevBtn" title="Remove Previous Piece ([)">&#9664;</button>
+          <button type="button" class="pill-btn" id="buildPlayBtn" title="Auto-Assemble Piece by Piece (A)">&#9654; Build</button>
+          <button type="button" class="pill-btn" id="buildNextBtn" title="Add Next Piece (])">&#9654;</button>
+          <button type="button" class="pill-btn" id="buildEndBtn" title="Jump to Completed Model">&#9197;</button>
+        </div>
+        <label class="toggle-row">
+          <span>Ghost Blueprint Wireframe</span>
+          <input type="checkbox" id="chkGhost" checked />
+        </label>
+        <div id="buildStepCaption" style="font-size:0.71rem;color:#cbd5e1;line-height:1.4;">Complete model ready on bench.</div>
+      </div>
+    </div>
+
+    <div>
       <div class="panel-heading">Suspension, Joinery &amp; Motion</div>
       <div class="sec-box">
         <div class="slider-row">
@@ -652,7 +678,7 @@
 
     <div style="font-size:0.68rem;color:var(--text-muted);line-height:1.45;">
       <strong>Orbit:</strong> Left Drag &middot; <strong>Pan:</strong> Right Drag &middot; <strong>Zoom:</strong> Scroll<br>
-      <strong>Keys:</strong> <span class="kbd-badge">1–5</span> Presets &middot; <span class="kbd-badge">T</span> Tour &middot; <span class="kbd-badge">S</span> Snap &middot; <span class="kbd-badge">Space</span> Solid/Hollow
+      <strong>Keys:</strong> <span class="kbd-badge">1–5</span> Presets &middot; <span class="kbd-badge">T</span> Tour &middot; <span class="kbd-badge">A</span> Build &middot; <span class="kbd-badge">[ ]</span> Step &middot; <span class="kbd-badge">S</span> Snap &middot; <span class="kbd-badge">Space</span> Solid/Hollow
     </div>
   </aside>
 
@@ -784,6 +810,7 @@
       brass: new THREE.MeshStandardMaterial({ color: 0xd9ad4e, roughness: 0.24, metalness: 0.86 }),
       cord: new THREE.MeshStandardMaterial({ color: 0xc93b2b, roughness: 0.68, metalness: 0.02 }),
       edgeLine: new THREE.LineBasicMaterial({ color: 0x261a10, transparent: true, opacity: 0.56 }),
+      ghostLine: new THREE.LineBasicMaterial({ color: 0xfbbf24, transparent: true, opacity: 0.14 }),
     };
     const ROLE_MAT_LIST = [MATS.base, MATS.outer_frame, MATS.window_reveal, MATS.inner_frame, MATS.truncation];
     const ROLE_INDEX = { base: 0, outer_frame: 1, window_reveal: 2, inner_frame: 3, truncation: 4 };
@@ -851,6 +878,15 @@
     let currentCraftTab = 'wood_strip_joinery';
     let explodeAmount = 0.0;
     let explodablePieces = [];
+    let assemblyPieces = [];
+    let assemblyPins = [];
+    let buildStep = 0;
+    let buildMaxStep = 0;
+    let buildPlaying = false;
+    let showGhost = true;
+    let lastBuildTickMs = 0;
+    let finishHoldUntilMs = 0;
+    let cordArriveStartMs = -10000;
     let showCord = true;
     let showPlumb = true;
     let showEdges = true;
@@ -907,9 +943,109 @@
     }
 
     function applyExplodeOffsets() {
-      explodablePieces.forEach(({ obj, dir, weight }) => {
-        obj.position.copy(dir).multiplyScalar(explodeAmount * weight);
+      applyAssemblyVisuals(performance.now());
+    }
+
+    function updateBuildUi(rec) {
+      const slider = document.getElementById('buildStepSlider');
+      const valEl = document.getElementById('buildStepVal');
+      const capEl = document.getElementById('buildStepCaption');
+      const playBtn = document.getElementById('buildPlayBtn');
+      const topBtn = document.getElementById('buildToggleBtn');
+      if (!slider || !valEl || !capEl) return;
+
+      slider.max = String(Math.max(0, buildMaxStep));
+      slider.value = String(buildStep);
+      const hasJoinery = assemblyPieces.length > 0;
+      slider.disabled = !hasJoinery;
+
+      if (!hasJoinery) {
+        valEl.textContent = 'Monolithic';
+        capEl.textContent = 'Select Edge Struts or Face Rings (Vacuum) for piece-by-piece bench assembly.';
+      } else {
+        const total = assemblyPieces.length;
+        valEl.textContent = `${buildStep} / ${buildMaxStep}`;
+        const cs = rec?.cut_sheet;
+        const f0 = cs?.face_specs?.[0];
+        const bevel = cs?.dihedrals?.[0]?.edge_bevel_deg?.toFixed(2) ?? '—';
+        const miter = f0 ? f0.miter_angle_deg.toFixed(1) : '—';
+        const edgeLen = cs ? cs.edge_length_mm.toFixed(2) : '—';
+
+        if (buildStep === 0) {
+          capEl.textContent = `Empty bench · ${total} milled boxwood pieces staged (${edgeLen} mm edges, ${bevel}° bevel).`;
+        } else if (buildStep <= total) {
+          const p = assemblyPieces[buildStep - 1];
+          const unitKind = currentJoinery === 'face_boards' ? 'Face Ring' : 'Edge Strut';
+          capEl.textContent = `Piece ${buildStep}/${total} (${p.tierLabel} · ${unitKind}): ${edgeLen} mm · ${bevel}° bevel · ${miter}° miter`;
+        } else {
+          capEl.textContent = `Complete (${total}/${total} pieces + ${assemblyPins.length} walnut pins) · Silk suspension cord rigged.`;
+        }
+      }
+      if (playBtn) playBtn.textContent = buildPlaying ? '⏸ Pause' : '▶ Build';
+      if (playBtn) playBtn.classList.toggle('active', buildPlaying);
+      if (topBtn) topBtn.classList.toggle('active', buildPlaying);
+    }
+
+    function setBuildStep(nextStep, nowMs = performance.now()) {
+      const clamped = Math.max(0, Math.min(buildMaxStep, nextStep));
+      if (clamped > buildStep && clamped >= 1 && clamped <= assemblyPieces.length) {
+        assemblyPieces[clamped - 1].arriveMs = nowMs;
+        assemblyPins.forEach(pin => {
+          if (pin.pinStep === clamped) pin.arriveMs = nowMs;
+        });
+      }
+      if (clamped >= buildMaxStep && buildStep < buildMaxStep) {
+        cordArriveStartMs = nowMs;
+      }
+      buildStep = clamped;
+      applyAssemblyVisuals(nowMs);
+      updateBuildUi(currentRecord());
+    }
+
+    function applyAssemblyVisuals(nowMs) {
+      if (!assemblyPieces.length) {
+        cordGroup.visible = showCord;
+        cordGroup.position.set(0, 0, 0);
+        return;
+      }
+      const total = assemblyPieces.length;
+      assemblyPieces.forEach(p => {
+        const placed = p.step <= buildStep;
+        p.mesh.visible = placed;
+        p.edgeLine.visible = placed && showEdges;
+        p.ghostLine.visible = !placed && showGhost;
+
+        let arriveOff = 0.0;
+        let pulse = 0.0;
+        if (placed && p.step === buildStep && buildStep <= total && p.arriveMs > 0) {
+          const t = Math.min(1.0, Math.max(0.0, (nowMs - p.arriveMs) / 420.0));
+          arriveOff = (1.0 - smootherstep(t)) * 0.44;
+          pulse = (1.0 - t) * 0.34;
+        }
+        p.outerMat.emissive.setHex(pulse > 0.01 ? 0xd97706 : 0x000000);
+        p.outerMat.emissiveIntensity = pulse;
+        p.holder.position.copy(p.dir).multiplyScalar(explodeAmount + arriveOff);
       });
+
+      assemblyPins.forEach(pin => {
+        const placed = pin.pinStep <= buildStep;
+        pin.holder.visible = placed;
+        let arriveOff = 0.0;
+        if (placed && pin.pinStep === buildStep && pin.arriveMs > 0) {
+          const t = Math.min(1.0, Math.max(0.0, (nowMs - pin.arriveMs) / 420.0));
+          arriveOff = (1.0 - smootherstep(t)) * 0.30;
+        }
+        pin.holder.position.copy(pin.dir).multiplyScalar(explodeAmount * 0.65 + arriveOff);
+      });
+
+      const cordReady = buildStep >= buildMaxStep;
+      cordGroup.visible = showCord && cordReady;
+      if (cordReady && cordArriveStartMs > 0) {
+        const tc = Math.min(1.0, Math.max(0.0, (nowMs - cordArriveStartMs) / 420.0));
+        cordGroup.position.set(0, (1.0 - smootherstep(tc)) * 0.45, 0);
+      } else {
+        cordGroup.position.set(0, 0, 0);
+      }
     }
 
     function buildMeshForRecord(rec) {
@@ -917,12 +1053,16 @@
       while (cordGroup.children.length) cordGroup.remove(cordGroup.children[0]);
       edgeLinesObj = null;
       explodablePieces = [];
+      assemblyPieces = [];
+      assemblyPins = [];
+      buildPlaying = false;
 
       const useJoinery = Boolean(rec.joinery && currentJoinery !== 'monolithic');
       if (useJoinery) {
-        const pieces = rec.joinery[currentJoinery] || [];
-        const edgeHost = new THREE.Group();
-        pieces.forEach(piece => {
+        const pieces = [...(rec.joinery[currentJoinery] || [])].sort(
+          (a, b) => (a.assembly_step || 0) - (b.assembly_step || 0)
+        );
+        pieces.forEach((piece, idx) => {
           const holder = new THREE.Group();
           const pVerts = piece.vertices.map(toThree);
           const seed = piece.tone_seed ?? 0.5;
@@ -933,7 +1073,8 @@
             metalness: 0.02,
           });
           const pMatList = [outerPieceMat, MATS.window_reveal, MATS.inner_frame, MATS.end_grain];
-          holder.add(buildFlatMesh(pVerts, piece.faces, piece.face_roles, PIECE_ROLE_INDEX, pMatList));
+          const solidMesh = buildFlatMesh(pVerts, piece.faces, piece.face_roles, PIECE_ROLE_INDEX, pMatList);
+          holder.add(solidMesh);
 
           const edgePts = [];
           const seenE = new Set();
@@ -954,10 +1095,28 @@
           eLine.visible = showEdges;
           holder.add(eLine);
 
+          const ghostLine = new THREE.LineSegments(eGeom, MATS.ghostLine);
+          ghostLine.visible = false;
+          holder.add(ghostLine);
+
+          const expDir = toThree(piece.explode_dir);
+          const stepNum = Number(piece.assembly_step || (idx + 1));
           solidGroup.add(holder);
-          explodablePieces.push({ obj: holder, dir: toThree(piece.explode_dir), weight: 1.0 });
+          explodablePieces.push({ obj: holder, dir: expDir, weight: 1.0 });
+          assemblyPieces.push({
+            holder,
+            mesh: solidMesh,
+            edgeLine: eLine,
+            ghostLine,
+            dir: expDir,
+            step: stepNum,
+            tierLabel: piece.tier_label || 'Bench Tier',
+            outerMat: outerPieceMat,
+            arriveMs: -10000,
+          });
         });
 
+        const pinKey = currentJoinery === 'face_boards' ? 'pin_step_boards' : 'pin_step_bars';
         (rec.joinery.pins || []).forEach(pin => {
           const sPt = toThree(pin.start);
           const ePt = toThree(pin.end);
@@ -970,10 +1129,20 @@
           pMesh.castShadow = true;
           pHolder.add(pMesh);
           solidGroup.add(pHolder);
-          explodablePieces.push({ obj: pHolder, dir: toThree(pin.explode_dir), weight: 0.65 });
+          const expDir = toThree(pin.explode_dir);
+          explodablePieces.push({ obj: pHolder, dir: expDir, weight: 0.65 });
+          assemblyPins.push({
+            holder: pHolder,
+            dir: expDir,
+            pinStep: Number(pin[pinKey] || 2),
+            arriveMs: -10000,
+          });
         });
-        applyExplodeOffsets();
+        buildMaxStep = assemblyPieces.length + 1;
+        buildStep = buildMaxStep;
       } else {
+        buildMaxStep = 0;
+        buildStep = 0;
         const verts = rec.mesh.vertices.map(toThree);
         solidGroup.add(buildFlatMesh(verts, rec.mesh.faces, rec.mesh.face_roles, ROLE_INDEX, ROLE_MAT_LIST));
 
@@ -1028,8 +1197,10 @@
       cordMesh.castShadow = true;
       cordGroup.add(cordMesh);
 
-      cordGroup.visible = showCord;
+      cordGroup.visible = showCord && (!assemblyPieces.length || buildStep >= buildMaxStep);
       plumbRefGroup.visible = showPlumb;
+      applyAssemblyVisuals(performance.now());
+      updateBuildUi(rec);
     }
 
     function smootherstep(p) {
@@ -1339,6 +1510,43 @@
         humanMotion = e.target.checked;
       });
 
+      const buildSlider = document.getElementById('buildStepSlider');
+      const buildTogglePlay = () => {
+        if (!assemblyPieces.length) return;
+        buildPlaying = !buildPlaying;
+        if (buildPlaying) {
+          lastBuildTickMs = performance.now();
+          if (buildStep >= buildMaxStep) setBuildStep(0, lastBuildTickMs);
+        }
+        updateBuildUi(currentRecord());
+      };
+      buildSlider.addEventListener('input', e => {
+        buildPlaying = false;
+        setBuildStep(parseInt(e.target.value, 10), performance.now());
+      });
+      document.getElementById('buildToggleBtn').addEventListener('click', buildTogglePlay);
+      document.getElementById('buildPlayBtn').addEventListener('click', buildTogglePlay);
+      document.getElementById('buildStartBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(0, performance.now());
+      });
+      document.getElementById('buildPrevBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(buildStep - 1, performance.now());
+      });
+      document.getElementById('buildNextBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(buildStep + 1, performance.now());
+      });
+      document.getElementById('buildEndBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(buildMaxStep, performance.now());
+      });
+      document.getElementById('chkGhost').addEventListener('change', e => {
+        showGhost = e.target.checked;
+        applyAssemblyVisuals(performance.now());
+      });
+
       const tourBtn = document.getElementById('tourToggleBtn');
       const setTour = (on) => {
         tourPlaying = Boolean(on);
@@ -1435,6 +1643,9 @@
         if (e.target.tagName === 'INPUT') return;
         const k = e.key.toLowerCase();
         if (k === 't') tourBtn.click();
+        else if (k === 'a') buildTogglePlay();
+        else if (k === '[') document.getElementById('buildPrevBtn').click();
+        else if (k === ']') document.getElementById('buildNextBtn').click();
         else if (k === 's') captureSnapshot();
         else if (k === 'c') cordBtn.click();
         else if (k === 'r') spinBtn.click();
@@ -1471,6 +1682,21 @@
         spinAngle += dt * (spinRpm * 2 * Math.PI / 60);
         spinGroup.rotation.y = spinAngle;
       }
+
+      if (buildPlaying && assemblyPieces.length) {
+        const stepDurMs = currentJoinery === 'face_boards' ? 850 : 550;
+        if (buildStep < buildMaxStep) {
+          if (now - lastBuildTickMs >= stepDurMs) {
+            lastBuildTickMs = now;
+            setBuildStep(buildStep + 1, now);
+            if (buildStep >= buildMaxStep) finishHoldUntilMs = now + 1400;
+          }
+        } else if (now >= finishHoldUntilMs) {
+          lastBuildTickMs = now;
+          setBuildStep(0, now);
+        }
+      }
+      if (assemblyPieces.length) applyAssemblyVisuals(now);
 
       if (glideState) {
         glideState.elapsed += dt;

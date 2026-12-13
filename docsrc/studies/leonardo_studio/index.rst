@@ -59,6 +59,33 @@ Every pilot solid carries a minimal-travel 5-stop **Symmetry-Axis Study Tour** k
    :alt: Macro Cycles render of a Dodecahedron 3-fold corner joint with walnut treenail pin and lengthwise woodgrain
    :caption: Plate XXVIII — Macro Joinery & Pin Detail inspecting the 58.28°/54.00° compound miter seam, lengthwise boxwood grain, and walnut treenail dowel.
 
+Piece-by-Piece Bench Assembly (1 → 30 Struts)
+---------------------------------------------
+
+Every hollow solid also stores a physically connected **bottom-up bench build sequence** (:func:`geometor.pacioli.craft_studio._order_bench_assembly`): starting from the lowest front base strut resting flush on the workbench, each subsequent wooden piece shares an already-seated vertex or edge (zero floating parts), locking walnut treenail pins as pairs meet before lowering the crown keystone and silk cord. Press **⚒ Build** (``A``) or scrub the **Piece-by-Piece Assembly** slider in the 3D workshop above to assemble any hollow solid strut-by-strut.
+
+.. raw:: html
+
+   <div style="margin:1.25rem 0;border-radius:12px;overflow:hidden;border:1px solid rgba(212,175,112,0.34);background:#100d0b;box-shadow:0 16px 40px rgba(0,0,0,0.4);">
+     <video autoplay loop muted playsinline controls style="width:100%;max-width:680px;display:block;margin:0 auto;" src="../../_static/leonardo_studio/plate_28_assembly.mp4"></video>
+   </div>
+
+.. picture:: plate_28_dodecahedron_vacuum_build_050.png
+   :alt: Hollow Dodecahedron Plate XXVIII Stage 1: five mitered base pentagon struts resting on workbench
+   :caption: Plate XXVIII Stage 1 (5 / 30 Struts) — Base Pentagon Ring seated flush on the dark walnut workbench with open V-miter sockets.
+
+.. picture:: plate_28_dodecahedron_vacuum_build_150.png
+   :alt: Hollow Dodecahedron Plate XXVIII Stage 2: fifteen struts forming the lower dodecahedral bowl
+   :caption: Plate XXVIII Stage 2 (15 / 30 Struts) — Lower Bowl & Equatorial Wall struts joined cleanly from the bench upward without floating pieces.
+
+.. picture:: plate_28_dodecahedron_vacuum_build_250.png
+   :alt: Hollow Dodecahedron Plate XXVIII Stage 3: twenty-five struts rising into an open five-arm crown
+   :caption: Plate XXVIII Stage 3 (25 / 30 Struts) — Upper Cathedral Crown arms reaching upward with dual compound-mitered end-grain cheeks.
+
+.. picture:: plate_28_dodecahedron_vacuum_build_294.png
+   :alt: Hollow Dodecahedron Plate XXVIII Stage 4: final crown keystone strut #30 descending into miter socket
+   :caption: Plate XXVIII Stage 4 (Strut #30 Keystone) — The final boxwood strut entering its dual compound-miter pocket at the top of the cage.
+
 Multi-Piece Wood Joinery & Exploded Assembly Gallery
 ----------------------------------------------------
 

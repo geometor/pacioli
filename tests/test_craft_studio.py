@@ -220,3 +220,42 @@ def test_study_tour_short_travel_and_axes() -> None:
                 f"Plate {rec['plate_num']} step {expected_keys[i]}->{expected_keys[(i + 1) % len(dirs)]} "
                 f"exceeded short-travel bound: {ang_deg:.2f} deg"
             )
+
+
+def test_bench_assembly_connectivity_and_order() -> None:
+    """Verify connected bottom-up bench assembly order on all 6 hollow pilot solids."""
+    data = json.loads(SCENE_PATH.read_text(encoding="utf-8"))
+    by_num = {int(s["plate_num"]): s for s in data["solids"]}
+
+    for pnum in (2, 8, 16, 22, 28, 36):
+        joinery = by_num[pnum]["joinery"]
+        bars = joinery["edge_bars"]
+        boards = joinery["face_boards"]
+        pins = joinery["pins"]
+
+        assert [b["assembly_step"] for b in bars] == list(range(1, len(bars) + 1))
+        assert [f["assembly_step"] for f in boards] == list(range(1, len(boards) + 1))
+
+        seen_verts: set[int] = set(bars[0]["edge"])
+        for bar in bars[1:]:
+            ev = set(bar["edge"])
+            assert ev & seen_verts, f"Plate {pnum} bar step {bar['assembly_step']} floats!"
+            seen_verts.update(ev)
+
+        def _face_edges(vs: list[int]) -> set[tuple[int, int]]:
+            return {(min(vs[i], vs[(i + 1) % len(vs)]), max(vs[i], vs[(i + 1) % len(vs)])) for i in range(len(vs))}
+
+        seen_edges = _face_edges(boards[0]["face_vertices"])
+        for board in boards[1:]:
+            fe = _face_edges(board["face_vertices"])
+            assert fe & seen_edges, f"Plate {pnum} face step {board['assembly_step']} floats!"
+            seen_edges.update(fe)
+
+        for pin in pins:
+            assert 2 <= pin["pin_step_bars"] <= len(bars)
+            assert 2 <= pin["pin_step_boards"] <= len(boards)
+
+        q = max(1, len(bars) // 4)
+        first_z = sum(b["centroid"][2] for b in bars[:q]) / q
+        last_z = sum(b["centroid"][2] for b in bars[-q:]) / q
+        assert first_z < last_z, f"Plate {pnum} is not ordered bottom-up ({first_z:.3f} vs {last_z:.3f})"
