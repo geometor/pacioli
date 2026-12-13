@@ -67,6 +67,7 @@ Reference & Project
       .. rubric:: About This Project
 
       * :doc:`About <about/index>` — Scope, folio provenance, and connection to GEOMETOR
+      * :doc:`Leonardo Compare Lab <compare/index>` — Interactive Swipe, Onion-Skin & Flip 3D overlay verification
       * :doc:`Using This Edition <usage/index>` — Reading guide, track switching, and diagram controls
       * :doc:`Demos <demos/index>`, :doc:`Log <log/index>`, & :doc:`Modules <modules/index>` — Symbolic demos, journal, and API reference
 
@@ -76,6 +77,7 @@ Reference & Project
 
    de_divina_proportione/index
    summa_1494/index
+   compare/index
    people/index
    bibliography/index
    about/index

@@ -82,3 +82,28 @@ if "intro.rst" not in exclude_patterns:  # noqa: F405
     exclude_patterns.append("intro.rst")  # noqa: F405
 suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]
 
+
+def setup(app: object) -> None:
+    """Copy canonical Leonardo overlay assets into built ``_static/leonardo_compare/``."""
+    import shutil
+
+    def _copy_leonardo_compare(sphinx_app: object, exception: Exception | None) -> None:
+        if exception is not None:
+            return
+        res_ddp = _REPO_ROOT / "resources" / "de_divina_proportione"
+        dst_root = Path(sphinx_app.outdir) / "_static" / "leonardo_compare"
+        dst_overlays = dst_root / "overlays"
+        dst_overlays.mkdir(parents=True, exist_ok=True)
+        poses_src = res_ddp / "geneva_1498" / "poses.json"
+        if poses_src.is_file():
+            shutil.copy2(poses_src, dst_root / "poses.json")
+        overlays_src = res_ddp / "overlays"
+        if overlays_src.is_dir():
+            for svg in overlays_src.glob("overlay_*.svg"):
+                shutil.copy2(svg, dst_overlays / svg.name)
+            proof = overlays_src / "proof_pilot_12.jpg"
+            if proof.is_file():
+                shutil.copy2(proof, dst_root / "proof_pilot_12.jpg")
+
+    app.connect("build-finished", _copy_leonardo_compare)
+

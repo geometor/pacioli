@@ -44,13 +44,12 @@
     }
   </style>
   <g id="graphics" data-layer="graphics">
-    <line x1="230.40" y1="313.42" x2="167.97" y2="187.32" class="poly-hidden" id="el-hid-0" />
-    <line x1="334.40" y1="46.58" x2="167.97" y2="187.32" class="poly-hidden" id="el-hid-1" />
-    <line x1="167.97" y1="187.32" x2="45.60" y2="64.92" class="poly-hidden" id="el-hid-2" />
+    <line x1="194.81" y1="300.89" x2="214.38" y2="59.11" class="poly-hidden" id="el-hid-0" />
   </g>
   <g id="highlights" data-layer="highlights" style="pointer-events: none;" />
   <g id="elements" data-layer="elements">
-    <polygon points="334.40,46.58 45.60,64.92 230.40,313.42" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="1" id="el-face-0" />
+    <polygon points="194.81,300.89 334.40,270.78 45.60,242.28" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="0" id="el-face-0" />
+    <polygon points="334.40,270.78 214.38,59.11 45.60,242.28" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="3" id="el-face-1" />
   </g>
   <g id="points" data-layer="points" />
   <g id="labels" data-layer="labels" />
