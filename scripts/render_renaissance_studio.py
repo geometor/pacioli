@@ -307,12 +307,16 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
             bump_strength=0.11,
             tone_seed=0.45,
         ),
-        "walnut_pin": _create_principled_material(
+        "biscuit": _create_procedural_wood_material(
             bpy,
-            "Walnut_Treenail_Pin",
-            (0.16, 0.095, 0.048, 1.0),
-            roughness=0.44,
-            coat_weight=0.12,
+            "Beech_Joinery_Biscuit",
+            light_rgb=(0.36, 0.21, 0.10),
+            dark_rgb=(0.20, 0.11, 0.05),
+            roughness=0.46,
+            coat_weight=0.08,
+            wave_scale=7.5,
+            bump_strength=0.07,
+            tone_seed=0.42,
         ),
         "base": _create_principled_material(
             bpy,
@@ -525,31 +529,34 @@ def _create_polyhedron_objects(
                     "explode_dir": Vector(piece["explode_dir"]),
                 }
             )
-        pin_key = "pin_step_boards" if joinery_mode == "face_boards" else "pin_step_bars"
-        # Add subtle contrasting walnut treenail dowel pins at compound vertex joints
-        for pin in joinery.get("pins", []):
-            s_pt = Vector(pin["start"]) + Vector(pin["explode_dir"]) * (float(explode) * 0.65)
-            e_pt = Vector(pin["end"]) + Vector(pin["explode_dir"]) * (float(explode) * 0.65)
-            vec = e_pt - s_pt
-            if vec.length < 1e-5:
-                continue
+        biscuit_list = joinery.get("vertex_biscuits", [])
+        b_key = "seat_step_boards" if joinery_mode == "face_boards" else "seat_step_bars"
+        # Add one round hardwood biscuit per vertex joint, perpendicular to inner-to-outer edge
+        for bisc in biscuit_list:
+            c_pt = Vector(bisc["center"]) + Vector(bisc["explode_dir"]) * (float(explode) * 0.90)
+            ax = Vector(bisc["axis"]).normalized()
             bpy.ops.mesh.primitive_cylinder_add(
-                vertices=14,
-                radius=float(pin["radius"]),
-                depth=vec.length,
-                location=(s_pt + e_pt) * 0.5,
+                vertices=28,
+                radius=float(bisc["radius"]),
+                depth=float(bisc["thickness"]),
+                location=c_pt,
             )
-            pin_obj = bpy.context.active_object
-            pin_obj.name = f"Pin_{pin['id']}"
-            pin_obj.rotation_euler = vec.normalized().to_track_quat("Z", "Y").to_euler()
-            pin_obj.data.materials.append(mats["walnut_pin"])
-            pin_obj.parent = pivot
+            b_obj = bpy.context.active_object
+            b_obj.name = f"Biscuit_{bisc['id']}"
+            b_obj.rotation_euler = ax.to_track_quat("Z", "Y").to_euler()
+            b_obj.data.materials.append(mats["biscuit"])
+            b_obj.parent = pivot
+            bevel = b_obj.modifiers.new(name="BiscuitBevel", type="BEVEL")
+            bevel.width = 0.0012
+            bevel.segments = 1
+            bevel.limit_method = "ANGLE"
+            bevel.angle_limit = math.radians(30.0)
             pin_records.append(
                 {
-                    "obj": pin_obj,
-                    "step": int(pin.get(pin_key, 2)),
-                    "base_loc": (Vector(pin["start"]) + Vector(pin["end"])) * 0.5,
-                    "explode_dir": Vector(pin["explode_dir"]),
+                    "obj": b_obj,
+                    "step": int(bisc.get(b_key, 1)),
+                    "base_loc": Vector(bisc["center"]),
+                    "explode_dir": Vector(bisc["explode_dir"]),
                 }
             )
     else:
@@ -875,12 +882,12 @@ def _apply_assembly_progress(
         if pstep <= whole:
             obj.hide_render = False
             obj.hide_viewport = False
-            obj.location = pn["base_loc"] + pn["explode_dir"] * (float(explode) * 0.65)
+            obj.location = pn["base_loc"] + pn["explode_dir"] * (float(explode) * 0.90)
         elif pstep == whole + 1 and frac > 1e-4 and whole < n_total:
             obj.hide_render = False
             obj.hide_viewport = False
-            off = (1.0 - _smootherstep(frac)) * 0.30
-            obj.location = pn["base_loc"] + pn["explode_dir"] * (float(explode) * 0.65 + off)
+            off = (1.0 - _smootherstep(frac)) * 0.42
+            obj.location = pn["base_loc"] + pn["explode_dir"] * (float(explode) * 0.90 + off)
         else:
             obj.hide_render = True
             obj.hide_viewport = True

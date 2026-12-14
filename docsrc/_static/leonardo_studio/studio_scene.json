@@ -375,8 +375,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.808851,
               1.044341,
@@ -467,8 +467,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.808851,
               1.044341,
@@ -563,7 +563,8 @@
       "models": {
         "obj": "models/plate_02_tetrahedron_vacuum.obj",
         "mtl": "models/plate_02_tetrahedron_vacuum.mtl",
-        "stl": "models/plate_02_tetrahedron_vacuum.stl"
+        "stl": "models/plate_02_tetrahedron_vacuum.stl",
+        "igz": "models/plate_02_tetrahedron_vacuum.igz"
       },
       "mesh": {
         "vertices": [
@@ -2958,94 +2959,106 @@
             "tier_label": "Crown Capstone"
           }
         ],
-        "pins": [
+        "vertex_biscuits": [
           {
-            "id": "pin_00",
+            "id": "vbiscuit_00",
             "vertex_index": 0,
-            "start": [
+            "center": [
               0.0,
               0.0,
-              0.996
+              0.9
             ],
-            "end": [
+            "axis": [
               0.0,
               0.0,
-              0.814
+              1.0
             ],
             "explode_dir": [
               0.0,
               0.0,
               1.0
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 5,
-            "pin_step_boards": 3
+            "radius": 0.025456,
+            "thickness": 0.015,
+            "seat_step_bars": 4,
+            "lock_step_bars": 6,
+            "seat_step_boards": 2,
+            "lock_step_boards": 4
           },
           {
-            "id": "pin_01",
+            "id": "vbiscuit_01",
             "vertex_index": 1,
-            "start": [
-              0.813231,
-              0.469519,
-              -0.332
+            "center": [
+              0.734847,
+              0.424264,
+              -0.3
             ],
-            "end": [
-              0.664628,
-              0.383723,
-              -0.271333
+            "axis": [
+              0.816497,
+              0.471405,
+              -0.333333
             ],
             "explode_dir": [
               0.816497,
               0.471405,
               -0.333333
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 2,
-            "pin_step_boards": 2
+            "radius": 0.025456,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 5,
+            "seat_step_boards": 1,
+            "lock_step_boards": 4
           },
           {
-            "id": "pin_02",
+            "id": "vbiscuit_02",
             "vertex_index": 2,
-            "start": [
-              -0.813231,
-              0.469519,
-              -0.332
+            "center": [
+              -0.734847,
+              0.424264,
+              -0.3
             ],
-            "end": [
-              -0.664628,
-              0.383723,
-              -0.271333
+            "axis": [
+              -0.816497,
+              0.471405,
+              -0.333333
             ],
             "explode_dir": [
               -0.816497,
               0.471405,
               -0.333333
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 3,
-            "pin_step_boards": 2
+            "radius": 0.025456,
+            "thickness": 0.015,
+            "seat_step_bars": 2,
+            "lock_step_bars": 6,
+            "seat_step_boards": 1,
+            "lock_step_boards": 3
           },
           {
-            "id": "pin_03",
+            "id": "vbiscuit_03",
             "vertex_index": 3,
-            "start": [
+            "center": [
               0.0,
-              -0.939038,
-              -0.332
+              -0.848528,
+              -0.3
             ],
-            "end": [
+            "axis": [
               0.0,
-              -0.767447,
-              -0.271333
+              -0.942809,
+              -0.333333
             ],
             "explode_dir": [
               0.0,
               -0.942809,
               -0.333333
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 3,
-            "pin_step_boards": 3
+            "radius": 0.025456,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 4,
+            "seat_step_boards": 1,
+            "lock_step_boards": 4
           }
         ]
       },
@@ -3303,8 +3316,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               0.0,
               -2.088682,
@@ -3395,8 +3408,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               0.0,
               -2.088682,
@@ -3888,8 +3901,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.275682,
               1.275682,
@@ -3980,8 +3993,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.275682,
               1.275682,
@@ -4076,7 +4089,8 @@
       "models": {
         "obj": "models/plate_08_hexahedron_vacuum.obj",
         "mtl": "models/plate_08_hexahedron_vacuum.mtl",
-        "stl": "models/plate_08_hexahedron_vacuum.stl"
+        "stl": "models/plate_08_hexahedron_vacuum.stl",
+        "igz": "models/plate_08_hexahedron_vacuum.igz"
       },
       "mesh": {
         "vertices": [
@@ -8787,182 +8801,206 @@
             "tier_label": "Crown Capstone"
           }
         ],
-        "pins": [
+        "vertex_biscuits": [
           {
-            "id": "pin_00",
+            "id": "vbiscuit_00",
             "vertex_index": 0,
-            "start": [
-              0.575041,
-              0.575041,
-              0.575041
+            "center": [
+              0.519615,
+              0.519615,
+              0.519615
             ],
-            "end": [
-              0.469963,
-              0.469963,
-              0.469963
+            "axis": [
+              0.57735,
+              0.57735,
+              0.57735
             ],
             "explode_dir": [
               0.57735,
               0.57735,
               0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 11,
-            "pin_step_boards": 3
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 7,
+            "lock_step_bars": 12,
+            "seat_step_boards": 2,
+            "lock_step_boards": 6
           },
           {
-            "id": "pin_01",
+            "id": "vbiscuit_01",
             "vertex_index": 1,
-            "start": [
-              0.575041,
-              0.575041,
-              -0.575041
+            "center": [
+              0.519615,
+              0.519615,
+              -0.519615
             ],
-            "end": [
-              0.469963,
-              0.469963,
-              -0.469963
+            "axis": [
+              0.57735,
+              0.57735,
+              -0.57735
             ],
             "explode_dir": [
               0.57735,
               0.57735,
               -0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 3,
-            "pin_step_boards": 2
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 2,
+            "lock_step_bars": 7,
+            "seat_step_boards": 1,
+            "lock_step_boards": 3
           },
           {
-            "id": "pin_02",
+            "id": "vbiscuit_02",
             "vertex_index": 2,
-            "start": [
-              0.575041,
-              -0.575041,
-              0.575041
+            "center": [
+              0.519615,
+              -0.519615,
+              0.519615
             ],
-            "end": [
-              0.469963,
-              -0.469963,
-              0.469963
+            "axis": [
+              0.57735,
+              -0.57735,
+              0.57735
             ],
             "explode_dir": [
               0.57735,
               -0.57735,
               0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 10,
-            "pin_step_boards": 5
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 6,
+            "lock_step_bars": 11,
+            "seat_step_boards": 2,
+            "lock_step_boards": 6
           },
           {
-            "id": "pin_03",
+            "id": "vbiscuit_03",
             "vertex_index": 3,
-            "start": [
-              0.575041,
-              -0.575041,
-              -0.575041
+            "center": [
+              0.519615,
+              -0.519615,
+              -0.519615
             ],
-            "end": [
-              0.469963,
-              -0.469963,
-              -0.469963
+            "axis": [
+              0.57735,
+              -0.57735,
+              -0.57735
             ],
             "explode_dir": [
               0.57735,
               -0.57735,
               -0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 2,
-            "pin_step_boards": 2
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 6,
+            "seat_step_boards": 1,
+            "lock_step_boards": 5
           },
           {
-            "id": "pin_04",
+            "id": "vbiscuit_04",
             "vertex_index": 4,
-            "start": [
-              -0.575041,
-              0.575041,
-              0.575041
+            "center": [
+              -0.519615,
+              0.519615,
+              0.519615
             ],
-            "end": [
-              -0.469963,
-              0.469963,
-              0.469963
+            "axis": [
+              -0.57735,
+              0.57735,
+              0.57735
             ],
             "explode_dir": [
               -0.57735,
               0.57735,
               0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 9,
-            "pin_step_boards": 4
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 8,
+            "lock_step_bars": 12,
+            "seat_step_boards": 3,
+            "lock_step_boards": 6
           },
           {
-            "id": "pin_05",
+            "id": "vbiscuit_05",
             "vertex_index": 5,
-            "start": [
-              -0.575041,
-              0.575041,
-              -0.575041
+            "center": [
+              -0.519615,
+              0.519615,
+              -0.519615
             ],
-            "end": [
-              -0.469963,
-              0.469963,
-              -0.469963
+            "axis": [
+              -0.57735,
+              0.57735,
+              -0.57735
             ],
             "explode_dir": [
               -0.57735,
               0.57735,
               -0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 4,
-            "pin_step_boards": 3
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 3,
+            "lock_step_bars": 8,
+            "seat_step_boards": 1,
+            "lock_step_boards": 4
           },
           {
-            "id": "pin_06",
+            "id": "vbiscuit_06",
             "vertex_index": 6,
-            "start": [
-              -0.575041,
-              -0.575041,
-              0.575041
+            "center": [
+              -0.519615,
+              -0.519615,
+              0.519615
             ],
-            "end": [
-              -0.469963,
-              -0.469963,
-              0.469963
+            "axis": [
+              -0.57735,
+              -0.57735,
+              0.57735
             ],
             "explode_dir": [
               -0.57735,
               -0.57735,
               0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 9,
-            "pin_step_boards": 5
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 5,
+            "lock_step_bars": 10,
+            "seat_step_boards": 4,
+            "lock_step_boards": 6
           },
           {
-            "id": "pin_07",
+            "id": "vbiscuit_07",
             "vertex_index": 7,
-            "start": [
-              -0.575041,
-              -0.575041,
-              -0.575041
+            "center": [
+              -0.519615,
+              -0.519615,
+              -0.519615
             ],
-            "end": [
-              -0.469963,
-              -0.469963,
-              -0.469963
+            "axis": [
+              -0.57735,
+              -0.57735,
+              -0.57735
             ],
             "explode_dir": [
               -0.57735,
               -0.57735,
               -0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 4,
-            "pin_step_boards": 4
+            "radius": 0.047518,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 5,
+            "seat_step_boards": 1,
+            "lock_step_boards": 5
           }
         ]
       },
@@ -9232,8 +9270,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.275682,
               1.275682,
@@ -9324,8 +9362,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.275682,
               1.275682,
@@ -9813,8 +9851,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.646783,
               0.695544,
@@ -9905,8 +9943,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.646783,
               0.695544,
@@ -10001,7 +10039,8 @@
       "models": {
         "obj": "models/plate_16_octahedron_vacuum.obj",
         "mtl": "models/plate_16_octahedron_vacuum.mtl",
-        "stl": "models/plate_16_octahedron_vacuum.stl"
+        "stl": "models/plate_16_octahedron_vacuum.stl",
+        "igz": "models/plate_16_octahedron_vacuum.igz"
       },
       "mesh": {
         "vertices": [
@@ -14754,138 +14793,156 @@
             "tier_label": "Crown Capstone"
           }
         ],
-        "pins": [
+        "vertex_biscuits": [
           {
-            "id": "pin_00",
+            "id": "vbiscuit_00",
             "vertex_index": 0,
-            "start": [
-              0.704278,
-              0.406615,
-              0.575041
+            "center": [
+              0.636396,
+              0.367423,
+              0.519615
             ],
-            "end": [
-              0.575585,
-              0.332314,
-              0.469963
+            "axis": [
+              0.707107,
+              0.408248,
+              0.57735
             ],
             "explode_dir": [
               0.707107,
               0.408248,
               0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 8,
-            "pin_step_boards": 5
+            "radius": 0.050912,
+            "thickness": 0.015,
+            "seat_step_bars": 7,
+            "lock_step_bars": 12,
+            "seat_step_boards": 2,
+            "lock_step_boards": 8
           },
           {
-            "id": "pin_01",
+            "id": "vbiscuit_01",
             "vertex_index": 1,
-            "start": [
-              -0.704278,
-              -0.406615,
-              -0.575041
+            "center": [
+              -0.636396,
+              -0.367423,
+              -0.519615
             ],
-            "end": [
-              -0.575585,
-              -0.332314,
-              -0.469963
+            "axis": [
+              -0.707107,
+              -0.408248,
+              -0.57735
             ],
             "explode_dir": [
               -0.707107,
               -0.408248,
               -0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 3,
-            "pin_step_boards": 3
+            "radius": 0.050912,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 5,
+            "seat_step_boards": 1,
+            "lock_step_boards": 7
           },
           {
-            "id": "pin_02",
+            "id": "vbiscuit_02",
             "vertex_index": 2,
-            "start": [
-              -0.704278,
-              0.406615,
-              0.575041
+            "center": [
+              -0.636396,
+              0.367423,
+              0.519615
             ],
-            "end": [
-              -0.575585,
-              0.332314,
-              0.469963
+            "axis": [
+              -0.707107,
+              0.408248,
+              0.57735
             ],
             "explode_dir": [
               -0.707107,
               0.408248,
               0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 9,
-            "pin_step_boards": 6
+            "radius": 0.050912,
+            "thickness": 0.015,
+            "seat_step_bars": 4,
+            "lock_step_bars": 12,
+            "seat_step_boards": 3,
+            "lock_step_boards": 8
           },
           {
-            "id": "pin_03",
+            "id": "vbiscuit_03",
             "vertex_index": 3,
-            "start": [
-              0.704278,
-              -0.406615,
-              -0.575041
+            "center": [
+              0.636396,
+              -0.367423,
+              -0.519615
             ],
-            "end": [
-              0.575585,
-              -0.332314,
-              -0.469963
+            "axis": [
+              0.707107,
+              -0.408248,
+              -0.57735
             ],
             "explode_dir": [
               0.707107,
               -0.408248,
               -0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 2,
-            "pin_step_boards": 2
+            "radius": 0.050912,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 7,
+            "seat_step_boards": 1,
+            "lock_step_boards": 5
           },
           {
-            "id": "pin_04",
+            "id": "vbiscuit_04",
             "vertex_index": 4,
-            "start": [
+            "center": [
               0.0,
-              -0.813231,
-              0.575041
+              -0.734847,
+              0.519615
             ],
-            "end": [
+            "axis": [
               0.0,
-              -0.664628,
-              0.469963
+              -0.816497,
+              0.57735
             ],
             "explode_dir": [
               0.0,
               -0.816497,
               0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 6,
-            "pin_step_boards": 5
+            "radius": 0.050912,
+            "thickness": 0.015,
+            "seat_step_bars": 5,
+            "lock_step_bars": 11,
+            "seat_step_boards": 4,
+            "lock_step_boards": 8
           },
           {
-            "id": "pin_05",
+            "id": "vbiscuit_05",
             "vertex_index": 5,
-            "start": [
+            "center": [
               0.0,
-              0.813231,
-              -0.575041
+              0.734847,
+              -0.519615
             ],
-            "end": [
+            "axis": [
               0.0,
-              0.664628,
-              -0.469963
+              0.816497,
+              -0.57735
             ],
             "explode_dir": [
               0.0,
               0.816497,
               -0.57735
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 3,
-            "pin_step_boards": 2
+            "radius": 0.050912,
+            "thickness": 0.015,
+            "seat_step_bars": 2,
+            "lock_step_bars": 9,
+            "seat_step_boards": 1,
+            "lock_step_boards": 6
           }
         ]
       },
@@ -15155,8 +15212,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.425751,
               1.078384,
@@ -15247,8 +15304,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.425751,
               1.078384,
@@ -15910,8 +15967,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.873874,
               0.760323,
@@ -16002,8 +16059,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.873874,
               0.760323,
@@ -16098,7 +16155,8 @@
       "models": {
         "obj": "models/plate_22_icosahedron_vacuum.obj",
         "mtl": "models/plate_22_icosahedron_vacuum.mtl",
-        "stl": "models/plate_22_icosahedron_vacuum.stl"
+        "stl": "models/plate_22_icosahedron_vacuum.stl",
+        "igz": "models/plate_22_icosahedron_vacuum.igz"
       },
       "mesh": {
         "vertices": [
@@ -27925,270 +27983,306 @@
             "tier_label": "Crown Capstone"
           }
         ],
-        "pins": [
+        "vertex_biscuits": [
           {
-            "id": "pin_00",
+            "id": "vbiscuit_00",
             "vertex_index": 0,
-            "start": [
+            "center": [
               0.0,
               0.0,
-              0.996
+              0.9
             ],
-            "end": [
+            "axis": [
               0.0,
               0.0,
-              0.814
+              1.0
             ],
             "explode_dir": [
               0.0,
               0.0,
               1.0
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 27,
-            "pin_step_boards": 17
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 26,
+            "lock_step_bars": 30,
+            "seat_step_boards": 16,
+            "lock_step_boards": 20
           },
           {
-            "id": "pin_01",
+            "id": "vbiscuit_01",
             "vertex_index": 1,
-            "start": [
+            "center": [
               0.0,
-              0.890849,
-              -0.445425
+              0.804984,
+              -0.402492
             ],
-            "end": [
+            "axis": [
               0.0,
-              0.728064,
-              -0.364032
+              0.894427,
+              -0.447214
             ],
             "explode_dir": [
               0.0,
               0.894427,
               -0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 8,
-            "pin_step_boards": 2
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 3,
+            "lock_step_bars": 18,
+            "seat_step_boards": 1,
+            "lock_step_boards": 12
           },
           {
-            "id": "pin_02",
+            "id": "vbiscuit_02",
             "vertex_index": 2,
-            "start": [
+            "center": [
               0.0,
-              -0.890849,
-              0.445425
+              -0.804984,
+              0.402492
             ],
-            "end": [
+            "axis": [
               0.0,
-              -0.728064,
-              0.364032
+              -0.894427,
+              0.447214
             ],
             "explode_dir": [
               0.0,
               -0.894427,
               0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 13,
-            "pin_step_boards": 14
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 12,
+            "lock_step_bars": 27,
+            "seat_step_boards": 9,
+            "lock_step_boards": 20
           },
           {
-            "id": "pin_03",
+            "id": "vbiscuit_03",
             "vertex_index": 3,
-            "start": [
+            "center": [
               0.0,
               0.0,
-              -0.996
+              -0.9
             ],
-            "end": [
+            "axis": [
               0.0,
               0.0,
-              -0.814
+              -1.0
             ],
             "explode_dir": [
               0.0,
               0.0,
               -1.0
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 2,
-            "pin_step_boards": 2
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 5,
+            "seat_step_boards": 1,
+            "lock_step_boards": 5
           },
           {
-            "id": "pin_04",
+            "id": "vbiscuit_04",
             "vertex_index": 4,
-            "start": [
-              0.523628,
-              0.720712,
-              0.445425
+            "center": [
+              0.473158,
+              0.651246,
+              0.402492
             ],
-            "end": [
-              0.427945,
-              0.589016,
-              0.364032
+            "axis": [
+              0.525731,
+              0.723607,
+              0.447214
             ],
             "explode_dir": [
               0.525731,
               0.723607,
               0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 17,
-            "pin_step_boards": 11
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 16,
+            "lock_step_bars": 29,
+            "seat_step_boards": 6,
+            "lock_step_boards": 18
           },
           {
-            "id": "pin_05",
+            "id": "vbiscuit_05",
             "vertex_index": 5,
-            "start": [
-              0.523628,
-              -0.720712,
-              -0.445425
+            "center": [
+              0.473158,
+              -0.651246,
+              -0.402492
             ],
-            "end": [
-              0.427945,
-              -0.589016,
-              -0.364032
+            "axis": [
+              0.525731,
+              -0.723607,
+              -0.447214
             ],
             "explode_dir": [
               0.525731,
               -0.723607,
               -0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 6,
-            "pin_step_boards": 5
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 14,
+            "seat_step_boards": 4,
+            "lock_step_boards": 15
           },
           {
-            "id": "pin_06",
+            "id": "vbiscuit_06",
             "vertex_index": 6,
-            "start": [
-              -0.523628,
-              0.720712,
-              0.445425
+            "center": [
+              -0.473158,
+              0.651246,
+              0.402492
             ],
-            "end": [
-              -0.427945,
-              0.589016,
-              0.364032
+            "axis": [
+              -0.525731,
+              0.723607,
+              0.447214
             ],
             "explode_dir": [
               -0.525731,
               0.723607,
               0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 19,
-            "pin_step_boards": 12
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 18,
+            "lock_step_bars": 30,
+            "seat_step_boards": 7,
+            "lock_step_boards": 19
           },
           {
-            "id": "pin_07",
+            "id": "vbiscuit_07",
             "vertex_index": 7,
-            "start": [
-              -0.523628,
-              -0.720712,
-              -0.445425
+            "center": [
+              -0.473158,
+              -0.651246,
+              -0.402492
             ],
-            "end": [
-              -0.427945,
-              -0.589016,
-              -0.364032
+            "axis": [
+              -0.525731,
+              -0.723607,
+              -0.447214
             ],
             "explode_dir": [
               -0.525731,
               -0.723607,
               -0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 6,
-            "pin_step_boards": 4
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 5,
+            "lock_step_bars": 12,
+            "seat_step_boards": 3,
+            "lock_step_boards": 14
           },
           {
-            "id": "pin_08",
+            "id": "vbiscuit_08",
             "vertex_index": 8,
-            "start": [
-              0.847248,
-              -0.275288,
-              0.445425
+            "center": [
+              0.765586,
+              -0.248754,
+              0.402492
             ],
-            "end": [
-              0.69243,
-              -0.224984,
-              0.364032
+            "axis": [
+              0.850651,
+              -0.276393,
+              0.447214
             ],
             "explode_dir": [
               0.850651,
               -0.276393,
               0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 15,
-            "pin_step_boards": 11
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 14,
+            "lock_step_bars": 28,
+            "seat_step_boards": 10,
+            "lock_step_boards": 17
           },
           {
-            "id": "pin_09",
+            "id": "vbiscuit_09",
             "vertex_index": 9,
-            "start": [
-              0.847248,
-              0.275288,
-              -0.445425
+            "center": [
+              0.765586,
+              0.248754,
+              -0.402492
             ],
-            "end": [
-              0.69243,
-              0.224984,
-              -0.364032
+            "axis": [
+              0.850651,
+              0.276393,
+              -0.447214
             ],
             "explode_dir": [
               0.850651,
               0.276393,
               -0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 7,
-            "pin_step_boards": 5
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 2,
+            "lock_step_bars": 16,
+            "seat_step_boards": 1,
+            "lock_step_boards": 11
           },
           {
-            "id": "pin_10",
+            "id": "vbiscuit_10",
             "vertex_index": 10,
-            "start": [
-              -0.847248,
-              -0.275288,
-              0.445425
+            "center": [
+              -0.765586,
+              -0.248754,
+              0.402492
             ],
-            "end": [
-              -0.69243,
-              -0.224984,
-              0.364032
+            "axis": [
+              -0.850651,
+              -0.276393,
+              0.447214
             ],
             "explode_dir": [
               -0.850651,
               -0.276393,
               0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 20,
-            "pin_step_boards": 13
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 11,
+            "lock_step_bars": 26,
+            "seat_step_boards": 8,
+            "lock_step_boards": 20
           },
           {
-            "id": "pin_11",
+            "id": "vbiscuit_11",
             "vertex_index": 11,
-            "start": [
-              -0.847248,
-              0.275288,
-              -0.445425
+            "center": [
+              -0.765586,
+              0.248754,
+              -0.402492
             ],
-            "end": [
-              -0.69243,
-              0.224984,
-              -0.364032
+            "axis": [
+              -0.850651,
+              0.276393,
+              -0.447214
             ],
             "explode_dir": [
               -0.850651,
               0.276393,
               -0.447214
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 9,
-            "pin_step_boards": 3
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 4,
+            "lock_step_bars": 20,
+            "seat_step_boards": 2,
+            "lock_step_boards": 13
           }
         ]
       },
@@ -28446,8 +28540,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.873874,
               0.760323,
@@ -28538,8 +28632,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -1.873874,
               0.760323,
@@ -29217,8 +29311,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.626593,
               -1.352669,
@@ -29309,8 +29403,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.626593,
               -1.352669,
@@ -29405,7 +29499,8 @@
       "models": {
         "obj": "models/plate_28_dodecahedron_vacuum.obj",
         "mtl": "models/plate_28_dodecahedron_vacuum.mtl",
-        "stl": "models/plate_28_dodecahedron_vacuum.stl"
+        "stl": "models/plate_28_dodecahedron_vacuum.stl",
+        "igz": "models/plate_28_dodecahedron_vacuum.igz"
       },
       "mesh": {
         "vertices": [
@@ -41064,446 +41159,506 @@
             "tier_label": "Crown Capstone"
           }
         ],
-        "pins": [
+        "vertex_biscuits": [
           {
-            "id": "pin_00",
+            "id": "vbiscuit_00",
             "vertex_index": 0,
-            "start": [
-              0.186842,
-              0.575041,
-              0.791476
+            "center": [
+              0.168833,
+              0.519615,
+              0.715189
             ],
-            "end": [
-              0.1527,
-              0.469963,
-              0.646849
+            "axis": [
+              0.187592,
+              0.57735,
+              0.794654
             ],
             "explode_dir": [
               0.187592,
               0.57735,
               0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 29,
-            "pin_step_boards": 11
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 24,
+            "lock_step_bars": 30,
+            "seat_step_boards": 10,
+            "lock_step_boards": 12
           },
           {
-            "id": "pin_01",
+            "id": "vbiscuit_01",
             "vertex_index": 1,
-            "start": [
-              0.791476,
-              0.575041,
-              -0.186842
+            "center": [
+              0.715189,
+              0.519615,
+              -0.168833
             ],
-            "end": [
-              0.646849,
-              0.469963,
-              -0.1527
+            "axis": [
+              0.794654,
+              0.57735,
+              -0.187592
             ],
             "explode_dir": [
               0.794654,
               0.57735,
               -0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 16,
-            "pin_step_boards": 5
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 8,
+            "lock_step_bars": 17,
+            "seat_step_boards": 4,
+            "lock_step_boards": 10
           },
           {
-            "id": "pin_02",
+            "id": "vbiscuit_02",
             "vertex_index": 2,
-            "start": [
-              0.186842,
-              -0.575041,
-              0.791476
+            "center": [
+              0.168833,
+              -0.519615,
+              0.715189
             ],
-            "end": [
-              0.1527,
-              -0.469963,
-              0.646849
+            "axis": [
+              0.187592,
+              -0.57735,
+              0.794654
             ],
             "explode_dir": [
               0.187592,
               -0.57735,
               0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 27,
-            "pin_step_boards": 9
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 22,
+            "lock_step_bars": 28,
+            "seat_step_boards": 8,
+            "lock_step_boards": 12
           },
           {
-            "id": "pin_03",
+            "id": "vbiscuit_03",
             "vertex_index": 3,
-            "start": [
-              0.791476,
-              -0.575041,
-              -0.186842
+            "center": [
+              0.715189,
+              -0.519615,
+              -0.168833
             ],
-            "end": [
-              0.646849,
-              -0.469963,
-              -0.1527
+            "axis": [
+              0.794654,
+              -0.57735,
+              -0.187592
             ],
             "explode_dir": [
               0.794654,
               -0.57735,
               -0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 14,
-            "pin_step_boards": 4
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 7,
+            "lock_step_bars": 15,
+            "seat_step_boards": 3,
+            "lock_step_boards": 9
           },
           {
-            "id": "pin_04",
+            "id": "vbiscuit_04",
             "vertex_index": 4,
-            "start": [
-              -0.791476,
-              0.575041,
-              0.186842
+            "center": [
+              -0.715189,
+              0.519615,
+              0.168833
             ],
-            "end": [
-              -0.646849,
-              0.469963,
-              0.1527
+            "axis": [
+              -0.794654,
+              0.57735,
+              0.187592
             ],
             "explode_dir": [
               -0.794654,
               0.57735,
               0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 20,
-            "pin_step_boards": 7
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 19,
+            "lock_step_bars": 25,
+            "seat_step_boards": 6,
+            "lock_step_boards": 11
           },
           {
-            "id": "pin_05",
+            "id": "vbiscuit_05",
             "vertex_index": 5,
-            "start": [
-              -0.186842,
-              0.575041,
-              -0.791476
+            "center": [
+              -0.168833,
+              0.519615,
+              -0.715189
             ],
-            "end": [
-              -0.1527,
-              0.469963,
-              -0.646849
+            "axis": [
+              -0.187592,
+              0.57735,
+              -0.794654
             ],
             "explode_dir": [
               -0.187592,
               0.57735,
               -0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 4,
-            "pin_step_boards": 5
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 3,
+            "lock_step_bars": 9,
+            "seat_step_boards": 1,
+            "lock_step_boards": 6
           },
           {
-            "id": "pin_06",
+            "id": "vbiscuit_06",
             "vertex_index": 6,
-            "start": [
-              -0.791476,
-              -0.575041,
-              0.186842
+            "center": [
+              -0.715189,
+              -0.519615,
+              0.168833
             ],
-            "end": [
-              -0.646849,
-              -0.469963,
-              0.1527
+            "axis": [
+              -0.794654,
+              -0.57735,
+              0.187592
             ],
             "explode_dir": [
               -0.794654,
               -0.57735,
               0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 12,
-            "pin_step_boards": 7
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 11,
+            "lock_step_bars": 21,
+            "seat_step_boards": 2,
+            "lock_step_boards": 8
           },
           {
-            "id": "pin_07",
+            "id": "vbiscuit_07",
             "vertex_index": 7,
-            "start": [
-              -0.186842,
-              -0.575041,
-              -0.791476
+            "center": [
+              -0.168833,
+              -0.519615,
+              -0.715189
             ],
-            "end": [
-              -0.1527,
-              -0.469963,
-              -0.646849
+            "axis": [
+              -0.187592,
+              -0.57735,
+              -0.794654
             ],
             "explode_dir": [
               -0.187592,
               -0.57735,
               -0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 5,
-            "pin_step_boards": 2
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 6,
+            "seat_step_boards": 1,
+            "lock_step_boards": 3
           },
           {
-            "id": "pin_08",
+            "id": "vbiscuit_08",
             "vertex_index": 8,
-            "start": [
-              -0.489159,
-              0.355395,
-              0.791476
+            "center": [
+              -0.442011,
+              0.32114,
+              0.715189
             ],
-            "end": [
-              -0.399775,
-              0.290453,
-              0.646849
+            "axis": [
+              -0.491123,
+              0.356822,
+              0.794654
             ],
             "explode_dir": [
               -0.491123,
               0.356822,
               0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 26,
-            "pin_step_boards": 11
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 25,
+            "lock_step_bars": 30,
+            "seat_step_boards": 7,
+            "lock_step_boards": 12
           },
           {
-            "id": "pin_09",
+            "id": "vbiscuit_09",
             "vertex_index": 9,
-            "start": [
-              0.489159,
-              0.355395,
-              -0.791476
+            "center": [
+              0.442011,
+              0.32114,
+              -0.715189
             ],
-            "end": [
-              0.399775,
-              0.290453,
-              -0.646849
+            "axis": [
+              0.491123,
+              0.356822,
+              -0.794654
             ],
             "explode_dir": [
               0.491123,
               0.356822,
               -0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 3,
-            "pin_step_boards": 4
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 2,
+            "lock_step_bars": 8,
+            "seat_step_boards": 1,
+            "lock_step_boards": 5
           },
           {
-            "id": "pin_10",
+            "id": "vbiscuit_10",
             "vertex_index": 10,
-            "start": [
-              -0.489159,
-              -0.355395,
-              0.791476
+            "center": [
+              -0.442011,
+              -0.32114,
+              0.715189
             ],
-            "end": [
-              -0.399775,
-              -0.290453,
-              0.646849
+            "axis": [
+              -0.491123,
+              -0.356822,
+              0.794654
             ],
             "explode_dir": [
               -0.491123,
               -0.356822,
               0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 26,
-            "pin_step_boards": 8
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 21,
+            "lock_step_bars": 27,
+            "seat_step_boards": 7,
+            "lock_step_boards": 12
           },
           {
-            "id": "pin_11",
+            "id": "vbiscuit_11",
             "vertex_index": 11,
-            "start": [
-              0.489159,
-              -0.355395,
-              -0.791476
+            "center": [
+              0.442011,
+              -0.32114,
+              -0.715189
             ],
-            "end": [
-              0.399775,
-              -0.290453,
-              -0.646849
+            "axis": [
+              0.491123,
+              -0.356822,
+              -0.794654
             ],
             "explode_dir": [
               0.491123,
               -0.356822,
               -0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 2,
-            "pin_step_boards": 3
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 7,
+            "seat_step_boards": 1,
+            "lock_step_boards": 4
           },
           {
-            "id": "pin_12",
+            "id": "vbiscuit_12",
             "vertex_index": 12,
-            "start": [
-              0.302317,
-              0.930436,
-              0.186842
+            "center": [
+              0.273178,
+              0.840755,
+              0.168833
             ],
-            "end": [
-              0.247074,
-              0.760416,
-              0.1527
+            "axis": [
+              0.303531,
+              0.934172,
+              0.187592
             ],
             "explode_dir": [
               0.303531,
               0.934172,
               0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 18,
-            "pin_step_boards": 10
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 17,
+            "lock_step_bars": 24,
+            "seat_step_boards": 5,
+            "lock_step_boards": 11
           },
           {
-            "id": "pin_13",
+            "id": "vbiscuit_13",
             "vertex_index": 13,
-            "start": [
-              0.302317,
-              -0.930436,
-              0.186842
+            "center": [
+              0.273178,
+              -0.840755,
+              0.168833
             ],
-            "end": [
-              0.247074,
-              -0.760416,
-              0.1527
+            "axis": [
+              0.303531,
+              -0.934172,
+              0.187592
             ],
             "explode_dir": [
               0.303531,
               -0.934172,
               0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 14,
-            "pin_step_boards": 8
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 13,
+            "lock_step_bars": 22,
+            "seat_step_boards": 3,
+            "lock_step_boards": 9
           },
           {
-            "id": "pin_14",
+            "id": "vbiscuit_14",
             "vertex_index": 14,
-            "start": [
-              -0.302317,
-              0.930436,
-              -0.186842
+            "center": [
+              -0.273178,
+              0.840755,
+              -0.168833
             ],
-            "end": [
-              -0.247074,
-              0.760416,
-              -0.1527
+            "axis": [
+              -0.303531,
+              0.934172,
+              -0.187592
             ],
             "explode_dir": [
               -0.303531,
               0.934172,
               -0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 18,
-            "pin_step_boards": 6
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 9,
+            "lock_step_bars": 19,
+            "seat_step_boards": 5,
+            "lock_step_boards": 11
           },
           {
-            "id": "pin_15",
+            "id": "vbiscuit_15",
             "vertex_index": 15,
-            "start": [
-              -0.302317,
-              -0.930436,
-              -0.186842
+            "center": [
+              -0.273178,
+              -0.840755,
+              -0.168833
             ],
-            "end": [
-              -0.247074,
-              -0.760416,
-              -0.1527
+            "axis": [
+              -0.303531,
+              -0.934172,
+              -0.187592
             ],
             "explode_dir": [
               -0.303531,
               -0.934172,
               -0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 12,
-            "pin_step_boards": 3
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 6,
+            "lock_step_bars": 13,
+            "seat_step_boards": 2,
+            "lock_step_boards": 8
           },
           {
-            "id": "pin_16",
+            "id": "vbiscuit_16",
             "vertex_index": 16,
-            "start": [
-              0.604634,
+            "center": [
+              0.546356,
               0.0,
-              0.791476
+              0.715189
             ],
-            "end": [
-              0.494148,
+            "axis": [
+              0.607062,
               0.0,
-              0.646849
+              0.794654
             ],
             "explode_dir": [
               0.607062,
               0.0,
               0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 28,
-            "pin_step_boards": 10
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 23,
+            "lock_step_bars": 29,
+            "seat_step_boards": 9,
+            "lock_step_boards": 12
           },
           {
-            "id": "pin_17",
+            "id": "vbiscuit_17",
             "vertex_index": 17,
-            "start": [
-              0.978318,
+            "center": [
+              0.884022,
               0.0,
-              0.186842
+              0.168833
             ],
-            "end": [
-              0.799549,
+            "axis": [
+              0.982247,
               0.0,
-              0.1527
+              0.187592
             ],
             "explode_dir": [
               0.982247,
               0.0,
               0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 16,
-            "pin_step_boards": 9
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 15,
+            "lock_step_bars": 23,
+            "seat_step_boards": 4,
+            "lock_step_boards": 10
           },
           {
-            "id": "pin_18",
+            "id": "vbiscuit_18",
             "vertex_index": 18,
-            "start": [
-              -0.978318,
+            "center": [
+              -0.884022,
               0.0,
-              -0.186842
+              -0.168833
             ],
-            "end": [
-              -0.799549,
+            "axis": [
+              -0.982247,
               0.0,
-              -0.1527
+              -0.187592
             ],
             "explode_dir": [
               -0.982247,
               0.0,
               -0.187592
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 11,
-            "pin_step_boards": 6
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 10,
+            "lock_step_bars": 20,
+            "seat_step_boards": 2,
+            "lock_step_boards": 7
           },
           {
-            "id": "pin_19",
+            "id": "vbiscuit_19",
             "vertex_index": 19,
-            "start": [
-              -0.604634,
+            "center": [
+              -0.546356,
               0.0,
-              -0.791476
+              -0.715189
             ],
-            "end": [
-              -0.494148,
+            "axis": [
+              -0.607062,
               0.0,
-              -0.646849
+              -0.794654
             ],
             "explode_dir": [
               -0.607062,
               0.0,
               -0.794654
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 5,
-            "pin_step_boards": 2
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 4,
+            "lock_step_bars": 10,
+            "seat_step_boards": 1,
+            "lock_step_boards": 6
           }
         ]
       },
@@ -41773,8 +41928,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.78911,
               -1.128985,
@@ -41865,8 +42020,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               1.78911,
               -1.128985,
@@ -42714,8 +42869,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -0.8704,
               1.709959,
@@ -42806,8 +42961,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -0.8704,
               1.709959,
@@ -42922,7 +43077,8 @@
       "models": {
         "obj": "models/plate_36_rhombicuboctahedron_vacuum.obj",
         "mtl": "models/plate_36_rhombicuboctahedron_vacuum.mtl",
-        "stl": "models/plate_36_rhombicuboctahedron_vacuum.stl"
+        "stl": "models/plate_36_rhombicuboctahedron_vacuum.stl",
+        "igz": "models/plate_36_rhombicuboctahedron_vacuum.igz"
       },
       "mesh": {
         "vertices": [
@@ -61697,534 +61853,606 @@
             "tier_label": "Crown Capstone"
           }
         ],
-        "pins": [
+        "vertex_biscuits": [
           {
-            "id": "pin_00",
+            "id": "vbiscuit_00",
             "vertex_index": 0,
-            "start": [
-              0.859405,
-              0.355977,
-              0.355977
+            "center": [
+              0.776571,
+              0.321666,
+              0.321666
             ],
-            "end": [
-              0.702365,
-              0.290929,
-              0.290929
+            "axis": [
+              0.862856,
+              0.357407,
+              0.357407
             ],
             "explode_dir": [
               0.862856,
               0.357407,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 34,
-            "pin_step_boards": 14
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 26,
+            "lock_step_bars": 43,
+            "seat_step_boards": 13,
+            "lock_step_boards": 24
           },
           {
-            "id": "pin_01",
+            "id": "vbiscuit_01",
             "vertex_index": 1,
-            "start": [
-              0.355977,
-              0.859405,
-              0.355977
+            "center": [
+              0.321666,
+              0.776571,
+              0.321666
             ],
-            "end": [
-              0.290929,
-              0.702365,
-              0.290929
+            "axis": [
+              0.357407,
+              0.862856,
+              0.357407
             ],
             "explode_dir": [
               0.357407,
               0.862856,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 35,
-            "pin_step_boards": 15
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 27,
+            "lock_step_bars": 44,
+            "seat_step_boards": 14,
+            "lock_step_boards": 25
           },
           {
-            "id": "pin_02",
+            "id": "vbiscuit_02",
             "vertex_index": 2,
-            "start": [
-              0.355977,
-              0.355977,
-              0.859405
+            "center": [
+              0.321666,
+              0.321666,
+              0.776571
             ],
-            "end": [
-              0.290929,
-              0.290929,
-              0.702365
+            "axis": [
+              0.357407,
+              0.357407,
+              0.862856
             ],
             "explode_dir": [
               0.357407,
               0.357407,
               0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 44,
-            "pin_step_boards": 24
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 43,
+            "lock_step_bars": 48,
+            "seat_step_boards": 20,
+            "lock_step_boards": 26
           },
           {
-            "id": "pin_03",
+            "id": "vbiscuit_03",
             "vertex_index": 3,
-            "start": [
-              0.859405,
-              0.355977,
-              -0.355977
+            "center": [
+              0.776571,
+              0.321666,
+              -0.321666
             ],
-            "end": [
-              0.702365,
-              0.290929,
-              -0.290929
+            "axis": [
+              0.862856,
+              0.357407,
+              -0.357407
             ],
             "explode_dir": [
               0.862856,
               0.357407,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 17,
-            "pin_step_boards": 7
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 9,
+            "lock_step_bars": 26,
+            "seat_step_boards": 2,
+            "lock_step_boards": 14
           },
           {
-            "id": "pin_04",
+            "id": "vbiscuit_04",
             "vertex_index": 4,
-            "start": [
-              0.355977,
-              0.859405,
-              -0.355977
+            "center": [
+              0.321666,
+              0.776571,
+              -0.321666
             ],
-            "end": [
-              0.290929,
-              0.702365,
-              -0.290929
+            "axis": [
+              0.357407,
+              0.862856,
+              -0.357407
             ],
             "explode_dir": [
               0.357407,
               0.862856,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 18,
-            "pin_step_boards": 7
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 10,
+            "lock_step_bars": 27,
+            "seat_step_boards": 3,
+            "lock_step_boards": 15
           },
           {
-            "id": "pin_05",
+            "id": "vbiscuit_05",
             "vertex_index": 5,
-            "start": [
-              0.355977,
-              0.355977,
-              -0.859405
+            "center": [
+              0.321666,
+              0.321666,
+              -0.776571
             ],
-            "end": [
-              0.290929,
-              0.290929,
-              -0.702365
+            "axis": [
+              0.357407,
+              0.357407,
+              -0.862856
             ],
             "explode_dir": [
               0.357407,
               0.357407,
               -0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 3,
-            "pin_step_boards": 2
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 2,
+            "lock_step_bars": 10,
+            "seat_step_boards": 1,
+            "lock_step_boards": 7
           },
           {
-            "id": "pin_06",
+            "id": "vbiscuit_06",
             "vertex_index": 6,
-            "start": [
-              0.859405,
-              -0.355977,
-              0.355977
+            "center": [
+              0.776571,
+              -0.321666,
+              0.321666
             ],
-            "end": [
-              0.702365,
-              -0.290929,
-              0.290929
+            "axis": [
+              0.862856,
+              -0.357407,
+              0.357407
             ],
             "explode_dir": [
               0.862856,
               -0.357407,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 33,
-            "pin_step_boards": 13
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 25,
+            "lock_step_bars": 42,
+            "seat_step_boards": 12,
+            "lock_step_boards": 24
           },
           {
-            "id": "pin_07",
+            "id": "vbiscuit_07",
             "vertex_index": 7,
-            "start": [
-              0.355977,
-              -0.859405,
-              0.355977
+            "center": [
+              0.321666,
+              -0.776571,
+              0.321666
             ],
-            "end": [
-              0.290929,
-              -0.702365,
-              0.290929
+            "axis": [
+              0.357407,
+              -0.862856,
+              0.357407
             ],
             "explode_dir": [
               0.357407,
               -0.862856,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 32,
-            "pin_step_boards": 12
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 24,
+            "lock_step_bars": 41,
+            "seat_step_boards": 11,
+            "lock_step_boards": 23
           },
           {
-            "id": "pin_08",
+            "id": "vbiscuit_08",
             "vertex_index": 8,
-            "start": [
-              0.355977,
-              -0.355977,
-              0.859405
+            "center": [
+              0.321666,
+              -0.321666,
+              0.776571
             ],
-            "end": [
-              0.290929,
-              -0.290929,
-              0.702365
+            "axis": [
+              0.357407,
+              -0.357407,
+              0.862856
             ],
             "explode_dir": [
               0.357407,
               -0.357407,
               0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 42,
-            "pin_step_boards": 23
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 41,
+            "lock_step_bars": 48,
+            "seat_step_boards": 19,
+            "lock_step_boards": 26
           },
           {
-            "id": "pin_09",
+            "id": "vbiscuit_09",
             "vertex_index": 9,
-            "start": [
-              0.859405,
-              -0.355977,
-              -0.355977
+            "center": [
+              0.776571,
+              -0.321666,
+              -0.321666
             ],
-            "end": [
-              0.702365,
-              -0.290929,
-              -0.290929
+            "axis": [
+              0.862856,
+              -0.357407,
+              -0.357407
             ],
             "explode_dir": [
               0.862856,
               -0.357407,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 16,
-            "pin_step_boards": 6
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 8,
+            "lock_step_bars": 25,
+            "seat_step_boards": 2,
+            "lock_step_boards": 13
           },
           {
-            "id": "pin_10",
+            "id": "vbiscuit_10",
             "vertex_index": 10,
-            "start": [
-              0.355977,
-              -0.859405,
-              -0.355977
+            "center": [
+              0.321666,
+              -0.776571,
+              -0.321666
             ],
-            "end": [
-              0.290929,
-              -0.702365,
-              -0.290929
+            "axis": [
+              0.357407,
+              -0.862856,
+              -0.357407
             ],
             "explode_dir": [
               0.357407,
               -0.862856,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 15,
-            "pin_step_boards": 6
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 7,
+            "lock_step_bars": 24,
+            "seat_step_boards": 5,
+            "lock_step_boards": 12
           },
           {
-            "id": "pin_11",
+            "id": "vbiscuit_11",
             "vertex_index": 11,
-            "start": [
-              0.355977,
-              -0.355977,
-              -0.859405
+            "center": [
+              0.321666,
+              -0.321666,
+              -0.776571
             ],
-            "end": [
-              0.290929,
-              -0.290929,
-              -0.702365
+            "axis": [
+              0.357407,
+              -0.357407,
+              -0.862856
             ],
             "explode_dir": [
               0.357407,
               -0.357407,
               -0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 2,
-            "pin_step_boards": 2
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 8,
+            "seat_step_boards": 1,
+            "lock_step_boards": 6
           },
           {
-            "id": "pin_12",
+            "id": "vbiscuit_12",
             "vertex_index": 12,
-            "start": [
-              -0.859405,
-              0.355977,
-              0.355977
+            "center": [
+              -0.776571,
+              0.321666,
+              0.321666
             ],
-            "end": [
-              -0.702365,
-              0.290929,
-              0.290929
+            "axis": [
+              -0.862856,
+              0.357407,
+              0.357407
             ],
             "explode_dir": [
               -0.862856,
               0.357407,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 29,
-            "pin_step_boards": 17
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 21,
+            "lock_step_bars": 38,
+            "seat_step_boards": 16,
+            "lock_step_boards": 22
           },
           {
-            "id": "pin_13",
+            "id": "vbiscuit_13",
             "vertex_index": 13,
-            "start": [
-              -0.355977,
-              0.859405,
-              0.355977
+            "center": [
+              -0.321666,
+              0.776571,
+              0.321666
             ],
-            "end": [
-              -0.290929,
-              0.702365,
-              0.290929
+            "axis": [
+              -0.357407,
+              0.862856,
+              0.357407
             ],
             "explode_dir": [
               -0.357407,
               0.862856,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 29,
-            "pin_step_boards": 16
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 28,
+            "lock_step_bars": 37,
+            "seat_step_boards": 15,
+            "lock_step_boards": 25
           },
           {
-            "id": "pin_14",
+            "id": "vbiscuit_14",
             "vertex_index": 14,
-            "start": [
-              -0.355977,
-              0.355977,
-              0.859405
+            "center": [
+              -0.321666,
+              0.321666,
+              0.776571
             ],
-            "end": [
-              -0.290929,
-              0.290929,
-              0.702365
+            "axis": [
+              -0.357407,
+              0.357407,
+              0.862856
             ],
             "explode_dir": [
               -0.357407,
               0.357407,
               0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 38,
-            "pin_step_boards": 22
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 37,
+            "lock_step_bars": 46,
+            "seat_step_boards": 21,
+            "lock_step_boards": 26
           },
           {
-            "id": "pin_15",
+            "id": "vbiscuit_15",
             "vertex_index": 15,
-            "start": [
-              -0.859405,
-              0.355977,
-              -0.355977
+            "center": [
+              -0.776571,
+              0.321666,
+              -0.321666
             ],
-            "end": [
-              -0.702365,
-              0.290929,
-              -0.290929
+            "axis": [
+              -0.862856,
+              0.357407,
+              -0.357407
             ],
             "explode_dir": [
               -0.862856,
               0.357407,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 13,
-            "pin_step_boards": 8
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 12,
+            "lock_step_bars": 21,
+            "seat_step_boards": 4,
+            "lock_step_boards": 17
           },
           {
-            "id": "pin_16",
+            "id": "vbiscuit_16",
             "vertex_index": 16,
-            "start": [
-              -0.355977,
-              0.859405,
-              -0.355977
+            "center": [
+              -0.321666,
+              0.776571,
+              -0.321666
             ],
-            "end": [
-              -0.290929,
-              0.702365,
-              -0.290929
+            "axis": [
+              -0.357407,
+              0.862856,
+              -0.357407
             ],
             "explode_dir": [
               -0.357407,
               0.862856,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 19,
-            "pin_step_boards": 8
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 11,
+            "lock_step_bars": 28,
+            "seat_step_boards": 3,
+            "lock_step_boards": 16
           },
           {
-            "id": "pin_17",
+            "id": "vbiscuit_17",
             "vertex_index": 17,
-            "start": [
-              -0.355977,
-              0.355977,
-              -0.859405
+            "center": [
+              -0.321666,
+              0.321666,
+              -0.776571
             ],
-            "end": [
-              -0.290929,
-              0.290929,
-              -0.702365
+            "axis": [
+              -0.357407,
+              0.357407,
+              -0.862856
             ],
             "explode_dir": [
               -0.357407,
               0.357407,
               -0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 4,
-            "pin_step_boards": 3
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 3,
+            "lock_step_bars": 12,
+            "seat_step_boards": 1,
+            "lock_step_boards": 8
           },
           {
-            "id": "pin_18",
+            "id": "vbiscuit_18",
             "vertex_index": 18,
-            "start": [
-              -0.859405,
-              -0.355977,
-              0.355977
+            "center": [
+              -0.776571,
+              -0.321666,
+              0.321666
             ],
-            "end": [
-              -0.702365,
-              -0.290929,
-              0.290929
+            "axis": [
+              -0.862856,
+              -0.357407,
+              0.357407
             ],
             "explode_dir": [
               -0.862856,
               -0.357407,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 30,
-            "pin_step_boards": 17
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 22,
+            "lock_step_bars": 39,
+            "seat_step_boards": 10,
+            "lock_step_boards": 22
           },
           {
-            "id": "pin_19",
+            "id": "vbiscuit_19",
             "vertex_index": 19,
-            "start": [
-              -0.355977,
-              -0.859405,
-              0.355977
+            "center": [
+              -0.321666,
+              -0.776571,
+              0.321666
             ],
-            "end": [
-              -0.290929,
-              -0.702365,
-              0.290929
+            "axis": [
+              -0.357407,
+              -0.862856,
+              0.357407
             ],
             "explode_dir": [
               -0.357407,
               -0.862856,
               0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 31,
-            "pin_step_boards": 11
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 23,
+            "lock_step_bars": 40,
+            "seat_step_boards": 10,
+            "lock_step_boards": 23
           },
           {
-            "id": "pin_20",
+            "id": "vbiscuit_20",
             "vertex_index": 20,
-            "start": [
-              -0.355977,
-              -0.355977,
-              0.859405
+            "center": [
+              -0.321666,
+              -0.321666,
+              0.776571
             ],
-            "end": [
-              -0.290929,
-              -0.290929,
-              0.702365
+            "axis": [
+              -0.357407,
+              -0.357407,
+              0.862856
             ],
             "explode_dir": [
               -0.357407,
               -0.357407,
               0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 40,
-            "pin_step_boards": 22
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 39,
+            "lock_step_bars": 47,
+            "seat_step_boards": 18,
+            "lock_step_boards": 26
           },
           {
-            "id": "pin_21",
+            "id": "vbiscuit_21",
             "vertex_index": 21,
-            "start": [
-              -0.859405,
-              -0.355977,
-              -0.355977
+            "center": [
+              -0.776571,
+              -0.321666,
+              -0.321666
             ],
-            "end": [
-              -0.702365,
-              -0.290929,
-              -0.290929
+            "axis": [
+              -0.862856,
+              -0.357407,
+              -0.357407
             ],
             "explode_dir": [
               -0.862856,
               -0.357407,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 13,
-            "pin_step_boards": 9
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 5,
+            "lock_step_bars": 22,
+            "seat_step_boards": 4,
+            "lock_step_boards": 17
           },
           {
-            "id": "pin_22",
+            "id": "vbiscuit_22",
             "vertex_index": 22,
-            "start": [
-              -0.355977,
-              -0.859405,
-              -0.355977
+            "center": [
+              -0.321666,
+              -0.776571,
+              -0.321666
             ],
-            "end": [
-              -0.290929,
-              -0.702365,
-              -0.290929
+            "axis": [
+              -0.357407,
+              -0.862856,
+              -0.357407
             ],
             "explode_dir": [
               -0.357407,
               -0.862856,
               -0.357407
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 14,
-            "pin_step_boards": 9
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 6,
+            "lock_step_bars": 23,
+            "seat_step_boards": 5,
+            "lock_step_boards": 11
           },
           {
-            "id": "pin_23",
+            "id": "vbiscuit_23",
             "vertex_index": 23,
-            "start": [
-              -0.355977,
-              -0.355977,
-              -0.859405
+            "center": [
+              -0.321666,
+              -0.321666,
+              -0.776571
             ],
-            "end": [
-              -0.290929,
-              -0.290929,
-              -0.702365
+            "axis": [
+              -0.357407,
+              -0.357407,
+              -0.862856
             ],
             "explode_dir": [
               -0.357407,
               -0.357407,
               -0.862856
             ],
-            "radius": 0.0085,
-            "pin_step_bars": 4,
-            "pin_step_boards": 4
+            "radius": 0.068,
+            "thickness": 0.015,
+            "seat_step_bars": 1,
+            "lock_step_bars": 6,
+            "seat_step_boards": 1,
+            "lock_step_boards": 9
           }
         ]
       },
@@ -62494,8 +62722,8 @@
           },
           {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -0.8704,
               1.709959,
@@ -62586,8 +62814,8 @@
           },
           "joinery_detail": {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [
               -0.8704,
               1.709959,

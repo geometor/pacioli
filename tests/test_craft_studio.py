@@ -169,12 +169,21 @@ def test_multi_piece_wood_joinery_manifolds_and_counts() -> None:
         rec = by_num[pnum]
         joinery = rec["joinery"]
         assert joinery is not None
+        assert "pins" not in joinery
+        assert "edge_biscuits" not in joinery
+        assert "board_biscuits" not in joinery
         bars = joinery["edge_bars"]
         boards = joinery["face_boards"]
-        pins = joinery["pins"]
+        vbiscuits = joinery["vertex_biscuits"]
         assert len(bars) == n_edges
         assert len(boards) == n_faces
-        assert len(pins) == n_verts
+        assert len(vbiscuits) == n_verts
+
+        for vb in vbiscuits:
+            assert math.isclose(math.sqrt(sum(c * c for c in vb["axis"])), 1.0, abs_tol=1e-4)
+            assert vb["axis"] == vb["explode_dir"]
+            assert 0.005 < vb["radius"] <= 0.068
+            assert 0.002 < vb["thickness"] <= 0.015
 
         for bar in bars:
             ok, vol, chi = _verify_piece_manifold(bar["vertices"], bar["faces"])
@@ -231,7 +240,7 @@ def test_bench_assembly_connectivity_and_order() -> None:
         joinery = by_num[pnum]["joinery"]
         bars = joinery["edge_bars"]
         boards = joinery["face_boards"]
-        pins = joinery["pins"]
+        vbiscuits = joinery["vertex_biscuits"]
 
         assert [b["assembly_step"] for b in bars] == list(range(1, len(bars) + 1))
         assert [f["assembly_step"] for f in boards] == list(range(1, len(boards) + 1))
@@ -251,9 +260,9 @@ def test_bench_assembly_connectivity_and_order() -> None:
             assert fe & seen_edges, f"Plate {pnum} face step {board['assembly_step']} floats!"
             seen_edges.update(fe)
 
-        for pin in pins:
-            assert 2 <= pin["pin_step_bars"] <= len(bars)
-            assert 2 <= pin["pin_step_boards"] <= len(boards)
+        for vb in vbiscuits:
+            assert 1 <= vb["seat_step_bars"] < vb["lock_step_bars"] <= len(bars)
+            assert 1 <= vb["seat_step_boards"] < vb["lock_step_boards"] <= len(boards)
 
         q = max(1, len(bars) // 4)
         first_z = sum(b["centroid"][2] for b in bars[:q]) / q

@@ -34,7 +34,7 @@ Interactive Studies & Key Features
 
       **Leonardo & Pacioli 3D Craft Studio**
 
-      Inspect Pacioli's hand-crafted wooden models (*forme materiali*, built *de mie proprie mani*) suspended by silk cord, decomposed into mitered edge bars, beveled face rings, and walnut corner pins inside the :ref:`3D Craft Studio <studio-index>` (`Full-Screen 3D Studio <leonardo-studio-3d.html>`_).
+      Inspect Pacioli's hand-crafted wooden models (*forme materiali*, built *de mie proprie mani*) suspended by silk cord, decomposed into mitered edge bars, beveled face rings, and one-per-vertex round miter biscuits with native ``.igz`` CAD export inside the :ref:`3D Craft Studio <studio-index>` (`Full-Screen 3D Studio <leonardo-studio-3d.html>`_).
 
    .. container:: home-feature-card
 

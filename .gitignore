@@ -12,3 +12,7 @@ docs
 resources/**/pdfs/
 docsrc/_static/social/*.png.sha
 renders/
+ingetrazo_3d/models/
+ingetrazo_3d/*.igz
+ingetrazo_3d/*.obj
+ingetrazo_3d/*.mtl

@@ -1,7 +1,7 @@
 :title: Leonardo & Pacioli 3D Craft Studio
 :order: 1
 :breadcrumb_title: 3D Craft Studio
-:excerpt: Hand-crafted multi-piece wooden joinery (edge bars, beveled face rings, walnut dowel pins), hanging-cord gravity suspension, interactive Three.js exploded workshop, and SymPy Ø 200 mm fabrication cut sheets.
+:excerpt: Hand-crafted multi-piece wooden joinery (edge bars, beveled face rings, one-per-vertex perpendicular round miter biscuits), hanging-cord gravity suspension, interactive Three.js exploded workshop, native Fabrica + IngeTrazo .IGZ CAD export, and SymPy Ø 200 mm fabrication cut sheets.
 :card_image: studies/leonardo_studio/plate_08_hexahedron_vacuum_leonardo_edge_bars.png
 
 .. _studio-index:
@@ -12,7 +12,7 @@ Leonardo & Pacioli 3D Craft Studio
 
 .. rubric:: Hanging-String Gravity Suspension, Multi-Piece Wood Joinery & SymPy Fabrication Cut Sheets (Ø 200 mm Tabletop Scale)
 
-Inspect all **twelve pilot polyhedra** from *De Divina Proportione* suspended by braided vermilion silk cord and wooden toggle bars along their true vertical gravity plumb axis (:math:`-Z`), decomposed into individual boxwood edge struts, beveled face rings, and walnut corner pins alongside exact SymPy woodworking cut sheets and watertight 200 mm STL/OBJ downloads.
+Inspect all **twelve pilot polyhedra** from *De Divina Proportione* suspended by braided vermilion silk cord and wooden toggle bars along their true vertical gravity plumb axis (:math:`-Z`), decomposed into individual boxwood edge struts, beveled face rings, and one-per-vertex perpendicular round miter biscuits alongside exact SymPy woodworking cut sheets and watertight 200 mm ``.IGZ`` / ``.STL`` / ``.OBJ`` CAD downloads.
 
 .. raw:: html
 
@@ -35,7 +35,7 @@ The archival record names the hand-craftsman explicitly: :person:`Fra Luca Pacio
 Looping Axis Study & Human-Motion Contemplation
 -----------------------------------------------
 
-Every pilot solid carries a minimal-travel 5-stop **Symmetry-Axis Study Tour** kept strictly within Leonardo's front hemisphere so the eye glides smoothly without jarring spins: *Leonardo's 1498 Eye* → *Face Axis* → *Edge Bisector* → *Vertex Axis* → *Macro Joinery & Pin Detail*. Press **Axis Loop** (``T``) in the Three.js studio above—or watch the Blender Cycles studio loop below—to linger at each symmetry axis with subtle human breathing motion before gliding to the next angle.
+Every pilot solid carries a minimal-travel 5-stop **Symmetry-Axis Study Tour** kept strictly within Leonardo's front hemisphere so the eye glides smoothly without jarring spins: *Leonardo's 1498 Eye* → *Face Axis* → *Edge Bisector* → *Vertex Axis* → *Macro Joinery & Biscuit Detail*. Press **Axis Loop** (``T``) in the Three.js studio above—or watch the Blender Cycles studio loop below—to linger at each symmetry axis with subtle human breathing motion before gliding to the next angle.
 
 .. raw:: html
 
@@ -56,13 +56,13 @@ Every pilot solid carries a minimal-travel 5-stop **Symmetry-Axis Study Tour** k
    :caption: Plate XXVIII — 3-Fold Vertex Axis alignment centered on the Y-junction corner where three mitered struts converge.
 
 .. picture:: plate_28_dodecahedron_vacuum_joinery_detail_edge_bars.png
-   :alt: Macro Cycles render of a Dodecahedron 3-fold corner joint with walnut treenail pin and lengthwise woodgrain
-   :caption: Plate XXVIII — Macro Joinery & Pin Detail inspecting the 58.28°/54.00° compound miter seam, lengthwise boxwood grain, and walnut treenail dowel.
+   :alt: Macro Cycles render of a Dodecahedron 3-fold corner joint with one perpendicular round hardwood miter biscuit and lengthwise woodgrain
+   :caption: Plate XXVIII — Macro Joinery & Biscuit Detail inspecting the 58.28°/54.00° compound miter seam, lengthwise boxwood grain, and the single perpendicular round hardwood biscuit centered along the radial vertex crease.
 
 Piece-by-Piece Bench Assembly (1 → 30 Struts)
 ---------------------------------------------
 
-Every hollow solid also stores a physically connected **bottom-up bench build sequence** (:func:`geometor.pacioli.craft_studio._order_bench_assembly`): starting from the lowest front base strut resting flush on the workbench, each subsequent wooden piece shares an already-seated vertex or edge (zero floating parts), locking walnut treenail pins as pairs meet before lowering the crown keystone and silk cord. Press **⚒ Build** (``A``) or scrub the **Piece-by-Piece Assembly** slider in the 3D workshop above to assemble any hollow solid strut-by-strut.
+Every hollow solid also stores a physically connected **bottom-up bench build sequence** (:func:`geometor.pacioli.craft_studio._order_bench_assembly`): starting from the lowest front base strut resting flush on the workbench, each subsequent wooden piece shares an already-seated vertex or edge (zero floating parts), seating and locking one perpendicular round miter biscuit at each shared vertex as struts converge before lowering the crown keystone and silk cord. Press **⚒ Build** (``A``) or scrub the **Piece-by-Piece Assembly** slider in the 3D workshop above to assemble any hollow solid strut-by-strut.
 
 .. raw:: html
 
@@ -89,23 +89,23 @@ Every hollow solid also stores a physically connected **bottom-up bench build se
 Multi-Piece Wood Joinery & Exploded Assembly Gallery
 ----------------------------------------------------
 
-All six pilot hollow polyhedra (*Vacuum* plates ``02, 08, 16, 22, 28, 36``) decompose into closed watertight wooden pieces matching Renaissance bench joinery: either **E individual edge bars** (each a 12-vertex prism with compound dihedral bevels and dual polygonal miter cheeks) or **F beveled face rings** joined along each polyhedron's dihedral seams, pinned at the **V corners** by hardwood walnut dowels.
+All six pilot hollow polyhedra (*Vacuum* plates ``02, 08, 16, 22, 28, 36``) decompose into closed watertight wooden pieces matching Renaissance bench joinery: either **E individual edge bars** (each a 12-vertex prism with compound dihedral bevels and dual polygonal miter cheeks) or **F beveled face rings** joined along each polyhedron's dihedral seams, joined at each of the **V vertices** by a single round hardwood miter biscuit centered along the inner-to-outer vertex edge and oriented perpendicular to the radial vertex axis (:math:`\hat{\mathbf{n}} = \mathbf{v}/\|\mathbf{v}\|`).
 
 .. picture:: plate_08_hexahedron_vacuum_leonardo_edge_bars.png
    :alt: Hollow Cube Plate VIII assembled from twelve individual boxwood edge bars in Leonardo perspective
    :caption: Plate VIII (Hexahedron Vacuum · 12 Edge Bars) — Leonardo's shifted one-point perspective revealing 45° corner miters, individual grain direction per strut, and suspended toggle cord.
 
 .. picture:: plate_08_hexahedron_vacuum_axonometric_edge_bars_exploded.png
-   :alt: Hollow Cube Plate VIII exploded axonometrically into twelve mitered wooden struts and eight walnut corner pins
-   :caption: Plate VIII (Exploded Axonometric · 12 Edge Bars + 8 Walnut Pins) — Sawn end-grain miter cheeks, compound bevel profiles, and corner treenail dowels.
+   :alt: Hollow Cube Plate VIII exploded axonometrically into twelve mitered wooden struts and eight perpendicular round vertex biscuits
+   :caption: Plate VIII (Exploded Axonometric · 12 Edge Bars + 8 Vertex Biscuits) — Sawn end-grain miter cheeks, compound bevel profiles, and eight single perpendicular round corner biscuits.
 
 .. picture:: plate_28_dodecahedron_vacuum_leonardo_face_boards.png
    :alt: Hollow Dodecahedron Plate XXVIII built from twelve separate beveled pentagonal wooden face rings
    :caption: Plate XXVIII (Dodecahedron Vacuum · 12 Face Rings) — Twelve independent pentagonal face boards meeting along 58.28° dihedral seams.
 
 .. picture:: plate_36_rhombicuboctahedron_vacuum_axonometric_edge_bars_exploded.png
-   :alt: Hollow Rhombicuboctahedron Plate XXXVI exploded into forty-eight boxwood edge bars and twenty-four walnut corner pins
-   :caption: Plate XXXVI (Rhombicuboctahedron Vacuum · 48 Edge Bars + 24 Walnut Pins) — Compound 67.50° (square–square) and 72.37° (triangle–square) mitered wooden joinery.
+   :alt: Hollow Rhombicuboctahedron Plate XXXVI exploded into forty-eight boxwood edge bars and twenty-four perpendicular round vertex biscuits
+   :caption: Plate XXXVI (Rhombicuboctahedron Vacuum · 48 Edge Bars + 24 Vertex Biscuits) — Compound 67.50° (square–square) and 72.37° (triangle–square) mitered wooden joinery with one perpendicular round biscuit per vertex.
 
 .. list-table::
    :header-rows: 1
@@ -114,31 +114,31 @@ All six pilot hollow polyhedra (*Vacuum* plates ``02, 08, 16, 22, 28, 36``) deco
    * - Hollow Pilot Solid
      - Edge Bars (``chi = 2``)
      - Face Rings (``chi = 0``)
-     - Corner Pins (Walnut)
+     - Vertex Biscuits (Perpendicular)
    * - Tetrahedron (Plate II)
      - ``6`` mitered struts
      - ``4`` triangular rings
-     - ``4`` treenail dowels
+     - ``4`` round biscuits
    * - Cube / Hexahedron (Plate VIII)
      - ``12`` mitered struts
      - ``6`` square rings
-     - ``8`` treenail dowels
+     - ``8`` round biscuits
    * - Octahedron (Plate XVI)
      - ``12`` mitered struts
      - ``8`` triangular rings
-     - ``6`` treenail dowels
+     - ``6`` round biscuits
    * - Icosahedron (Plate XXII)
      - ``30`` mitered struts
      - ``20`` triangular rings
-     - ``12`` treenail dowels
+     - ``12`` round biscuits
    * - Dodecahedron (Plate XXVIII)
      - ``30`` mitered struts
      - ``12`` pentagonal rings
-     - ``20`` treenail dowels
+     - ``20`` round biscuits
    * - Rhombicuboctahedron (Plate XXXVI)
      - ``48`` mitered struts
      - ``26`` face rings (18 sq / 8 tri)
-     - ``24`` treenail dowels
+     - ``24`` round biscuits
 
 Direct Studio Launch by Polyhedron
 ----------------------------------
@@ -256,5 +256,50 @@ Photorealistic studio renders—including multi-piece wooden joinery (``edge_bar
 
    blender --background --python scripts/render_renaissance_studio.py -- \
      --plates 28 --camera leonardo --joinery edge_bars --loop-frames 120 --res 512 --samples 10
+
+Fabrica + IngeTrazo CAD Pipeline (.IGZ)
+---------------------------------------
+
+Every hollow woodworking assembly is also authored and verified as native watertight SI-metre CAD geometry (``SCALE_M = 0.10``, corresponding to ``Ø 200 mm`` circumsphere diameter) via ``ingetrazo_3d/build_ingetrazo_polyhedra.py``, consuming ``phiarchitect.fabrica.ingetrazo_kit`` and ``phi-WORKS/ingetrazo``. Each part is organized across semantic ``Capas 2.0`` layers (``01_Wood_Edge_Struts``, ``02_Vertex_Miter_Biscuits``, ``03_Suspension_Rigging``, ``04_Wood_Face_Rings``) with IFC classification tags and audited via ``audit_scene_solids`` (``0`` non-solids across all ``300`` solids in ``pacioli_leonardo_workshop.igz``):
+
+.. list-table::
+   :header-rows: 1
+   :widths: 28 18 18 18 18
+
+   * - CAD Assembly (.IGZ)
+     - Groups / Solids
+     - Non-Solid Count
+     - Combined Volume
+     - Direct Download
+   * - Tetrahedron Vacuum (Plate II)
+     - ``16 / 16``
+     - ``0``
+     - ``< 0.001 m³``
+     - `plate_02_tetrahedron_vacuum.igz <../../_static/leonardo_studio/models/plate_02_tetrahedron_vacuum.igz>`_
+   * - Hexahedron Vacuum (Plate VIII)
+     - ``28 / 28``
+     - ``0``
+     - ``< 0.001 m³``
+     - `plate_08_hexahedron_vacuum.igz <../../_static/leonardo_studio/models/plate_08_hexahedron_vacuum.igz>`_
+   * - Octahedron Vacuum (Plate XVI)
+     - ``28 / 28``
+     - ``0``
+     - ``< 0.001 m³``
+     - `plate_16_octahedron_vacuum.igz <../../_static/leonardo_studio/models/plate_16_octahedron_vacuum.igz>`_
+   * - Icosahedron Vacuum (Plate XXII)
+     - ``64 / 64``
+     - ``0``
+     - ``0.001 m³``
+     - `plate_22_icosahedron_vacuum.igz <../../_static/leonardo_studio/models/plate_22_icosahedron_vacuum.igz>`_
+   * - Dodecahedron Vacuum (Plate XXVIII)
+     - ``64 / 64``
+     - ``0``
+     - ``0.001 m³``
+     - `plate_28_dodecahedron_vacuum.igz <../../_static/leonardo_studio/models/plate_28_dodecahedron_vacuum.igz>`_
+   * - Rhombicuboctahedron Vacuum (Plate XXXVI)
+     - ``100 / 100``
+     - ``0``
+     - ``0.002 m³``
+     - `plate_36_rhombicuboctahedron_vacuum.igz <../../_static/leonardo_studio/models/plate_36_rhombicuboctahedron_vacuum.igz>`_
 
 See also the :doc:`Leonardo Model-to-Drawing Compare Lab <../leonardo_compare/index>` for 1:1 drawing-overlay registration across all 60 plates.

@@ -1010,8 +1010,8 @@ def _build_study_tour(
         },
         {
             "key": "joinery_detail",
-            "label": "Joinery & Pin Detail",
-            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and walnut pin.",
+            "label": "Joinery & Biscuit Detail",
+            "desc": "Close macro inspection of bevel miters, lengthwise woodgrain, and round wood biscuits.",
             "position": [round(float(x), 6) for x in det_pos],
             "target": [round(float(x), 6) for x in det_tgt],
             "fov_deg": 30.0,
@@ -1269,38 +1269,66 @@ def decompose_face_boards(
     return boards
 
 
-def _build_joint_pins(
+def _build_vertex_biscuits(
     base_plumb: Solid3D,
     *,
+    aperture_float: float,
     shell_float: float,
 ) -> list[dict[str, Any]]:
-    """Compute walnut corner treenail dowel pins locking mitered joints at every vertex."""
+    """Compute ONE round hardwood biscuit per vertex joint, perpendicular to the inner-to-outer edge."""
     pts = np.array(
         [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_plumb.vertices],
         dtype=np.float64,
     )
-    pins: list[dict[str, Any]] = []
-    for vi, p in enumerate(pts):
-        p_norm = float(np.linalg.norm(p))
-        r_unit = p / max(p_norm, 1e-12)
-        pins.append(
+
+    face_info: list[tuple[set[int], np.ndarray, np.ndarray]] = []
+    for face in base_plumb.faces:
+        f_pts = pts[list(face)]
+        c_f = np.mean(f_pts, axis=0)
+        raw_n = np.cross(f_pts[1] - f_pts[0], f_pts[2] - f_pts[0])
+        if float(np.dot(raw_n, c_f)) < 0.0:
+            raw_n = -raw_n
+        face_info.append(({int(vi) for vi in face}, c_f, _unit_vec(raw_n)))
+
+    biscuits: list[dict[str, Any]] = []
+    thickness = min(0.015, 0.24 * (1.0 - shell_float))
+
+    for vi, v_pt in enumerate(pts):
+        r_v = _unit_vec(v_pt)
+        rho_bounds: list[float] = []
+        for f_verts, c_f, n_f in face_info:
+            if vi not in f_verts:
+                continue
+            d_f = abs(float(np.dot(v_pt, n_f)))
+            sin_a = math.sqrt(max(1e-6, 1.0 - d_f * d_f))
+            rho_shell_f = ((1.0 - shell_float) * 0.5) * (d_f / sin_a)
+            w_fv = c_f + aperture_float * (v_pt - c_f)
+            w_perp = w_fv - float(np.dot(w_fv, r_v)) * r_v
+            rho_win_f = float(np.linalg.norm(w_perp))
+            rho_bounds.extend((rho_shell_f, rho_win_f))
+
+        radius = min(0.72 * min(rho_bounds), 0.068)
+        center = (0.5 * (1.0 + shell_float)) * v_pt
+        biscuits.append(
             {
-                "id": f"pin_{vi:02d}",
-                "vertex_index": vi,
-                "start": [round(float(x), 6) for x in (p * 0.996)],
-                "end": [round(float(x), 6) for x in (p * (shell_float + 0.014))],
-                "explode_dir": [round(float(x), 6) for x in r_unit],
-                "radius": 0.0085,
+                "id": f"vbiscuit_{vi:02d}",
+                "vertex_index": int(vi),
+                "center": [round(float(x), 6) for x in center],
+                "axis": [round(float(x), 6) for x in r_v],
+                "explode_dir": [round(float(x), 6) for x in r_v],
+                "radius": round(float(radius), 6),
+                "thickness": round(float(thickness), 6),
             }
         )
-    return pins
+
+    return biscuits
 
 
 def _order_bench_assembly(
     base_plumb: Solid3D,
     bars: list[dict[str, Any]],
     boards: list[dict[str, Any]],
-    pins: list[dict[str, Any]],
+    vertex_biscuits: list[dict[str, Any]],
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
     """Order wooden pieces bottom-up on the workbench with strict connectivity (no floaters)."""
     pts = np.array(
@@ -1405,8 +1433,8 @@ def _order_bench_assembly(
     min_cz = min(m[3] for m in board_meta)
     ordered_boards: list[dict[str, Any]] = []
     boards_at_v: dict[int, list[int]] = {vi: [] for vi in range(len(pts))}
-    for step_idx, fi in enumerate(board_order, start=1):
-        brd, fvs, _, cz, _ = board_meta[fi]
+    for step_idx, fi_pos in enumerate(board_order, start=1):
+        brd, fvs, _, cz, _ = board_meta[fi_pos]
         if step_idx == len(board_order):
             tier = "Crown Capstone"
         elif cz <= min_cz + 0.14:
@@ -1422,18 +1450,20 @@ def _order_bench_assembly(
         for vi in fvs:
             boards_at_v[vi].append(step_idx)
 
-    # 3. Annotate walnut treenail pins with the 2nd arriving strut/board step
-    ordered_pins: list[dict[str, Any]] = []
-    for p in pins:
-        vi = int(p["vertex_index"])
-        p_copy = dict(p)
-        b_steps = bars_at_v.get(vi, [2])
-        f_steps = boards_at_v.get(vi, [2])
-        p_copy["pin_step_bars"] = b_steps[1] if len(b_steps) >= 2 else b_steps[0]
-        p_copy["pin_step_boards"] = f_steps[1] if len(f_steps) >= 2 else f_steps[0]
-        ordered_pins.append(p_copy)
+    # 3. Annotate each per-vertex biscuit with 1st arriving (seat) & last closing (lock) piece steps
+    ordered_vb: list[dict[str, Any]] = []
+    for vb in vertex_biscuits:
+        vi = int(vb["vertex_index"])
+        b_steps = bars_at_v[vi]
+        f_steps = boards_at_v[vi]
+        vb_copy = dict(vb)
+        vb_copy["seat_step_bars"] = min(b_steps)
+        vb_copy["lock_step_bars"] = max(b_steps)
+        vb_copy["seat_step_boards"] = min(f_steps)
+        vb_copy["lock_step_boards"] = max(f_steps)
+        ordered_vb.append(vb_copy)
 
-    return ordered_bars, ordered_boards, ordered_pins
+    return ordered_bars, ordered_boards, ordered_vb
 
 
 def _solid_to_scene_mesh_payload(solid_unit: Solid3D) -> dict[str, Any]:
@@ -1543,14 +1573,16 @@ def build_renaissance_studio_bundle(
                 aperture_float=ap_val,
                 shell_float=sh_float,
             )
-            raw_pins = _build_joint_pins(base_unit, shell_float=sh_float)
-            ord_bars, ord_boards, ord_pins = _order_bench_assembly(
-                base_unit, raw_bars, raw_boards, raw_pins
+            raw_vb = _build_vertex_biscuits(
+                base_unit, aperture_float=ap_val, shell_float=sh_float
+            )
+            ord_bars, ord_boards, ord_vb = _order_bench_assembly(
+                base_unit, raw_bars, raw_boards, raw_vb
             )
             joinery_payload = {
                 "edge_bars": ord_bars,
                 "face_boards": ord_boards,
-                "pins": ord_pins,
+                "vertex_biscuits": ord_vb,
             }
 
         stem = f"plate_{pnum:02d}_{spec.catalog_slug}_{spec.mode}"
@@ -1602,6 +1634,7 @@ def build_renaissance_studio_bundle(
                     "obj": f"models/{obj_path.name}",
                     "mtl": f"models/{mtl_path.name}",
                     "stl": f"models/{stl_path.name}",
+                    **({"igz": f"models/{stem}.igz"} if spec.mode == "vacuum" else {}),
                 },
                 "mesh": _solid_to_scene_mesh_payload(solid_unit),
                 "joinery": joinery_payload,
