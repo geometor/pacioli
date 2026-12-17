@@ -61,29 +61,35 @@ Uses `phi-WORKS/ingetrazo` and `phiarchitect/fabrica` (outside `geometor/pacioli
 - Writes live downloads to `docsrc/_static/leonardo_studio/models/plate_XX_*_vacuum.igz` and `ingetrazo_3d/fabrica_audit.json` (git-ignored duplicate copies live in `ingetrazo_3d/models/` and `ingetrazo_3d/pacioli_leonardo_workshop.{igz,obj,mtl}`).
 - Pass `--live` when running with an active IngeTrazo TCP bridge session to push Plate 28 straight into the viewport.
 
-### Step 3: Blender 5.3 Cycles Rendering & Video Encoding
+### Step 3: Blender 5.2+ Cycles Rendering, Colab L4+ Workers & Video Encoding
 > [!IMPORTANT]
-> Run only **one** CPU Cycles `/home/phi/.local/bin/blender` process at a time to avoid thrashing threads, and inspect every new output frame/still visually (`read_file`) to confirm flush miters and zero biscuit poke-through before copying into `docsrc/studies/leonardo_studio/`.
+> Run only **one** local CPU Cycles `/home/phi/.local/bin/blender-5.2` process at a time to avoid thrashing threads, and inspect every new output frame/still visually (`read_file`) to confirm crisp grain, flush miters, and zero biscuit poke-through before copying into `docsrc/studies/leonardo_studio/`. For full-resolution batch stills and QHD `2560x1440 @ 30fps` videos across all plates, use `scripts/colab_dispatch.py` with two warm Colab L4/G4/A100 GPU worker notebooks.
 
 ```bash
-# Stills (e.g. exploded axonometric, macro joinery detail, build milestones)
-/home/phi/.local/bin/blender --background \
+# Local CPU macro/lookdev test still
+/home/phi/.local/bin/blender-5.2 --background --python-exit-code 1 \
   --python /home/phi/PROJECTS/geometor/pacioli/scripts/render_renaissance_studio.py -- \
-  --plates 28 --camera joinery_detail --joinery edge_bars --explode 0.065 --res 1080 --samples 48
+  --plates 28 --camera joinery_detail --joinery edge_bars --explode 0.065 --device cpu --res 1080 --samples 96
 
-/home/phi/.local/bin/blender --background \
+# Local milestone or explicit-dimensions render
+/home/phi/.local/bin/blender-5.2 --background --python-exit-code 1 \
   --python /home/phi/PROJECTS/geometor/pacioli/scripts/render_renaissance_studio.py -- \
-  --plates 28 --camera axonometric --joinery edge_bars --assembly-step 15.0 --res 1080 --samples 48
+  --plates 28 --camera axonometric --joinery edge_bars --assembly-step 15.0 --width 1440 --height 1800 --samples 64
 
-# 120-frame stop-motion assembly animation -> H.264 MP4 (~8-9 min at 512px/10spp/3 bounces)
-/home/phi/.local/bin/blender --background \
-  --python /home/phi/PROJECTS/geometor/pacioli/scripts/render_renaissance_studio.py -- \
-  --plates 28 --camera axonometric --joinery edge_bars --assembly-frames 120 --res 512 --samples 10 --max-bounces 3
-
-/usr/bin/ffmpeg -y -framerate 12 \
-  -i /home/phi/PROJECTS/geometor/pacioli/renders/renaissance_studio/plate_28_axonometric_edge_bars_assembly/frame_%03d.png \
-  -c:v libx264 -crf 19 -pix_fmt yuv420p -movflags +faststart \
+# Stop-motion / QHD video frames -> H.264 MP4 (frames emitted as frame_%04d.png)
+/usr/bin/ffmpeg -y -framerate 30 \
+  -i /home/phi/PROJECTS/geometor/pacioli/renders/renaissance_studio/plate_28_axonometric_edge_bars_assembly/frame_%04d.png \
+  -c:v libx264 -crf 16 -pix_fmt yuv420p -movflags +faststart \
   /home/phi/PROJECTS/geometor/pacioli/docsrc/_static/leonardo_studio/plate_28_assembly.mp4
+
+# Headless Colab CLI queue dispatch (1 active L4 CLI session limit observed; pass --stepping-waves for 4->2->1 QA previews)
+/home/phi/PROJECTS/geometor/.venv/bin/python /home/phi/PROJECTS/geometor/pacioli/scripts/colab_dispatch.py pack
+/home/phi/PROJECTS/geometor/.venv/bin/python /home/phi/PROJECTS/geometor/pacioli/scripts/colab_dispatch.py write-worker-script --out /home/phi/PROJECTS/geometor/pacioli/renders/run_pacioli_worker.py --lane all
+/home/phi/PROJECTS/geometor/.venv/bin/python /home/phi/PROJECTS/geometor/pacioli/scripts/colab_dispatch.py push
+studio colab start pacioli-w1 --gpu L4 --min-tier L4
+studio colab exec pacioli-w1 -f /home/phi/PROJECTS/geometor/pacioli/renders/run_pacioli_worker.py
+# Mandatory teardown when finished:
+studio colab stop pacioli-w1
 ```
 
 ---

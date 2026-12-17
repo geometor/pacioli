@@ -15,9 +15,11 @@ Usage::
 from __future__ import annotations
 
 import argparse
+import contextlib
 import json
 import math
 import sys
+import time
 from pathlib import Path
 from types import ModuleType
 from typing import Any  # noqa: F401
@@ -79,6 +81,30 @@ def _parse_args(argv: list[str]) -> argparse.Namespace:
         help="Square render resolution N x N (default 0 preserves 1440x1800 still / 1920x1080 video).",
     )
     parser.add_argument(
+        "--width",
+        type=int,
+        default=0,
+        help="Explicit render width in pixels (paired with --height; overrides --res).",
+    )
+    parser.add_argument(
+        "--height",
+        type=int,
+        default=0,
+        help="Explicit render height in pixels (paired with --width; overrides --res).",
+    )
+    parser.add_argument(
+        "--device",
+        choices=("auto", "optix", "cuda", "cpu"),
+        default="auto",
+        help="Cycles compute device preference (default: auto).",
+    )
+    parser.add_argument(
+        "--adaptive-threshold",
+        type=float,
+        default=0.025,
+        help="Cycles adaptive sampling noise threshold (default: 0.025).",
+    )
+    parser.add_argument(
         "--max-bounces",
         type=int,
         default=8,
@@ -107,6 +133,29 @@ def _parse_args(argv: list[str]) -> argparse.Namespace:
         type=int,
         default=0,
         help="If > 0, render N stop-motion piece-by-piece bench assembly video frames.",
+    )
+    parser.add_argument(
+        "--frame-start",
+        type=int,
+        default=0,
+        help="Inclusive 0-based start frame index for animation sequences.",
+    )
+    parser.add_argument(
+        "--frame-end",
+        type=int,
+        default=-1,
+        help="Inclusive 0-based end frame index (-1 renders through final frame).",
+    )
+    parser.add_argument(
+        "--stride",
+        type=int,
+        default=1,
+        help="Frame stride for animation sequences (default: 1).",
+    )
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="Skip rendering existing PNG outputs with size >= 4096 bytes.",
     )
     parser.add_argument(
         "--output-dir",
@@ -160,12 +209,16 @@ def _create_procedural_wood_material(
     light_rgb: tuple[float, float, float],
     dark_rgb: tuple[float, float, float],
     roughness: float = 0.36,
-    coat_weight: float = 0.22,
-    wave_scale: float = 3.6,
-    bump_strength: float = 0.065,
+    coat_weight: float = 0.06,
+    wave_scale: float = 6.5,
+    bump_strength: float = 0.14,
     tone_seed: float = 0.5,
+    grain_scale: float = 1.6,
+    pore_scale: float = 160.0,
+    bump_distance: float = 0.0004,
+    ring_sharpness: float = 0.72,
 ) -> object:
-    """Build lengthwise Object-space procedural woodgrain shader with tone variation."""
+    """Build crisp macro-scale lengthwise Object-space procedural woodgrain shader."""
     mat = bpy.data.materials.new(name=name)
     mat.use_nodes = True
     nt = mat.node_tree
@@ -200,66 +253,105 @@ def _create_procedural_wood_material(
 
     tex_coord = nodes.new("ShaderNodeTexCoord")
 
-    # Stretch object space slightly along X so rings run smoothly lengthwise
+    # Primary growth rings oriented lengthwise along X
     mapping = nodes.new("ShaderNodeMapping")
     mapping.inputs["Location"].default_value = (tone_seed * 4.7, tone_seed * 2.3, tone_seed * 1.9)
-    mapping.inputs["Scale"].default_value = (0.28, 1.85, 1.85)
+    mapping.inputs["Scale"].default_value = (
+        0.35 * grain_scale,
+        3.2 * grain_scale,
+        3.2 * grain_scale,
+    )
     links.new(tex_coord.outputs["Object"], mapping.inputs["Vector"])
 
     wave = nodes.new("ShaderNodeTexWave")
     wave.wave_type = "BANDS"
     wave.bands_direction = "Y"
-    wave.wave_profile = "SIN"
+    wave.wave_profile = "SAW"
     wave.inputs["Scale"].default_value = wave_scale
-    wave.inputs["Distortion"].default_value = 3.8
-    wave.inputs["Detail"].default_value = 4.5
-    wave.inputs["Detail Scale"].default_value = 1.6
+    wave.inputs["Distortion"].default_value = 4.2
+    wave.inputs["Detail"].default_value = 6.0
+    wave.inputs["Detail Scale"].default_value = 2.0
+    if "Detail Roughness" in wave.inputs:
+        wave.inputs["Detail Roughness"].default_value = 0.62
     links.new(mapping.outputs["Vector"], wave.inputs["Vector"])
 
-    pore_map = nodes.new("ShaderNodeMapping")
-    pore_map.inputs["Location"].default_value = (tone_seed * 7.1, 0.0, tone_seed * 3.3)
-    pore_map.inputs["Scale"].default_value = (0.14, 2.8, 2.8)
-    links.new(tex_coord.outputs["Object"], pore_map.inputs["Vector"])
+    # High-frequency micro-fibers & open pores along X for macro sharpness
+    fiber_map = nodes.new("ShaderNodeMapping")
+    fiber_map.inputs["Location"].default_value = (tone_seed * 7.1, 0.0, tone_seed * 3.3)
+    fiber_map.inputs["Scale"].default_value = (
+        0.10 * grain_scale,
+        6.5 * grain_scale,
+        6.5 * grain_scale,
+    )
+    links.new(tex_coord.outputs["Object"], fiber_map.inputs["Vector"])
 
     noise = nodes.new("ShaderNodeTexNoise")
-    noise.inputs["Scale"].default_value = 26.0
-    noise.inputs["Detail"].default_value = 8.0
-    noise.inputs["Roughness"].default_value = 0.65
-    links.new(pore_map.outputs["Vector"], noise.inputs["Vector"])
+    noise.inputs["Scale"].default_value = pore_scale
+    noise.inputs["Detail"].default_value = 12.0
+    noise.inputs["Roughness"].default_value = 0.72
+    links.new(fiber_map.outputs["Vector"], noise.inputs["Vector"])
 
-    mul_noise = nodes.new("ShaderNodeMath")
-    mul_noise.operation = "MULTIPLY"
-    mul_noise.inputs[1].default_value = 0.28
-    links.new(noise.outputs["Fac"], mul_noise.inputs[0])
+    # Color blend: 0.62 wave + 0.38 fiber_noise
+    mul_wave_col = nodes.new("ShaderNodeMath")
+    mul_wave_col.operation = "MULTIPLY"
+    mul_wave_col.inputs[1].default_value = 0.62
+    links.new(wave.outputs["Fac"], mul_wave_col.inputs[0])
 
-    mul_wave = nodes.new("ShaderNodeMath")
-    mul_wave.operation = "MULTIPLY"
-    mul_wave.inputs[1].default_value = 0.72
-    links.new(wave.outputs["Fac"], mul_wave.inputs[0])
+    mul_noise_col = nodes.new("ShaderNodeMath")
+    mul_noise_col.operation = "MULTIPLY"
+    mul_noise_col.inputs[1].default_value = 0.38
+    links.new(noise.outputs["Fac"], mul_noise_col.inputs[0])
 
     add_grain = nodes.new("ShaderNodeMath")
     add_grain.operation = "ADD"
     add_grain.use_clamp = True
-    links.new(mul_wave.outputs["Value"], add_grain.inputs[0])
-    links.new(mul_noise.outputs["Value"], add_grain.inputs[1])
+    links.new(mul_wave_col.outputs["Value"], add_grain.inputs[0])
+    links.new(mul_noise_col.outputs["Value"], add_grain.inputs[1])
 
     ramp = nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].position = 0.14
+    ramp.color_ramp.elements[0].position = 0.18
     ramp.color_ramp.elements[0].color = c_dark
-    mid_el = ramp.color_ramp.elements.new(0.50)
+    mid_el = ramp.color_ramp.elements.new(0.52)
     mid_el.color = c_mid
-    ramp.color_ramp.elements[2].position = 0.86
+    ramp.color_ramp.elements[2].position = 0.82
     ramp.color_ramp.elements[2].color = c_light
     links.new(add_grain.outputs["Value"], ramp.inputs["Fac"])
 
+    # Grain-mapped Roughness: pores stay matte while polished latewood catches crisp highlights
+    base_r = min(0.75, max(0.24, roughness + (tone_seed - 0.5) * 0.08))
+    rough_map = nodes.new("ShaderNodeMapRange")
+    rough_map.clamp = True
+    rough_map.inputs["From Min"].default_value = 0.0
+    rough_map.inputs["From Max"].default_value = 1.0
+    rough_map.inputs["To Min"].default_value = min(0.85, base_r + 0.14)
+    rough_map.inputs["To Max"].default_value = max(0.18, base_r - 0.08)
+    links.new(add_grain.outputs["Value"], rough_map.inputs["Value"])
+
+    # Fine-pore bump blend: 0.75 fiber_noise + 0.25 wave at realistic 0.03-0.05 mm scale
+    mul_wave_bmp = nodes.new("ShaderNodeMath")
+    mul_wave_bmp.operation = "MULTIPLY"
+    mul_wave_bmp.inputs[1].default_value = 1.0 - ring_sharpness if ring_sharpness < 0.5 else 0.25
+    links.new(wave.outputs["Fac"], mul_wave_bmp.inputs[0])
+
+    mul_noise_bmp = nodes.new("ShaderNodeMath")
+    mul_noise_bmp.operation = "MULTIPLY"
+    mul_noise_bmp.inputs[1].default_value = 0.75
+    links.new(noise.outputs["Fac"], mul_noise_bmp.inputs[0])
+
+    add_bump = nodes.new("ShaderNodeMath")
+    add_bump.operation = "ADD"
+    add_bump.use_clamp = True
+    links.new(mul_noise_bmp.outputs["Value"], add_bump.inputs[0])
+    links.new(mul_wave_bmp.outputs["Value"], add_bump.inputs[1])
+
     bump = nodes.new("ShaderNodeBump")
     bump.inputs["Strength"].default_value = bump_strength
-    bump.inputs["Distance"].default_value = 0.008
-    links.new(add_grain.outputs["Value"], bump.inputs["Height"])
+    bump.inputs["Distance"].default_value = bump_distance
+    links.new(add_bump.outputs["Value"], bump.inputs["Height"])
 
     links.new(ramp.outputs["Color"], bsdf.inputs["Base Color"])
+    links.new(rough_map.outputs["Result"], bsdf.inputs["Roughness"])
     links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
-    _set_bsdf_input(bsdf, "Roughness", min(0.75, max(0.24, roughness + (tone_seed - 0.5) * 0.08)))
     _set_bsdf_input(bsdf, "Coat Weight", coat_weight)
     return mat
 
@@ -272,9 +364,14 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
             "Oiled_Boxwood_Base",
             light_rgb=(0.82, 0.65, 0.39),
             dark_rgb=(0.58, 0.41, 0.21),
-            roughness=0.38,
-            coat_weight=0.18,
+            roughness=0.36,
+            coat_weight=0.06,
+            wave_scale=6.5,
+            bump_strength=0.14,
             tone_seed=0.5,
+            grain_scale=1.6,
+            pore_scale=160.0,
+            bump_distance=0.00035,
         ),
         "window_reveal": _create_procedural_wood_material(
             bpy,
@@ -282,10 +379,13 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
             light_rgb=(0.48, 0.33, 0.18),
             dark_rgb=(0.30, 0.19, 0.10),
             roughness=0.52,
-            coat_weight=0.06,
-            wave_scale=5.2,
-            bump_strength=0.08,
+            coat_weight=0.03,
+            wave_scale=8.5,
+            bump_strength=0.18,
             tone_seed=0.32,
+            grain_scale=1.8,
+            pore_scale=180.0,
+            bump_distance=0.00045,
         ),
         "inner_frame": _create_procedural_wood_material(
             bpy,
@@ -293,8 +393,13 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
             light_rgb=(0.24, 0.15, 0.08),
             dark_rgb=(0.13, 0.08, 0.04),
             roughness=0.58,
-            coat_weight=0.05,
+            coat_weight=0.04,
+            wave_scale=6.0,
+            bump_strength=0.15,
             tone_seed=0.25,
+            grain_scale=1.5,
+            pore_scale=150.0,
+            bump_distance=0.0004,
         ),
         "end_grain": _create_procedural_wood_material(
             bpy,
@@ -302,21 +407,27 @@ def _build_bottega_materials(bpy: ModuleType) -> dict[str, object]:
             light_rgb=(0.44, 0.28, 0.14),
             dark_rgb=(0.24, 0.14, 0.06),
             roughness=0.62,
-            coat_weight=0.04,
-            wave_scale=9.5,
-            bump_strength=0.11,
+            coat_weight=0.02,
+            wave_scale=14.0,
+            bump_strength=0.24,
             tone_seed=0.45,
+            grain_scale=2.8,
+            pore_scale=240.0,
+            bump_distance=0.0005,
         ),
         "biscuit": _create_procedural_wood_material(
             bpy,
             "Beech_Joinery_Biscuit",
             light_rgb=(0.36, 0.21, 0.10),
             dark_rgb=(0.20, 0.11, 0.05),
-            roughness=0.46,
-            coat_weight=0.08,
-            wave_scale=7.5,
-            bump_strength=0.07,
+            roughness=0.48,
+            coat_weight=0.03,
+            wave_scale=18.0,
+            bump_strength=0.20,
             tone_seed=0.42,
+            grain_scale=4.2,
+            pore_scale=260.0,
+            bump_distance=0.0003,
         ),
         "base": _create_principled_material(
             bpy,
@@ -361,9 +472,14 @@ def _piece_material_set(bpy: ModuleType, piece_idx: int, tone_seed: float, mats:
         f"Boxwood_Piece_{piece_idx:02d}",
         light_rgb=(0.83, 0.66, 0.39),
         dark_rgb=(0.56, 0.39, 0.19),
-        roughness=0.37,
-        coat_weight=0.18,
+        roughness=0.36,
+        coat_weight=0.06,
+        wave_scale=6.5,
+        bump_strength=0.14,
         tone_seed=tone_seed,
+        grain_scale=1.6,
+        pore_scale=160.0,
+        bump_distance=0.00035,
     )
     inner_mat = _create_procedural_wood_material(
         bpy,
@@ -371,8 +487,13 @@ def _piece_material_set(bpy: ModuleType, piece_idx: int, tone_seed: float, mats:
         light_rgb=(0.30, 0.19, 0.10),
         dark_rgb=(0.16, 0.095, 0.045),
         roughness=0.55,
-        coat_weight=0.06,
+        coat_weight=0.04,
+        wave_scale=6.0,
+        bump_strength=0.15,
         tone_seed=(tone_seed + 0.17) % 1.0,
+        grain_scale=1.5,
+        pore_scale=150.0,
+        bump_distance=0.0004,
     )
     return [outer_mat, mats["window_reveal"], inner_mat, mats["end_grain"]]
 
@@ -484,7 +605,19 @@ def _create_grain_aligned_piece_object(
     bevel.segments = 2
     bevel.limit_method = "ANGLE"
     bevel.angle_limit = math.radians(24.0)
+    _zero_flat_shadow_terminator(piece_obj)
     return piece_obj
+
+
+def _zero_flat_shadow_terminator(obj: object) -> None:
+    """Zero shadow terminator offsets on flat wooden meshes to prevent dark polygon pops."""
+    for target in (obj, getattr(obj, "cycles", None)):
+        if target is None:
+            continue
+        if hasattr(target, "shadow_terminator_geometry_offset"):
+            target.shadow_terminator_geometry_offset = 0.0
+        if hasattr(target, "shadow_terminator_shading_offset"):
+            target.shadow_terminator_shading_offset = 0.0
 
 
 def _create_polyhedron_objects(
@@ -536,7 +669,7 @@ def _create_polyhedron_objects(
             c_pt = Vector(bisc["center"]) + Vector(bisc["explode_dir"]) * (float(explode) * 0.90)
             ax = Vector(bisc["axis"]).normalized()
             bpy.ops.mesh.primitive_cylinder_add(
-                vertices=28,
+                vertices=48,
                 radius=float(bisc["radius"]),
                 depth=float(bisc["thickness"]),
                 location=c_pt,
@@ -551,6 +684,7 @@ def _create_polyhedron_objects(
             bevel.segments = 1
             bevel.limit_method = "ANGLE"
             bevel.angle_limit = math.radians(30.0)
+            _zero_flat_shadow_terminator(b_obj)
             pin_records.append(
                 {
                     "obj": b_obj,
@@ -585,6 +719,7 @@ def _create_polyhedron_objects(
         bevel.segments = 2
         bevel.limit_method = "ANGLE"
         bevel.angle_limit = math.radians(25.0)
+        _zero_flat_shadow_terminator(poly_obj)
 
     susp = rec["suspension"]
     if susp.get("crossbar"):
@@ -758,6 +893,8 @@ def _setup_camera(
     is_turntable: bool,
     explode: float,
     res: int = 0,
+    width: int = 0,
+    height: int = 0,
 ) -> tuple[object, object]:
     """Configure Cycles camera from preset or ``study_tour`` axis view."""
     from mathutils import Matrix, Vector
@@ -765,7 +902,9 @@ def _setup_camera(
     preset = _resolve_camera_spec(rec, camera_mode)
 
     render = bpy.context.scene.render
-    if res > 0:
+    if width > 0 and height > 0:
+        res_x, res_y = width, height
+    elif res > 0:
         res_x, res_y = res, res
     elif is_turntable:
         res_x, res_y = 1920, 1080
@@ -822,27 +961,99 @@ def _setup_camera(
     return cam_obj, cam_data
 
 
-def _configure_cycles(bpy: ModuleType, samples: int, max_bounces: int = 8) -> None:
-    """Enable Cycles with denoising and automatic GPU/CPU fallback."""
+def _configure_cycles_device(bpy: ModuleType, device: str = "auto") -> str:
+    """Configure Cycles compute device (`auto`, `optix`, `cuda`, `hip`, `metal`, or `cpu`).
+
+    When a GPU backend is detected, enables GPU-only execution (disabling CPU
+    devices so the GPU never stalls on slower CPU tiles) and GPU OIDN.
+    """
+    scene = bpy.context.scene
+    req = (device or "auto").strip().lower()
+    if req == "cpu":
+        scene.cycles.device = "CPU"
+        print("[cycles] Compute device: CPU (requested)", flush=True)
+        return "CPU"
+
+    backends = ("OPTIX", "CUDA", "HIP", "METAL") if req == "auto" else (req.upper(),)
+    try:
+        cycles_addon = bpy.context.preferences.addons.get("cycles")
+        prefs = cycles_addon.preferences if cycles_addon is not None else None
+    except (AttributeError, KeyError, RuntimeError, TypeError):
+        prefs = None
+
+    if prefs is not None:
+        for dev_type in backends:
+            try:
+                prefs.compute_device_type = dev_type
+                prefs.get_devices()
+                gpu_devs = [d for d in prefs.devices if d.type == dev_type]
+                if gpu_devs:
+                    for d in prefs.devices:
+                        d.use = d.type == dev_type
+                    scene.cycles.device = "GPU"
+                    with contextlib.suppress(AttributeError, TypeError, ValueError):
+                        scene.cycles.denoising_use_gpu = True
+                    names = ", ".join(d.name for d in gpu_devs)
+                    print(f"[cycles] Compute device: GPU ({dev_type}) -> {names}", flush=True)
+                    return dev_type
+            except (AttributeError, KeyError, RuntimeError, TypeError, ValueError) as exc:
+                print(f"[cycles] Backend {dev_type} unavailable: {exc}", flush=True)
+
+    if req != "auto":
+        raise RuntimeError(
+            f"[cycles] Requested GPU backend '{req}' unavailable — refusing silent CPU fallback."
+        )
+
+    scene.cycles.device = "CPU"
+    print(f"[cycles] Compute device: CPU (fallback from '{req}')", flush=True)
+    return "CPU"
+
+
+def _configure_cycles(
+    bpy: ModuleType,
+    samples: int,
+    max_bounces: int = 8,
+    *,
+    device: str = "auto",
+    adaptive_threshold: float = 0.025,
+) -> None:
+    """Enable Cycles with adaptive sampling, OIDN albedo+normal denoising, and GPU-only routing."""
     scene = bpy.context.scene
     scene.render.engine = "CYCLES"
+    _configure_cycles_device(bpy, device=device)
+
     scene.cycles.samples = samples
+    scene.cycles.use_adaptive_sampling = True
+    scene.cycles.adaptive_threshold = adaptive_threshold
+    scene.cycles.adaptive_min_samples = min(24, max(16, samples // 2))
+    with contextlib.suppress(AttributeError, TypeError, ValueError):
+        scene.cycles.use_animated_seed = True
+    if hasattr(scene.cycles, "use_light_tree"):
+        scene.cycles.use_light_tree = True
+
     scene.cycles.use_denoising = True
+    with contextlib.suppress(AttributeError, TypeError, ValueError):
+        scene.cycles.denoiser = "OPENIMAGEDENOISE"
+    with contextlib.suppress(AttributeError, TypeError, ValueError):
+        scene.cycles.denoising_input_passes = "RGB_ALBEDO_NORMAL"
+
+    with contextlib.suppress(AttributeError, TypeError, ValueError):
+        scene.cycles.pixel_filter_type = "BLACKMAN_HARRIS"
+    with contextlib.suppress(AttributeError, TypeError, ValueError):
+        scene.cycles.filter_width = 1.5
+
     scene.cycles.max_bounces = max_bounces
     scene.cycles.diffuse_bounces = min(max_bounces, 4)
     scene.cycles.glossy_bounces = min(max_bounces, 4)
-    try:
-        prefs = bpy.context.preferences.addons["cycles"].preferences
-        for dev_type in ("OPTIX", "CUDA", "HIP", "METAL"):
-            prefs.compute_device_type = dev_type
-            prefs.get_devices()
-            if any(d.type == dev_type for d in prefs.devices):
-                scene.cycles.device = "GPU"
-                break
-        else:
-            scene.cycles.device = "CPU"
-    except Exception:
-        scene.cycles.device = "CPU"
+    scene.cycles.sample_clamp_direct = 18.0
+    scene.cycles.sample_clamp_indirect = 10.0
+    scene.cycles.caustics_reflective = False
+    scene.cycles.caustics_refractive = False
+
+    scene.render.use_persistent_data = True
+    with contextlib.suppress(AttributeError, TypeError, ValueError):
+        scene.view_settings.view_transform = "AgX"
+        scene.view_settings.look = "AgX - Base Contrast"
 
 
 def _apply_assembly_progress(
@@ -949,8 +1160,16 @@ def render_studio_plates(args: argparse.Namespace) -> None:
             is_turntable=(args.turntable > 0 or args.loop_frames > 0 or args.assembly_frames > 0),
             explode=args.explode,
             res=args.res,
+            width=args.width,
+            height=args.height,
         )
-        _configure_cycles(bpy, args.samples, max_bounces=args.max_bounces)
+        _configure_cycles(
+            bpy,
+            args.samples,
+            max_bounces=args.max_bounces,
+            device=args.device,
+            adaptive_threshold=args.adaptive_threshold,
+        )
 
         suffix_parts = [args.camera]
         if rec.get("joinery") and args.joinery != "monolithic":
@@ -958,6 +1177,15 @@ def render_studio_plates(args: argparse.Namespace) -> None:
         if args.explode > 1e-4:
             suffix_parts.append("exploded")
         suffix = "_".join(suffix_parts)
+
+        def _is_done(path: Path) -> bool:
+            return args.resume and path.is_file() and path.stat().st_size >= 4096
+
+        def _frame_range(n_frames: int) -> range:
+            f_start = max(0, args.frame_start)
+            f_end = (n_frames - 1) if args.frame_end < 0 else min(n_frames - 1, args.frame_end)
+            step = max(1, args.stride)
+            return range(f_start, f_end + 1, step)
 
         if args.assembly_frames > 0:
             asm_dir = args.output_dir / f"plate_{pnum:02d}_{suffix}_assembly"
@@ -975,7 +1203,10 @@ def render_studio_plates(args: argparse.Namespace) -> None:
             rad_xy = math.hypot(base_pos.x, base_pos.y)
             half_arc = math.radians(14.0)
 
-            for idx in range(n_frames):
+            for idx in _frame_range(n_frames):
+                out_file = asm_dir / f"frame_{idx:04d}.png"
+                if _is_done(out_file):
+                    continue
                 u = idx / float(max(n_frames - 1, 1))
                 if u <= 0.86:
                     progress = (u / 0.86) * float(n_total)
@@ -994,10 +1225,11 @@ def render_studio_plates(args: argparse.Namespace) -> None:
                 pos_f = Vector((rad_xy * math.cos(az), rad_xy * math.sin(az), base_pos.z))
                 cam_obj.location = pos_f
                 cam_obj.rotation_euler = (tgt_pt - pos_f).normalized().to_track_quat("-Z", "Y").to_euler()
-                out_file = asm_dir / f"frame_{idx:03d}.png"
+                t0 = time.perf_counter()
                 bpy.context.scene.render.filepath = str(out_file)
                 bpy.ops.render.render(write_still=True)
-            print(f"[ASSEMBLY_RENDERED] {asm_dir} ({n_frames} frames)")
+                print(f"[p{pnum:02d}] {out_file.name} -> {time.perf_counter() - t0:.2f}s", flush=True)
+            print(f"[ASSEMBLY_RENDERED] {asm_dir} ({n_frames} frames)", flush=True)
         elif args.loop_frames > 0:
             loop_dir = args.output_dir / f"plate_{pnum:02d}_{suffix}_loop"
             loop_dir.mkdir(parents=True, exist_ok=True)
@@ -1007,7 +1239,10 @@ def render_studio_plates(args: argparse.Namespace) -> None:
             cam_data.shift_x = 0.0
             cam_data.shift_y = 0.0
             cam_data.sensor_fit = "VERTICAL"
-            for idx in range(args.loop_frames):
+            for idx in _frame_range(args.loop_frames):
+                out_file = loop_dir / f"frame_{idx:04d}.png"
+                if _is_done(out_file):
+                    continue
                 pos_f, tgt_f, fov_f, sway_x, sway_y = _compute_loop_frame_state(
                     stops, args.loop_frames, idx
                 )
@@ -1017,18 +1252,24 @@ def render_studio_plates(args: argparse.Namespace) -> None:
                 pivot.rotation_euler = (sway_x, sway_y, 0.0)
                 if bench_obj is not None:
                     bench_obj.hide_render = pos_f[2] <= -0.20
-                out_file = loop_dir / f"frame_{idx:03d}.png"
+                t0 = time.perf_counter()
                 bpy.context.scene.render.filepath = str(out_file)
                 bpy.ops.render.render(write_still=True)
-            print(f"[LOOP_RENDERED] {loop_dir} ({args.loop_frames} frames)")
+                print(f"[p{pnum:02d}] {out_file.name} -> {time.perf_counter() - t0:.2f}s", flush=True)
+            print(f"[LOOP_RENDERED] {loop_dir} ({args.loop_frames} frames)", flush=True)
         elif args.turntable > 0:
             tt_dir = args.output_dir / f"plate_{pnum:02d}_{suffix}_turntable"
             tt_dir.mkdir(parents=True, exist_ok=True)
-            for idx in range(args.turntable):
+            for idx in _frame_range(args.turntable):
+                out_file = tt_dir / f"frame_{idx:04d}.png"
+                if _is_done(out_file):
+                    continue
                 pivot.rotation_euler[2] = (2.0 * math.pi * idx) / float(args.turntable)
-                out_file = tt_dir / f"frame_{idx:03d}.png"
+                t0 = time.perf_counter()
                 bpy.context.scene.render.filepath = str(out_file)
                 bpy.ops.render.render(write_still=True)
+                print(f"[p{pnum:02d}] {out_file.name} -> {time.perf_counter() - t0:.2f}s", flush=True)
+            print(f"[TURNTABLE_RENDERED] {tt_dir} ({args.turntable} frames)", flush=True)
         elif args.assembly_step >= 0.0:
             _apply_assembly_progress(
                 piece_records,
@@ -1039,14 +1280,22 @@ def render_studio_plates(args: argparse.Namespace) -> None:
             )
             step_code = int(round(args.assembly_step * 10.0))
             out_file = args.output_dir / f"plate_{pnum:02d}_{rec['catalog_slug']}_{rec['mode']}_build_{step_code:03d}.png"
-            bpy.context.scene.render.filepath = str(out_file)
-            bpy.ops.render.render(write_still=True)
-            print(f"[RENDERED] {out_file}")
+            if not _is_done(out_file):
+                t0 = time.perf_counter()
+                bpy.context.scene.render.filepath = str(out_file)
+                bpy.ops.render.render(write_still=True)
+                print(f"[RENDERED] {out_file} -> {time.perf_counter() - t0:.2f}s", flush=True)
+            else:
+                print(f"[RESUME_SKIP] {out_file}", flush=True)
         else:
             out_file = args.output_dir / f"plate_{pnum:02d}_{rec['catalog_slug']}_{rec['mode']}_{suffix}.png"
-            bpy.context.scene.render.filepath = str(out_file)
-            bpy.ops.render.render(write_still=True)
-            print(f"[RENDERED] {out_file}")
+            if not _is_done(out_file):
+                t0 = time.perf_counter()
+                bpy.context.scene.render.filepath = str(out_file)
+                bpy.ops.render.render(write_still=True)
+                print(f"[RENDERED] {out_file} -> {time.perf_counter() - t0:.2f}s", flush=True)
+            else:
+                print(f"[RESUME_SKIP] {out_file}", flush=True)
 
 
 def main() -> int:

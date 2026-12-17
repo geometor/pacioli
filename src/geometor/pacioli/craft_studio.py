@@ -12,7 +12,7 @@ import argparse
 import json
 import math
 import struct
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 from typing import Any
 
@@ -21,7 +21,11 @@ import sympy as sp
 from geometor.polyhedra import Point3D, Solid3D, build_catalog_solid, vacuate
 
 from geometor.pacioli.overlay_compare import PILOT_PLATES, CameraPose, _camera_basis
-from geometor.pacioli.polyhedra_3d import Plate3DSpec, _plate_specs
+from geometor.pacioli.polyhedra_3d import (
+    Plate3DSpec,
+    _plate_specs,
+    build_solid_for_spec,
+)
 
 WORKSHOP_CIRCUMDIAMETER_MM = sp.Integer(200)
 WORKSHOP_CIRCUMRADIUS_MM = WORKSHOP_CIRCUMDIAMETER_MM / 2  # 100 mm exact
@@ -152,6 +156,18 @@ def _identity_rot() -> tuple[tuple[sp.Expr, sp.Expr, sp.Expr], ...]:
     )
 
 
+def _exact_rot_tetra_octa_flipped() -> tuple[tuple[sp.Expr, sp.Expr, sp.Expr], ...]:
+    """Exact SO(3) matrix aligning (-1, -1, -1)/sqrt(3) to (0, 0, 1) (det = +1)."""
+    s2 = sp.sqrt(2)
+    s3 = sp.sqrt(3)
+    s6 = sp.sqrt(6)
+    return (
+        (1 / s2, -1 / s2, sp.Integer(0)),
+        (-1 / s6, -1 / s6, 2 / s6),
+        (-1 / s3, -1 / s3, -1 / s3),
+    )
+
+
 def get_plumb_config(catalog_slug: str) -> PlumbConfig:
     """Return Leonardo's Ms. l.e. 210 physical suspension configuration for a solid family."""
     if catalog_slug == "tetrahedron":
@@ -190,7 +206,79 @@ def get_plumb_config(catalog_slug: str) -> PlumbConfig:
             basis_rows=_identity_rot(),
             anchor_description="Center of top horizontal square (+Z) along 4-fold vertical axis",
         )
-    raise ValueError(f"Unsupported pilot catalog slug: {catalog_slug!r}")
+    if catalog_slug == "truncated-tetrahedron":
+        return PlumbConfig(
+            anchor_type="face_center",
+            basis_rows=_exact_rot_tetra_octa(),
+            anchor_description="Center of top triangle/hexagon face (+Z) along 3-fold vertical axis",
+        )
+    if catalog_slug == "tetrahedron-elevatum":
+        return PlumbConfig(
+            anchor_type="vertex",
+            basis_rows=_exact_rot_tetra_octa_flipped(),
+            anchor_description="Upper elevated spire apex (+Z) along 3-fold vertical axis",
+        )
+    if catalog_slug in {
+        "cuboctahedron",
+        "truncated-octahedron",
+        "prism-3",
+        "prism-4",
+        "prism-5",
+        "prism-6",
+        "cylinder-20",
+    }:
+        return PlumbConfig(
+            anchor_type="face_center",
+            basis_rows=_identity_rot(),
+            anchor_description="Center of top horizontal polygonal face (+Z) via suspension crossbar",
+        )
+    if catalog_slug in {
+        "hexahedron-elevatum",
+        "cuboctahedron-elevatum",
+        "elev-rhombicuboctahedron",
+        "dome-72",
+        "pyramid-3",
+        "kepler-pyramid",
+        "scalene-pyramid",
+        "cone-20",
+        "sphere-96",
+    }:
+        return PlumbConfig(
+            anchor_type="vertex",
+            basis_rows=_identity_rot(),
+            anchor_description="Upper apex vertex (+Z) aligned along vertical plumb axis",
+        )
+    if catalog_slug in {"stella-octangula", "icosahedron-elevatum", "icosidodecahedron-elevatum"}:
+        return PlumbConfig(
+            anchor_type="vertex",
+            basis_rows=_exact_rot_tetra_octa(),
+            anchor_description="Upper spire vertex (+Z) aligned along vertical plumb axis",
+        )
+    if catalog_slug == "truncated-icosahedron":
+        return PlumbConfig(
+            anchor_type="face_center",
+            basis_rows=_exact_rot_icosahedron(),
+            anchor_description="Center of top horizontal pentagon (+Z) via suspension crossbar",
+        )
+    if catalog_slug == "icosidodecahedron":
+        return PlumbConfig(
+            anchor_type="face_center",
+            basis_rows=_exact_rot_dodecahedron(),
+            anchor_description="Center of top horizontal pentagon (+Z) via suspension crossbar",
+        )
+    if catalog_slug == "dodecahedron-elevatum":
+        return PlumbConfig(
+            anchor_type="vertex",
+            basis_rows=_exact_rot_dodecahedron(),
+            anchor_description="Upper 5-sided pyramid spire apex (+Z) along 5-fold vertical axis",
+        )
+    if catalog_slug == "pentagonal-pyramid":
+        return PlumbConfig(
+            anchor_type="vertex",
+            basis_rows=_exact_rot_icosahedron(),
+            anchor_description="Upper apex vertex (+Z) aligned along vertical plumb axis",
+        )
+    raise ValueError(f"Unsupported polyhedron catalog slug: {catalog_slug!r}")
 
 
 def _apply_rot_point(
@@ -654,7 +742,8 @@ def _suspension_geometry(
     z_max = float(np.max(verts[:, 2]))
 
     if plumb.anchor_type == "vertex":
-        anchor = [0.0, 0.0, round(z_max, 6)]
+        top_pt = verts[int(np.argmax(verts[:, 2]))]
+        anchor = [round(float(top_pt[0]), 6), round(float(top_pt[1]), 6), round(float(top_pt[2]), 6)]
         crossbar = None
     else:
         # Top face sits horizontally at +z_max; keep only the outermost polygon ring
@@ -690,9 +779,9 @@ def _suspension_geometry(
             anchor_z = z_bar
         anchor = [0.0, 0.0, round(anchor_z, 6)]
 
-    eyelet_center = [0.0, 0.0, round(anchor[2] + 0.022, 6)]
-    cord_bottom = [0.0, 0.0, round(eyelet_center[2] + 0.018, 6)]
-    cord_top = [0.0, 0.0, 1.92]
+    eyelet_center = [anchor[0], anchor[1], round(anchor[2] + 0.022, 6)]
+    cord_bottom = [anchor[0], anchor[1], round(eyelet_center[2] + 0.018, 6)]
+    cord_top = [anchor[0], anchor[1], 1.92]
     return {
         "anchor_type": plumb.anchor_type,
         "anchor_point": anchor,
@@ -1062,30 +1151,78 @@ def _deterministic_tone_seed(idx: int, total: int) -> float:
     return round(((idx + 1) * phi_inv + 0.13 * (total % 7)) % 1.0, 4)
 
 
+def _edge_bar_records(
+    idx: int,
+    n_bars: int,
+    u: int,
+    v: int,
+    vu: np.ndarray,
+    vv: np.ndarray,
+    grain: np.ndarray,
+    bar_pts: list[np.ndarray],
+    faces_list: list[list[int]],
+    face_roles: list[str],
+    slug: str,
+) -> dict[str, Any]:
+    """Validate and package one closed edge-bar mesh record."""
+    verts_list = [[round(float(x), 6) for x in p] for p in bar_pts]
+    ok, vol, chi = _verify_piece_manifold(verts_list, faces_list)
+    if not ok or chi != 2:
+        raise RuntimeError(
+            f"Edge bar ({u}, {v}) in {slug} failed manifold check: ok={ok}, vol={vol}, chi={chi}"
+        )
+    mid = 0.5 * (vu + vv)
+    exp_dir = mid / max(float(np.linalg.norm(mid)), 1e-12)
+    centroid = np.mean(np.asarray(bar_pts, dtype=np.float64), axis=0)
+    return {
+        "id": f"bar_{idx:02d}_{u}_{v}",
+        "edge": [int(u), int(v)],
+        "vertices": verts_list,
+        "faces": faces_list,
+        "face_roles": face_roles,
+        "grain_axis": [round(float(x), 6) for x in grain],
+        "explode_dir": [round(float(x), 6) for x in exp_dir],
+        "centroid": [round(float(x), 6) for x in centroid],
+        "tone_seed": _deterministic_tone_seed(idx, n_bars),
+    }
+
+
 def decompose_edge_bars(
     base_plumb: Solid3D,
     *,
     aperture_float: float,
     shell_float: float,
     seam_inset: float = 0.0020,
+    section_mode: str = "radial_chevron",
 ) -> list[dict[str, Any]]:
     """Decompose a hollow Solid3D into E individual compound-mitered solid wooden edge bars.
 
-    Each bar fuses the two face half-wedges meeting along undirected edge ``(u, v)`` into
-    a closed 12-vertex, 10-quad, 20-edge convex-section prism (Euler ``chi = 2``) with
-    ``outer_face``, ``window_reveal``, ``inner_face``, and compound ``miter_end_grain`` caps.
+    Supported ``section_mode`` profiles (all closed Euler ``chi = 2`` 2-manifolds):
+    - ``"radial_chevron"``: 12-vertex radial-cut 6-sided chevron prism (default).
+    - ``"orthogonal_chevron"``: 12-vertex 6-sided flat-plank chevron with 90° square window reveals.
+    - ``"kite_4sided"``: 8-vertex 4-sided kite/diamond member.
+    - ``"flat_back_5sided"``: 10-vertex 5-sided flat-back lath with 90° reveals.
     """
+    valid_modes = {"radial_chevron", "orthogonal_chevron", "kite_4sided", "flat_back_5sided"}
+    if section_mode not in valid_modes:
+        raise ValueError(f"Unsupported section_mode {section_mode!r}; expected one of {sorted(valid_modes)}")
+
     pts = np.array(
         [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_plumb.vertices],
         dtype=np.float64,
     )
-    half_edge_face: dict[tuple[int, int], tuple[int, np.ndarray]] = {}
+    half_edge_face: dict[tuple[int, int], tuple[int, np.ndarray, np.ndarray]] = {}
     for fi, face in enumerate(base_plumb.faces):
         k = len(face)
-        centroid = np.mean(pts[list(face)], axis=0)
+        f_pts = pts[list(face)]
+        centroid = np.mean(f_pts, axis=0)
+        normal = np.cross(f_pts[1] - f_pts[0], f_pts[2] - f_pts[0])
+        n_unit = normal / max(float(np.linalg.norm(normal)), 1e-12)
+        if float(np.dot(n_unit, centroid)) < 0.0:
+            n_unit = -n_unit
         for i in range(k):
             u, v = face[i], face[(i + 1) % k]
-            half_edge_face[(u, v)] = (fi, centroid)
+            half_edge_face[(u, v)] = (fi, centroid, n_unit)
 
     undirected = sorted({(min(u, v), max(u, v)) for u, v in half_edge_face})
     bars: list[dict[str, Any]] = []
@@ -1094,8 +1231,8 @@ def decompose_edge_bars(
     for idx, (u, v) in enumerate(undirected):
         if (u, v) not in half_edge_face or (v, u) not in half_edge_face:
             raise ValueError(f"Non-manifold edge ({u}, {v}) in {base_plumb.slug}")
-        _, c_a = half_edge_face[(u, v)]
-        _, c_b = half_edge_face[(v, u)]
+        _, c_a, n_a = half_edge_face[(u, v)]
+        _, c_b, n_b = half_edge_face[(v, u)]
 
         vu = pts[u]
         vv = pts[v]
@@ -1104,13 +1241,8 @@ def decompose_edge_bars(
 
         wau = c_a + aperture_float * (vu - c_a)
         wav = c_a + aperture_float * (vv - c_a)
-        waup = wau * shell_float
-        wavp = wav * shell_float
-
         wbu = c_b + aperture_float * (vu - c_b)
         wbv = c_b + aperture_float * (vv - c_b)
-        wbup = wbu * shell_float
-        wbvp = wbv * shell_float
 
         edge_vec = vv - vu
         edge_len = float(np.linalg.norm(edge_vec))
@@ -1120,67 +1252,149 @@ def decompose_edge_bars(
         shift_u = grain * seam_inset
         shift_v = -grain * seam_inset
 
-        bar_pts = [
-            vu + shift_u,    # 0: outer u
-            vv + shift_v,    # 1: outer v
-            vup + shift_u,   # 2: inner u
-            vvp + shift_v,   # 3: inner v
-            wau + shift_u,   # 4: outer window a @ u
-            wav + shift_v,   # 5: outer window a @ v
-            waup + shift_u,  # 6: inner window a @ u
-            wavp + shift_v,  # 7: inner window a @ v
-            wbu + shift_u,   # 8: outer window b @ u
-            wbv + shift_v,   # 9: outer window b @ v
-            wbup + shift_u,  # 10: inner window b @ u
-            wbvp + shift_v,  # 11: inner window b @ v
-        ]
-        verts_list = [[round(float(x), 6) for x in p] for p in bar_pts]
-        faces_list = [
-            [0, 1, 5, 4],     # outer face a
-            [4, 5, 7, 6],     # window reveal a
-            [3, 2, 6, 7],     # inner face a
-            [1, 0, 8, 9],     # outer face b
-            [9, 8, 10, 11],   # window reveal b
-            [2, 3, 11, 10],   # inner face b
-            [0, 4, 6, 2],     # miter end grain u (side a)
-            [0, 2, 10, 8],    # miter end grain u (side b)
-            [1, 3, 7, 5],     # miter end grain v (side a)
-            [1, 9, 11, 3],    # miter end grain v (side b)
-        ]
-        face_roles = [
-            "outer_face",
-            "window_reveal",
-            "inner_face",
-            "outer_face",
-            "window_reveal",
-            "inner_face",
-            "miter_end_grain",
-            "miter_end_grain",
-            "miter_end_grain",
-            "miter_end_grain",
-        ]
+        if section_mode in {"radial_chevron", "orthogonal_chevron"}:
+            if section_mode == "orthogonal_chevron":
+                t_a = (1.0 - shell_float) * float(np.dot(n_a, vu))
+                t_b = (1.0 - shell_float) * float(np.dot(n_b, vu))
+                waup = wau - t_a * n_a
+                wavp = wav - t_a * n_a
+                wbup = wbu - t_b * n_b
+                wbvp = wbv - t_b * n_b
+            else:
+                waup = wau * shell_float
+                wavp = wav * shell_float
+                wbup = wbu * shell_float
+                wbvp = wbv * shell_float
 
-        ok, vol, chi = _verify_piece_manifold(verts_list, faces_list)
-        if not ok or chi != 2:
-            raise RuntimeError(
-                f"Edge bar ({u}, {v}) failed manifold check: ok={ok}, vol={vol}, chi={chi}"
-            )
+            bar_pts = [
+                vu + shift_u,    # 0: outer u
+                vv + shift_v,    # 1: outer v
+                vup + shift_u,   # 2: inner u
+                vvp + shift_v,   # 3: inner v
+                wau + shift_u,   # 4: outer window a @ u
+                wav + shift_v,   # 5: outer window a @ v
+                waup + shift_u,  # 6: inner window a @ u
+                wavp + shift_v,  # 7: inner window a @ v
+                wbu + shift_u,   # 8: outer window b @ u
+                wbv + shift_v,   # 9: outer window b @ v
+                wbup + shift_u,  # 10: inner window b @ u
+                wbvp + shift_v,  # 11: inner window b @ v
+            ]
+            faces_list = [
+                [0, 1, 5, 4],     # outer face a
+                [4, 5, 7, 6],     # window reveal a
+                [3, 2, 6, 7],     # inner face a
+                [1, 0, 8, 9],     # outer face b
+                [9, 8, 10, 11],   # window reveal b
+                [2, 3, 11, 10],   # inner face b
+                [0, 4, 6, 2],     # miter end grain u (side a)
+                [0, 2, 10, 8],    # miter end grain u (side b)
+                [1, 3, 7, 5],     # miter end grain v (side a)
+                [1, 9, 11, 3],    # miter end grain v (side b)
+            ]
+            face_roles = [
+                "outer_face",
+                "window_reveal",
+                "inner_face",
+                "outer_face",
+                "window_reveal",
+                "inner_face",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+            ]
+        elif section_mode == "kite_4sided":
+            bar_pts = [
+                vu + shift_u,   # 0: outer u
+                vv + shift_v,   # 1: outer v
+                vup + shift_u,  # 2: inner ridge u
+                vvp + shift_v,  # 3: inner ridge v
+                wau + shift_u,  # 4: outer window a @ u
+                wav + shift_v,  # 5: outer window a @ v
+                wbu + shift_u,  # 6: outer window b @ u
+                wbv + shift_v,  # 7: outer window b @ v
+            ]
+            faces_list = [
+                [0, 1, 5, 4],  # outer face a
+                [1, 0, 6, 7],  # outer face b
+                [4, 5, 3, 2],  # slanted inner reveal a
+                [2, 3, 7, 6],  # slanted inner reveal b
+                [0, 4, 2],     # miter end u a
+                [0, 2, 6],     # miter end u b
+                [1, 3, 5],     # miter end v a
+                [1, 7, 3],     # miter end v b
+            ]
+            face_roles = [
+                "outer_face",
+                "outer_face",
+                "window_reveal",
+                "window_reveal",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+            ]
+        else:  # flat_back_5sided
+            t_a = (1.0 - shell_float) * float(np.dot(n_a, vu))
+            t_b = (1.0 - shell_float) * float(np.dot(n_b, vu))
+            waup = wau - t_a * n_a
+            wavp = wav - t_a * n_a
+            wbup = wbu - t_b * n_b
+            wbvp = wbv - t_b * n_b
+            bar_pts = [
+                vu + shift_u,    # 0: outer u
+                vv + shift_v,    # 1: outer v
+                wau + shift_u,   # 2: outer window a @ u
+                wav + shift_v,   # 3: outer window a @ v
+                waup + shift_u,  # 4: inner window a @ u
+                wavp + shift_v,  # 5: inner window a @ v
+                wbu + shift_u,   # 6: outer window b @ u
+                wbv + shift_v,   # 7: outer window b @ v
+                wbup + shift_u,  # 8: inner window b @ u
+                wbvp + shift_v,  # 9: inner window b @ v
+            ]
+            faces_list = [
+                [0, 1, 3, 2],  # outer face a
+                [2, 3, 5, 4],  # perpendicular reveal a
+                [1, 0, 6, 7],  # outer face b
+                [7, 6, 8, 9],  # perpendicular reveal b
+                [4, 5, 9, 8],  # flat inner back
+                [0, 2, 4],     # miter end u
+                [0, 4, 8],     # miter end u
+                [0, 8, 6],     # miter end u
+                [1, 5, 3],     # miter end v
+                [1, 9, 5],     # miter end v
+                [1, 7, 9],     # miter end v
+            ]
+            face_roles = [
+                "outer_face",
+                "window_reveal",
+                "outer_face",
+                "window_reveal",
+                "inner_face",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+                "miter_end_grain",
+            ]
 
-        mid = 0.5 * (vu + vv)
-        exp_dir = mid / max(float(np.linalg.norm(mid)), 1e-12)
-        centroid = np.mean(np.asarray(bar_pts, dtype=np.float64), axis=0)
         bars.append(
-            {
-                "id": f"bar_{idx:02d}_{u}_{v}",
-                "edge": [int(u), int(v)],
-                "vertices": verts_list,
-                "faces": faces_list,
-                "face_roles": face_roles,
-                "grain_axis": [round(float(x), 6) for x in grain],
-                "explode_dir": [round(float(x), 6) for x in exp_dir],
-                "centroid": [round(float(x), 6) for x in centroid],
-                "tone_seed": _deterministic_tone_seed(idx, n_bars),
-            }
+            _edge_bar_records(
+                idx,
+                n_bars,
+                u,
+                v,
+                vu,
+                vv,
+                grain,
+                bar_pts,
+                faces_list,
+                face_roles,
+                base_plumb.slug,
+            )
         )
     return bars
 
@@ -1659,6 +1873,347 @@ def build_renaissance_studio_bundle(
     scene_path = studio_static_dir / "studio_scene.json"
     scene_path.write_text(json.dumps(scene_payload, indent=2) + "\n", encoding="utf-8")
     return scene_payload
+
+
+class _FastScalar(float):
+    """Float scalar exposing ``.evalf()`` for fast scene-bundle helpers."""
+
+    def evalf(self) -> float:
+        return float(self)
+
+
+@dataclass(frozen=True)
+class _FastPoint:
+    """Lightweight evaluated 3D point matching ``Point3D`` coordinate access."""
+
+    x: _FastScalar
+    y: _FastScalar
+    z: _FastScalar
+
+
+@dataclass(frozen=True)
+class _FastSolid:
+    """Lightweight evaluated 3D solid matching ``Solid3D`` mesh/joinery attributes."""
+
+    slug: str
+    title: str
+    vertices: tuple[_FastPoint, ...]
+    faces: tuple[tuple[int, ...], ...]
+    face_roles: tuple[str, ...] = ()
+
+
+def _rotate_unit_solid_fast(
+    base: Solid3D,
+    basis_rows: tuple[tuple[sp.Expr, sp.Expr, sp.Expr], ...],
+) -> _FastSolid:
+    """Rotate and unit-normalize a Solid3D in float64 without slow SymPy simplification."""
+    pts = np.array(
+        [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base.vertices],
+        dtype=np.float64,
+    )
+    r_max = max(float(np.max(np.linalg.norm(pts, axis=1))), 1e-12)
+    r_mat = np.array(
+        [[float(c.evalf()) for c in row] for row in basis_rows],
+        dtype=np.float64,
+    )
+    rot_pts = (pts / r_max) @ r_mat.T
+    new_verts = tuple(
+        _FastPoint(_FastScalar(p[0]), _FastScalar(p[1]), _FastScalar(p[2]))
+        for p in rot_pts
+    )
+    return _FastSolid(
+        slug=base.slug,
+        title=base.title,
+        vertices=new_verts,
+        faces=base.faces,
+        face_roles=base.face_roles,
+    )
+
+
+def _vacuate_unit_solid_fast(
+    base_unit: _FastSolid,
+    aperture_float: float,
+    shell_float: float,
+) -> _FastSolid:
+    """Build a closed hollow vacuated solid in float64 from a unit base solid."""
+    pts = np.array(
+        [[float(v.x.evalf()), float(v.y.evalf()), float(v.z.evalf())] for v in base_unit.vertices],
+        dtype=np.float64,
+    )
+    n_v = len(pts)
+    all_pts: list[np.ndarray] = list(pts) + [p * shell_float for p in pts]
+    new_faces: list[tuple[int, ...]] = []
+    new_roles: list[str] = []
+
+    for face in base_unit.faces:
+        k = len(face)
+        c_f = np.mean(pts[list(face)], axis=0)
+        wo_indices: list[int] = []
+        wi_indices: list[int] = []
+        for vi in face:
+            wo = c_f + aperture_float * (pts[vi] - c_f)
+            wi = wo * shell_float
+            wo_idx = len(all_pts)
+            all_pts.append(wo)
+            wi_idx = len(all_pts)
+            all_pts.append(wi)
+            wo_indices.append(wo_idx)
+            wi_indices.append(wi_idx)
+
+        for m in range(k):
+            mn = (m + 1) % k
+            vm, vmn = int(face[m]), int(face[mn])
+            wom, womn = wo_indices[m], wo_indices[mn]
+            wim, wimn = wi_indices[m], wi_indices[mn]
+            new_faces.append((vm, vmn, womn, wom))
+            new_roles.append("outer_frame")
+            new_faces.append((wom, womn, wimn, wim))
+            new_roles.append("window_reveal")
+            new_faces.append((n_v + vmn, n_v + vm, wim, wimn))
+            new_roles.append("inner_frame")
+
+    verts = tuple(
+        _FastPoint(_FastScalar(p[0]), _FastScalar(p[1]), _FastScalar(p[2]))
+        for p in all_pts
+    )
+    return _FastSolid(
+        slug=f"{base_unit.slug}-vac",
+        title=f"{base_unit.title} (Vacuum)",
+        vertices=verts,
+        faces=tuple(new_faces),
+        face_roles=tuple(new_roles),
+    )
+
+
+PLUMB_LEONARDO_CAMERA_OVERRIDES: dict[int, tuple[float, float, float, float]] = {
+    1: (-87.0, 14.0, 5.8, 34.0),
+    21: (161.0, 20.0, 5.8, 34.0),
+    22: (161.0, 22.0, 5.6, 36.0),
+    27: (-33.0, 22.0, 5.8, 34.0),
+    28: (-33.0, 24.0, 5.6, 36.0),
+}
+
+
+def _camera_from_az_el(
+    az_deg: float,
+    el_deg: float,
+    dist: float,
+    fov_deg: float,
+) -> dict[str, Any]:
+    """Build plumb-frame ``leonardo_camera`` mapping from spherical ``(az_deg, el_deg, dist)``."""
+    az = math.radians(az_deg)
+    el = math.radians(el_deg)
+    cam_pos = np.array(
+        [
+            dist * math.cos(el) * math.cos(az),
+            dist * math.cos(el) * math.sin(az),
+            dist * math.sin(el),
+        ],
+        dtype=np.float64,
+    )
+    fwd = _unit_vec(-cam_pos)
+    world_up = np.array([0.0, 0.0, 1.0], dtype=np.float64)
+    if abs(float(np.dot(fwd, world_up))) > 0.99:
+        world_up = np.array([0.0, 1.0, 0.0], dtype=np.float64)
+    right = _unit_vec(np.cross(fwd, world_up))
+    up = _unit_vec(np.cross(right, fwd))
+    return {
+        "position": [round(float(x), 6) for x in cam_pos],
+        "target": [0.0, 0.0, 0.0],
+        "up": [round(float(x), 6) for x in up],
+        "right": [round(float(x), 6) for x in right],
+        "forward": [round(float(x), 6) for x in fwd],
+        "fov_deg": round(float(fov_deg), 3),
+        "camera_dist": round(float(dist), 4),
+        "cx_norm": 0.5,
+        "cy_norm": 0.5,
+        "scale_norm": 0.3,
+        "shift_x": 0.0,
+        "shift_y": 0.0,
+    }
+
+
+def _apply_plumb_camera_override(rec: dict[str, Any]) -> dict[str, Any]:
+    """Apply explicit plumb-frame Da Vinci camera override when configured for ``plate_num``."""
+    pnum = int(rec["plate_num"])
+    if pnum not in PLUMB_LEONARDO_CAMERA_OVERRIDES:
+        return rec
+    az_deg, el_deg, fallback_dist, fallback_fov = PLUMB_LEONARDO_CAMERA_OVERRIDES[pnum]
+    orig = dict(rec.get("leonardo_camera", {}))
+    dist = float(orig.get("camera_dist", fallback_dist))
+    fov_deg = float(orig.get("fov_deg", fallback_fov))
+    leo_cam = _camera_from_az_el(az_deg, el_deg, dist, fov_deg)
+    for key in ("cx_norm", "cy_norm", "scale_norm"):
+        if key in orig:
+            leo_cam[key] = orig[key]
+    updated = dict(rec)
+    updated["leonardo_camera"] = leo_cam
+    presets = dict(rec.get("presets", {}))
+    leo_preset = dict(presets.get("leonardo_1498", {}))
+    leo_preset.update(
+        {
+            "ortho": False,
+            "position": leo_cam["position"],
+            "target": leo_cam["target"],
+            "up": leo_cam["up"],
+            "fov_deg": leo_cam["fov_deg"],
+        }
+    )
+    presets["leonardo_1498"] = leo_preset
+    updated["presets"] = presets
+    return updated
+
+
+SLENDER_PILOT_PROFILES: dict[int, tuple[float, float]] = {
+    2: (0.875, 0.92),
+    8: (0.895, 0.93),
+    16: (0.865, 0.92),
+    22: (0.845, 0.92),
+    28: (0.880, 0.92),
+    36: (0.825, 0.92),
+}
+
+
+def apply_slender_orthogonal_bars(
+    rec: dict[str, Any],
+    base_plumb: Solid3D,
+    plumb: PlumbConfig,
+    *,
+    aperture: float,
+    shell: float,
+) -> dict[str, Any]:
+    """Rebuild vacuum joinery & suspension with slender 6-sided orthogonal members."""
+    updated = dict(rec)
+    joinery = dict(rec.get("joinery", {}))
+    joinery["aperture"] = round(float(aperture), 4)
+    joinery["shell"] = round(float(shell), 4)
+    joinery["section_mode"] = "orthogonal_chevron"
+    joinery["edge_bars"] = decompose_edge_bars(
+        base_plumb,
+        aperture_float=float(aperture),
+        shell_float=float(shell),
+        section_mode="orthogonal_chevron",
+    )
+    joinery["vertex_biscuits"] = _build_vertex_biscuits(
+        base_plumb,
+        aperture_float=float(aperture),
+        shell_float=float(shell),
+    )
+    updated["joinery"] = joinery
+    updated["suspension"] = _suspension_geometry(
+        base_plumb,
+        plumb,
+        mode="vacuum",
+        shell_float=float(shell),
+    )
+    return updated
+
+
+def build_all60_studio_scene(
+    repo_root: Path,
+    out_path: Path | None = None,
+) -> dict[str, Any]:
+    """Compile all 60 plates into ``renders/studio_scene_all60.json`` (preserving 12 pilot entries)."""
+    res_ddp = repo_root / "resources" / "de_divina_proportione"
+    poses_data = json.loads((res_ddp / "geneva_1498" / "poses.json").read_text(encoding="utf-8"))
+    poses_by_num = {int(p["plate_num"]): p for p in poses_data["plates"]}
+
+    pilot_scene_path = repo_root / "docsrc" / "_static" / "leonardo_studio" / "studio_scene.json"
+    pilot_data = json.loads(pilot_scene_path.read_text(encoding="utf-8"))
+    pilot_by_num = {int(s["plate_num"]): s for s in pilot_data["solids"]}
+
+    resolved_out = out_path if out_path is not None else (repo_root / "renders" / "studio_scene_all60.json")
+    resolved_out.parent.mkdir(parents=True, exist_ok=True)
+
+    base_cache: dict[str, tuple[_FastSolid, PlumbConfig]] = {}
+    solids_payload: list[dict[str, Any]] = []
+
+    for spec in sorted(_plate_specs(), key=lambda s: s.plate_num):
+        pnum = int(spec.plate_num)
+        if pnum in pilot_by_num:
+            solids_payload.append(_apply_plumb_camera_override(pilot_by_num[pnum]))
+            continue
+
+        pose_rec = poses_by_num[pnum]
+        family_slug = spec.catalog_slug or spec.local_kind
+        assert family_slug is not None, f"Plate {pnum:02d} missing family slug"
+
+        if family_slug not in base_cache:
+            plumb_cfg = get_plumb_config(family_slug)
+            base_raw = build_solid_for_spec(replace(spec, mode="solidum"))
+            base_unit = _rotate_unit_solid_fast(base_raw, plumb_cfg.basis_rows)
+            base_cache[family_slug] = (base_unit, plumb_cfg)
+        base_unit, plumb_cfg = base_cache[family_slug]
+
+        ap_val = float(pose_rec["camera"].get("aperture", 0.72))
+        sh_val = float(pose_rec["camera"].get("shell", 0.80))
+
+        mesh_solid = (
+            _vacuate_unit_solid_fast(base_unit, ap_val, sh_val)
+            if spec.mode == "vacuum"
+            else base_unit
+        )
+
+        joinery_payload: dict[str, Any] | None = None
+        if spec.mode == "vacuum":
+            raw_bars = decompose_edge_bars(base_unit, aperture_float=ap_val, shell_float=sh_val)
+            raw_boards = decompose_face_boards(base_unit, aperture_float=ap_val, shell_float=sh_val)
+            raw_vb = _build_vertex_biscuits(base_unit, aperture_float=ap_val, shell_float=sh_val)
+            ord_bars, ord_boards, ord_vb = _order_bench_assembly(base_unit, raw_bars, raw_boards, raw_vb)
+            joinery_payload = {
+                "edge_bars": ord_bars,
+                "face_boards": ord_boards,
+                "vertex_biscuits": ord_vb,
+            }
+
+        leonardo_cam = _leonardo_camera_in_plumb_frame(pose_rec, family_slug, plumb_cfg.basis_rows)
+        presets = _alignment_presets(family_slug, leonardo_cam)
+        study_tour = _build_study_tour(base_unit, leonardo_cam)
+        suspension = _suspension_geometry(
+            base_unit,
+            plumb_cfg,
+            mode=spec.mode,
+            shell_float=sh_val,
+        )
+
+        solids_payload.append(
+            {
+                "plate_num": pnum,
+                "ms_roman": pose_rec["ms_roman"],
+                "ms_folio": pose_rec["ms_folio"],
+                "ms_file": pose_rec["ms_file"],
+                "woodcut_file": pose_rec["woodcut_file"],
+                "unit": pose_rec["unit"],
+                "slug": f"plate_{pnum:02d}_{family_slug}_{spec.mode}",
+                "catalog_slug": family_slug,
+                "mode": spec.mode,
+                "title_latin": spec.title_latin,
+                "title_en": spec.title_en,
+                "field_tex": spec.field_tex,
+                "dual_desc": spec.dual_desc,
+                "note_en": spec.note_en,
+                "paired_plate_num": pnum + 1 if spec.mode == "solidum" else pnum - 1,
+                "watertight_manifold": True,
+                "mesh": _solid_to_scene_mesh_payload(mesh_solid),
+                "joinery": joinery_payload,
+                "suspension": suspension,
+                "leonardo_camera": leonardo_cam,
+                "presets": presets,
+                "study_tour": study_tour,
+            }
+        )
+
+    out_payload: dict[str, Any] = {
+        "schema_version": "geometor.pacioli.studio_scene_all60.v1",
+        "title": "Leonardo da Vinci Renaissance Polyhedra 3D & Craft Studio (All 60 Plates)",
+        "workshop_circumdiameter_mm": float(WORKSHOP_CIRCUMDIAMETER_MM),
+        "workshop_circumradius_mm": float(WORKSHOP_CIRCUMRADIUS_MM),
+        "shell_ratio": float(DEFAULT_SHELL.evalf()),
+        "pilot_plates": list(PILOT_PLATES),
+        "solids": solids_payload,
+    }
+    resolved_out.write_text(json.dumps(out_payload, indent=2) + "\n", encoding="utf-8")
+    return out_payload
 
 
 def main(argv: list[str] | None = None) -> int:

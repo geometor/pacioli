@@ -23,6 +23,8 @@ Attributes
    geometor.pacioli.craft_studio.WORKSHOP_CIRCUMRADIUS_MM
    geometor.pacioli.craft_studio.DEFAULT_SHELL
    geometor.pacioli.craft_studio.DEFAULT_APERTURE
+   geometor.pacioli.craft_studio.PLUMB_LEONARDO_CAMERA_OVERRIDES
+   geometor.pacioli.craft_studio.SLENDER_PILOT_PROFILES
 
 
 Classes
@@ -52,6 +54,8 @@ Functions
    geometor.pacioli.craft_studio.decompose_edge_bars
    geometor.pacioli.craft_studio.decompose_face_boards
    geometor.pacioli.craft_studio.build_renaissance_studio_bundle
+   geometor.pacioli.craft_studio.apply_slender_orthogonal_bars
+   geometor.pacioli.craft_studio.build_all60_studio_scene
    geometor.pacioli.craft_studio.main
 
 
@@ -328,13 +332,15 @@ Module Contents
    Export a watertight Solid3D as a binary little-endian STL (in mm).
 
 
-.. py:function:: decompose_edge_bars(base_plumb: geometor.polyhedra.Solid3D, *, aperture_float: float, shell_float: float, seam_inset: float = 0.002) -> list[dict[str, Any]]
+.. py:function:: decompose_edge_bars(base_plumb: geometor.polyhedra.Solid3D, *, aperture_float: float, shell_float: float, seam_inset: float = 0.002, section_mode: str = 'radial_chevron') -> list[dict[str, Any]]
 
    Decompose a hollow Solid3D into E individual compound-mitered solid wooden edge bars.
 
-   Each bar fuses the two face half-wedges meeting along undirected edge ``(u, v)`` into
-   a closed 12-vertex, 10-quad, 20-edge convex-section prism (Euler ``chi = 2``) with
-   ``outer_face``, ``window_reveal``, ``inner_face``, and compound ``miter_end_grain`` caps.
+   Supported ``section_mode`` profiles (all closed Euler ``chi = 2`` 2-manifolds):
+   - ``"radial_chevron"``: 12-vertex radial-cut 6-sided chevron prism (default).
+   - ``"orthogonal_chevron"``: 12-vertex 6-sided flat-plank chevron with 90° square window reveals.
+   - ``"kite_4sided"``: 8-vertex 4-sided kite/diamond member.
+   - ``"flat_back_5sided"``: 10-vertex 5-sided flat-back lath with 90° reveals.
 
 
 .. py:function:: decompose_face_boards(base_plumb: geometor.polyhedra.Solid3D, *, aperture_float: float, shell_float: float, seam_inset: float = 0.0018) -> list[dict[str, Any]]
@@ -353,6 +359,22 @@ Module Contents
    :param shell: Exact symbolic inner-to-outer shell ratio (default ``4/5``).
 
    :returns: Full decoded ``studio_scene.json`` payload dictionary.
+
+
+.. py:data:: PLUMB_LEONARDO_CAMERA_OVERRIDES
+   :type:  dict[int, tuple[float, float, float, float]]
+
+.. py:data:: SLENDER_PILOT_PROFILES
+   :type:  dict[int, tuple[float, float]]
+
+.. py:function:: apply_slender_orthogonal_bars(rec: dict[str, Any], base_plumb: geometor.polyhedra.Solid3D, plumb: PlumbConfig, *, aperture: float, shell: float) -> dict[str, Any]
+
+   Rebuild vacuum joinery & suspension with slender 6-sided orthogonal members.
+
+
+.. py:function:: build_all60_studio_scene(repo_root: pathlib.Path, out_path: pathlib.Path | None = None) -> dict[str, Any]
+
+   Compile all 60 plates into ``renders/studio_scene_all60.json`` (preserving 12 pilot entries).
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int

@@ -43,13 +43,72 @@ from phiarchitect.fabrica.ingetrazo_kit import (  # noqa: E402
 SCALE_M = 0.10  # Unit circumradius = 100 mm = 0.10 m (Ø 200 mm tabletop craft scale)
 
 PACIOLI_FAB_MATERIALS: dict[str, dict[str, Any]] = {
-    "pacioli_boxwood_outer": {"color": (0.82, 0.65, 0.39), "opacity": 1.0, "roughness": 0.38},
-    "pacioli_boxwood_reveal": {"color": (0.48, 0.33, 0.18), "opacity": 1.0, "roughness": 0.52},
-    "pacioli_walnut_inner": {"color": (0.24, 0.15, 0.08), "opacity": 1.0, "roughness": 0.58},
-    "pacioli_miter_endgrain": {"color": (0.44, 0.28, 0.14), "opacity": 1.0, "roughness": 0.62},
-    "pacioli_beech_biscuit": {"color": (0.36, 0.21, 0.10), "opacity": 1.0, "roughness": 0.46},
-    "pacioli_brass_eyelet": {"color": (0.85, 0.65, 0.24), "opacity": 1.0, "roughness": 0.24},
-    "pacioli_silk_cord": {"color": (0.68, 0.11, 0.08), "opacity": 1.0, "roughness": 0.58},
+    "pacioli_boxwood_outer": {
+        "color": (0.78, 0.50, 0.16),
+        "opacity": 1.0,
+        "finish": "satin",
+        "render": {"roughness": 0.34, "coat": 0.10, "edge_radius": 0.0008, "bump": 0.14},
+    },
+    "pacioli_boxwood_reveal": {
+        "color": (0.56, 0.34, 0.11),
+        "opacity": 1.0,
+        "finish": "matte",
+        "render": {"roughness": 0.48, "coat": 0.04, "edge_radius": 0.0006, "bump": 0.17},
+    },
+    "pacioli_walnut_inner": {
+        "color": (0.38, 0.21, 0.08),
+        "opacity": 1.0,
+        "finish": "satin",
+        "render": {"roughness": 0.52, "coat": 0.05, "edge_radius": 0.0006, "bump": 0.15},
+    },
+    "pacioli_miter_endgrain": {
+        "color": (0.46, 0.26, 0.09),
+        "opacity": 1.0,
+        "finish": "matte",
+        "render": {"roughness": 0.56, "coat": 0.03, "bump": 0.22},
+    },
+    "pacioli_beech_biscuit": {
+        "color": (0.50, 0.28, 0.10),
+        "opacity": 1.0,
+        "finish": "varnished",
+        "render": {"roughness": 0.44, "coat": 0.10, "edge_radius": 0.0004, "bump": 0.18},
+    },
+    "pacioli_pasteboard_face": {
+        "color": (0.78, 0.69, 0.54),
+        "opacity": 1.0,
+        "finish": "matte",
+        "render": {"roughness": 0.85, "bump": 0.18},
+    },
+    "pacioli_pasteboard_truncation": {
+        "color": (0.69, 0.60, 0.46),
+        "opacity": 1.0,
+        "finish": "matte",
+        "render": {"roughness": 0.87, "bump": 0.18},
+    },
+    "pacioli_pasteboard_seam": {
+        "color": (0.64, 0.54, 0.40),
+        "opacity": 1.0,
+        "finish": "matte",
+        "render": {"roughness": 0.88, "edge_radius": 0.0005, "bump": 0.20},
+    },
+    "pacioli_brass_eyelet": {
+        "color": (0.85, 0.65, 0.24),
+        "opacity": 1.0,
+        "finish": "metal",
+        "render": {"roughness": 0.24, "edge_radius": 0.0004},
+    },
+    "pacioli_silk_cord": {
+        "color": (0.68, 0.11, 0.08),
+        "opacity": 1.0,
+        "finish": "fabric",
+        "render": {"roughness": 0.58, "sheen": 0.45, "bump": 0.18},
+    },
+    "pacioli_jet_bead": {
+        "color": (0.022, 0.018, 0.016),
+        "opacity": 1.0,
+        "finish": "gloss",
+        "render": {"roughness": 0.14, "coat": 0.65},
+    },
 }
 
 ROLE_TO_MAT = {
@@ -58,22 +117,40 @@ ROLE_TO_MAT = {
     "inner_face": "pacioli_walnut_inner",
     "miter_end_grain": "pacioli_miter_endgrain",
     "dihedral_seam": "pacioli_miter_endgrain",
+    "base": "pacioli_pasteboard_face",
+    "truncation": "pacioli_pasteboard_truncation",
+    "seam": "pacioli_pasteboard_seam",
 }
 
-JOINERY_LAYERS: tuple[tuple[str, tuple[int, int, int], bool], ...] = (
-    ("01_Wood_Edge_Struts", (209, 166, 99), True),
-    ("02_Vertex_Miter_Biscuits", (92, 52, 25), True),
-    ("03_Suspension_Rigging", (173, 28, 20), True),
-    ("04_Wood_Face_Rings", (156, 116, 66), False),
+JOINERY_LAYERS: tuple[tuple[str, tuple[int, int, int], bool, str | None], ...] = (
+    ("01_Wood_Edge_Struts", (209, 166, 99), True, "wood_grain"),
+    ("02_Vertex_Miter_Biscuits", (92, 52, 25), True, "wood_end"),
+    ("03_Suspension_Rigging", (173, 28, 20), True, "bronze"),
+    ("04_Wood_Face_Rings", (156, 116, 66), False, "wood_boards"),
 )
 
 
+def _register_pacioli_materials(scene: object) -> dict[str, dict[str, Any]]:
+    """Register PACIOLI_FAB_MATERIALS with IngeTrazo 0.6.5.1 finishes and render PBR overrides."""
+    from core.finish import clean as clean_finish_render
+
+    attrs = register_fabrica_materials(scene, PACIOLI_FAB_MATERIALS)
+    if hasattr(scene, "materials"):
+        for name, spec in PACIOLI_FAB_MATERIALS.items():
+            mat = scene.materials.get(name)
+            if mat is None:
+                continue
+            mat.finish = spec.get("finish")
+            mat.render = clean_finish_render(spec.get("render"))
+    return attrs
+
+
 def _register_pacioli_layers(scene: object) -> None:
-    """Register canonical Capas 2.0 layers for Pacioli wooden joinery assemblies."""
+    """Register canonical Capas 2.0 layers with native IngeTrazo 0.6.5.1 section hatches."""
     from core.layers import Layer
 
     existing = {lyr.name for lyr in getattr(scene, "layers", [])}
-    for name, color_rgb, visible in JOINERY_LAYERS:
+    for name, color_rgb, visible, hatch_key in JOINERY_LAYERS:
         if name in existing:
             continue
         scene.layers.append(
@@ -83,9 +160,9 @@ def _register_pacioli_layers(scene: object) -> None:
                 locked=False,
                 color=color_rgb,
                 lineweight=0.25,
-                cut_weight=0.25,
+                cut_weight=0.35,
                 printable=visible,
-                hatch=None,
+                hatch=hatch_key,
             )
         )
 
@@ -394,7 +471,7 @@ def build_all_ingetrazo_models(*, live: bool = False) -> dict[str, Any]:
     # Combined 6-solid workshop gallery scene
     workshop = Scene()
     _register_pacioli_layers(workshop)
-    ws_attrs = register_fabrica_materials(workshop, PACIOLI_FAB_MATERIALS)
+    ws_attrs = _register_pacioli_materials(workshop)
 
     spacing_m = 0.28
     half_span = 0.5 * (len(hollow_solids) - 1) * spacing_m
@@ -402,7 +479,7 @@ def build_all_ingetrazo_models(*, live: bool = False) -> dict[str, Any]:
     for idx, rec in enumerate(hollow_solids):
         sc = Scene()
         _register_pacioli_layers(sc)
-        attrs = register_fabrica_materials(sc, PACIOLI_FAB_MATERIALS)
+        attrs = _register_pacioli_materials(sc)
         populate_polyhedron_in_scene(sc, rec, attrs)
 
         audit = audit_scene_solids(sc)
