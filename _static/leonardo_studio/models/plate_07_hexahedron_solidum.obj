@@ -1,0 +1,23 @@
+# GEOMETOR Pacioli Craft Studio OBJ: Plate 07 — Solid Cube (Hexahedron)
+# Units: millimeters (200 mm circumdiameter, +Z plumb axis)
+# Vertices: 8, Faces: 6
+mtllib plate_07_hexahedron_solidum.mtl
+o plate_07_hexahedron_solidum
+
+v 57.735027 57.735027 57.735027
+v 57.735027 57.735027 -57.735027
+v 57.735027 -57.735027 57.735027
+v 57.735027 -57.735027 -57.735027
+v -57.735027 57.735027 57.735027
+v -57.735027 57.735027 -57.735027
+v -57.735027 -57.735027 57.735027
+v -57.735027 -57.735027 -57.735027
+
+g plate_07_hexahedron_solidum_base
+usemtl base
+f 1 3 4 2
+f 5 6 8 7
+f 1 2 6 5
+f 3 7 8 4
+f 1 5 7 3
+f 2 4 8 6

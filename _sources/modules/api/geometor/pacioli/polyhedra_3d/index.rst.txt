@@ -36,6 +36,7 @@ Functions
    geometor.pacioli.polyhedra_3d.build_scalene_triangular_pyramid
    geometor.pacioli.polyhedra_3d.build_dome_72_solid
    geometor.pacioli.polyhedra_3d.build_solid_for_spec
+   geometor.pacioli.polyhedra_3d.load_calibrated_poses_manifest
    geometor.pacioli.polyhedra_3d.generate_all_60_polyhedra_svgs
 
 
@@ -119,13 +120,18 @@ Module Contents
    Build Pacioli's 72-base faceted latitude-longitude sphere (Plates XXXIX-XL, LIX).
 
 
-.. py:function:: build_solid_for_spec(spec: Plate3DSpec) -> geometor.polyhedra.Solid3D
+.. py:function:: build_solid_for_spec(spec: Plate3DSpec, *, aperture: sympy.Expr | None = None, shell: sympy.Expr | None = None) -> geometor.polyhedra.Solid3D
 
    Construct the exact symbolic Solid3D (solid or vacuated frame) for a plate spec.
 
 
-.. py:function:: generate_all_60_polyhedra_svgs(out_dir: pathlib.Path) -> list[tuple[Plate3DSpec, geometor.polyhedra.Solid3D, pathlib.Path]]
+.. py:function:: load_calibrated_poses_manifest(poses_path: pathlib.Path) -> dict[int, dict[str, Any]]
 
-   Render all 60 interactive 3D polyhedra SVGs into out_dir.
+   Load calibrated camera pose dictionaries keyed by ``plate_num`` from ``poses.json``.
+
+
+.. py:function:: generate_all_60_polyhedra_svgs(out_dir: pathlib.Path, *, poses_path: pathlib.Path | None = None, plate_nums: set[int] | None = None) -> list[tuple[Plate3DSpec, geometor.polyhedra.Solid3D, pathlib.Path]]
+
+   Render interactive 3D polyhedra SVGs into ``out_dir``, using calibrated poses when present.
 
 

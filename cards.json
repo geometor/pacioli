@@ -14375,15 +14375,15 @@
       "description": "Explores the golden ratio and its “thirteen marvelous effects” from Euclid’s Book XIII, Vitruvian architectural proportion, the geometric Roman alphabet.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_6479ba0a50.webp",
+      "image": "https://geometor.github.io/pacioli/studies/leonardo_studio/plate_28_dodecahedron_vacuum_leonardo_face_boards.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/plate_28_dodecahedron_vacuum_leonardo_face_board_thumb_a58de1df5e.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 674,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_9306603154.webp",
+      "image_thumb_height": 600,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/plate_28_dodecahedron_vacuum_leonardo_face_board_hero_adea8bb19b.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1349,
+      "image_hero_height": 1200,
       "image_alt": "On the Divine Proportion",
-      "media_style": "dark-plate",
+      "media_style": "studio-model",
       "facets": {
         "author": "Fra Luca Pacioli",
         "year": "1509",
@@ -16272,7 +16272,7 @@
       "title": "Pacioli, Fra Luca, O.F.M.",
       "url": "https://geometor.github.io/pacioli/de_divina_proportione/people/pacioli.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Franciscan Mathematician and Professor of Sacred Theology",
+      "description": "Franciscan Mathematician, Professor of Sacred Theology, and Polyhedral Model Craftsman",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image_alt": "Pacioli, Fra Luca, O.F.M.",
@@ -19688,15 +19688,15 @@
       "description": "Sixty full-page perspective woodcuts drawn from physical models by Leonardo da Vinci in Milan, depicting the five Platonic solids and their truncated, elevated, and dependent derivatives in solid and hollow skeletal views.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
-      "image": "https://geometor.github.io/pacioli/_images/0245.g1.png",
-      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/0245_g1_thumb_6479ba0a50.webp",
+      "image": "https://geometor.github.io/pacioli/studies/leonardo_studio/plate_28_dodecahedron_vacuum_leonardo_face_boards.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/plate_28_dodecahedron_vacuum_leonardo_face_board_thumb_a58de1df5e.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 674,
-      "image_hero": "https://geometor.github.io/pacioli/_thumbs/0245_g1_hero_9306603154.webp",
+      "image_thumb_height": 600,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/plate_28_dodecahedron_vacuum_leonardo_face_board_hero_adea8bb19b.webp",
       "image_hero_width": 960,
-      "image_hero_height": 1349,
+      "image_hero_height": 1200,
       "image_alt": "Appendix III: Polyhedra Plates by Leonardo da Vinci",
-      "media_style": "dark-plate",
+      "media_style": "studio-model",
       "labels": [
         "plates-polyhedra-index",
         "plates-polyhedra",
@@ -22871,6 +22871,43 @@
         ]
       }
     },
+    "log/26.351-065500/index": {
+      "id": "log/26.351-065500/index",
+      "docname": "log/26.351-065500/index",
+      "type": "log",
+      "title": "Clean Da Vinci Studio Suite, Contrast & Cross-Section Calibration, and 1498 Restoration Lab",
+      "url": "https://geometor.github.io/pacioli/log/26.351-065500/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "Release v0.7.0: shadow-free sunlit plaster Da Vinci renders, slender Leonardo-matched cross-sections across 30 re-rendered Pilot stills, IngeTrazo 0.6.5.1 CAD finishes, non-destructive 1498 restoration forensics, and the Form Study Studio.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image": "https://geometor.github.io/pacioli/_images/contrast_and_cross_section_proof.jpg",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/contrast_and_cross_section_proof_thumb_8bb77c7a4b.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 479,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/contrast_and_cross_section_proof_hero_ea70cf95c0.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 959,
+      "image_alt": "Clean Da Vinci Studio Suite, Contrast & Cross-Section Calibration, and 1498 Restoration Lab",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.351-065500",
+        "tags": [
+          "leonardo-da-vinci",
+          "polyhedra",
+          "cycles",
+          "colab",
+          "ingetrazo",
+          "cross-sections",
+          "archival-restoration"
+        ],
+        "categories": [
+          "graphics",
+          "studies",
+          "restoration"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -22881,6 +22918,13 @@
       "description": "Chronological research, folio extraction, and codex compilation log for geometor.pacioli.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image": "https://geometor.github.io/pacioli/_images/contrast_and_cross_section_proof.jpg",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/contrast_and_cross_section_proof_thumb_8bb77c7a4b.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 479,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/contrast_and_cross_section_proof_hero_ea70cf95c0.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 959,
       "image_alt": "Log"
     },
     "modules/api/geometor/pacioli/__main__/index": {
@@ -22919,6 +22963,18 @@
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image_alt": "geometor.pacioli.assemble"
     },
+    "modules/api/geometor/pacioli/craft_studio/index": {
+      "id": "modules/api/geometor/pacioli/craft_studio/index",
+      "docname": "modules/api/geometor/pacioli/craft_studio/index",
+      "type": "article",
+      "title": "geometor.pacioli.craft_studio",
+      "url": "https://geometor.github.io/pacioli/modules/api/geometor/pacioli/craft_studio/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "Renaissance polyhedra plumb-suspension, SymPy fabrication cut sheets, and 3D craft exporters.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image_alt": "geometor.pacioli.craft_studio"
+    },
     "modules/api/geometor/pacioli/extraction/index": {
       "id": "modules/api/geometor/pacioli/extraction/index",
       "docname": "modules/api/geometor/pacioli/extraction/index",
@@ -22954,6 +23010,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image_alt": "geometor.pacioli.ledger_conservation"
+    },
+    "modules/api/geometor/pacioli/overlay_compare/index": {
+      "id": "modules/api/geometor/pacioli/overlay_compare/index",
+      "docname": "modules/api/geometor/pacioli/overlay_compare/index",
+      "type": "article",
+      "title": "geometor.pacioli.overlay_compare",
+      "url": "https://geometor.github.io/pacioli/modules/api/geometor/pacioli/overlay_compare/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "3D-to-drawing perspective calibration, overlay SVG generation, and proof sheets for Leonardo’s polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image_alt": "geometor.pacioli.overlay_compare"
     },
     "modules/api/geometor/pacioli/pacioli/index": {
       "id": "modules/api/geometor/pacioli/pacioli/index",
@@ -25111,7 +25179,7 @@
       "title": "Pacioli, Fra Luca, O.F.M.",
       "url": "https://geometor.github.io/pacioli/people/pacioli.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Franciscan Mathematician and Professor of Sacred Theology",
+      "description": "Franciscan Mathematician, Professor of Sacred Theology, and Polyhedral Model Craftsman",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image_alt": "Pacioli, Fra Luca, O.F.M.",
@@ -26074,6 +26142,74 @@
       },
       "labels": [
         "summa-bibliography"
+      ]
+    },
+    "studies/index": {
+      "id": "studies/index",
+      "docname": "studies/index",
+      "type": "article",
+      "title": "Studies & Interactive Reconstructions",
+      "url": "https://geometor.github.io/pacioli/studies/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "Interactive 3D Renaissance joinery reconstructions, SymPy fabrication cut sheets, and 1:1 Leonardo da Vinci model-to-drawing overlay comparisons built on Fra Luca Pacioli’s De Divina Proportione (1498 / 1509).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image": "https://geometor.github.io/pacioli/studies/leonardo_studio/plate_08_hexahedron_vacuum_leonardo_edge_bars.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/plate_08_hexahedron_vacuum_leonardo_edge_bars_thumb_c591f48876.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 600,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/plate_08_hexahedron_vacuum_leonardo_edge_bars_hero_1d7995a74a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1200,
+      "image_alt": "Studies & Interactive Reconstructions",
+      "labels": [
+        "pacioli-studies"
+      ]
+    },
+    "studies/leonardo_compare/index": {
+      "id": "studies/leonardo_compare/index",
+      "docname": "studies/leonardo_compare/index",
+      "type": "article",
+      "title": "Leonardo Model-to-Drawing Compare Lab",
+      "url": "https://geometor.github.io/pacioli/studies/leonardo_compare/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "Interactive Swipe, Onion-Skin, Flip, and calibrated vector-overlay registration comparing exact 3D symbolic polyhedra against Leonardo da Vinci’s 1498 Milan watercolors (Ms. l.e. 210) and 1509 Venice woodcuts.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image": "https://geometor.github.io/pacioli/_static/leonardo_compare/proof_pilot_12.jpg",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/proof_pilot_12_thumb_7d61ee3042.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 540,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/proof_pilot_12_hero_55612c8b9b.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1080,
+      "image_alt": "Leonardo Model-to-Drawing Compare Lab",
+      "labels": [
+        "compare-index",
+        "study-leonardo-compare"
+      ]
+    },
+    "studies/leonardo_studio/index": {
+      "id": "studies/leonardo_studio/index",
+      "docname": "studies/leonardo_studio/index",
+      "type": "article",
+      "title": "Leonardo & Pacioli 3D Craft Studio",
+      "url": "https://geometor.github.io/pacioli/studies/leonardo_studio/",
+      "kicker": "GEOMETOR • pacioli",
+      "description": "Hand-crafted multi-piece wooden joinery (edge bars, beveled face rings, one-per-vertex perpendicular round miter biscuits), hanging-cord gravity suspension, interactive Three.js exploded workshop, native Fabrica + IngeTrazo .IGZ CAD…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
+      "image": "https://geometor.github.io/pacioli/studies/leonardo_studio/plate_08_hexahedron_vacuum_leonardo_edge_bars.png",
+      "image_thumb": "https://geometor.github.io/pacioli/_thumbs/plate_08_hexahedron_vacuum_leonardo_edge_bars_thumb_c591f48876.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 600,
+      "image_hero": "https://geometor.github.io/pacioli/_thumbs/plate_08_hexahedron_vacuum_leonardo_edge_bars_hero_1d7995a74a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1200,
+      "image_alt": "Hollow Dodecahedron Plate XXVIII viewed directly down its 5-fold pentagonal face normal axis",
+      "labels": [
+        "studio-index",
+        "study-leonardo-studio"
       ]
     },
     "summa_1494/bibliography/al-khwarizmi-algebra": {
@@ -27558,7 +27694,7 @@
       "title": "Pacioli, Fra Luca, O.F.M.",
       "url": "https://geometor.github.io/pacioli/summa_1494/people/pacioli.html",
       "kicker": "GEOMETOR • pacioli",
-      "description": "Franciscan Mathematician and Professor of Sacred Theology",
+      "description": "Franciscan Mathematician, Professor of Sacred Theology, and Polyhedral Model Craftsman",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pacioli/_static/medallion.svg",
       "image_alt": "Pacioli, Fra Luca, O.F.M.",
@@ -29390,6 +29526,11 @@
     "sources": "sources/index",
     "sources-summa-1494": "sources/summa_1494/index",
     "summa-bibliography": "sources/summa_1494/summa-bibliography",
+    "pacioli-studies": "studies/index",
+    "compare-index": "studies/leonardo_compare/index",
+    "study-leonardo-compare": "studies/leonardo_compare/index",
+    "studio-index": "studies/leonardo_studio/index",
+    "study-leonardo-studio": "studies/leonardo_studio/index",
     "summa_1494-cite-al-khwarizmi-algebra": "summa_1494/bibliography/al-khwarizmi-algebra",
     "summa_1494-cite-alberti-de-re-aedificatoria": "summa_1494/bibliography/alberti-de-re-aedificatoria",
     "summa_1494-cite-archimedes-dimensio-circuli": "summa_1494/bibliography/archimedes-dimensio-circuli",

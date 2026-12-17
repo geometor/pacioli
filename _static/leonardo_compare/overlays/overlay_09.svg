@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1296 1828" width="1296" height="1828" class="euclid-graphic leonardo-overlay" data-graphic-id="overlay_09" data-coord-space="pixel" style="background: transparent;">
+  <g id="faces" data-layer="faces">
+    <polygon id="ov-face-4" points="763.0,863.3 456.7,879.5 503.8,967.5 868.2,944.1" fill="#2a90be" fill-opacity="0.18" stroke="none" data-face-role="base" />
+    <polygon id="ov-face-12" points="456.7,879.5 319.1,1161.8 503.8,967.5" fill="#666fc5" fill-opacity="0.18" stroke="none" data-face-role="truncation" />
+    <polygon id="ov-face-0" points="868.2,944.1 736.2,1276.5 845.4,1395.4 951.5,1107.1" fill="#2682ab" fill-opacity="0.18" stroke="none" data-face-role="base" />
+    <polygon id="ov-face-9" points="519.4,1435.5 845.4,1395.4 736.2,1276.5" fill="#5960ab" fill-opacity="0.18" stroke="none" data-face-role="truncation" />
+    <polygon id="ov-face-3" points="503.8,967.5 319.1,1161.8 519.4,1435.5 736.2,1276.5" fill="#2682ab" fill-opacity="0.18" stroke="none" data-face-role="base" />
+    <polygon id="ov-face-8" points="503.8,967.5 736.2,1276.5 868.2,944.1" fill="#5960ab" fill-opacity="0.18" stroke="none" data-face-role="truncation" />
+  </g>
+  <g id="back-edges" data-layer="back-edges" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="8 6" stroke-linecap="round" stroke-opacity="0.78">
+    <path id="ov-back-path" d="M951.5,1107.1L763.0,863.3 M951.5,1107.1L752.9,1254.0 M763.0,863.3L585.9,1032.6 M845.4,1395.4L752.9,1254.0 M752.9,1254.0L585.9,1032.6 M752.9,1254.0L474.2,1282.7 M519.4,1435.5L474.2,1282.7 M585.9,1032.6L456.7,879.5 M585.9,1032.6L474.2,1282.7 M474.2,1282.7L319.1,1161.8" />
+  </g>
+  <g id="front-edges" data-layer="front-edges" fill="none" stroke="#06b6d4" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94">
+    <path id="ov-front-path" d="M951.5,1107.1L868.2,944.1 M951.5,1107.1L845.4,1395.4 M868.2,944.1L763.0,863.3 M868.2,944.1L736.2,1276.5 M868.2,944.1L503.8,967.5 M763.0,863.3L456.7,879.5 M845.4,1395.4L736.2,1276.5 M845.4,1395.4L519.4,1435.5 M736.2,1276.5L503.8,967.5 M736.2,1276.5L519.4,1435.5 M503.8,967.5L456.7,879.5 M503.8,967.5L319.1,1161.8 M519.4,1435.5L319.1,1161.8 M456.7,879.5L319.1,1161.8" />
+  </g>
+  <g id="vertices" data-layer="vertices">
+    <circle id="ov-v-0" cx="951.5" cy="1107.1" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-1" cx="868.2" cy="944.1" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-2" cx="763.0" cy="863.3" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-3" cx="845.4" cy="1395.4" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-4" cx="752.9" cy="1254.0" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-5" cx="736.2" cy="1276.5" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-6" cx="503.8" cy="967.5" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-7" cx="519.4" cy="1435.5" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-8" cx="585.9" cy="1032.6" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-9" cx="456.7" cy="879.5" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-10" cx="474.2" cy="1282.7" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-11" cx="319.1" cy="1161.8" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+  </g>
+</svg>

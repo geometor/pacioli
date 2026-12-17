@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1292 1829" width="1292" height="1829" class="euclid-graphic leonardo-overlay" data-graphic-id="overlay_02" data-coord-space="pixel" style="background: transparent;">
+  <g id="faces" data-layer="faces">
+    <polygon id="ov-face-35" points="658.7,1276.2 287.3,1448.9 357.2,1417.8 659.7,1277.1" fill="#0176b2" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-32" points="647.7,869.1 658.7,1276.2 659.7,1277.1 650.8,945.4" fill="#016ca2" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-5" points="310.8,1493.4 679.1,1314.4 676.7,1309.0 376.4,1454.1" fill="#015b89" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-23" points="701.9,1277.6 698.0,870.4 691.9,946.6 695.9,1278.2" fill="#015b89" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-34" points="309.7,1465.0 679.6,1289.3 659.7,1277.1 357.2,1417.8" fill="#02486f" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-4" points="679.6,1289.3 309.7,1465.0 376.4,1454.1 676.7,1309.0" fill="#02527d" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-31" points="679.6,1289.3 672.0,882.1 650.8,945.4 659.7,1277.1" fill="#02486f" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-22" points="672.0,882.1 679.6,1289.3 695.9,1278.2 691.9,946.6" fill="#02486f" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-8" points="679.1,1314.4 995.6,1517.5 933.8,1473.4 676.7,1309.0" fill="#015b89" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-20" points="1022.5,1474.3 701.9,1277.6 695.9,1278.2 955.7,1438.3" fill="#016598" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-7" points="997.7,1488.9 679.6,1289.3 676.7,1309.0 933.8,1473.4" fill="#02527d" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-19" points="679.6,1289.3 997.7,1488.9 955.7,1438.3 695.9,1278.2" fill="#02486f" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-28" points="672.0,882.1 309.7,1465.0 357.2,1417.8 650.8,945.4" fill="#02486f" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-1" points="309.7,1465.0 997.7,1488.9 933.8,1473.4 376.4,1454.1" fill="#02527d" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-25" points="997.7,1488.9 672.0,882.1 691.9,946.6 955.7,1438.3" fill="#02486f" fill-opacity="0.18" stroke="none" data-face-role="inner_frame" />
+    <polygon id="ov-face-14" points="670.7,878.4 305.7,1465.7 372.9,1431.2 669.6,953.8" fill="#015b89" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-12" points="673.7,790.2 228.1,1507.2 305.7,1465.7 670.7,878.4" fill="#2682ab" fill-opacity="0.18" stroke="none" data-face-role="outer_frame" />
+    <polygon id="ov-face-17" points="305.7,1465.7 999.0,1489.8 936.0,1450.5 372.9,1431.2" fill="#015b89" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-11" points="999.0,1489.8 670.7,878.4 669.6,953.8 936.0,1450.5" fill="#015b89" fill-opacity="0.18" stroke="none" data-face-role="window_reveal" />
+    <polygon id="ov-face-15" points="228.1,1507.2 1075.2,1537.2 999.0,1489.8 305.7,1465.7" fill="#2682ab" fill-opacity="0.18" stroke="none" data-face-role="outer_frame" />
+    <polygon id="ov-face-9" points="1075.2,1537.2 673.7,790.2 670.7,878.4 999.0,1489.8" fill="#2682ab" fill-opacity="0.18" stroke="none" data-face-role="outer_frame" />
+  </g>
+  <g id="back-edges" data-layer="back-edges" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="8 6" stroke-linecap="round" stroke-opacity="0.78">
+    <path id="ov-back-path" d="M1075.2,1537.2L682.5,1290.8 M1075.2,1537.2L995.6,1517.5 M1075.2,1537.2L1022.5,1474.3 M228.1,1507.2L682.5,1290.8 M228.1,1507.2L310.8,1493.4 M228.1,1507.2L287.3,1448.9 M682.5,1290.8L673.7,790.2 M682.5,1290.8L679.1,1314.4 M682.5,1290.8L701.9,1277.6 M682.5,1290.8L658.7,1276.2 M673.7,790.2L698.0,870.4 M673.7,790.2L647.7,869.1 M997.7,1488.9L309.7,1465.0 M997.7,1488.9L672.0,882.1 M997.7,1488.9L933.8,1473.4 M997.7,1488.9L936.0,1450.5 M997.7,1488.9L955.7,1438.3 M309.7,1465.0L672.0,882.1 M309.7,1465.0L376.4,1454.1 M309.7,1465.0L372.9,1431.2 M309.7,1465.0L357.2,1417.8 M679.6,1289.3L672.0,882.1 M672.0,882.1L669.6,953.8 M672.0,882.1L691.9,946.6 M672.0,882.1L650.8,945.4 M995.6,1517.5L933.8,1473.4 M995.6,1517.5L310.8,1493.4 M995.6,1517.5L679.1,1314.4 M933.8,1473.4L376.4,1454.1 M310.8,1493.4L376.4,1454.1 M310.8,1493.4L679.1,1314.4 M679.1,1314.4L676.7,1309.0 M1022.5,1474.3L955.7,1438.3 M1022.5,1474.3L701.9,1277.6 M1022.5,1474.3L698.0,870.4 M955.7,1438.3L691.9,946.6 M701.9,1277.6L695.9,1278.2 M701.9,1277.6L698.0,870.4 M698.0,870.4L691.9,946.6 M287.3,1448.9L357.2,1417.8 M287.3,1448.9L647.7,869.1 M287.3,1448.9L658.7,1276.2 M357.2,1417.8L650.8,945.4 M647.7,869.1L650.8,945.4 M647.7,869.1L658.7,1276.2 M658.7,1276.2L659.7,1277.1" />
+  </g>
+  <g id="front-edges" data-layer="front-edges" fill="none" stroke="#06b6d4" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94">
+    <path id="ov-front-path" d="M1075.2,1537.2L228.1,1507.2 M1075.2,1537.2L673.7,790.2 M1075.2,1537.2L999.0,1489.8 M228.1,1507.2L673.7,790.2 M228.1,1507.2L305.7,1465.7 M673.7,790.2L670.7,878.4 M997.7,1488.9L679.6,1289.3 M309.7,1465.0L679.6,1289.3 M679.6,1289.3L676.7,1309.0 M679.6,1289.3L695.9,1278.2 M679.6,1289.3L659.7,1277.1 M933.8,1473.4L676.7,1309.0 M376.4,1454.1L676.7,1309.0 M999.0,1489.8L936.0,1450.5 M999.0,1489.8L670.7,878.4 M999.0,1489.8L305.7,1465.7 M936.0,1450.5L669.6,953.8 M936.0,1450.5L372.9,1431.2 M670.7,878.4L669.6,953.8 M670.7,878.4L305.7,1465.7 M669.6,953.8L372.9,1431.2 M305.7,1465.7L372.9,1431.2 M955.7,1438.3L695.9,1278.2 M695.9,1278.2L691.9,946.6 M357.2,1417.8L659.7,1277.1 M650.8,945.4L659.7,1277.1" />
+  </g>
+  <g id="vertices" data-layer="vertices">
+    <circle id="ov-v-0" cx="1075.2" cy="1537.2" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-1" cx="228.1" cy="1507.2" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-2" cx="682.5" cy="1290.8" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-3" cx="673.7" cy="790.2" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-4" cx="997.7" cy="1488.9" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-5" cx="309.7" cy="1465.0" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-6" cx="679.6" cy="1289.3" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-7" cx="672.0" cy="882.1" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-8" cx="995.6" cy="1517.5" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-9" cx="933.8" cy="1473.4" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-10" cx="310.8" cy="1493.4" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-11" cx="376.4" cy="1454.1" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-12" cx="679.1" cy="1314.4" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-13" cx="676.7" cy="1309.0" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-14" cx="999.0" cy="1489.8" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-15" cx="936.0" cy="1450.5" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-16" cx="670.7" cy="878.4" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-17" cx="669.6" cy="953.8" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-18" cx="305.7" cy="1465.7" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-19" cx="372.9" cy="1431.2" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-20" cx="1022.5" cy="1474.3" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-21" cx="955.7" cy="1438.3" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-22" cx="701.9" cy="1277.6" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-23" cx="695.9" cy="1278.2" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-24" cx="698.0" cy="870.4" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-25" cx="691.9" cy="946.6" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-26" cx="287.3" cy="1448.9" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-27" cx="357.2" cy="1417.8" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-28" cx="647.7" cy="869.1" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-29" cx="650.8" cy="945.4" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-30" cx="658.7" cy="1276.2" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+    <circle id="ov-v-31" cx="659.7" cy="1277.1" r="3.5" fill="#22d3ee" fill-opacity="0.85" />
+  </g>
+</svg>
