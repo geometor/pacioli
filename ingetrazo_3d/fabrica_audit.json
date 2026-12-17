@@ -1,0 +1,74 @@
+{
+  "scale_m": 0.1,
+  "plates": [
+    {
+      "plate_num": 2,
+      "slug": "plate_02_tetrahedron_vacuum",
+      "igz": "plate_02_tetrahedron_vacuum.igz",
+      "group_count": 16,
+      "solid_count": 16,
+      "non_solid_count": 0,
+      "non_solid_names": [],
+      "total_volume_m3": 0.0
+    },
+    {
+      "plate_num": 8,
+      "slug": "plate_08_hexahedron_vacuum",
+      "igz": "plate_08_hexahedron_vacuum.igz",
+      "group_count": 28,
+      "solid_count": 28,
+      "non_solid_count": 0,
+      "non_solid_names": [],
+      "total_volume_m3": 0.0
+    },
+    {
+      "plate_num": 16,
+      "slug": "plate_16_octahedron_vacuum",
+      "igz": "plate_16_octahedron_vacuum.igz",
+      "group_count": 28,
+      "solid_count": 28,
+      "non_solid_count": 0,
+      "non_solid_names": [],
+      "total_volume_m3": 0.0
+    },
+    {
+      "plate_num": 22,
+      "slug": "plate_22_icosahedron_vacuum",
+      "igz": "plate_22_icosahedron_vacuum.igz",
+      "group_count": 64,
+      "solid_count": 64,
+      "non_solid_count": 0,
+      "non_solid_names": [],
+      "total_volume_m3": 0.001
+    },
+    {
+      "plate_num": 28,
+      "slug": "plate_28_dodecahedron_vacuum",
+      "igz": "plate_28_dodecahedron_vacuum.igz",
+      "group_count": 64,
+      "solid_count": 64,
+      "non_solid_count": 0,
+      "non_solid_names": [],
+      "total_volume_m3": 0.001
+    },
+    {
+      "plate_num": 36,
+      "slug": "plate_36_rhombicuboctahedron_vacuum",
+      "igz": "plate_36_rhombicuboctahedron_vacuum.igz",
+      "group_count": 100,
+      "solid_count": 100,
+      "non_solid_count": 0,
+      "non_solid_names": [],
+      "total_volume_m3": 0.002
+    }
+  ],
+  "workshop": {
+    "igz": "pacioli_leonardo_workshop.igz",
+    "obj": "pacioli_leonardo_workshop.obj",
+    "group_count": 300,
+    "solid_count": 300,
+    "non_solid_count": 0,
+    "non_solid_names": [],
+    "total_volume_m3": 0.005
+  }
+}

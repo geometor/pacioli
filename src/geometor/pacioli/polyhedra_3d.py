@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import json
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Any
 
 import sympy as sp
 from geometor.polyhedra import (
@@ -255,7 +257,12 @@ def _plate_specs() -> list[Plate3DSpec]:
     return [Plate3DSpec(*row) for row in defs]
 
 
-def build_solid_for_spec(spec: Plate3DSpec) -> Solid3D:
+def build_solid_for_spec(
+    spec: Plate3DSpec,
+    *,
+    aperture: sp.Expr | None = None,
+    shell: sp.Expr | None = None,
+) -> Solid3D:
     """Construct the exact symbolic Solid3D (solid or vacuated frame) for a plate spec."""
     if spec.catalog_slug is not None:
         base = build_catalog_solid(spec.catalog_slug)
@@ -285,23 +292,65 @@ def build_solid_for_spec(spec: Plate3DSpec) -> Solid3D:
         raise ValueError(f"Unknown polyhedron spec for plate_{spec.plate_num:02d}")
 
     if spec.mode == "vacuum":
-        return vacuate(base)
+        ap_val = aperture if aperture is not None else sp.Rational(3, 5)
+        sh_val = shell if shell is not None else sp.Rational(4, 5)
+        return vacuate(base, aperture=ap_val, shell=sh_val)
     return base
 
 
-def generate_all_60_polyhedra_svgs(out_dir: Path) -> list[tuple[Plate3DSpec, Solid3D, Path]]:
-    """Render all 60 interactive 3D polyhedra SVGs into out_dir."""
+def load_calibrated_poses_manifest(poses_path: Path) -> dict[int, dict[str, Any]]:
+    """Load calibrated camera pose dictionaries keyed by ``plate_num`` from ``poses.json``."""
+    if not poses_path.is_file():
+        return {}
+    data = json.loads(poses_path.read_text(encoding="utf-8"))
+    out: dict[int, dict[str, Any]] = {}
+    for rec in data.get("plates", []):
+        if rec.get("status") == "calibrated" and isinstance(rec.get("camera"), dict):
+            out[int(rec["plate_num"])] = rec["camera"]
+    return out
+
+
+def generate_all_60_polyhedra_svgs(
+    out_dir: Path,
+    *,
+    poses_path: Path | None = None,
+    plate_nums: set[int] | None = None,
+) -> list[tuple[Plate3DSpec, Solid3D, Path]]:
+    """Render interactive 3D polyhedra SVGs into ``out_dir``, using calibrated poses when present."""
     out_dir.mkdir(parents=True, exist_ok=True)
+    resolved_poses = poses_path if poses_path is not None else out_dir.parent / "geneva_1498" / "poses.json"
+    calibrated = load_calibrated_poses_manifest(resolved_poses)
+
     results: list[tuple[Plate3DSpec, Solid3D, Path]] = []
     for spec in _plate_specs():
-        solid = build_solid_for_spec(spec)
-        yaw = 48.0 if spec.plate_num == 48 else 32.0
-        pitch = 24.0 if spec.plate_num == 48 else 22.0
+        if plate_nums is not None and spec.plate_num not in plate_nums:
+            continue
+        cam = calibrated.get(spec.plate_num)
+        if cam is not None:
+            yaw = float(cam.get("yaw_deg", 32.0))
+            pitch = float(cam.get("pitch_deg", 22.0))
+            roll = float(cam.get("roll_deg", 0.0))
+            dist = float(cam.get("camera_dist", 5.2))
+            focal = float(cam.get("focal_length", 4.4))
+            ap_expr = sp.Rational(float(cam["aperture"])).limit_denominator(20) if "aperture" in cam else None
+            sh_expr = sp.Rational(float(cam["shell"])).limit_denominator(20) if "shell" in cam else None
+            solid = build_solid_for_spec(spec, aperture=ap_expr, shell=sh_expr)
+        else:
+            yaw = 48.0 if spec.plate_num == 48 else 32.0
+            pitch = 24.0 if spec.plate_num == 48 else 22.0
+            roll = 0.0
+            dist = 5.2
+            focal = 4.4
+            solid = build_solid_for_spec(spec)
+
         style = "woodcut_vacuum" if spec.mode == "vacuum" else "woodcut_solidum"
         raw = render_solid_svg(
             solid,
             yaw_deg=yaw,
             pitch_deg=pitch,
+            roll_deg=roll,
+            camera_dist=dist,
+            focal_length=focal,
             width=380,
             height=360,
             style=style,

@@ -44,15 +44,18 @@
     }
   </style>
   <g id="graphics" data-layer="graphics">
-    <line x1="167.49" y1="43.20" x2="169.39" y2="198.87" class="poly-hidden" id="el-hid-0" />
-    <line x1="169.39" y1="198.87" x2="66.46" y2="263.60" class="poly-hidden" id="el-hid-1" />
-    <line x1="314.96" y1="236.85" x2="169.39" y2="198.87" class="poly-hidden" id="el-hid-2" />
+    <line x1="296.60" y1="71.65" x2="324.42" y2="43.20" class="poly-hidden" id="el-hid-0" />
+    <line x1="298.50" y1="293.50" x2="326.83" y2="314.47" class="poly-hidden" id="el-hid-1" />
+    <line x1="296.60" y1="71.65" x2="298.50" y2="293.50" class="poly-hidden" id="el-hid-2" />
+    <line x1="74.75" y1="72.94" x2="76.06" y2="295.35" class="poly-hidden" id="el-hid-3" />
+    <line x1="76.06" y1="295.35" x2="54.70" y2="316.80" class="poly-hidden" id="el-hid-4" />
+    <line x1="74.75" y1="72.94" x2="53.17" y2="44.69" class="poly-hidden" id="el-hid-5" />
+    <line x1="298.50" y1="293.50" x2="76.06" y2="295.35" class="poly-hidden" id="el-hid-6" />
+    <line x1="296.60" y1="71.65" x2="74.75" y2="72.94" class="poly-hidden" id="el-hid-7" />
   </g>
   <g id="highlights" data-layer="highlights" style="pointer-events: none;" />
   <g id="elements" data-layer="elements">
-    <polygon points="325.06,67.23 167.49,43.20 54.94,84.38 231.17,119.06" fill="#b8b3a9" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="4" id="el-face-0" />
-    <polygon points="325.06,67.23 231.17,119.06 227.79,316.80 314.96,236.85" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="0" id="el-face-1" />
-    <polygon points="231.17,119.06 54.94,84.38 66.46,263.60 227.79,316.80" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="3" id="el-face-2" />
+    <polygon points="324.42,43.20 53.17,44.69 54.70,316.80 326.83,314.47" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="3" id="el-face-0" />
   </g>
   <g id="points" data-layer="points" />
   <g id="labels" data-layer="labels" />

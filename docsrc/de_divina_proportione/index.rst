@@ -14,8 +14,9 @@
 :kicker: Venetian First Edition · 1509 · 71 Chapters · 60 Leonardo Woodcut Plates
 :description: Explores the golden ratio and its "thirteen marvelous effects" from Euclid's Book XIII, Vitruvian architectural proportion, the geometric Roman alphabet.
 :excerpt: Pacioli's 1509 Venetian treatise on the Divine Proportion, the thirteen marvelous effects of Euclid's Book XIII, Vitruvian architecture, the Roman alphabet, and the sixty Platonic and Archimedean solids drawn by Leonardo da Vinci.
-:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
-:media_style: dark-plate
+:card_image: studies/leonardo_studio/plate_28_dodecahedron_vacuum_leonardo_face_boards.png
+:media_style: studio-model
+:english_subtitle: The Golden Ratio, Architecture & Leonardo's Polyhedra
 
 .. _de-divina-proportione-index:
 .. _pacioli-index:

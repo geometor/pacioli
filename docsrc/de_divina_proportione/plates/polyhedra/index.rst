@@ -4,8 +4,8 @@
 :tracks: Overview: index | Summary: summary
 :folio: 0187–0309
 :excerpt: Sixty full-page perspective woodcuts drawn from physical models by Leonardo da Vinci in Milan, depicting the five Platonic solids and their truncated, elevated, and dependent derivatives in solid and hollow skeletal views.
-:card_image: de_divina_proportione/plates/polyhedra/plate_28/0245.g1.png
-:media_style: dark-plate
+:card_image: studies/leonardo_studio/plate_28_dodecahedron_vacuum_leonardo_face_boards.png
+:media_style: studio-model
 
 .. _plates-polyhedra-index:
 .. _plates-polyhedra:

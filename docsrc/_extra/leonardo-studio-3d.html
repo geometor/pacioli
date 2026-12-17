@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo's Renaissance Polyhedra 3D &amp; Craft Studio — GEOMETOR Pacioli</title>
+  <link rel="icon" href="./_static/favicon.ico" sizes="any" />
+  <style>
+    :root {
+      --bg-bottega: #100d0b;
+      --bg-bottega-hi: #1b1511;
+      --panel-bg: rgba(16, 13, 11, 0.90);
+      --panel-border: rgba(212, 175, 112, 0.30);
+      --gold: #eab308;
+      --brass: #d4a84f;
+      --boxwood: #dfc08a;
+      --vermilion: #c93b2b;
+      --cyan: #38bdf8;
+      --text-main: #f5efe4;
+      --text-muted: #a89f91;
+      --header-h: 56px;
+      --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'EB Garamond', 'Palatino Linotype', Georgia, serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 42%, #241b14 0%, #120e0b 64%, #090705 100%);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      user-select: none;
+    }
+
+    /* Optional 1498 Drawing Backdrop Plane behind transparent WebGL canvas */
+    #drawingBackdropWrap {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    #drawingBackdropWrap.visible {
+      opacity: var(--backdrop-opacity, 0.42);
+    }
+    #drawingBackdropImg {
+      max-height: 86vh;
+      max-width: 72vw;
+      object-fit: contain;
+      border-radius: 6px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      filter: sepia(0.08) contrast(1.04);
+      margin-top: 28px;
+    }
+
+    #glCanvasHost {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 2;
+    }
+    #glCanvasHost canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+    }
+    #glCanvasHost canvas:active { cursor: grabbing; }
+
+    /* Fixed Studio Header Bar (adapted from Mount Angel Suite Header) */
+    .suite-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1200;
+      min-height: var(--header-h);
+      padding: 7px 18px;
+      background: rgba(14, 11, 9, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--panel-border);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .suite-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      flex-shrink: 0;
+    }
+    .suite-crest {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: linear-gradient(145deg, #241b13, #110d0a);
+      border: 1.5px solid var(--vermilion);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .suite-crest img { width: 22px; height: 22px; display: block; }
+    .suite-brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .suite-brand-title { font-family: var(--font-serif); font-size: 1.04rem; font-weight: 700; color: var(--boxwood); }
+    .suite-brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+
+    .viewer-quick-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .cutaway-btn {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-main);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.14s ease;
+    }
+    .cutaway-btn:hover {
+      background: rgba(234, 179, 8, 0.18);
+      border-color: var(--gold);
+    }
+    .cutaway-btn.active {
+      background: rgba(56, 189, 248, 0.20);
+      border-color: var(--cyan);
+      color: #e0f2fe;
+    }
+    .cutaway-btn.cord-active {
+      background: rgba(201, 59, 43, 0.28);
+      border-color: #f87171;
+      color: #fee2e2;
+    }
+
+    .kbd-badge {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      padding: 1px 4px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      color: #fde68a;
+    }
+
+    .suite-nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .suite-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      transition: all 0.14s ease;
+    }
+    .suite-link:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.09);
+      border-color: var(--panel-border);
+    }
+    .suite-link.is-active {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      border-color: #f59e0b;
+      color: #fffbeb;
+    }
+
+    /* Left Side Panel */
+    .side-panel {
+      position: fixed;
+      top: 68px;
+      left: 14px;
+      width: 306px;
+      max-height: calc(100vh - 82px);
+      overflow-y: auto;
+      background: var(--panel-bg);
+      border: 1px solid var(--panel-border);
+      border-radius: 10px;
+      padding: 13px;
+      backdrop-filter: blur(12px);
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(212, 168, 79, 0.35) transparent;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    /* Right Workshop Cut-Sheet Drawer */
+    .workshop-drawer {
+      position: fixed;
+      top: 68px;
+      right: 14px;
+      width: 356px;
+      max-height: calc(100vh - 165px);
+      overflow-y: auto;
+      background: var(--panel-bg);
+      border: 1px solid var(--panel-border);
+      border-radius: 10px;
+      padding: 13px;
+      backdrop-filter: blur(12px);
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(212, 168, 79, 0.35) transparent;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    body.menus-hidden .side-panel,
+    body.menus-hidden .workshop-drawer {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-8px);
+    }
+
+    body.drawer-collapsed .workshop-drawer {
+      display: none;
+    }
+
+    .panel-heading {
+      font-size: 0.70rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: #fbbf24;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .solid-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4px;
+      margin-top: 6px;
+    }
+
+    .solid-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.045);
+      color: #e7e0d4;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 6px;
+      padding: 6px 9px;
+      font-size: 0.76rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .solid-btn:hover, .solid-btn.active {
+      background: rgba(234, 179, 8, 0.20);
+      border-color: #fbbf24;
+      color: #fff;
+    }
+    .solid-btn .plate-tag {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      color: var(--brass);
+    }
+
+    .mode-pills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      margin-top: 6px;
+    }
+    .mode-pills.tabs-3 { grid-template-columns: repeat(3, 1fr); }
+    .mode-pills.tabs-5 { grid-template-columns: auto auto 1fr auto auto; }
+
+    .pill-btn {
+      background: rgba(255, 255, 255, 0.055);
+      color: #d6cfc2;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      padding: 5px 6px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.12s;
+    }
+    .pill-btn:hover { border-color: #fbbf24; color: #fff; }
+    .pill-btn.active {
+      background: rgba(234, 179, 8, 0.24);
+      border-color: #fbbf24;
+      color: #fff;
+    }
+
+    .preset-grid { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+    .cam-btn {
+      text-align: left;
+      background: rgba(255, 255, 255, 0.045);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      padding: 6px 9px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .cam-btn:hover, .cam-btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--cyan);
+      color: #fff;
+    }
+
+    .sec-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 6px;
+      padding: 9px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: #d6cfc2;
+      cursor: pointer;
+    }
+    .toggle-row input { accent-color: #eab308; cursor: pointer; }
+
+    .slider-row { display: flex; flex-direction: column; gap: 3px; }
+    .slider-hdr {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: #cbd5e1;
+    }
+    .slider-val {
+      font-family: var(--font-mono);
+      color: #fde68a;
+      font-size: 0.71rem;
+    }
+    .slider-row input[type=range] { width: 100%; accent-color: #eab308; cursor: pointer; }
+
+    /* Workshop Cut-Sheet Table */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+    }
+    .spec-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 175, 112, 0.18);
+      border-radius: 6px;
+      padding: 6px 8px;
+    }
+    .spec-lbl {
+      font-size: 0.64rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+    .spec-val {
+      font-family: var(--font-mono);
+      font-size: 0.80rem;
+      font-weight: 700;
+      color: #fef08a;
+      margin-top: 2px;
+    }
+    .spec-sub {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      color: #93c5fd;
+      margin-top: 1px;
+      word-break: break-word;
+    }
+
+    .cut-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.71rem;
+      font-family: var(--font-mono);
+    }
+    .cut-table th {
+      text-align: left;
+      color: var(--brass);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 4px 4px;
+      font-weight: 700;
+    }
+    .cut-table td {
+      padding: 4px 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      color: #e7e0d4;
+    }
+
+    .craft-copy {
+      font-size: 0.75rem;
+      line-height: 1.48;
+      color: #ded6c8;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      padding: 8px 9px;
+      user-select: text;
+    }
+
+    .dl-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 7px 8px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: #0e0b09;
+      background: linear-gradient(135deg, #eab308, #ca8a04);
+      border: 1px solid #fde68a;
+      transition: transform 0.12s ease, filter 0.12s ease;
+    }
+    .dl-btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .dl-btn.secondary {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--cyan);
+      color: #e0f2fe;
+    }
+
+    /* Bottom-Right HUD Caption */
+    .hud-caption {
+      position: fixed;
+      bottom: 14px;
+      right: 14px;
+      background: var(--panel-bg);
+      border: 1px solid var(--panel-border);
+      border-radius: 8px;
+      padding: 9px 14px;
+      max-width: 470px;
+      backdrop-filter: blur(10px);
+      z-index: 20;
+    }
+    .hud-caption h3 {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      color: #fde68a;
+      margin-bottom: 2px;
+    }
+    .hud-caption p {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      line-height: 1.38;
+    }
+    .hud-tag {
+      display: inline-block;
+      margin-top: 5px;
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      color: #fef08a;
+      background: rgba(234, 179, 8, 0.14);
+      border: 1px solid rgba(234, 179, 8, 0.30);
+      border-radius: 4px;
+      padding: 1px 6px;
+    }
+
+    .restore-ui-pill {
+      position: fixed;
+      top: 68px;
+      left: 14px;
+      z-index: 30;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      background: var(--panel-bg);
+      color: var(--text-main);
+      border: 1px solid var(--panel-border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    body.menus-hidden .restore-ui-pill { display: inline-flex; }
+
+    @media (max-width: 1024px) {
+      .workshop-drawer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="drawingBackdropWrap">
+    <img id="drawingBackdropImg" alt="Leonardo da Vinci 1498 Milan Ms. l.e. 210 witness" />
+  </div>
+  <div id="glCanvasHost"></div>
+
+  <header class="suite-header">
+    <a href="index.html" class="suite-brand" title="Fra Luca Pacioli — Digital Scriptorium">
+      <span class="suite-crest">
+        <img src="./_static/medallion.svg" alt="GEOMETOR Pacioli" />
+      </span>
+      <span class="suite-brand-text">
+        <span class="suite-brand-title">Leonardo's Renaissance 3D &amp; Craft Studio</span>
+        <span class="suite-brand-sub">Ms. l.e. 210 (1498) &middot; De Divina Proportione (1509)</span>
+      </span>
+    </a>
+
+    <div class="viewer-quick-bar">
+      <button id="tourToggleBtn" class="cutaway-btn" type="button" title="Seamless Short-Travel Symmetry-Axis Tour with Human Dwell (T)">&#9654; Axis Loop <span class="kbd-badge">T</span></button>
+      <button id="buildToggleBtn" class="cutaway-btn" type="button" title="Assemble Polyhedron One Wooden Piece at a Time (A)">&#9874; Build <span class="kbd-badge">A</span></button>
+      <button id="snapshotBtn" class="cutaway-btn" type="button" title="Save Instant 3D PNG Snapshot (S)">&#128247; Snapshot <span class="kbd-badge">S</span></button>
+      <button id="cordToggleBtn" class="cutaway-btn cord-active" type="button" title="Toggle Vermilion Silk Cord, Brass Eyelet &amp; Plumb Axis (C)">&#9675; Cord &amp; Plumb <span class="kbd-badge">C</span></button>
+      <button id="spinToggleBtn" class="cutaway-btn" type="button" title="Spin Suspended Polyhedron Around Vertical Cord Axis (R)">&#8635; Spin <span class="kbd-badge">R</span></button>
+      <button id="orthoToggleBtn" class="cutaway-btn" type="button" title="Switch Perspective &harr; Orthographic Axonometric (O)">&#9645; Ortho <span class="kbd-badge">O</span></button>
+      <button id="backdropToggleBtn" class="cutaway-btn" type="button" title="Toggle 1498 Watercolor Backdrop Comparison (B)">&#9713; 1498 Drawing <span class="kbd-badge">B</span></button>
+      <button id="edgesToggleBtn" class="cutaway-btn active" type="button" title="Toggle Crisp Ink Edge Lines (E)">&#9651; Edges <span class="kbd-badge">E</span></button>
+      <button id="drawerToggleBtn" class="cutaway-btn active" type="button" title="Toggle Workshop Cut-Sheet Drawer (W)">&#9874; Workshop <span class="kbd-badge">W</span></button>
+      <button id="menuToggleBtn" class="cutaway-btn" type="button" title="Hide or Show Panels (M)">&#9707; Menus <span class="kbd-badge">M</span></button>
+      <button id="fullscreenBtn" class="cutaway-btn" type="button" title="Toggle Fullscreen (F)">&#9974; Full <span class="kbd-badge">F</span></button>
+    </div>
+
+    <nav class="suite-nav" aria-label="Pacioli Navigation">
+      <a href="index.html" class="suite-link">Home</a>
+      <a href="studies/leonardo_studio/index.html" class="suite-link">Craft Guide</a>
+      <a href="studies/leonardo_compare/index.html" class="suite-link">Compare Lab</a>
+      <a href="de_divina_proportione/plates/polyhedra/index.html" class="suite-link">60 Plates</a>
+      <a href="leonardo-studio-3d.html" class="suite-link is-active">&#9670; 3D Studio</a>
+    </nav>
+  </header>
+
+  <button type="button" id="restoreUiBtn" class="restore-ui-pill">
+    <span class="kbd-badge">M</span> Show Studio Panels
+  </button>
+
+  <aside class="side-panel">
+    <div>
+      <div class="panel-heading">
+        <span>12 Pilot Polyhedra</span>
+        <span style="color:var(--brass);font-size:0.64rem;">Solidum &amp; Vacuum</span>
+      </div>
+      <div class="mode-pills" id="modePills">
+        <button type="button" class="pill-btn" data-mode="solidum">Solidum</button>
+        <button type="button" class="pill-btn active" data-mode="vacuum">Vacuum</button>
+      </div>
+      <div class="mode-pills tabs-3" id="joineryPills" style="margin-top:6px;">
+        <button type="button" class="pill-btn active" data-joinery="edge_bars" title="Individual compound-mitered wooden struts">Edge Struts</button>
+        <button type="button" class="pill-btn" data-joinery="face_boards" title="Separate beveled polygon frames">Face Rings</button>
+        <button type="button" class="pill-btn" data-joinery="monolithic" title="Single unified manifold shell">Unified</button>
+      </div>
+      <div class="solid-grid" id="familyButtons"></div>
+    </div>
+
+    <div>
+      <div class="panel-heading">Alignment Presets</div>
+      <div class="preset-grid" id="presetButtons"></div>
+    </div>
+
+    <div>
+      <div class="panel-heading">
+        <span>Axis Study Tour</span>
+        <span style="color:var(--brass);font-size:0.64rem;">Short Moves</span>
+      </div>
+      <div class="preset-grid" id="axisTourButtons"></div>
+    </div>
+
+    <div>
+      <div class="panel-heading">
+        <span>Piece-by-Piece Assembly</span>
+        <span class="slider-val" id="buildStepVal">0 / 0</span>
+      </div>
+      <div class="sec-box">
+        <div class="slider-row">
+          <input type="range" id="buildStepSlider" min="0" max="1" step="1" value="1" />
+        </div>
+        <div class="mode-pills tabs-5" style="margin-top:2px;">
+          <button type="button" class="pill-btn" id="buildStartBtn" title="Reset Bench to Step 0">&#9198;</button>
+          <button type="button" class="pill-btn" id="buildPrevBtn" title="Remove Previous Piece ([)">&#9664;</button>
+          <button type="button" class="pill-btn" id="buildPlayBtn" title="Auto-Assemble Piece by Piece (A)">&#9654; Build</button>
+          <button type="button" class="pill-btn" id="buildNextBtn" title="Add Next Piece (])">&#9654;</button>
+          <button type="button" class="pill-btn" id="buildEndBtn" title="Jump to Completed Model">&#9197;</button>
+        </div>
+        <label class="toggle-row">
+          <span>Ghost Blueprint Wireframe</span>
+          <input type="checkbox" id="chkGhost" checked />
+        </label>
+        <div id="buildStepCaption" style="font-size:0.71rem;color:#cbd5e1;line-height:1.4;">Complete model ready on bench.</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="panel-heading">Suspension, Joinery &amp; Motion</div>
+      <div class="sec-box">
+        <div class="slider-row">
+          <div class="slider-hdr">
+            <span>Explode Joinery Assembly</span>
+            <span class="slider-val" id="explodeVal">0%</span>
+          </div>
+          <input type="range" id="explodeSlider" min="0" max="35" step="1" value="0" />
+        </div>
+        <label class="toggle-row">
+          <span>Vermilion Silk Cord &amp; Eyelet</span>
+          <input type="checkbox" id="chkCord" checked />
+        </label>
+        <label class="toggle-row">
+          <span>Plumb Gravity Axis &amp; Compass Disc</span>
+          <input type="checkbox" id="chkPlumb" checked />
+        </label>
+        <label class="toggle-row">
+          <span>Gentle Pendulum Sway</span>
+          <input type="checkbox" id="chkSway" />
+        </label>
+        <label class="toggle-row">
+          <span>Human Breathing &amp; Sway (Tour)</span>
+          <input type="checkbox" id="chkHumanMotion" checked />
+        </label>
+        <div class="slider-row">
+          <div class="slider-hdr">
+            <span>Cord Spin Rate</span>
+            <span class="slider-val" id="spinRpmVal">0.0 RPM</span>
+          </div>
+          <input type="range" id="spinRpmSlider" min="0" max="20" step="0.5" value="0" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-hdr">
+            <span>1498 Backdrop Opacity</span>
+            <span class="slider-val" id="backdropOpacityVal">42%</span>
+          </div>
+          <input type="range" id="backdropOpacitySlider" min="0" max="85" step="1" value="42" />
+        </div>
+      </div>
+    </div>
+
+    <div style="font-size:0.68rem;color:var(--text-muted);line-height:1.45;">
+      <strong>Orbit:</strong> Left Drag &middot; <strong>Pan:</strong> Right Drag &middot; <strong>Zoom:</strong> Scroll<br>
+      <strong>Keys:</strong> <span class="kbd-badge">1–5</span> Presets &middot; <span class="kbd-badge">T</span> Tour &middot; <span class="kbd-badge">A</span> Build &middot; <span class="kbd-badge">[ ]</span> Step &middot; <span class="kbd-badge">S</span> Snap &middot; <span class="kbd-badge">Space</span> Solid/Hollow
+    </div>
+  </aside>
+
+  <section class="workshop-drawer" id="workshopDrawer">
+    <div class="panel-heading">
+      <span>SymPy Fabrication Cut Sheet</span>
+      <span style="color:#93c5fd;font-size:0.64rem;">&Oslash; 200 mm Tabletop</span>
+    </div>
+
+    <div class="spec-grid" id="specCards"></div>
+
+    <div>
+      <div class="panel-heading" style="margin-bottom:5px;">
+        <span>Face &amp; Compound Miter Schedule</span>
+      </div>
+      <table class="cut-table" id="cutTable"></table>
+    </div>
+
+    <div>
+      <div class="panel-heading"><span>Craftsmanship Guide</span></div>
+      <div class="mode-pills tabs-3" id="craftTabs">
+        <button type="button" class="pill-btn active" data-craft="wood_strip_joinery">Boxwood</button>
+        <button type="button" class="pill-btn" data-craft="laser_cut_rings">Laser</button>
+        <button type="button" class="pill-btn" data-craft="print_3d_manifold">3D Print</button>
+      </div>
+      <div class="craft-copy" id="craftGuideText" style="margin-top:6px;"></div>
+    </div>
+
+    <div>
+      <div class="panel-heading" style="margin-bottom:6px;">
+        <span>Watertight CAD Exports (200 mm)</span>
+      </div>
+      <div class="dl-row">
+        <a id="dlIgz" class="dl-btn" download>&#8681; .IGZ</a>
+        <a id="dlStl" class="dl-btn secondary" download>&#8681; .STL</a>
+        <a id="dlObj" class="dl-btn secondary" download>&#8681; .OBJ</a>
+        <a id="dlMtl" class="dl-btn secondary" download>&#8681; .MTL</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="hud-caption" id="hudCaption">
+    <h3 id="hudTitle">Loading Renaissance 3D Studio...</h3>
+    <p id="hudDesc">Assembling SymPy exact polyhedral frames and Leonardo's hanging cords.</p>
+    <div class="hud-tag" id="hudMeta">Ms. l.e. 210 &middot; 1498</div>
+  </div>
+
+  <script type="module">
+    import * as THREE from './_static/vendor/three.module.js';
+    import { OrbitControls } from './_static/vendor/OrbitControls.js';
+
+    const FAMILY_ORDER = [
+      { slug: 'tetrahedron', label: 'Tetrahedron', plates: [1, 2] },
+      { slug: 'hexahedron', label: 'Cube (Hexahedron)', plates: [7, 8] },
+      { slug: 'octahedron', label: 'Octahedron', plates: [15, 16] },
+      { slug: 'icosahedron', label: 'Icosahedron', plates: [21, 22] },
+      { slug: 'dodecahedron', label: 'Dodecahedron', plates: [27, 28] },
+      { slug: 'rhombicuboctahedron', label: 'Rhombicuboctahedron', plates: [35, 36] },
+    ];
+
+    const PRESET_KEYS = [
+      'leonardo_1498',
+      'axonometric_34',
+      'plumb_symmetry',
+      'golden_plane',
+      'low_angle_cord',
+    ];
+
+    const toThree = (p) => new THREE.Vector3(p[0], p[2], -p[1]);
+
+    // Renderer & Scene Setup
+    const host = document.getElementById('glCanvasHost');
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.06;
+    host.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+
+    // Cameras (Perspective & Orthographic)
+    const perspCam = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.05, 100);
+    const orthoCam = new THREE.OrthographicCamera(-2.4, 2.4, 2.4, -2.4, 0.05, 100);
+    let activeCam = perspCam;
+    let isOrtho = false;
+
+    const controls = new OrbitControls(perspCam, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.07;
+    controls.minDistance = 1.6;
+    controls.maxDistance = 18.0;
+
+    // Milan Bottega Chiaroscuro Lighting
+    scene.add(new THREE.AmbientLight(0xffe9cc, 0.42));
+    scene.add(new THREE.HemisphereLight(0xfef3c7, 0x292018, 0.48));
+
+    const keyLight = new THREE.DirectionalLight(0xfff1d6, 2.15);
+    keyLight.position.set(3.8, 5.2, 4.1);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.set(2048, 2048);
+    keyLight.shadow.camera.near = 1.0;
+    keyLight.shadow.camera.far = 18.0;
+    keyLight.shadow.camera.left = -2.2;
+    keyLight.shadow.camera.right = 2.2;
+    keyLight.shadow.camera.top = 2.4;
+    keyLight.shadow.camera.bottom = -2.2;
+    keyLight.shadow.bias = -0.0005;
+    scene.add(keyLight);
+
+    const fillLight = new THREE.DirectionalLight(0xe6d5b8, 0.65);
+    fillLight.position.set(-4.5, 1.5, 2.2);
+    scene.add(fillLight);
+
+    const rimLight = new THREE.DirectionalLight(0x93c5fd, 0.72);
+    rimLight.position.set(-2.5, 3.2, -5.0);
+    scene.add(rimLight);
+
+    // Materials (Oiled Boxwood, Walnut Bevel, Aged Walnut, Alabaster, Sandstone Truncation, Brass, Vermilion Silk)
+    const MATS = {
+      base: new THREE.MeshStandardMaterial({ color: 0xe6dcc8, roughness: 0.38, metalness: 0.04 }),
+      outer_frame: new THREE.MeshStandardMaterial({ color: 0xdcc088, roughness: 0.44, metalness: 0.03 }),
+      window_reveal: new THREE.MeshStandardMaterial({ color: 0x9c7442, roughness: 0.54, metalness: 0.04 }),
+      inner_frame: new THREE.MeshStandardMaterial({ color: 0x614226, roughness: 0.62, metalness: 0.03 }),
+      end_grain: new THREE.MeshStandardMaterial({ color: 0x6b4722, roughness: 0.68, metalness: 0.02 }),
+      biscuit: new THREE.MeshStandardMaterial({ color: 0x5c3419, roughness: 0.48, metalness: 0.02 }),
+      truncation: new THREE.MeshStandardMaterial({ color: 0xd4c3a4, roughness: 0.44, metalness: 0.04 }),
+      brass: new THREE.MeshStandardMaterial({ color: 0xd9ad4e, roughness: 0.24, metalness: 0.86 }),
+      cord: new THREE.MeshStandardMaterial({ color: 0xc93b2b, roughness: 0.68, metalness: 0.02 }),
+      edgeLine: new THREE.LineBasicMaterial({ color: 0x261a10, transparent: true, opacity: 0.56 }),
+      ghostLine: new THREE.LineBasicMaterial({ color: 0xfbbf24, transparent: true, opacity: 0.14 }),
+    };
+    const ROLE_MAT_LIST = [MATS.base, MATS.outer_frame, MATS.window_reveal, MATS.inner_frame, MATS.truncation];
+    const ROLE_INDEX = { base: 0, outer_frame: 1, window_reveal: 2, inner_frame: 3, truncation: 4 };
+    const PIECE_ROLE_INDEX = { outer_face: 0, window_reveal: 1, inner_face: 2, miter_end_grain: 3, dihedral_seam: 3 };
+
+    // Root Pivots for Plumb Suspension & Spin
+    const topHookPivot = new THREE.Group();
+    topHookPivot.position.set(0, 1.92, 0);
+    scene.add(topHookPivot);
+
+    const swayPivot = new THREE.Group();
+    topHookPivot.add(swayPivot);
+
+    const spinGroup = new THREE.Group();
+    spinGroup.position.set(0, -1.92, 0); // restores solid COM to world (0,0,0) when sway=0
+    swayPivot.add(spinGroup);
+
+    // Static Plumb Reference Bench & Gravity Axis
+    const plumbRefGroup = new THREE.Group();
+    scene.add(plumbRefGroup);
+
+    const benchGeom = new THREE.CylinderGeometry(1.38, 1.42, 0.04, 64);
+    const benchMat = new THREE.MeshStandardMaterial({ color: 0x221a14, roughness: 0.85, metalness: 0.05 });
+    const benchMesh = new THREE.Mesh(benchGeom, benchMat);
+    benchMesh.position.set(0, -1.28, 0);
+    benchMesh.receiveShadow = true;
+    plumbRefGroup.add(benchMesh);
+
+    const ringGeom = new THREE.RingGeometry(0.99, 1.01, 64);
+    ringGeom.rotateX(-Math.PI / 2);
+    const ringMat = new THREE.MeshBasicMaterial({ color: 0xd4a84f, side: THREE.DoubleSide, transparent: true, opacity: 0.45 });
+    const compassRing = new THREE.Mesh(ringGeom, ringMat);
+    compassRing.position.set(0, -1.258, 0);
+    plumbRefGroup.add(compassRing);
+
+    const plumbLineGeom = new THREE.BufferGeometry().setFromPoints([
+      new THREE.Vector3(0, 0, 0),
+      new THREE.Vector3(0, -1.255, 0),
+    ]);
+    const plumbLineMat = new THREE.LineDashedMaterial({ color: 0x38bdf8, dashSize: 0.05, gapSize: 0.035, transparent: true, opacity: 0.78 });
+    const plumbLine = new THREE.Line(plumbLineGeom, plumbLineMat);
+    plumbLine.computeLineDistances();
+    plumbRefGroup.add(plumbLine);
+
+    const plumbBobGeom = new THREE.ConeGeometry(0.025, 0.07, 16);
+    plumbBobGeom.rotateX(Math.PI);
+    const plumbBob = new THREE.Mesh(plumbBobGeom, MATS.brass);
+    plumbBob.position.set(0, -1.22, 0);
+    plumbRefGroup.add(plumbBob);
+
+    // Active Model Holders inside spinGroup
+    let solidGroup = new THREE.Group();
+    let cordGroup = new THREE.Group();
+    let edgeLinesObj = null;
+    spinGroup.add(solidGroup);
+    spinGroup.add(cordGroup);
+
+    // State
+    let sceneData = null;
+    let solidsByPlate = new Map();
+    let currentFamily = 'tetrahedron';
+    let currentMode = 'vacuum';
+    let currentJoinery = 'edge_bars';
+    let currentPresetKey = 'leonardo_1498';
+    let currentCraftTab = 'wood_strip_joinery';
+    let explodeAmount = 0.0;
+    let explodablePieces = [];
+    let assemblyPieces = [];
+    let assemblyBiscuits = [];
+    let buildStep = 0;
+    let buildMaxStep = 0;
+    let buildPlaying = false;
+    let showGhost = true;
+    let lastBuildTickMs = 0;
+    let finishHoldUntilMs = 0;
+    let cordArriveStartMs = -10000;
+    let showCord = true;
+    let showPlumb = true;
+    let showEdges = true;
+    let enableSway = false;
+    let humanMotion = true;
+    let tourPlaying = false;
+    let tourElapsed = 0.0;
+    let currentTourKey = null;
+    let glideState = null;
+    let showBackdrop = false;
+    let spinRpm = 0.0;
+    let spinAngle = 0.0;
+
+    function buildFlatMesh(vertsThree, faces, faceRoles, roleMap, matList) {
+      const positions = [];
+      const normals = [];
+      const buckets = {};
+      for (let mIdx = 0; mIdx < matList.length; mIdx++) buckets[mIdx] = [];
+
+      faces.forEach((face, fi) => {
+        const role = faceRoles[fi] || 'outer_face';
+        const matIdx = roleMap[role] ?? 0;
+        const p0 = vertsThree[face[0]];
+        for (let i = 1; i < face.length - 1; i++) {
+          const p1 = vertsThree[face[i]];
+          const p2 = vertsThree[face[i + 1]];
+          const e1 = new THREE.Vector3().subVectors(p1, p0);
+          const e2 = new THREE.Vector3().subVectors(p2, p0);
+          const n = new THREE.Vector3().crossVectors(e1, e2).normalize();
+          buckets[matIdx].push(p0, p1, p2, n);
+        }
+      });
+
+      const geom = new THREE.BufferGeometry();
+      let triCursor = 0;
+      for (let mIdx = 0; mIdx < matList.length; mIdx++) {
+        const b = buckets[mIdx];
+        if (!b || !b.length) continue;
+        const start = triCursor;
+        for (let k = 0; k < b.length; k += 4) {
+          const p0 = b[k], p1 = b[k + 1], p2 = b[k + 2], n = b[k + 3];
+          positions.push(p0.x, p0.y, p0.z, p1.x, p1.y, p1.z, p2.x, p2.y, p2.z);
+          normals.push(n.x, n.y, n.z, n.x, n.y, n.z, n.x, n.y, n.z);
+          triCursor += 3;
+        }
+        geom.addGroup(start, triCursor - start, mIdx);
+      }
+      geom.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+      geom.setAttribute('normal', new THREE.Float32BufferAttribute(normals, 3));
+      const mesh = new THREE.Mesh(geom, matList);
+      mesh.castShadow = true;
+      mesh.receiveShadow = true;
+      return mesh;
+    }
+
+    function applyExplodeOffsets() {
+      applyAssemblyVisuals(performance.now());
+    }
+
+    function updateBuildUi(rec) {
+      const slider = document.getElementById('buildStepSlider');
+      const valEl = document.getElementById('buildStepVal');
+      const capEl = document.getElementById('buildStepCaption');
+      const playBtn = document.getElementById('buildPlayBtn');
+      const topBtn = document.getElementById('buildToggleBtn');
+      if (!slider || !valEl || !capEl) return;
+
+      slider.max = String(Math.max(0, buildMaxStep));
+      slider.value = String(buildStep);
+      const hasJoinery = assemblyPieces.length > 0;
+      slider.disabled = !hasJoinery;
+
+      if (!hasJoinery) {
+        valEl.textContent = 'Monolithic';
+        capEl.textContent = 'Select Edge Struts or Face Rings (Vacuum) for piece-by-piece bench assembly.';
+      } else {
+        const total = assemblyPieces.length;
+        valEl.textContent = `${buildStep} / ${buildMaxStep}`;
+        const cs = rec?.cut_sheet;
+        const f0 = cs?.face_specs?.[0];
+        const bevel = cs?.dihedrals?.[0]?.edge_bevel_deg?.toFixed(2) ?? '—';
+        const miter = f0 ? f0.miter_angle_deg.toFixed(1) : '—';
+        const edgeLen = cs ? cs.edge_length_mm.toFixed(2) : '—';
+
+        if (buildStep === 0) {
+          capEl.textContent = `Empty bench · ${total} milled boxwood pieces staged (${edgeLen} mm edges, ${bevel}° bevel).`;
+        } else if (buildStep <= total) {
+          const p = assemblyPieces[buildStep - 1];
+          const unitKind = currentJoinery === 'face_boards' ? 'Face Ring' : 'Edge Strut';
+          capEl.textContent = `Piece ${buildStep}/${total} (${p.tierLabel} · ${unitKind}): ${edgeLen} mm · ${bevel}° bevel · ${miter}° miter`;
+        } else {
+          capEl.textContent = `Complete (${total}/${total} pieces + ${assemblyBiscuits.length} round wood biscuits) · Silk suspension cord rigged.`;
+        }
+      }
+      if (playBtn) playBtn.textContent = buildPlaying ? '⏸ Pause' : '▶ Build';
+      if (playBtn) playBtn.classList.toggle('active', buildPlaying);
+      if (topBtn) topBtn.classList.toggle('active', buildPlaying);
+    }
+
+    function setBuildStep(nextStep, nowMs = performance.now()) {
+      const clamped = Math.max(0, Math.min(buildMaxStep, nextStep));
+      if (clamped > buildStep && clamped >= 1 && clamped <= assemblyPieces.length) {
+        assemblyPieces[clamped - 1].arriveMs = nowMs;
+        assemblyBiscuits.forEach(bisc => {
+          if (bisc.seatStep === clamped) bisc.arriveMs = nowMs;
+        });
+      }
+      if (clamped >= buildMaxStep && buildStep < buildMaxStep) {
+        cordArriveStartMs = nowMs;
+      }
+      buildStep = clamped;
+      applyAssemblyVisuals(nowMs);
+      updateBuildUi(currentRecord());
+    }
+
+    function applyAssemblyVisuals(nowMs) {
+      if (!assemblyPieces.length) {
+        cordGroup.visible = showCord;
+        cordGroup.position.set(0, 0, 0);
+        return;
+      }
+      const total = assemblyPieces.length;
+      assemblyPieces.forEach(p => {
+        const placed = p.step <= buildStep;
+        p.mesh.visible = placed;
+        p.edgeLine.visible = placed && showEdges;
+        p.ghostLine.visible = !placed && showGhost;
+
+        let arriveOff = 0.0;
+        let pulse = 0.0;
+        if (placed && p.step === buildStep && buildStep <= total && p.arriveMs > 0) {
+          const t = Math.min(1.0, Math.max(0.0, (nowMs - p.arriveMs) / 420.0));
+          arriveOff = (1.0 - smootherstep(t)) * 0.44;
+          pulse = (1.0 - t) * 0.34;
+        }
+        p.outerMat.emissive.setHex(pulse > 0.01 ? 0xd97706 : 0x000000);
+        p.outerMat.emissiveIntensity = pulse;
+        p.holder.position.copy(p.dir).multiplyScalar(explodeAmount + arriveOff);
+      });
+
+      assemblyBiscuits.forEach(bisc => {
+        const placed = bisc.seatStep <= buildStep;
+        bisc.holder.visible = placed;
+        let arriveOff = 0.0;
+        if (placed && bisc.seatStep === buildStep && bisc.arriveMs > 0) {
+          const t = Math.min(1.0, Math.max(0.0, (nowMs - bisc.arriveMs) / 420.0));
+          arriveOff = (1.0 - smootherstep(t)) * 0.44;
+        }
+        bisc.holder.position.copy(bisc.dir).multiplyScalar(explodeAmount * 0.90 + arriveOff);
+      });
+
+      const cordReady = buildStep >= buildMaxStep;
+      cordGroup.visible = showCord && cordReady;
+      if (cordReady && cordArriveStartMs > 0) {
+        const tc = Math.min(1.0, Math.max(0.0, (nowMs - cordArriveStartMs) / 420.0));
+        cordGroup.position.set(0, (1.0 - smootherstep(tc)) * 0.45, 0);
+      } else {
+        cordGroup.position.set(0, 0, 0);
+      }
+    }
+
+    function buildMeshForRecord(rec) {
+      while (solidGroup.children.length) solidGroup.remove(solidGroup.children[0]);
+      while (cordGroup.children.length) cordGroup.remove(cordGroup.children[0]);
+      edgeLinesObj = null;
+      explodablePieces = [];
+      assemblyPieces = [];
+      assemblyBiscuits = [];
+      buildPlaying = false;
+
+      const useJoinery = Boolean(rec.joinery && currentJoinery !== 'monolithic');
+      if (useJoinery) {
+        const pieces = [...(rec.joinery[currentJoinery] || [])].sort(
+          (a, b) => (a.assembly_step || 0) - (b.assembly_step || 0)
+        );
+        pieces.forEach((piece, idx) => {
+          const holder = new THREE.Group();
+          const pVerts = piece.vertices.map(toThree);
+          const seed = piece.tone_seed ?? 0.5;
+          const gain = 0.88 + 0.24 * seed;
+          const outerPieceMat = new THREE.MeshStandardMaterial({
+            color: new THREE.Color(0.84 * gain, 0.68 * gain, 0.43 * gain),
+            roughness: 0.42 + (seed - 0.5) * 0.1,
+            metalness: 0.02,
+          });
+          const pMatList = [outerPieceMat, MATS.window_reveal, MATS.inner_frame, MATS.end_grain];
+          const solidMesh = buildFlatMesh(pVerts, piece.faces, piece.face_roles, PIECE_ROLE_INDEX, pMatList);
+          holder.add(solidMesh);
+
+          const edgePts = [];
+          const seenE = new Set();
+          piece.faces.forEach(f => {
+            for (let i = 0; i < f.length; i++) {
+              const u = f[i], v = f[(i + 1) % f.length];
+              const key = u < v ? `${u}_${v}` : `${v}_${u}`;
+              if (!seenE.has(key)) {
+                seenE.add(key);
+                const a = pVerts[u], b = pVerts[v];
+                edgePts.push(a.x, a.y, a.z, b.x, b.y, b.z);
+              }
+            }
+          });
+          const eGeom = new THREE.BufferGeometry();
+          eGeom.setAttribute('position', new THREE.Float32BufferAttribute(edgePts, 3));
+          const eLine = new THREE.LineSegments(eGeom, MATS.edgeLine);
+          eLine.visible = showEdges;
+          holder.add(eLine);
+
+          const ghostLine = new THREE.LineSegments(eGeom, MATS.ghostLine);
+          ghostLine.visible = false;
+          holder.add(ghostLine);
+
+          const expDir = toThree(piece.explode_dir);
+          const stepNum = Number(piece.assembly_step || (idx + 1));
+          solidGroup.add(holder);
+          explodablePieces.push({ obj: holder, dir: expDir, weight: 1.0 });
+          assemblyPieces.push({
+            holder,
+            mesh: solidMesh,
+            edgeLine: eLine,
+            ghostLine,
+            dir: expDir,
+            step: stepNum,
+            tierLabel: piece.tier_label || 'Bench Tier',
+            outerMat: outerPieceMat,
+            arriveMs: -10000,
+          });
+        });
+
+        const biscuits = rec.joinery.vertex_biscuits || [];
+        const bKey = currentJoinery === 'face_boards' ? 'seat_step_boards' : 'seat_step_bars';
+        biscuits.forEach(bisc => {
+          const bGeom = new THREE.CylinderGeometry(bisc.radius, bisc.radius, bisc.thickness, 24);
+          const bMesh = new THREE.Mesh(bGeom, MATS.biscuit);
+          const bHolder = new THREE.Group();
+          const cPt = toThree(bisc.center);
+          const ax = toThree(bisc.axis).normalize();
+          bMesh.position.copy(cPt);
+          bMesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), ax);
+          bMesh.castShadow = true;
+          bHolder.add(bMesh);
+          solidGroup.add(bHolder);
+          const expDir = toThree(bisc.explode_dir);
+          explodablePieces.push({ obj: bHolder, dir: expDir, weight: 0.90 });
+          assemblyBiscuits.push({
+            holder: bHolder,
+            dir: expDir,
+            seatStep: Number(bisc[bKey] || 1),
+            arriveMs: -10000,
+          });
+        });
+        buildMaxStep = assemblyPieces.length + 1;
+        buildStep = buildMaxStep;
+      } else {
+        buildMaxStep = 0;
+        buildStep = 0;
+        const verts = rec.mesh.vertices.map(toThree);
+        solidGroup.add(buildFlatMesh(verts, rec.mesh.faces, rec.mesh.face_roles, ROLE_INDEX, ROLE_MAT_LIST));
+
+        const edgePts = [];
+        rec.mesh.edges.forEach(([u, v]) => {
+          const a = verts[u], b = verts[v];
+          edgePts.push(a.x, a.y, a.z, b.x, b.y, b.z);
+        });
+        const edgeGeom = new THREE.BufferGeometry();
+        edgeGeom.setAttribute('position', new THREE.Float32BufferAttribute(edgePts, 3));
+        edgeLinesObj = new THREE.LineSegments(edgeGeom, MATS.edgeLine);
+        edgeLinesObj.visible = showEdges;
+        solidGroup.add(edgeLinesObj);
+      }
+
+      // Hanging Silk Cord, Whittled Toggle + Silk Lashing Knot (or Brass Apex Eyelet)
+      const susp = rec.suspension;
+      let cordStartY = toThree(susp.cord_bottom).y;
+      if (susp.crossbar) {
+        const sPt = toThree(susp.crossbar.start);
+        const ePt = toThree(susp.crossbar.end);
+        const dir = new THREE.Vector3().subVectors(ePt, sPt);
+        const barGeom = new THREE.CylinderGeometry(susp.crossbar.radius * 1.12, susp.crossbar.radius * 1.12, dir.length() * 0.96, 14);
+        const barMesh = new THREE.Mesh(barGeom, MATS.inner_frame);
+        barMesh.position.copy(sPt).addScaledVector(dir, 0.5);
+        barMesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize());
+        barMesh.castShadow = true;
+        cordGroup.add(barMesh);
+
+        const knotCenter = sPt.clone().addScaledVector(dir, 0.5);
+        const knotGeom = new THREE.TorusGeometry(susp.crossbar.radius * 1.35, 0.0068, 12, 24);
+        knotGeom.rotateY(Math.PI / 2);
+        const knotMesh = new THREE.Mesh(knotGeom, MATS.cord);
+        knotMesh.position.copy(knotCenter);
+        knotMesh.castShadow = true;
+        cordGroup.add(knotMesh);
+        cordStartY = knotCenter.y + susp.crossbar.radius * 1.35;
+      } else {
+        const eyeCenter = toThree(susp.eyelet_center);
+        const eyeGeom = new THREE.TorusGeometry(susp.eyelet_radius * 0.85, susp.eyelet_tube, 14, 32);
+        const eyeMesh = new THREE.Mesh(eyeGeom, MATS.brass);
+        eyeMesh.position.copy(eyeCenter);
+        eyeMesh.castShadow = true;
+        cordGroup.add(eyeMesh);
+      }
+
+      const cordTop = toThree(susp.cord_top);
+      const cordLen = cordTop.y - cordStartY;
+      const cordGeom = new THREE.CylinderGeometry(susp.cord_radius, susp.cord_radius, cordLen, 12);
+      const cordMesh = new THREE.Mesh(cordGeom, MATS.cord);
+      cordMesh.position.set(0, cordStartY + cordLen * 0.5, 0);
+      cordMesh.castShadow = true;
+      cordGroup.add(cordMesh);
+
+      cordGroup.visible = showCord && (!assemblyPieces.length || buildStep >= buildMaxStep);
+      plumbRefGroup.visible = showPlumb;
+      applyAssemblyVisuals(performance.now());
+      updateBuildUi(rec);
+    }
+
+    function smootherstep(p) {
+      const t = Math.max(0.0, Math.min(1.0, p));
+      return t * t * t * (t * (t * 6.0 - 15.0) + 10.0);
+    }
+
+    function applyInterpolatedView(fromPos, fromTgt, fromFov, toPos, toTgt, toFov, tBlend, dwellBreath = null) {
+      const offA = new THREE.Vector3().subVectors(fromPos, fromTgt);
+      const offB = new THREE.Vector3().subVectors(toPos, toTgt);
+      const lenA = Math.max(offA.length(), 0.2);
+      const lenB = Math.max(offB.length(), 0.2);
+      const dirA = offA.clone().normalize();
+      const dirB = offB.clone().normalize();
+
+      const qStep = new THREE.Quaternion().setFromUnitVectors(dirA, dirB);
+      const qBlend = new THREE.Quaternion().slerpQuaternions(new THREE.Quaternion(), qStep, tBlend);
+      const dirCur = dirA.clone().applyQuaternion(qBlend).normalize();
+      let lenCur = THREE.MathUtils.lerp(lenA, lenB, tBlend);
+      const tgtCur = new THREE.Vector3().lerpVectors(fromTgt, toTgt, tBlend);
+      const fovCur = THREE.MathUtils.lerp(fromFov, toFov, tBlend);
+
+      if (dwellBreath && humanMotion) {
+        const upAxis = new THREE.Vector3(0, 1, 0);
+        const rightAxis = new THREE.Vector3().crossVectors(upAxis, dirCur).normalize();
+        const localUp = new THREE.Vector3().crossVectors(dirCur, rightAxis).normalize();
+        const qYaw = new THREE.Quaternion().setFromAxisAngle(upAxis, dwellBreath.yawRad);
+        const qPitch = new THREE.Quaternion().setFromAxisAngle(rightAxis, dwellBreath.pitchRad);
+        dirCur.applyQuaternion(qYaw).applyQuaternion(qPitch).normalize();
+        lenCur *= 1.0 + dwellBreath.distScale;
+        tgtCur.addScaledVector(localUp, dwellBreath.tgtBiasY);
+      }
+
+      const posCur = tgtCur.clone().addScaledVector(dirCur, lenCur);
+      isOrtho = false;
+      document.getElementById('orthoToggleBtn').classList.remove('active');
+      activeCam = perspCam;
+      controls.object = perspCam;
+      perspCam.fov = fovCur;
+      perspCam.position.copy(posCur);
+      perspCam.up.set(0, 1, 0);
+      perspCam.updateProjectionMatrix();
+      controls.target.copy(tgtCur);
+    }
+
+    function startCameraGlide(stop, durationSec = 1.2) {
+      const rec = currentRecord();
+      if (!rec || !stop) return;
+      tourPlaying = false;
+      document.getElementById('tourToggleBtn').classList.remove('active');
+      currentTourKey = stop.key;
+      document.querySelectorAll('#axisTourButtons .cam-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tourKey === stop.key);
+      });
+      glideState = {
+        fromPos: activeCam.position.clone(),
+        fromTgt: controls.target.clone(),
+        fromFov: perspCam.fov,
+        toPos: toThree(stop.position),
+        toTgt: toThree(stop.target),
+        toFov: stop.fov_deg || 34.0,
+        elapsed: 0.0,
+        duration: Math.max(0.25, durationSec),
+        stop,
+      };
+      updateHud(rec, stop);
+    }
+
+    function renderAxisTourButtons(rec) {
+      const host = document.getElementById('axisTourButtons');
+      const stops = rec?.study_tour?.stops || [];
+      host.innerHTML = stops
+        .filter(s => s.key !== 'leonardo_eye')
+        .map((s, idx) => `<button type="button" class="cam-btn" data-tour-key="${s.key}">${idx + 1}. ${s.label}</button>`)
+        .join('');
+      host.querySelectorAll('.cam-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const curRec = currentRecord();
+          const stop = curRec?.study_tour?.by_key?.[btn.dataset.tourKey];
+          if (stop) startCameraGlide(stop, 1.25);
+        });
+      });
+    }
+
+    function stopTourAndGlide() {
+      tourPlaying = false;
+      glideState = null;
+      const tourBtn = document.getElementById('tourToggleBtn');
+      if (tourBtn) tourBtn.classList.remove('active');
+    }
+
+    controls.addEventListener('start', () => {
+      if (tourPlaying || glideState) stopTourAndGlide();
+    });
+
+    function applyCameraPreset(presetKey) {
+      stopTourAndGlide();
+      currentTourKey = null;
+      document.querySelectorAll('#axisTourButtons .cam-btn').forEach(btn => btn.classList.remove('active'));
+      const rec = currentRecord();
+      if (!rec) return;
+      currentPresetKey = presetKey;
+      const preset = rec.presets[presetKey] || rec.presets.leonardo_1498;
+
+      const pos = toThree(preset.position);
+      const tgt = toThree(preset.target);
+
+      isOrtho = Boolean(preset.ortho);
+      updateOrthoProjection(pos.distanceTo(tgt), preset.fov_deg);
+
+      perspCam.fov = preset.fov_deg;
+      perspCam.position.copy(pos);
+      perspCam.up.set(0, 1, 0);
+      perspCam.updateProjectionMatrix();
+
+      orthoCam.position.copy(pos);
+      orthoCam.up.set(0, 1, 0);
+      orthoCam.updateProjectionMatrix();
+
+      activeCam = isOrtho ? orthoCam : perspCam;
+      controls.object = activeCam;
+      controls.target.copy(tgt);
+      controls.update();
+
+      document.getElementById('orthoToggleBtn').classList.toggle('active', isOrtho);
+      document.querySelectorAll('#presetButtons .cam-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.preset === presetKey);
+      });
+      updateHud(rec, preset);
+    }
+
+    function updateOrthoProjection(dist, fovDeg) {
+      const aspect = window.innerWidth / window.innerHeight;
+      const halfH = Math.tan(THREE.MathUtils.degToRad((fovDeg || 34) * 0.5)) * Math.max(dist, 2.0);
+      const halfW = halfH * aspect;
+      orthoCam.left = -halfW;
+      orthoCam.right = halfW;
+      orthoCam.top = halfH;
+      orthoCam.bottom = -halfH;
+      orthoCam.updateProjectionMatrix();
+    }
+
+    function currentRecord() {
+      const fam = FAMILY_ORDER.find(f => f.slug === currentFamily) || FAMILY_ORDER[0];
+      const pnum = currentMode === 'solidum' ? fam.plates[0] : fam.plates[1];
+      return solidsByPlate.get(pnum);
+    }
+
+    function updateWorkshopDrawer(rec) {
+      const cs = rec.cut_sheet;
+      const primaryF = cs.face_specs[0];
+      const dihedText = cs.dihedrals.map(d => `${d.theta_deg.toFixed(2)}°`).join(' / ');
+      const bevelText = cs.dihedrals.map(d => `${d.edge_bevel_deg.toFixed(2)}°`).join(' / ');
+
+      document.getElementById('specCards').innerHTML = `
+        <div class="spec-card">
+          <div class="spec-lbl">Dihedral &theta;</div>
+          <div class="spec-val">${dihedText}</div>
+          <div class="spec-sub">${cs.dihedral_primary_sympy}</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-lbl">Edge Bevel (&theta;/2)</div>
+          <div class="spec-val">${bevelText}</div>
+          <div class="spec-sub">Tilt from 90°: ${cs.dihedrals.map(d => d.saw_tilt_from_90_deg.toFixed(2) + '°').join(' / ')}</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-lbl">Outer Edge (&Oslash;200 mm)</div>
+          <div class="spec-val">${cs.edge_length_mm.toFixed(2)} mm</div>
+          <div class="spec-sub">${cs.edge_length_sympy}</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-lbl">Aperture / Shell</div>
+          <div class="spec-val">${(cs.aperture_ratio * 100).toFixed(1)}% / ${(cs.shell_ratio * 100).toFixed(0)}%</div>
+          <div class="spec-sub">${cs.anchor_type === 'vertex' ? 'Vertex-Hung' : 'Face-Crossbar Hung'}</div>
+        </div>
+      `;
+
+      const rows = cs.face_specs.map(f => `
+        <tr>
+          <td>${f.count}&times; ${f.sides}-gon</td>
+          <td>${f.miter_angle_deg.toFixed(1)}°</td>
+          <td>${f.frame_strut_width_mm.toFixed(2)} mm</td>
+          <td>${f.radial_shell_thickness_mm.toFixed(2)} mm</td>
+        </tr>
+      `).join('');
+      document.getElementById('cutTable').innerHTML = `
+        <thead><tr><th>Faces</th><th>Miter</th><th>Strut W</th><th>Wall T</th></tr></thead>
+        <tbody>${rows}</tbody>
+      `;
+
+      document.getElementById('craftGuideText').textContent = cs.craft_guide[currentCraftTab];
+      const igzBtn = document.getElementById('dlIgz');
+      if (igzBtn) {
+        if (rec.models.igz) {
+          igzBtn.href = `./_static/leonardo_studio/${rec.models.igz}`;
+          igzBtn.style.display = '';
+        } else {
+          igzBtn.style.display = 'none';
+        }
+      }
+      document.getElementById('dlStl').href = `./_static/leonardo_studio/${rec.models.stl}`;
+      document.getElementById('dlObj').href = `./_static/leonardo_studio/${rec.models.obj}`;
+      document.getElementById('dlMtl').href = `./_static/leonardo_studio/${rec.models.mtl}`;
+    }
+
+    function updateHud(rec, preset) {
+      document.getElementById('hudTitle').textContent = `Plate ${rec.ms_roman} — ${rec.title_en} (${rec.title_latin})`;
+      document.getElementById('hudDesc').textContent = `${preset.label}: ${preset.desc}`;
+      document.getElementById('hudMeta').textContent =
+        `Ms. l.e. 210 f.${rec.ms_folio} · Field: ${rec.field_tex} · Manifold V=${rec.cut_sheet.mesh_vertices} F=${rec.cut_sheet.mesh_faces}`;
+    }
+
+    function selectSolid(familySlug, mode, keepPreset = true) {
+      currentFamily = familySlug;
+      currentMode = mode;
+      const rec = currentRecord();
+      if (!rec) return;
+
+      document.querySelectorAll('#familyButtons .solid-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.family === familySlug);
+      });
+      document.querySelectorAll('#modePills .pill-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.mode === mode);
+      });
+
+      const img = document.getElementById('drawingBackdropImg');
+      img.src = `./_images/${rec.ms_file}`;
+
+      buildMeshForRecord(rec);
+      renderAxisTourButtons(rec);
+      updateWorkshopDrawer(rec);
+      applyCameraPreset(keepPreset ? currentPresetKey : 'leonardo_1498');
+    }
+
+    function initUiLists() {
+      const famHost = document.getElementById('familyButtons');
+      famHost.innerHTML = FAMILY_ORDER.map(fam => `
+        <button type="button" class="solid-btn" data-family="${fam.slug}">
+          <span>${fam.label}</span>
+          <span class="plate-tag">${String(fam.plates[0]).padStart(2, '0')}–${String(fam.plates[1]).padStart(2, '0')}</span>
+        </button>
+      `).join('');
+      famHost.querySelectorAll('.solid-btn').forEach(btn => {
+        btn.addEventListener('click', () => selectSolid(btn.dataset.family, currentMode));
+      });
+
+      const presetHost = document.getElementById('presetButtons');
+      const labels = {
+        leonardo_1498: "1. Leonardo's Eye (1498 Pose)",
+        axonometric_34: '2. Axonometric 3/4 Workshop',
+        plumb_symmetry: '3. Plumb-Axis Symmetry',
+        golden_plane: '4. Golden-Plane / Diagonal',
+        low_angle_cord: '5. Low-Angle Cord View',
+      };
+      presetHost.innerHTML = PRESET_KEYS.map(key => `
+        <button type="button" class="cam-btn" data-preset="${key}">${labels[key]}</button>
+      `).join('');
+      presetHost.querySelectorAll('.cam-btn').forEach(btn => {
+        btn.addEventListener('click', () => applyCameraPreset(btn.dataset.preset));
+      });
+
+      document.querySelectorAll('#modePills .pill-btn').forEach(btn => {
+        btn.addEventListener('click', () => selectSolid(currentFamily, btn.dataset.mode));
+      });
+
+      document.querySelectorAll('#joineryPills .pill-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentJoinery = btn.dataset.joinery;
+          document.querySelectorAll('#joineryPills .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+          const rec = currentRecord();
+          if (rec) buildMeshForRecord(rec);
+        });
+      });
+
+      const explodeSlider = document.getElementById('explodeSlider');
+      const explodeValEl = document.getElementById('explodeVal');
+      explodeSlider.addEventListener('input', e => {
+        const pct = parseInt(e.target.value, 10);
+        explodeAmount = pct / 100.0;
+        explodeValEl.textContent = `${pct}%`;
+        applyExplodeOffsets();
+      });
+
+      document.querySelectorAll('#craftTabs .pill-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentCraftTab = btn.dataset.craft;
+          document.querySelectorAll('#craftTabs .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+          const rec = currentRecord();
+          if (rec) document.getElementById('craftGuideText').textContent = rec.cut_sheet.craft_guide[currentCraftTab];
+        });
+      });
+
+      // Suspension & Motion bindings
+      const chkCord = document.getElementById('chkCord');
+      const cordBtn = document.getElementById('cordToggleBtn');
+      const syncCord = (val) => {
+        showCord = val;
+        chkCord.checked = val;
+        cordGroup.visible = val;
+        cordBtn.classList.toggle('cord-active', val);
+      };
+      chkCord.addEventListener('change', e => syncCord(e.target.checked));
+      cordBtn.addEventListener('click', () => syncCord(!showCord));
+
+      document.getElementById('chkPlumb').addEventListener('change', e => {
+        showPlumb = e.target.checked;
+        plumbRefGroup.visible = showPlumb;
+      });
+
+      document.getElementById('chkSway').addEventListener('change', e => {
+        enableSway = e.target.checked;
+        if (!enableSway && !tourPlaying) swayPivot.rotation.set(0, 0, 0);
+      });
+
+      document.getElementById('chkHumanMotion').addEventListener('change', e => {
+        humanMotion = e.target.checked;
+      });
+
+      const buildSlider = document.getElementById('buildStepSlider');
+      const buildTogglePlay = () => {
+        if (!assemblyPieces.length) return;
+        buildPlaying = !buildPlaying;
+        if (buildPlaying) {
+          lastBuildTickMs = performance.now();
+          if (buildStep >= buildMaxStep) setBuildStep(0, lastBuildTickMs);
+        }
+        updateBuildUi(currentRecord());
+      };
+      buildSlider.addEventListener('input', e => {
+        buildPlaying = false;
+        setBuildStep(parseInt(e.target.value, 10), performance.now());
+      });
+      document.getElementById('buildToggleBtn').addEventListener('click', buildTogglePlay);
+      document.getElementById('buildPlayBtn').addEventListener('click', buildTogglePlay);
+      document.getElementById('buildStartBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(0, performance.now());
+      });
+      document.getElementById('buildPrevBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(buildStep - 1, performance.now());
+      });
+      document.getElementById('buildNextBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(buildStep + 1, performance.now());
+      });
+      document.getElementById('buildEndBtn').addEventListener('click', () => {
+        buildPlaying = false;
+        setBuildStep(buildMaxStep, performance.now());
+      });
+      document.getElementById('chkGhost').addEventListener('change', e => {
+        showGhost = e.target.checked;
+        applyAssemblyVisuals(performance.now());
+      });
+
+      const tourBtn = document.getElementById('tourToggleBtn');
+      const setTour = (on) => {
+        tourPlaying = Boolean(on);
+        glideState = null;
+        if (tourPlaying) {
+          tourElapsed = 0.0;
+          currentTourKey = null;
+        } else if (!enableSway) {
+          swayPivot.rotation.set(0, 0, 0);
+        }
+        tourBtn.classList.toggle('active', tourPlaying);
+      };
+      tourBtn.addEventListener('click', () => setTour(!tourPlaying));
+
+      const snapBtn = document.getElementById('snapshotBtn');
+      const captureSnapshot = () => {
+        const rec = currentRecord();
+        renderer.render(scene, activeCam);
+        const link = document.createElement('a');
+        const tag = currentTourKey ? `_${currentTourKey}` : '';
+        const pnumStr = rec ? String(rec.plate_num).padStart(2, '0') : '00';
+        const modeStr = rec ? rec.mode : currentMode;
+        link.download = `pacioli_plate_${pnumStr}_${modeStr}_${currentJoinery}${tag}.png`;
+        link.href = renderer.domElement.toDataURL('image/png');
+        link.click();
+      };
+      snapBtn.addEventListener('click', captureSnapshot);
+
+      const spinSlider = document.getElementById('spinRpmSlider');
+      const spinVal = document.getElementById('spinRpmVal');
+      const spinBtn = document.getElementById('spinToggleBtn');
+      const setSpin = (rpm) => {
+        spinRpm = rpm;
+        spinSlider.value = String(rpm);
+        spinVal.textContent = `${rpm.toFixed(1)} RPM`;
+        spinBtn.classList.toggle('active', rpm > 0);
+      };
+      spinSlider.addEventListener('input', e => setSpin(parseFloat(e.target.value)));
+      spinBtn.addEventListener('click', () => setSpin(spinRpm > 0 ? 0.0 : 4.0));
+
+      document.getElementById('orthoToggleBtn').addEventListener('click', () => {
+        isOrtho = !isOrtho;
+        const dist = activeCam.position.distanceTo(controls.target);
+        const targetCam = isOrtho ? orthoCam : perspCam;
+        targetCam.position.copy(activeCam.position);
+        targetCam.up.copy(activeCam.up);
+        updateOrthoProjection(dist, perspCam.fov);
+        activeCam = targetCam;
+        controls.object = activeCam;
+        controls.update();
+        document.getElementById('orthoToggleBtn').classList.toggle('active', isOrtho);
+      });
+
+      const backdropBtn = document.getElementById('backdropToggleBtn');
+      const backdropWrap = document.getElementById('drawingBackdropWrap');
+      const backdropSlider = document.getElementById('backdropOpacitySlider');
+      const backdropVal = document.getElementById('backdropOpacityVal');
+      const toggleBackdrop = () => {
+        showBackdrop = !showBackdrop;
+        backdropWrap.classList.toggle('visible', showBackdrop);
+        backdropBtn.classList.toggle('active', showBackdrop);
+      };
+      backdropBtn.addEventListener('click', toggleBackdrop);
+      backdropSlider.addEventListener('input', e => {
+        const pct = parseInt(e.target.value, 10);
+        backdropVal.textContent = `${pct}%`;
+        backdropWrap.style.setProperty('--backdrop-opacity', String(pct / 100));
+      });
+
+      document.getElementById('edgesToggleBtn').addEventListener('click', () => {
+        showEdges = !showEdges;
+        if (edgeLinesObj) edgeLinesObj.visible = showEdges;
+        solidGroup.traverse(ch => { if (ch.isLineSegments) ch.visible = showEdges; });
+        document.getElementById('edgesToggleBtn').classList.toggle('active', showEdges);
+      });
+
+      document.getElementById('drawerToggleBtn').addEventListener('click', () => {
+        document.body.classList.toggle('drawer-collapsed');
+        document.getElementById('drawerToggleBtn').classList.toggle('active', !document.body.classList.contains('drawer-collapsed'));
+      });
+
+      document.getElementById('menuToggleBtn').addEventListener('click', () => {
+        document.body.classList.toggle('menus-hidden');
+      });
+      document.getElementById('restoreUiBtn').addEventListener('click', () => {
+        document.body.classList.remove('menus-hidden');
+      });
+      document.getElementById('fullscreenBtn').addEventListener('click', () => {
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+        else document.exitFullscreen().catch(() => {});
+      });
+
+      window.addEventListener('keydown', e => {
+        if (e.target.tagName === 'INPUT') return;
+        const k = e.key.toLowerCase();
+        if (k === 't') tourBtn.click();
+        else if (k === 'a') buildTogglePlay();
+        else if (k === '[') document.getElementById('buildPrevBtn').click();
+        else if (k === ']') document.getElementById('buildNextBtn').click();
+        else if (k === 's') captureSnapshot();
+        else if (k === 'c') cordBtn.click();
+        else if (k === 'r') spinBtn.click();
+        else if (k === 'o') document.getElementById('orthoToggleBtn').click();
+        else if (k === 'b') backdropBtn.click();
+        else if (k === 'e') document.getElementById('edgesToggleBtn').click();
+        else if (k === 'w') document.getElementById('drawerToggleBtn').click();
+        else if (k === 'm') document.getElementById('menuToggleBtn').click();
+        else if (k === 'f') document.getElementById('fullscreenBtn').click();
+        else if (k === ' ') {
+          e.preventDefault();
+          selectSolid(currentFamily, currentMode === 'vacuum' ? 'solidum' : 'vacuum');
+        } else if (['1', '2', '3', '4', '5'].includes(k)) {
+          applyCameraPreset(PRESET_KEYS[parseInt(k, 10) - 1]);
+        }
+      });
+    }
+
+    window.addEventListener('resize', () => {
+      const w = window.innerWidth, h = window.innerHeight;
+      renderer.setSize(w, h);
+      perspCam.aspect = w / h;
+      perspCam.updateProjectionMatrix();
+      updateOrthoProjection(activeCam.position.distanceTo(controls.target), perspCam.fov);
+    });
+
+    let lastTime = performance.now();
+    function animate(now) {
+      requestAnimationFrame(animate);
+      const dt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+
+      if (spinRpm > 0) {
+        spinAngle += dt * (spinRpm * 2 * Math.PI / 60);
+        spinGroup.rotation.y = spinAngle;
+      }
+
+      if (buildPlaying && assemblyPieces.length) {
+        const stepDurMs = currentJoinery === 'face_boards' ? 850 : 550;
+        if (buildStep < buildMaxStep) {
+          if (now - lastBuildTickMs >= stepDurMs) {
+            lastBuildTickMs = now;
+            setBuildStep(buildStep + 1, now);
+            if (buildStep >= buildMaxStep) finishHoldUntilMs = now + 1400;
+          }
+        } else if (now >= finishHoldUntilMs) {
+          lastBuildTickMs = now;
+          setBuildStep(0, now);
+        }
+      }
+      if (assemblyPieces.length) applyAssemblyVisuals(now);
+
+      if (glideState) {
+        glideState.elapsed += dt;
+        const p = Math.min(1.0, glideState.elapsed / glideState.duration);
+        applyInterpolatedView(
+          glideState.fromPos,
+          glideState.fromTgt,
+          glideState.fromFov,
+          glideState.toPos,
+          glideState.toTgt,
+          glideState.toFov,
+          smootherstep(p),
+          null
+        );
+        if (p >= 1.0) glideState = null;
+      } else if (tourPlaying) {
+        const rec = currentRecord();
+        const tour = rec?.study_tour;
+        const stops = tour?.stops || [];
+        if (stops.length > 0 && tour.loop_sec > 0) {
+          tourElapsed = (tourElapsed + dt) % tour.loop_sec;
+          let acc = 0.0;
+          let curIdx = 0;
+          let inMove = false;
+          let localFrac = 0.0;
+          for (let i = 0; i < stops.length; i++) {
+            const s = stops[i];
+            const hSec = Number(s.hold_sec || 3.0);
+            const mSec = Number(s.move_sec || 1.9);
+            if (tourElapsed < acc + hSec) {
+              curIdx = i;
+              inMove = false;
+              localFrac = (tourElapsed - acc) / hSec;
+              break;
+            }
+            acc += hSec;
+            if (tourElapsed < acc + mSec) {
+              curIdx = i;
+              inMove = true;
+              localFrac = (tourElapsed - acc) / mSec;
+              break;
+            }
+            acc += mSec;
+          }
+          const s0 = stops[curIdx];
+          const s1 = stops[(curIdx + 1) % stops.length];
+          const phase = (2.0 * Math.PI * tourElapsed) / tour.loop_sec;
+          const dwellEnv = inMove ? 0.0 : Math.sin(Math.PI * localFrac);
+          const breath = humanMotion ? {
+            yawRad: THREE.MathUtils.degToRad(1.1) * Math.sin(3.0 * phase) * (0.35 + 0.65 * dwellEnv),
+            pitchRad: THREE.MathUtils.degToRad(0.7) * Math.cos(2.0 * phase) * (0.35 + 0.65 * dwellEnv),
+            distScale: 0.014 * Math.sin(4.0 * phase) * (0.35 + 0.65 * dwellEnv),
+            tgtBiasY: 0.008 * Math.sin(2.0 * phase) * dwellEnv,
+          } : null;
+
+          const blend = inMove ? smootherstep(localFrac) : 0.0;
+          applyInterpolatedView(
+            toThree(s0.position),
+            toThree(s0.target),
+            s0.fov_deg || 34.0,
+            toThree(s1.position),
+            toThree(s1.target),
+            s1.fov_deg || 34.0,
+            blend,
+            breath
+          );
+
+          const activeStop = (inMove && localFrac > 0.5) ? s1 : s0;
+          if (currentTourKey !== activeStop.key) {
+            currentTourKey = activeStop.key;
+            document.querySelectorAll('#axisTourButtons .cam-btn').forEach(btn => {
+              btn.classList.toggle('active', btn.dataset.tourKey === activeStop.key);
+            });
+            document.getElementById('hudDesc').textContent = `Axis Loop — ${activeStop.label}: ${activeStop.desc}`;
+          }
+
+          if (humanMotion) {
+            swayPivot.rotation.z = 0.012 * Math.sin(phase * 2.0);
+            swayPivot.rotation.x = 0.008 * Math.cos(phase * 3.0);
+          }
+        }
+      } else if (enableSway) {
+        const t = now * 0.001;
+        swayPivot.rotation.z = 0.024 * Math.sin(t * 1.45);
+        swayPivot.rotation.x = 0.014 * Math.cos(t * 1.05);
+      }
+
+      controls.update();
+      renderer.render(scene, activeCam);
+    }
+
+    async function boot() {
+      initUiLists();
+      const resp = await fetch('./_static/leonardo_studio/studio_scene.json');
+      sceneData = await resp.json();
+      sceneData.solids.forEach(s => solidsByPlate.set(s.plate_num, s));
+
+      const params = new URLSearchParams(window.location.search);
+      const reqPlate = parseInt(params.get('plate') || '2', 10);
+      const initialRec = solidsByPlate.get(reqPlate) || sceneData.solids[1];
+      selectSolid(initialRec.catalog_slug, initialRec.mode, false);
+      requestAnimationFrame(animate);
+    }
+
+    boot().catch(err => {
+      document.getElementById('hudTitle').textContent = 'Failed to load studio_scene.json';
+      document.getElementById('hudDesc').textContent = String(err);
+    });
+  </script>
+</body>
+</html>

@@ -44,17 +44,17 @@
     }
   </style>
   <g id="graphics" data-layer="graphics">
-    <line x1="315.60" y1="222.03" x2="245.70" y2="149.35" class="poly-hidden" id="el-hid-0" />
-    <line x1="245.70" y1="149.35" x2="178.13" y2="43.20" class="poly-hidden" id="el-hid-1" />
-    <line x1="245.70" y1="149.35" x2="178.13" y2="316.80" class="poly-hidden" id="el-hid-2" />
-    <line x1="64.40" y1="163.23" x2="245.70" y2="149.35" class="poly-hidden" id="el-hid-3" />
-    <line x1="64.40" y1="163.23" x2="178.13" y2="316.80" class="poly-hidden" id="el-hid-4" />
+    <line x1="45.60" y1="315.74" x2="189.80" y2="222.83" class="poly-hidden" id="el-hid-0" />
+    <line x1="334.40" y1="313.21" x2="189.80" y2="222.83" class="poly-hidden" id="el-hid-1" />
+    <line x1="323.21" y1="44.26" x2="189.80" y2="222.83" class="poly-hidden" id="el-hid-2" />
+    <line x1="52.38" y1="46.84" x2="189.80" y2="222.83" class="poly-hidden" id="el-hid-3" />
   </g>
   <g id="highlights" data-layer="highlights" style="pointer-events: none;" />
   <g id="elements" data-layer="elements">
-    <polygon points="64.40,163.23 86.50,244.79 178.13,43.20" fill="#c0bab0" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="5" id="el-face-0" />
-    <polygon points="315.60,222.03 86.50,244.79 178.13,316.80" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="2" id="el-face-1" />
-    <polygon points="315.60,222.03 178.13,43.20 86.50,244.79" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="1" id="el-face-2" />
+    <polygon points="52.38,46.84 187.44,110.86 323.21,44.26" fill="#bcb7ad" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="4" id="el-face-0" />
+    <polygon points="52.38,46.84 45.60,315.74 187.44,110.86" fill="#aaa59c" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="5" id="el-face-1" />
+    <polygon points="334.40,313.21 323.21,44.26 187.44,110.86" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="0" id="el-face-2" />
+    <polygon points="334.40,313.21 187.44,110.86 45.60,315.74" fill="#a5a097" stroke="#2b2116" stroke-width="1.4" class="poly-stroke" data-face-role="base" data-face-idx="1" id="el-face-3" />
   </g>
   <g id="points" data-layer="points" />
   <g id="labels" data-layer="labels" />
